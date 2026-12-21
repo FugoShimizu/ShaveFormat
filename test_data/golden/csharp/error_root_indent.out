@@ -1,0 +1,9 @@
+using S;
+
+namespace N {
+    class K {
+        void M() {
+            ;A>& p = *
+        }
+    }
+}

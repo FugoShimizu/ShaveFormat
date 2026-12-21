@@ -1,0 +1,88 @@
+/**
+ * Alpha
+ * @date 30. October 2009
+ */
+void alpha() {}
+/**
+ * Beta
+ * @param value 1. First choice
+ * Second sentence
+ */
+void beta(int value) {}
+/**
+ * Doc x
+ * n
+ */
+void gamma() {}
+/**
+ * Doc x
+ * n
+ * y
+ */
+void delta() {}
+/**
+ * Doc x
+ * 12
+ */
+void epsilon() {}
+/**
+ * Doc x
+ * n.
+ */
+void eta() {}
+/**
+ * Doc
+ * @param a Alpha y
+ * m
+ * @param b Beta x
+ * n
+ */
+void theta(int a, int b) {}
+/**
+ * Doc
+ * @param v 1
+ * First
+ */
+void iota(int v) {}
+/**
+ * Doc
+ * @param w 2
+ * Second
+ */
+void kappa(int w) {}
+
+/**
+ * Doc x
+ * n
+ */
+int zeta;
+
+/**
+ * Doc x
+ * n
+ */
+struct Box {
+	int count;
+};
+
+/**
+ * Doc x
+ * n
+ * @param a
+ * @param b Beta x
+ * n
+ * @return
+ */
+int iota(int a, int b) {
+	return a + b;
+}
+
+/**
+ *
+ * @param a Alpha y
+ * m
+ * @return
+ */
+int kappa(int a) {
+	return a;
+}

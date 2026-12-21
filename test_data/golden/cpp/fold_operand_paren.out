@@ -1,0 +1,53 @@
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Bare(T ...x) {
+	return (x + ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Sum(T ...x) {
+	return ((x + 1) + ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Negated(T ...x) {
+	return (0 + ... + -x);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Cast(T ...x) {
+	return ((int)x + ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Assign(T ...x) {
+	return ((x = 1), ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Size(T ...x) {
+	return (sizeof x + ...);
+}

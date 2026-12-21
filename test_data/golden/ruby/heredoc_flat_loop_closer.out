@@ -1,0 +1,2 @@
+f(<<~A); while x do a; b end
+A

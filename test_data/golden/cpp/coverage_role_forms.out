@@ -1,0 +1,47 @@
+typedef int Count, *CountPointer;
+
+class {
+	int hidden;
+} Anonymous;
+
+template<typename = int> struct Holder {};
+
+struct Convertible {
+	virtual operator bool() = 0;
+};
+
+template void Light<int>(int);
+template Box<int>::Box();
+
+import Shapes;
+
+#ifdef LEFT
+
+#define SIDE(x) x
+
+#elifdef RIGHT
+
+#define EMPTY(x)
+
+#else
+
+#define SIDE(x) 0
+
+#endif
+
+/**
+ * 役割の並びを確かめる
+ * @param a 値
+ * @param b 値
+ * @param buffer 置場
+ */
+template<typename T> void Roles(int a, int b, void *buffer) {
+	int y, z;
+	__asm__("add %2, %3" : "=r"(y), "=r"(z) : "r"(a), "r"(b));
+	use(a ?: b, sizeof(int[]), new int(1), new (buffer) int(2), typename [: info :](a), typename [: info :]{ b });
+	use(T::template value, requires { a.Size(); });
+	use((buffer ->* member)(), operator[](a), a ? b : throw a);
+	for(auto values = Make(); auto value : values) use(value);
+	template for(auto values = Make(); auto value : values) use(value);
+	return;
+}

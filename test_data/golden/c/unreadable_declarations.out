@@ -1,0 +1,7 @@
+int alpha;
+
+BETA(a, b)
+
+long gamma;
+int delta _((int));
+long epsilon;

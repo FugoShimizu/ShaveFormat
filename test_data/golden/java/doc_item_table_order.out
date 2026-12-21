@@ -1,0 +1,50 @@
+class Box {
+	/**
+	 * 値を返す
+	 * @deprecated 旧い
+	 * @param <T> 型
+	 * @param a 先の値
+	 * @param b 後の値
+	 * @return 結果
+	 * @throws IllegalStateException 失敗
+	 * @since 1
+	 * @version 2
+	 * @author 作者
+	 * @see Box
+	 * @apiNote API の注記
+	 * @implSpec 実装の仕様
+	 * @implNote 実装の注記
+	 * @serialData 列
+	 * @spec 仕様
+	 */
+	<T> T f(T a, T b) {
+		return a;
+	}
+}
+
+class Alpha {
+	/**
+	 * 項目を保つ
+	 * @param count 引数の値
+	 * @param
+	 * 型の続き
+	 * @return 返す値
+	 */
+	int alpha(int count) {
+		return count;
+	}
+}
+
+class Beta {
+	/**
+	 * 説明
+	 * @param count 引数の値
+	 * @param
+	 * 値の続き
+	 * @param nosuch 無い名前
+	 * @return 返す値
+	 */
+	int beta(int count) {
+		return count;
+	}
+}

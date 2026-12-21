@@ -1,0 +1,243 @@
+g(a / (b * c))
+g(a % (b * c))
+g(a * (b % c))
+g(a - (b + c))
+g(a - (b - c))
+g(a - b * c)
+g(a * (b + c))
+g(a + b - c)
+g(a * b % c)
+g(a - (b + c) * d)
+g(a / (b * c))
+g(a + b)
+g(a & (b < c))
+g(a | (b == c))
+g(a < b + c)
+g(a + (b < c))
+g(a < b < c)
+g(a < (b < c))
+g(a & (b == c))
+g(a & b < c)
+g(a && (b || c))
+g(a || b && c)
+g(a && (b && c))
+g(a || (b || c))
+g(a && b && c)
+g(a && (b || c) || d)
+g(a && b || c)
+g(x && (a || b || d))
+g(a || b || d)
+g(x && (a || (b || d)))
+g((a ** b) ** c)
+g(a ** b ** c)
+g(a ** (b * c))
+g((a * b) ** c)
+g(a * b ** c)
+g(a ** b * c)
+g(a ** b ** c)
+g((a - b).to_s)
+g((a + b)[0])
+g((a - b).abs.to_s)
+g((a && b).to_s)
+g(a.b)
+
+x = (1..)
+y = 2
+z = -(2).abs
+w = (a + b) * c
+x = a.b[0]
+y = (a.b 1)[0]
+
+x = a and b
+y = a or b
+
+e = (x, y = h)
+s = (1 | 4) & 4
+d = 2 + 3
+a = 1
+b = 2
+total = a + b
+
+p total
+
+x = a ? (f 1) : c
+y = 1 + 2
+z = f(1)
+a = true
+b = 1
+c = 2
+x = a ? b : c
+y = a ? 1 : 2
+z = a.abs ? 1 : 2
+w = a.b ? x : y
+
+g (/ a/)
+
+g (
+	/
+ a/
+)
+
+g(/ a/)
+
+R = def m(a) end
+S = class A end
+T = if true then end
+
+class A
+	#
+	# @param x
+	# @return
+	def b(x = 10) = x
+	#
+	# @return
+	def c = [5, 6]
+	#
+	# @return
+	def d? = true
+end
+
+#
+# @return
+def e
+	return 1
+end
+
+#
+# @return
+def k = 2
+
+#
+# @return
+def m
+	return 3
+end
+
+a = A.new
+f = -> x { x + 1 }
+g = -> x, y { x + y }
+h = -> { 4 }
+j = ->(&blk) { blk.call }
+
+p a.b, a.b - 1, a.c[1], a.c[0], a.b ? 7 : 8, a.d?, a&.b, e(), k(), m(), f.(1), g.(1, 2), h.(), A::new.b
+p a.b {}, a.b.to_s, (a.b..12).to_a.size
+
+#
+# @return
+def t
+	return yield
+end
+
+p(t { 9 })
+
+#
+# @return
+def f # note
+	return 1
+end
+
+#
+# @param x
+# @return
+def first(x)
+	return x[0]
+end
+
+#
+# @param c
+# @return
+def pick(c)
+	return c ? 1 : 2
+end
+
+x.y # c
+
+q = a.c[1]
+r = a.c[0]
+
+p q, r
+
+#
+# @param a
+# @param b
+# @param c
+# @return
+def control_return(a, b, c)
+	return (if a then b else c end)
+	return (unless a then b else c end)
+	return (b while a)
+	return (b until a)
+end
+
+#
+# @param a
+# @param b
+# @param c
+# @return
+def control_break(a, b, c)
+	while a
+		break (if a then b else c end)
+		break (unless a then b else c end)
+		break (b while a)
+		break (b until a)
+	end
+	return 0
+end
+
+#
+# @param a
+# @param b
+# @param c
+# @return
+def control_next(a, b, c)
+	while a
+		next (if a then b else c end)
+		next (unless a then b else c end)
+		next (b while a)
+		next (b until a)
+	end
+	return 0
+end
+
+#
+# @param a
+# @param b
+# @param c
+# @return
+def control_yield(a, b, c)
+	yield (if a then b else c end)
+	yield (unless a then b else c end)
+	yield (b while a)
+	yield (b until a)
+	return 0
+end
+
+x = if a then b else c end
+
+g(if a then b else c end)
+
+closure_items = [-> {}, -> {}]
+
+defined?(@first) && @second
+defined?(@first + @second) || @third
+defined?(@first) + @second
+defined? @first and @second
+
+probe(defined? @first, @second)
+
+z = (not (1 + 2) * 3)
+z = defined? (1 + 2) * 3
+z = (not (a || b) && c)
+z = defined? (a || b) && c
+z = (not (1..2).to_a)
+z = defined? (1..2).to_a
+z = (not (a rescue b) + c)
+z = defined? (a rescue b) + c
+z = defined? a[0]
+z = defined? (a + b)[0]
+z = defined?(a)[0]
+z = (not a[0])
+z = defined?(a) + b
+z = not(a) + b
+z = defined? a.x.y
+result = (box.alpha? "?") || (box.beta? "&")

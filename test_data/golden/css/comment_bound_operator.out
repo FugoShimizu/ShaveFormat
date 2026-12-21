@@ -1,0 +1,5 @@
+.a {
+	a: calc(1px/* k */+ 2px);
+	b: foo(1px/* k */+ 2px);
+	c: -webkit-calc(1px/* k */+ 2px);
+}

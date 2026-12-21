@@ -1,0 +1,11 @@
+<?php
+// Stop here
+// Then?
+// > ends
+$x = 1;
+
+echo $x; // one	// two? // >
+?>
+<p>
+<?php /* alpha */ /* beta */ /* gamma */ ?>
+</p>

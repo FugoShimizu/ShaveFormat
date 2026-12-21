@@ -1,0 +1,19 @@
+def f(a = <<~E); y
+  t
+E
+end
+def h(a = <<~E); y
+  t
+E
+rescue
+  z
+end
+x { |q, a = <<~E| y; z
+  t
+E
+}
+begin
+  g(<<~E); y
+  t
+E
+end

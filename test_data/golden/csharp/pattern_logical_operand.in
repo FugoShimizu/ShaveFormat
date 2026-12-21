@@ -1,0 +1,17 @@
+class Box {
+	bool Alpha(int count) {
+		return count  is 1 or 2 || Beta(count);
+	}
+
+	bool Beta(object item) {
+		return item is not null && Alpha(0);
+	}
+
+	bool Gamma(int count, object item) {
+		return (count is 1 or 2) || (item is not null && Beta(item));
+	}
+
+	bool Delta(int count) {
+		return  count is (1 + 2) * 3;
+	}
+}

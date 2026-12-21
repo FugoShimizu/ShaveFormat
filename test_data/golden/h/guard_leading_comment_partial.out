@@ -1,0 +1,7 @@
+/* license */
+/* Define */
+#ifndef ALPHA_H
+
+#define ALPHA_H
+
+int beta;

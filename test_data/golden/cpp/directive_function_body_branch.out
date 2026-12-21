@@ -1,0 +1,189 @@
+/**
+ * 値を１つ増やす
+ * @param value 元の値
+ * @return 増やした値
+ */
+int grow(int value) {
+	return value + 1;
+}
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int pick(int value)
+#if ALPHA
+{
+	return value;
+}
+#else
+{
+	return -value;
+}
+#endif
+
+/**
+ * 値を２つ増やす
+ * @param value 元の値
+ * @return 増やした値
+ */
+int climb(int value) {
+	return value + 2;
+}
+
+int keep(int value)
+#if ALPHA
+;
+#else
+;
+#endif
+
+struct Counter {
+	Counter();
+	Counter(int value);
+	Counter(int value, int step);
+};
+
+/**
+ *
+ */
+Counter::Counter()
+#ifdef ALPHA
+: Counter(1) {}
+#else
+{}
+#endif
+
+/**
+ *
+ * @param value
+ */
+Counter::Counter(int value)
+#if ALPHA
+try : Counter(value, 1) {} catch(...) {}
+#else
+: Counter(value, 2) {}
+#endif
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int guard(int value)
+#if ALPHA
+try {
+	return value;
+} catch(...) {
+	return 0;
+}
+#else
+{
+	return value;
+}
+#endif
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int layer(int value)
+#if ALPHA
+#if BETA
+{
+	return 1;
+}
+#else
+{
+	return 2;
+}
+#endif
+
+int after;
+
+#else
+{
+	return 3;
+}
+#endif
+
+/**
+ *
+ * @return
+ */
+int (&slots())[3]
+#if ALPHA
+{
+	return table;
+}
+#else
+{
+	return spare;
+}
+#endif
+
+/**
+ *
+ * @return
+ */
+int locked()
+#if ALPHA
+= delete("reason");
+#else
+{
+	return 0;
+}
+#endif
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int based(int value)
+#if ALPHA
+: base(value) {}
+#else
+{
+	return value;
+}
+#endif
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int checked(int value)
+#if ALPHA
+pre(value > 0) {
+	return value;
+}
+#else
+pre(value > 0);
+#endif
+
+struct Shape {
+	virtual int area()
+	#if ALPHA
+	override final;
+	#else
+	;
+	#endif
+
+	virtual int edge()
+	#if ALPHA
+	override = 0;
+	#else
+	= 0;
+	#endif
+};
+
+int guarded(int value)
+#if ALPHA
+pre(value > 0) post(result: result > 0);
+#else
+;
+#endif

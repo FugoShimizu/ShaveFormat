@@ -1,0 +1,20 @@
+// Note
+// ```
+// note(1). Next(2).
+// more(3);
+// ```
+f();
+// Block
+// ```
+// block(1). Next(2).
+// ```
+g();
+
+/**
+ * Adds
+ * ```
+ * total(1). Next(2).
+ * inner(3);
+ * ```
+ */
+function add() {}

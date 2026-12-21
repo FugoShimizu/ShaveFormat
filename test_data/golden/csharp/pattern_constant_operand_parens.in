@@ -1,0 +1,33 @@
+class Box {
+	bool Alpha(object item, int low, int high) {
+		return item is (low..high);
+	}
+
+	bool Beta(object item, int low) {
+		return item is not (low..);
+	}
+
+	bool Gamma(object item, int high) {
+		return item is 0 or (..high);
+	}
+
+	bool Delta(object item, Box box) {
+		return item is (box?.Count);
+	}
+
+	bool Epsilon(object item, Box box) {
+		return item is (box with { Count = 1 });
+	}
+
+	bool Zeta(object item, int count) {
+		return item is (checked(count + 1));
+	}
+
+	bool Eta(object item, int count) {
+		return item is ((int)count) and (-count);
+	}
+
+	bool Theta(object item, int count) {
+		return item is (count + 1);
+	}
+}

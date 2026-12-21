@@ -1,0 +1,46 @@
+struct V {
+	var body: some View {
+		Text("hi")
+		#if os(iOS)
+		.foo()
+		#endif
+		.bar()
+	}
+}
+
+#if os(Linux) || os(Windows)
+#elseif !canImport(FoundationNetworking) && canImport(Foundation)
+#elseif !(os(iOS) || os(macOS)) && (arch(arm64) || arch(x86_64))
+#elseif (FEATURE || OTHER) && !FEATURE
+#else
+#endif
+
+struct MemberDiagnostic {
+	#if NEVER
+
+	#error("disabled target")
+
+	#endif
+}
+
+protocol ProtocolDiagnostic {
+	#if NEVER
+
+	#warning("disabled target")
+
+	#endif
+}
+
+enum EnumDiagnostic {
+	#if NEVER
+
+	#error("disabled target")
+
+	#endif
+}
+
+#if hasFeature(RetroactiveAttribute)
+#elseif hasAttribute(Sendable)
+#elseif compiler(>=5.9)
+#elseif swift(<6)
+#endif

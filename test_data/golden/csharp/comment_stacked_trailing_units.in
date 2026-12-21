@@ -1,0 +1,7 @@
+class T {
+	[Theory]
+	[InlineData(1)] // 1 digit (x) still 3-3-3
+	[InlineData(2)] // 2 digit. Next
+	public void F(int x) {
+	}
+}

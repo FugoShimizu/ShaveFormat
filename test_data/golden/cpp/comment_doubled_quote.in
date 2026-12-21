@@ -1,0 +1,3 @@
+int value = 0; // Kept ''AS IS'' here. Next.
+// Pair 'one' ends. Next.
+int other = 1;

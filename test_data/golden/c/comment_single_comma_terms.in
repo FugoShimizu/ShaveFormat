@@ -1,0 +1,10 @@
+// 甲，乙（整形仕様 8.4.2, 8.4.9）
+int A;
+// 甲（8.4.2, 8.4.9）
+int B;
+// 例外は `rescue`, `ensure` と同じ
+int C;
+// `rescue`, `ensure` と同じ
+int D;
+// 甲は a, b, c です
+int E;

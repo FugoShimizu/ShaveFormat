@@ -1,0 +1,8 @@
+package p
+
+func f(x int) {
+	switch x {
+	case callSomething(alphaValueLongName, betaValueLongName, gammaValue):
+		g()
+	}
+}

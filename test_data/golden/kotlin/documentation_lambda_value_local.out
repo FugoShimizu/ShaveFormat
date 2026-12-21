@@ -1,0 +1,6 @@
+val alpha = { count: Int ->
+	// Copies
+	// beta(1)
+	val gamma = count
+	gamma
+}

@@ -1,0 +1,5 @@
+struct Box {
+	int count; ///< alpha */ beta\\
+
+	int total;
+};

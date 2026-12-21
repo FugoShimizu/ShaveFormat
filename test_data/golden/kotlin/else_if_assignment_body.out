@@ -1,0 +1,36 @@
+/**
+ * 子を外す
+ * @param a 左を外す条件
+ * @param c 右を外す条件
+ * @param p 対象の節
+ * @param xs 対象の配列
+ */
+fun Detach(a: Boolean, c: Boolean, p: Node, xs: IntArray) {
+	if(a) p.l = null
+	else if(c) p.r = null
+	if(a) g()
+	else if(c) xs[0] = 1
+	if(a) g()
+	else if(c) p.n += 2
+	// 終了
+	return
+}
+
+/**
+ * 項目を更新する
+ * @param a 先の枝の条件
+ * @param c 後の枝の条件
+ * @param d 繰返の条件
+ * @param p 対象の節
+ */
+fun Update(a: Boolean, c: Boolean, d: Boolean, p: Node) {
+	if(a) g()
+	else if(c) items() += 2
+	if(a) g()
+	else if(c) h()
+	else g() += 2
+	if(a) g()
+	else if(c) while(d) p.r = 1
+	// 終了
+	return
+}

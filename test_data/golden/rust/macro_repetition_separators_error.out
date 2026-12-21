@@ -1,0 +1,4 @@
+macro_rules! tilde { ($(~ $a: expr);*) => { f(); }; }
+macro_rules! comma { ($(~ $a: expr),*) => { f(); }; }
+macro_rules! binding { ($($a: ident ~ $b: expr);+ $(;)?) => { $($a($b);) + }; }
+macro_rules! spaced { ($($ a: expr);*) => { f(); }; }

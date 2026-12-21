@@ -1,0 +1,18 @@
+Box<AlphaAlphaAlpha> Alpha;
+Box<AlphaAlpha, BetaBeta> Beta;
+var Call = Make<AlphaAlphaAlpha>();
+class Box<AlphaAlpha, BetaBeta> {}
+
+class Box2 {
+    /**
+     * <summary>値を返す</summary>
+     * <returns>値</returns>
+     */
+    object Alpha() {
+        return Beta(Gamma.Delta<Box>(
+#nullable restore
+typeof(Box)
+#nullable disable
+));
+    }
+}

@@ -1,0 +1,5 @@
+/**
+ * <summary>点</summary>
+ */
+// <summary>横</summary>
+record P(int X, int Y);

@@ -1,0 +1,8 @@
+/**
+ * Alpha beta
+ * @param a Gamma
+ * @return Delta
+ */
+fun epsilon(a: Int): Int {
+	return zeta(a)
+}

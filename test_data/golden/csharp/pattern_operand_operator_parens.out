@@ -1,0 +1,41 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="kind"></param>
+	 * <returns></returns>
+	 */
+	bool Alpha(object item, object kind) {
+		return item is (kind is int);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="kind"></param>
+	 * <returns></returns>
+	 */
+	bool Beta(object item, object kind) {
+		return item is (kind as string);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Gamma(object item, bool flag) {
+		return item is (flag ? 1 : 2);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="kind"></param>
+	 * <returns></returns>
+	 */
+	bool Delta(object item, object kind) {
+		return item is not (kind is int);
+	}
+}

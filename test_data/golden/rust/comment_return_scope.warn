@@ -1,0 +1,13 @@
+6:4: Review: Add an explicit return type to this function
+7:12: Review: Add an explicit return type to this function
+17:2: Violation: Add the required comment before this `return`
+26:6: Review: Inline immediately returned variable a
+36:6: Review: Inline immediately returned variable a
+37:4: Review: Add an explicit type to parameter 'a'
+41:2: Violation: Add the required comment before this `return`
+50:6: Review: Inline immediately returned variable a
+55:2: Violation: Add the required comment before this `return`
+64:2: Violation: Remove the unreachable trailing `return`
+73:2: Violation: Remove the unreachable trailing `return`
+82:2: Violation: Remove the unreachable trailing `return`
+91:2: Violation: Remove the unreachable trailing `return`

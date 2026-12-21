@@ -1,0 +1,6 @@
+def f(a)
+	a
+end
+
+def g(b
+	b

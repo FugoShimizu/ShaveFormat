@@ -1,0 +1,2 @@
+MACRO const T alpha = 1;
+int const beta = 2;

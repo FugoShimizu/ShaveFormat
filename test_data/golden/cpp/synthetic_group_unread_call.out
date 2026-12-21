@@ -1,0 +1,13 @@
+/**
+ * 検体
+ * @param Target 値
+ */
+void Use(int &Target);
+
+/**
+ * 検体
+ * @param Args 引数
+ */
+void Call(va_list Args) {
+	Use(__builtin_va_arg(Args, const int));
+}

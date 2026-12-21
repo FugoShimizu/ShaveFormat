@@ -1,0 +1,22 @@
+/** 点 */
+data class P(
+	/** 横 */
+	val x: Int,
+	/** 縦 */
+	val y: Int,
+)
+
+/** 線 */
+class L(
+	// 始点
+	val a: Int,
+	/** 終点 */
+	val b: Int,
+)
+
+data class Q(
+	/** 幅 */
+	val w: Int,
+	/** 高さ */
+	val h: Int,
+)

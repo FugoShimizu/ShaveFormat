@@ -1,0 +1,11 @@
+def f; B = 1; end
+
+def g
+  x
+  a, C = 1, 2
+end
+
+def h
+  foo { A = 1 }
+  y
+end

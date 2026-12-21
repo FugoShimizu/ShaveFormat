@@ -1,0 +1,6 @@
+const d = /\/*/g;
+const e = /a\/*/;
+const t = `a /* b`;
+const s = "/*";
+const n = [[["/*", "/*"], "/*"], "/*"];
+const m = f(g(h("/*"), "/*"), "/*");

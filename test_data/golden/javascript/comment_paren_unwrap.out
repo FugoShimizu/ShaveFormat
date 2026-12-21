@@ -1,0 +1,10 @@
+a, b; // k
+x;
+a, b; // k
+y;
+a, b; // k
+a; // k
+x; // k
+a, b;
+
+if(c) a, b; // k

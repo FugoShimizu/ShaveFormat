@@ -1,0 +1,7 @@
+#
+# @return
+def f
+	return x(<<~E) # k
+  t
+E
+end

@@ -1,0 +1,30 @@
+import * as path from "path";
+import data from "./data.json" with { type: "json" };
+
+export * as tools from "./tools";
+export { path, data as config };
+
+@sealed
+class Child extends Base {
+	/**
+	 * 値を返す
+	 * @return 値
+	 */
+	value() {
+		return super.value();
+	}
+}
+
+/**
+ * 文の形を並べる
+ * @param items 要素
+ */
+function statements(items) {
+	using handle = open();
+	for(const x of items) {
+		if(x) continue;
+		use({ x, handle }, <svg:rect />);
+	}
+	// 終了
+	return;
+}

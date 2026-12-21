@@ -1,0 +1,48 @@
+/**
+ * 値を返す
+ * @Deprecated 旧い
+ * @template T
+ * @param {number} a 先の値
+ * @param {number} b 後の値
+ * @return {number} 結果
+ * @throws {Error} 失敗
+ * @since 1
+ * @version 2
+ * @author 作者
+ * @see Box
+ * @todo 残り
+ * @tutorial 手引
+ */
+function f(a, b) {
+	return a;
+}
+
+/**
+ * 項目を保つ
+ * @template
+ * 型の続き
+ * @param count 引数の値
+ * @param {number}
+ * 方向の続き
+ * @param
+ * 値の続き
+ * @return 返す値
+ */
+function alpha(count) {
+	return count;
+}
+
+/**
+ * 説明
+ * @template
+ * 型の続き
+ * @template U 無い型
+ * @param count 引数の値
+ * @param nosuch 無い名前
+ * @param
+ * 値の続き
+ * @return 返す値
+ */
+function beta(count) {
+	return count;
+}

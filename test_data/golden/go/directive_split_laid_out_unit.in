@@ -1,0 +1,9 @@
+package p
+
+func f() {
+	g(
+		//go:generate First (Alpha. Beta
+		1,
+		// Gamma)
+		2)
+}

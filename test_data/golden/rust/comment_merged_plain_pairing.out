@@ -1,0 +1,10 @@
+use std::io;
+
+/**
+ * a (b
+ * c)
+ * d
+ * # Arguments
+ * * `n` - x
+ */
+fn f(n: i32) {}

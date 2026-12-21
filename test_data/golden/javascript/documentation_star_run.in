@@ -1,0 +1,9 @@
+/**
+ * Alpha beta
+ ** gamma delta
+ * @param a Epsilon
+ * @return Zeta
+ */
+function eta(a) {
+	return theta(a);
+}

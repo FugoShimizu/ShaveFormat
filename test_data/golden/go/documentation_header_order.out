@@ -1,0 +1,23 @@
+package p
+
+// F は加算
+//go:noinline
+// 通常
+func F(a int) int {
+	return a
+}
+
+// G
+// 前
+//go:noinline
+// 後
+func G(a int) int {
+	return a
+}
+
+// H は値
+//go:generate echo a
+//go:generate 後続の説明
+func H(a int) int {
+	return a
+}

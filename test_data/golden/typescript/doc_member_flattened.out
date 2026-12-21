@@ -1,0 +1,5 @@
+/**
+ * Doc a
+ * @param o
+ */
+function f(o: { a: number }): void {}

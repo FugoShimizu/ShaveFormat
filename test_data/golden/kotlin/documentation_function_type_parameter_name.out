@@ -1,0 +1,18 @@
+/**
+ * Run the task
+ * @param callback Callback
+ * @param limit Maximum count
+ * @param open Whether the task is open
+ */
+fun run(callback: ((open: Boolean) -> Unit)?, limit: Int, open: Boolean) {
+	return
+}
+
+/**
+ *
+ * @param a
+ * @return
+ */
+fun alpha(/** p */ a: Int): Int {
+	return a
+}

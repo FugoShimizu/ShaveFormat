@@ -1,0 +1,36 @@
+#
+# @param a
+# @return
+def f a = <<~E; return y
+  t
+E
+end
+
+#
+# @param a
+# @return
+def g a = <<~E; y; z
+  t
+E
+	return w
+end
+
+x do |q, a = <<~E| y
+  t
+E
+end
+
+x { |q, a = <<~E| y
+  t
+E
+}
+
+l = ->(a = <<~E) { y
+  t
+E
+}
+
+class A < B(<<~E); y
+  t
+E
+end

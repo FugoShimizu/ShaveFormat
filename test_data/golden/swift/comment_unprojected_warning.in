@@ -1,0 +1,6 @@
+func alpha() {
+	beta()
+	// first
+	// second
+	#warning("alpha")
+}

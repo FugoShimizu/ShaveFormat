@@ -1,0 +1,12 @@
+/**
+ * 生の識別子の宣言
+ */
+func `alpha-beta value`() -> Void {}
+/**
+ * 演算子を含む名前
+ */
+func `alpha + beta`() -> Void {}
+
+let alpha: () -> Void = `alpha-beta value`
+
+`alpha + beta`()

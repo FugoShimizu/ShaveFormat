@@ -1,0 +1,8 @@
+<% if x %>
+  <%= render "shared/mailer/item_row", title: item[:title], image_url: item[:image_uri], url: item[:public_id], meta: item[:price] %>
+  <%= render "shared/mailer/item_row", title: item[:title] %>
+<% end %>
+<% items.each do |item| %>
+  <%= render "shared/mailer/item_row", title: item[:title], image_url: item[:image_uri], url: item[:public_id], meta: item[:price] %>
+  <%= render "shared/mailer/item_row", title: item[:title] %>
+<% end %>

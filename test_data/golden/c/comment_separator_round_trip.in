@@ -1,0 +1,33 @@
+// 甲 (乙
+// ?.) 丙
+int A;
+// 「乙
+// ?.」丙
+int B;
+// 甲;。？乙
+int C;
+// 甲;。？ 乙
+int D;
+// 1=/b乙？乙
+int E;
+// 甲 /1乙: b
+int F;
+int G; // x (y //  z) w
+// （:。 。甲）
+int H;
+// （a，。 甲 b，c）
+int I;
+// a,.甲 b
+int J;
+// ３.５倍，１.２.３版
+int K;
+// 甲`a`乙
+int L;
+// a(。)甲
+int M;
+// a._甲
+int N;
+// @甲: b
+int O;
+// @param 甲a 乙
+int P;

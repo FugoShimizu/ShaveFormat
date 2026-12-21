@@ -1,0 +1,28 @@
+typedef int Count;
+typedef struct Box { int value; } Box;
+typedef union Item { int value; } Item;
+typedef enum Kind { First, Last } Kind;
+
+/**
+ * 値の変換関数
+ * @param value 変換する値
+ * @return 変換後の値
+ */
+Count Convert(int value) {
+	return (Count)(value);
+}
+
+/**
+ * 値の呼出関数
+ * @param Count 呼出先
+ * @param value 渡す値
+ * @return 呼出の結果
+ */
+int Call(int (*Count)(int), int value) {
+	return (Count)(value);
+}
+
+Count alpha = (Count)(1, 2);
+Box beta = (Box)((Box){ 1 });
+Item gamma = (Item)((Item){ 1 });
+Kind delta = (Kind)(First);

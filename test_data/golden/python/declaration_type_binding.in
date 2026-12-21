@@ -1,0 +1,114 @@
+def bindings(items: list[str], box: object) -> None:
+	_, alpha = items[0], items[1]
+	alpha = "x"
+	box.count = 3
+	items[0] = alpha
+	for beta in items:
+		beta = beta + "z"
+		gamma = beta
+	import sys
+	sys = None
+	delta = 1
+	delta = 2
+	items = []
+	print(gamma, sys, delta, items)
+	# 終了
+	return
+
+def rebindings(items: list[int], path: str) -> None:
+	if mark := len(items):
+		print(mark)
+	mark = 0
+	total: list[int] = [count for count in items if (last := count)]
+	last = 0
+	with open(path) as box:
+		print(box)
+	box = None
+	try:
+		print(total)
+	except ValueError as error:
+		print(error)
+	error = None
+	print(mark, last, box, error)
+	# 終了
+	return
+
+class Box:
+	size: int
+
+	def __init__(self: "Box", alpha: int) -> None:
+		self.count = alpha
+		self.count = 0
+		self.size = alpha
+		self.items: list[int] = []
+		self.items = [alpha]
+		self.inner.count = alpha
+		self.values[0] = alpha
+		import sys
+		sys.exit = print
+		# 終了
+		return
+
+class Plain:
+	count = 0
+	first, second = 1, 2
+
+	def __init__(self: "Plain", alpha: int) -> None:
+		self.count = alpha
+		self.first = alpha
+		self.second = alpha
+		# 終了
+		return
+
+class Base:
+	size: int
+
+	def reset(self: "Base") -> None:
+		self.total = 0
+		# 終了
+		return
+
+class Derived(Base):
+	def __init__(self: "Derived", alpha: int) -> None:
+		self.size = alpha
+		self.total = alpha
+		self.extra = alpha
+		# 終了
+		return
+
+class Outer(Exception):
+	def __init__(self: "Outer", alpha: int) -> None:
+		self.code = alpha
+		# 終了
+		return
+
+class Holder:
+	_value: int
+
+	@property
+	def value(self: "Holder") -> int:
+		# 値の返戻
+		return self._value
+
+	@staticmethod
+	def make(other: "Holder") -> None:
+		other.count = 1
+		# 終了
+		return
+
+	@classmethod
+	def build(cls: type["Holder"]) -> None:
+		cls.count = 1
+		# 終了
+		return
+
+	@value.setter
+	def value(self: "Holder", alpha: int) -> None:
+		self._value = alpha
+		# 終了
+		return
+
+	def __init__(self: "Holder", alpha: int) -> None:
+		self.value = alpha
+		# 終了
+		return

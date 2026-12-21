@@ -1,0 +1,11 @@
+static DECLFW(Alpha) {
+	count = 1;
+}
+
+BEGIN_TEST(alpha, beta)
+
+{
+	if(count) total = 1;
+}
+
+DECLFR(Gamma){return   value[0];}

@@ -1,0 +1,22 @@
+function h(
+	/// <reference path="z" />
+	a: number
+): number {
+	return a;
+}
+
+function g(
+	/// <reference path="y" />
+	// 通常
+	a: number
+): number {
+	return a;
+}
+
+/** 加算 */
+function f(
+	/// <reference path="x" />
+	a: number
+): number {
+	return a;
+}

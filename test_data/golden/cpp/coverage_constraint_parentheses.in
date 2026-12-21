@@ -1,0 +1,2 @@
+template<typename T> requires(sizeof(T)>1)&&(alignof(T)>1) int Light(T t);
+template<typename T> requires (sizeof(T) < 2) || (alignof(T) < 2) int Heavy(T t);

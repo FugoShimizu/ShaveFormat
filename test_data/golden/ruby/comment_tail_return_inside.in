@@ -1,0 +1,21 @@
+def f
+  case x
+  # a
+  when 1
+    b
+  end
+end
+
+def g
+  if x
+    # c
+  else
+    d
+  end
+end
+
+def h
+  while x
+    # e
+  end
+end

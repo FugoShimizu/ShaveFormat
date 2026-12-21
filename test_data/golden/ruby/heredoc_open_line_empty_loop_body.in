@@ -1,0 +1,6 @@
+until g(<<~E); end
+  t
+E
+while g(<<~E); end
+  t
+E

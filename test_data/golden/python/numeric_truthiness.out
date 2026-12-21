@@ -1,0 +1,187 @@
+def f(n, flag):
+	if n == 0:
+		return 1
+	if n != 0:
+		flag = not flag
+	return flag
+
+def compatibility_return() -> object:
+	K: object = g()
+	# 値の返戻
+	return K
+
+def compatibility_declaration() -> object:
+	K: object = g()
+	# 値の返戻
+	return K
+
+def compatibility_capture() -> object:
+	K: object = g(lambda: K)
+	# 値の返戻
+	return K
+
+def typed_parameter(K: int) -> int:
+	K = 1
+	use(K)
+	# 値の返戻
+	return K
+
+def typed_local() -> int:
+	K: int = 1
+	K = 2
+	use(K)
+	# 値の返戻
+	return K
+
+def compatibility_flip(K: bool) -> None:
+	K = not K
+	# 終了
+	return
+
+def composed_return() -> object:
+	é: object = g()
+	# 値の返戻
+	return é
+
+def ligature_return() -> object:
+	ﬃ: object = g()
+	# 値の返戻
+	return ffi
+
+def hangul_return() -> object:
+	가: object = g()
+	# 値の返戻
+	return 가
+
+def ordered_return() -> object:
+	à̕: object = g()
+	# 値の返戻
+	return à̕
+
+def literal_preservation() -> str:
+	# K・ﬃ・é は本文の儘に保つ
+	text: str = "K ﬃ é 가 à̕"
+	use(text)
+	# テキストの返戻
+	return text
+
+def lambda_binding() -> object:
+	a: object = g(lambda a: a)
+	# 値の返戻
+	return a
+
+def default_binding() -> object:
+	a: object = g(lambda a = 1: a)
+	# 値の返戻
+	return a
+
+def rest_binding() -> object:
+	a: object = g(lambda *a: a)
+	# 値の返戻
+	return a
+
+def keyword_binding() -> object:
+	a: object = g(lambda **a: a)
+	# 値の返戻
+	return a
+
+def list_binding() -> object:
+	a: object = [a for a in xs]
+	# 値の返戻
+	return a
+
+def set_binding() -> object:
+	a: object = { a for a in xs }
+	# 値の返戻
+	return a
+
+def dict_binding() -> object:
+	a: object = { a: a for a in xs }
+	# 値の返戻
+	return a
+
+def generator_binding() -> object:
+	a: object = (a for a in xs)
+	# 値の返戻
+	return a
+
+def captured_binding() -> object:
+	a: object = g(lambda b: a)
+	# 値の返戻
+	return a
+
+def default_capture() -> object:
+	a: object = g(lambda a = a: a)
+	# 値の返戻
+	return a
+
+def iterable_capture() -> object:
+	a: object = [a for a in a]
+	# 値の返戻
+	return a
+
+def numeric_updates(tokens: list[str]) -> None:
+	depth: int = 0
+	for token in tokens:
+		depth += (token in ("(", "[")) - (token in (")", "]"))
+		use(depth > 0, 0 < depth)
+	count: float = 0
+	count += -2
+	use(count > 0)
+	level: int = 0
+	level -= 2
+	use(level > 0)
+	negative: int = -1
+	use(negative > 0)
+	positive: int = 0
+	positive += 2
+	use(positive > 0)
+	use(depth == 0, depth != 0)
+	use(False - True > 0, True - False > 0)
+	# 終了
+	return
+
+def numeric_shadow(int: object) -> None:
+	depth: int = 0
+	depth += -2
+	use(depth > 0)
+	# 終了
+	return
+
+def numeric_other() -> None:
+	depth: Box = 0
+	depth += -2
+	use(depth > 0)
+	# 終了
+	return
+
+def numeric_targets(tokens: list[str], values: dict[int, int], box: Box) -> None:
+	depth = 0
+	for token in tokens:
+		if token:
+			depth += (token in ("(", "[")) - (token in (")", "]"))
+		else:
+			anchor: tuple[int, bool] = 0, depth > 0
+			use(anchor)
+		values[0] = depth
+		box.value: int = depth
+	# 終了
+	return
+
+def numeric_loop_guard(tokens: list[str]) -> list[bool]:
+	depth: int = 0
+	found: list[bool] = []
+	while tokens:
+		token: str = tokens.pop()
+		depth += (token in ("(", "[")) - (token in (")", "]"))
+		found.append(depth > 0)
+	# 結果の返戻
+	return found
+
+def numeric_loop_count(tokens: list[str]) -> bool:
+	count: int = 0
+	while tokens:
+		tokens.pop()
+		count += 1
+	# 結果の返戻
+	return count > 0

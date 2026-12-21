@@ -1,0 +1,39 @@
+/**
+ * 説明
+ * @return 戻値
+ * @param b 後
+ * @param a 先
+ */
+template<class T> int alpha(int a, int b) {
+	return a + ;
+}
+
+/**
+ * 説明
+ * @return 戻値
+ * @param b 後
+ * @param a 先
+ */
+int beta(int a, int b) {
+	return a + ;
+}
+
+/**
+ * 説明
+ * \exception E 失敗
+ * \returns 戻値
+ * \param a 先
+ */
+template<class T> int gamma(int a) {
+	return a + ;
+}
+
+/**
+ * 説明
+ * \exception E 失敗
+ * \returns 戻値
+ * \param a 先
+ */
+int delta(int a) {
+	return a + ;
+}

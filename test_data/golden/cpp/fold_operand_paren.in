@@ -1,0 +1,6 @@
+template<class... T> auto Bare(T... x) {return ((x) + ...);}
+template<class... T> auto Sum(T... x) {return ((x + 1) + ...);}
+template<class... T> auto Negated(T... x) {return (0 + ... + (-x));}
+template<class... T> auto Cast(T... x) {return (((int)x) + ...);}
+template<class... T> auto Assign(T... x) {return ((x = 1), ...);}
+template<class... T> auto Size(T... x) {return ((sizeof x) + ...);}

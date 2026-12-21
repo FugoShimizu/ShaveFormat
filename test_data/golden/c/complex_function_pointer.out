@@ -1,0 +1,15 @@
+/**
+ *
+ * @param beta
+ * @param count
+ * @return
+ */
+int alpha(
+	double _Complex (*beta)(
+		double,
+		int
+	),
+	int count
+) {
+	return count;
+}

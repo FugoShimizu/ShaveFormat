@@ -1,0 +1,26 @@
+case
+when ready? then start
+end
+
+items[0] {|item| puts item}
+
+class Box
+	class << self
+		# 作る
+		# @return 箱
+		def build
+      return new
+		end
+	end
+
+	# 値を返す
+	# @param value 値
+	# @return 値
+	def self.pick(value)
+		return value
+	end
+
+	# 空の本体
+	def self.nothing
+	end
+end

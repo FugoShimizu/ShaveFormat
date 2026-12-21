@@ -1,0 +1,77 @@
+def m
+  f(<<~E); if false then elsif true then
+    t
+  E
+  end
+end
+
+f(<<~E); g(if false then elsif true then
+  t
+E
+end)
+
+f(<<~E); g(if true then 1 else
+  t
+E
+end)
+
+f(<<~E); case 1 when 2.. then
+  t
+E
+end
+
+while c
+  v = <<~E; w; end
+  t
+E
+
+x(<<~E) do |a|
+  t
+E
+  y
+rescue
+  z
+ensure
+  w
+end
+
+x(<<~E) do if c then a
+  t
+E
+elsif d then b
+end end
+
+x(<<~E) do begin a
+  t
+E
+rescue
+ensure
+end end
+
+x(<<~E); class K; if c then a
+  t
+E
+else b
+end end
+
+x(<<~E) do lambda do a; rescue B => e then
+  t
+E
+ensure
+end end
+
+case x
+when f(<<~E), 2.. then
+  t
+E
+  y
+end
+
+x(<<~E) do case f { a
+  t
+E
+}
+in 1
+  b
+  c
+end end

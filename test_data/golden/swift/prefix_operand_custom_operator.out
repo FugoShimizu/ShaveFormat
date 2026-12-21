@@ -1,0 +1,6 @@
+infix operator <> : AdditionPrecedence
+
+let s = a <> b
+let t = a |> b
+let m = x + -y
+let n = x + ~y

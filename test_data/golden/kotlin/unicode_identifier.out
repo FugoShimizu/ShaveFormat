@@ -1,0 +1,6 @@
+/**
+ *
+ * @param 引数
+ * @return
+ */
+fun 関数名(引数: Int): Int = 引数 * 2

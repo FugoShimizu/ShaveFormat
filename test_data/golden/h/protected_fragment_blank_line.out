@@ -1,0 +1,5 @@
+typedef struct Alpha Alpha_t;
+
+} Beta_t;
+
+void gamma(int delta) EPSILON;

@@ -1,0 +1,9 @@
+class Box {
+	bool Alpha(int e) {
+		return e  is 1 < 2;
+	}
+
+	bool Beta(int e) {
+		return  e  is 1 << 2;
+	}
+}

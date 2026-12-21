@@ -1,0 +1,8 @@
+int z;
+
+/**
+ * a
+ * @param n x
+ */
+// merged
+void f(int n) {}

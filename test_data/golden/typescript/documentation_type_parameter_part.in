@@ -1,0 +1,8 @@
+/** 箱. */
+class Box<
+	/** 要素. */
+	T,
+	U
+> {}
+
+function alpha(/** p */ a: number): number { return a; }

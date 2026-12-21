@@ -1,0 +1,5 @@
+void f10(void) { int v = 1; \ }
+int z(void) { return 1; }
+
+// alpha
+#include <\

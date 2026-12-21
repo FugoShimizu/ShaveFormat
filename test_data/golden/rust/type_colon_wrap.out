@@ -1,0 +1,12 @@
+/**
+ *
+ */
+fn f(
+	xxxxxxxxxxxxxxxx:
+	i32
+) {}
+
+struct S {
+	pub yyyyyyyyyyyyy:
+	i32
+}

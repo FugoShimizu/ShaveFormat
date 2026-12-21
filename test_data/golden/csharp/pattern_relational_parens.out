@@ -1,0 +1,39 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Alpha(int count, bool flag) {
+		return count is > 0 ? flag : !flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	bool Beta(int count) {
+		return count is > 5 is bool;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	object Gamma(int count) {
+		return count is >= 5 as object;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Delta(int count, bool flag) {
+		return flag && count is < 0 || !flag;
+	}
+}

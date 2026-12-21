@@ -1,0 +1,1 @@
+function alpha(count){outer:while(true) {inner:while(true) {if(count) break outer;continue inner;}} return 1;}

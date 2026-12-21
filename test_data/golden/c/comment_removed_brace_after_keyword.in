@@ -1,0 +1,17 @@
+void f(int a) {
+	if (a)
+		g(1);
+	else // 偽
+	{
+		g(2);
+	}
+	if (a)
+		g(1);
+	else /* 偽 */ {
+		g(2);
+	}
+	do // 繰返
+	{
+		g(3);
+	} while (a);
+}

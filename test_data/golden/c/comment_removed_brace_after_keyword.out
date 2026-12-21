@@ -1,0 +1,13 @@
+/**
+ *
+ * @param a
+ */
+void f(int a) {
+	if(a) g(1);
+	else g(2); // 偽
+	if(a) g(1);
+	else /* 偽 */ g(2);
+	do g(3); // 繰返
+	while(a);
+	return;
+}

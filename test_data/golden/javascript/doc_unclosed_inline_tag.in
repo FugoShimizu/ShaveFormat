@@ -1,0 +1,8 @@
+/** Delta {@link y. */
+function g(b) {}
+/** Pre <pre>{@link y</pre> */
+function k(b) {}
+/** Pre `{@link y` */
+function m(b) {}
+/** Pre {@link y} */
+function n(b) {}

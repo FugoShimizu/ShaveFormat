@@ -1,0 +1,9 @@
+infix operator <> : MultiplicationPrecedence
+func <>(lhs: Int, rhs: Int) -> Int { lhs * rhs }
+let value = 1 + 2 <> 3
+
+precedencegroup Alpha { associativity: right higherThan: AdditionPrecedence }
+infix operator <+> : Alpha
+let alpha=1 <+> 2+3
+let count=1+2 <~> 3
+let beta=4+5

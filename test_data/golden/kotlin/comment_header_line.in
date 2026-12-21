@@ -1,0 +1,22 @@
+fun f() {
+	try { // t
+		g()
+	} catch (e: Exception) { // c
+		h()
+	} finally { // f
+		k()
+	}
+	val r = when (n) {
+		1 -> 10
+		else -> { // 既定
+			20
+		}
+	}
+	if (a) { // 真
+		g()
+	} else { // 偽
+		h()
+	}
+}
+// "Read here." 日本語ABC "Return now."
+// 'Read here.' 甲, B '?Return now.' 日本語ABC '!Finish here.'

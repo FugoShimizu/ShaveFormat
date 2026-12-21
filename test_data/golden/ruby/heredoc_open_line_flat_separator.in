@@ -1,0 +1,6 @@
+g(<<~A); def f(a); y; end
+  t
+A
+g(<<~A); begin; y; rescue StandardError; end
+  t
+A

@@ -1,0 +1,4 @@
+<p>alpha</p>
+{% if alpha < beta %}
+<div>gamma</div>
+<p>delta</p>

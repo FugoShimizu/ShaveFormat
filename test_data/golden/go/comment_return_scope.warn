@@ -1,0 +1,11 @@
+7:2: Review: Add an explicit type to this declaration
+15:2: Violation: Add the required comment before this `return`
+25:2: Violation: Remove the unreachable trailing `return`
+32:2: Violation: Remove the unreachable trailing `return`
+37:2: Review: Inline immediately returned variable a
+37:2: Review: Add an explicit type to this declaration
+43:2: Review: Add an explicit type to this declaration
+51:2: Review: Add an explicit type to this declaration
+59:2: Review: Inline immediately returned variable a
+59:2: Review: Add an explicit type to this declaration
+72:2: Violation: Remove the unreachable trailing `return`

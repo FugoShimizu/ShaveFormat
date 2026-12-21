@@ -1,0 +1,5 @@
+<% x = ( %><% if a; b; c; end %><% ) %>
+<% x = ( %><% unless a; b; c; end %><% ) %>
+<% x = ( %><% until a; b; c; end %><% ) %>
+<% x = ( %><% if a then b; c end %><% ) %>
+<% x = ( %><% case a; when 1; b; c; end %><% ) %>

@@ -1,0 +1,7 @@
+class T {
+	/** 。 */
+	void G() {}
+	///
+	void H() {}
+	void I(int a) {}
+}

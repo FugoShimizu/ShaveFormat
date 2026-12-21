@@ -1,0 +1,8 @@
+class A {
+	/**
+	 * a
+	 * @param n x
+	 */
+	// merged
+	void f(int n) {}
+}

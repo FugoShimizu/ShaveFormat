@@ -1,0 +1,27 @@
+/**
+ *
+ */
+fn f() {
+	m!(a @ b);
+	m!(a @ b);
+	m!(a # b);
+	m!(a # b);
+	m!(a # b);
+	m!(a ! b);
+	m!(#[] !);
+	m!($ d);
+	m!(x = ! (a));
+	m!(opaque!(x));
+	m!(#![allow(x)]);
+	html!(< div @ click = { x } ></ div >);
+	quote!(# name);
+	quote!(# (# items),*);
+	m!(&'a str);
+	m!(&'a (i32, i32));
+	m!(&'a (i32, i32));
+	m!(&'a [u8]);
+	m!(&'a [u8]);
+	m!('outer: loop { break 'outer; });
+}
+
+macro_rules! n { (@ inner $x: expr) => { n!(@ inner $x) }; ($f: ident) => { $f($f) }; }

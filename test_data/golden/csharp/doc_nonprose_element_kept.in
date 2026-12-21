@@ -1,0 +1,40 @@
+class C {
+	/**
+	 * Parses factors
+	 * <pre>
+	 * A1 .......	C2
+	 * my.named..range.
+	 * </pre>
+	 */
+	void F() {}
+
+	/// <summary>
+	/// Reads. Returns.
+	/// <para>First. Second.</para>
+	/// </summary>
+	void G() {}
+
+	/// <summary>
+	/// Holds values
+	/// <pre>
+	/// List<int> v = new List<int>();
+	/// </pre>
+	/// </summary>
+	void H() {}
+
+	/// <summary>
+	/// Compares
+	/// <code>
+	/// if (a < b) x();
+	/// </code>
+	/// </summary>
+	void I() {}
+
+	/// <summary>
+	/// Escapes
+	/// <code>
+	/// if (a &lt; b) x();
+	/// </code>
+	/// </summary>
+	void J() {}
+}

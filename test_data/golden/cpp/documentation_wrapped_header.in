@@ -1,0 +1,9 @@
+template<
+// text
+class T> void Alpha()
+// body
+{ return; }
+
+void Beta() try
+// text
+{} catch(...) {}

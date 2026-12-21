@@ -1,0 +1,132 @@
+class A {
+	/**
+	 * Box は alpha, beta, gamma, delta を返す
+	 * Example: {@code
+	 * @param z
+	 * }
+	 * @param x the value
+	 */
+	void f(int x) {}
+}
+
+class C {
+	/// 説明
+	void f() {}
+
+	/// 引数の説明
+	/// @param a 値
+	/// @return
+	int g(int a) {
+		return a;
+	}
+}
+
+class A {
+	// Example:
+	// int y = f(1);
+	/// Adds one
+	/// @param x
+	/// @return
+	int f(int x) {
+		return x + 1;
+	}
+}
+
+/**
+ * A widget
+ * Does things
+ */
+class W {
+	/**
+	 * The count
+	 * Must be positive
+	 */
+	int count;
+}
+
+/**
+ * One widget
+ */
+class Single {}
+/**
+ * First item
+ * Second item
+ */
+class Pair {}
+/**
+ * Summary
+ * {@link java.lang.String First Second}
+ * {@linkplain java.lang.String Alpha Beta Third}
+ * {@link java.lang.String [First Second]}
+ * {@link java.lang.String First
+ * Second Third}
+ * {@link java.lang.String Read Return}
+ * {@link java.lang.String Read (once) Return}
+ * {@link java.lang.String Dr Smith reads}
+ * {@link java.lang.String 処理する .結果を返す}
+ * {@link java.lang.String 1 Read Return}
+ * {@link java.lang.String A Read Return}
+ * {@link java.lang.String (Read Return)}
+ * {@link java.lang.String (Read Return) Next}
+ * {@link java.lang.String "Read (once Return) then Finish"}
+ * {@link java.lang.String 'Read "once Return" then Finish'}
+ * {@link java.lang.String don't stop users' cache Next}
+ * {@link java.lang.String Read \"once Return}
+ * {@link java.lang.String ('a 'b.'x 'c)}
+ * {@link java.lang.String 処理続行}
+ * {@link java.lang.String 処理}
+ * {@link java.lang.String 処理 .次}
+ * {@link java.lang.String (処理 .次)}
+ * {@link java.lang.String Read.続行}
+ * {@link java.lang.String Read? Return! Next}
+ * {@link java.lang.String `Read. Return.` x = "Read Return"}
+ * {@code First.  Second.}
+ * {@literal First.  Second.}
+ */
+class InlineReferences {}
+/**
+ * 甲 { @code 乙}
+ * 甲 {@codex 乙}
+ * （甲&#12290;乙）
+ * (a, &#30002;)
+ * (a, &#12290;&#30002;)
+ * 甲
+ * &#44;, b
+ * a; {@code b}
+ * &#44;
+ * a, 甲
+ * （“a\ &rdquo;）
+ * &#65311;,
+ * a
+ * &#65311;,
+ * b
+ * （a, &#46;）
+ * &#65311;,
+ * c
+ * &#46;&#65311;
+ * d
+ * （&#30002;乙）
+ * 「。&#46;」甲
+ * (a&#46;b)
+ * （甲&#46;b）
+ * a.&#12290;
+ * a: &#46;b
+ * 甲
+ * &#44;b, 甲
+ * 甲
+ * .&#46;, 乙
+ */
+class InlineMarks {}
+
+class P {
+	/**
+	 * Adds one
+	 * <pre>
+	 * alpha(1);
+	 * alpha(2);
+	 * </pre>
+	 */
+	void alpha() {}
+}
+// (@dot A B @enddot)
+// (@f$ A B @f$)

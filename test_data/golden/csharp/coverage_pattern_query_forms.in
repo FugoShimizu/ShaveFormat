@@ -1,0 +1,18 @@
+class Patterns {
+	/**
+	 * <summary>照合と問合せを並べる</summary>
+	 * <param name="value">値</param>
+	 * <param name="items">要素</param>
+	 * <returns>結果</returns>
+	 */
+	int Match(object value, int[] items) {
+		var (left, right) = (1, 2);
+		if (value is >0 and <10 or not null) Use(left);
+		if(value is (int number) && number > right) Use(number);
+		if(value is Point(var x, int y) { Z: 1 }) Use(x, y);
+		if(items is [1, .., var last]) Use(last);
+		var query = from a in items join b in items on a equals b into g let d = a * 2 where d > 0 orderby d group a by d;
+		Use(query);
+		return value switch { int count when count > 0 => count, string => 1, var(first, second) => 2, _ => 0 };
+	}
+}

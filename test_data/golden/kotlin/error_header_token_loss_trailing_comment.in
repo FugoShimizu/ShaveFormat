@@ -1,0 +1,4 @@
+val count=1
+internal fun alpha(): {{ Box.name() }} {
+}  // omega
+val zeta=2

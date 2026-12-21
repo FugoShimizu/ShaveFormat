@@ -1,0 +1,2 @@
+<li><% if x %>yes<% elsif y%>m<% else %>no<% end %></li>
+<% while x %>w<% end %>

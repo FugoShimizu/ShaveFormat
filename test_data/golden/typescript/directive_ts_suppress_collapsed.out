@@ -1,0 +1,7 @@
+declare function f(v: number): void;
+declare const s: string;
+declare let t: boolean;
+
+if(t) f(s); // @ts-expect-error
+
+f(s);

@@ -1,0 +1,15 @@
+#
+# @param a
+def f(a = <<~E)
+  t
+E
+# own
+end
+
+#
+# @param a
+def g(a = <<~E)
+  t
+E
+# own
+end

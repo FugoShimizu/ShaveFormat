@@ -1,0 +1,11 @@
+r = { a: <<~E, b: (case c(1); in true then w end) }
+  t
+E
+
+r = { b: (case c(1); in true then w end), a: <<~E }
+  t
+E
+
+r = { b: (case c(<<~E); in true then w end), a: x }
+  t
+E

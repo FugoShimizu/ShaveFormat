@@ -1,0 +1,6 @@
+class C {
+	/// <summary>
+	/// 値 <see 。 cref="F"/> を見る
+	/// </summary>
+	void F() {}
+}

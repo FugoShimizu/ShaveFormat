@@ -1,0 +1,17 @@
+class Box {
+	bool Alpha(object item, object kind) {
+		return item is (kind is int);
+	}
+
+	bool Beta(object item, object kind) {
+		return item is (kind as string);
+	}
+
+	bool Gamma(object item, bool flag) {
+		return item is (flag ? 1 : 2);
+	}
+
+	bool Delta(object item, object kind) {
+		return item is not (kind is int);
+	}
+}

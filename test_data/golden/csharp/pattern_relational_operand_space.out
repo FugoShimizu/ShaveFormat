@@ -1,0 +1,39 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="low"></param>
+	 * <param name="high"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Alpha(int item, int low, int high, bool flag) {
+		return item is > (flag ? low : high);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="low"></param>
+	 * <param name="high"></param>
+	 * <returns></returns>
+	 */
+	bool Beta(int item, int low, int high) {
+		return item is not <= (low == high ? low : high) and >= (low < high ? 0 : 1);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="low"></param>
+	 * <param name="high"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	int Gamma(int item, int low, int high, bool flag) {
+		return item switch {
+			< (flag ? low : high) => 1,
+			_ => 0
+		};
+	}
+}

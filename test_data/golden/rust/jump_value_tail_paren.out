@@ -1,0 +1,27 @@
+/**
+ * 脱出の値の右端の括弧を読む
+ */
+fn iota() {
+	'a: loop {
+		if (break x) {}
+		while (return x) {}
+		match (yield x) {
+			_ => 1
+		}
+		if (break 'a x) {}
+		if (break a::B) {}
+		if break (a::<T>) {}
+		if break (self) {}
+		if break (crate::a::<u8>) {}
+		{}
+		if break x.y {}
+		if break x + 1 {}
+		if g(break x, 1) {}
+		while v[return a::b] {}
+		match g(yield x) {
+			_ => 1
+		}
+		if let Some(_) = g(break x) {}
+	}
+	return;
+}

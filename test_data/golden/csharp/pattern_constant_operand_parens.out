@@ -1,0 +1,82 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="low"></param>
+	 * <param name="high"></param>
+	 * <returns></returns>
+	 */
+	bool Alpha(object item, int low, int high) {
+		return item is (low..high);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="low"></param>
+	 * <returns></returns>
+	 */
+	bool Beta(object item, int low) {
+		return item is not (low..);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="high"></param>
+	 * <returns></returns>
+	 */
+	bool Gamma(object item, int high) {
+		return item is 0 or (..high);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="box"></param>
+	 * <returns></returns>
+	 */
+	bool Delta(object item, Box box) {
+		return item is (box?.Count);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="box"></param>
+	 * <returns></returns>
+	 */
+	bool Epsilon(object item, Box box) {
+		return item is (box with { Count = 1 });
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	bool Zeta(object item, int count) {
+		return item is (checked(count + 1));
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	bool Eta(object item, int count) {
+		return item is (int)count and -count;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	bool Theta(object item, int count) {
+		return item is count + 1;
+	}
+}

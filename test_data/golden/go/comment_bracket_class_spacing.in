@@ -1,0 +1,54 @@
+package p
+
+func f() {
+	// a ( b
+	g()
+	// a ( b ) c
+	g()
+	// Read ( a. Next
+	g()
+	// 第１章 （乙）. Next. More
+	g()
+	// 第１章 「総則」. Next
+	g()
+	// 第１章 ）. Next
+	g()
+	// 甲 → （乙）. Next. More
+	g()
+	// （ → 乙）. Next
+	g()
+	// Read < Next > Done
+	g()
+	// say " hi " there
+	g()
+	// A ( B [ C ). D ]. E. F
+	g()
+	// say « a » b
+	g()
+	// x ‚ y ‛ z ‟ w 〞 v
+	g()
+	// 第１章 » x
+	g()
+	// a ＜b＞ c
+	g()
+	// 第１章 ＞
+	g()
+	// a→b
+	g()
+	// a—b
+	g()
+	// 第１章 総則
+	g()
+	// 第１章 〜 第３章
+	g()
+	// 第１章 ！ 次
+	g()
+	// 甲 ＂乙＂ 丙
+	g()
+	// 「 "設定" 」
+	g()
+	// a ( "x" ) b
+	g()
+	// 甲 "設定" 乙
+	g()
+}

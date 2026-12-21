@@ -1,0 +1,13 @@
+const a = async<number>(1);
+const n = new async<number>();
+
+async<number>(2).then(f);
+
+/**
+ *
+ * @param v
+ * @return
+ */
+function async<T>(v: T) {
+	return v;
+}

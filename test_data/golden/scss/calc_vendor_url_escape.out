@@ -1,0 +1,7 @@
+.u {
+	a: min(-webkit-url(x.png), $b + $c);
+	b: min(-MOZ-URL(x), $b + $c);
+	c: min(\72 ed, $b + $c);
+	d: min(\72 edx, $b+$c);
+	e: min(-webkit-url($b), $b+$c);
+}

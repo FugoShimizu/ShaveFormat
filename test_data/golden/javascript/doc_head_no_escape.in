@@ -1,0 +1,7 @@
+x();
+
+/** Doc */
+// @see foo
+function f() {}
+/** Run. @b */
+function g() {}

@@ -1,0 +1,14 @@
+void f() {
+	int b = 1 +
+
+	int c;
+}
+
+int alpha(int count) {
+	#if A
+	if(count == beta(2.0)) count = beta(1)(count);
+	else
+	#endif
+	if(count) count = 1;
+	return count;
+}

@@ -1,0 +1,9 @@
+# coding: big5-hkscs
+class C
+	#
+	# @param È|
+	# @return
+	def f(È|)
+		return [È|, "ü¹"]
+	end
+end

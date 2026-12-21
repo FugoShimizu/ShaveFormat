@@ -1,0 +1,29 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	int Alpha(int item) {
+		switch(item) {
+		case 1 | 2:
+			return 1;
+		case 4 + 8:
+			return 2;
+		}
+		return 0;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	int Beta(int item) {
+		return item switch {
+			1 | 2 => 1,
+			4 + 8 => 2,
+			_ => 0
+		};
+	}
+}

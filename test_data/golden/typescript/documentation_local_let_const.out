@@ -1,0 +1,24 @@
+/**
+ *
+ * @param items
+ * @return
+ */
+export function head(items: number[]): number {
+	// First item
+	const first: number = items[0];
+	return first;
+}
+
+/**
+ * Alpha
+ * @return first
+ * @param value first value
+ */
+/**
+ * Beta
+ * @return second
+ * @param value second value
+ */
+export const alpha = (value: number): number => {
+	return value;
+};

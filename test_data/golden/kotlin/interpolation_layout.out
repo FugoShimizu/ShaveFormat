@@ -1,0 +1,16 @@
+"p${
+	aaaaaaaaa + bbbbbbbbb +
+	ccccccccc + ddddddddd
+}q"
+
+"""p${
+	aaaaaaaaa + bbbbbbbbb +
+	ccccccccc + ddddddddd
+}q"""
+
+"${
+	a
+}${
+	if(b) c
+	else d
+}"

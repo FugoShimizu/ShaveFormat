@@ -1,0 +1,34 @@
+class C {
+	/** 和 */
+	int f(
+		// 前
+		// a */ b
+		// 後
+		int a
+	) {
+		return a;
+	}
+
+	int g(
+		// 前
+		// a */ b
+		int a
+	) {
+		return a;
+	}
+}
+
+class Between {
+	/** First. */
+	// Middle.
+	/** Last. */
+	int f(int x) { return x; }
+}
+
+class HeaderBetween {
+	/** First */
+	// middle
+	@Deprecated
+	/** Second */
+	public int alpha(int x) { return x; }
+}

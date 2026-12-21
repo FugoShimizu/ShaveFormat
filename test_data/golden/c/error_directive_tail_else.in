@@ -1,0 +1,3 @@
+void alpha(){
+	if(count) # {beta();} else gamma();
+}

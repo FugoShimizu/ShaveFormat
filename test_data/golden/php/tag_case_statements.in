@@ -1,0 +1,4 @@
+<?php switch($a): case 1: ?>
+<p><?php foo("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "cccccccccccccccccccccccccc"); ?></p>
+<?php break; case 2: ?>b<?php bar(); baz(); ?>c<?php break; default: foo(); ?>d
+<?php endswitch; ?>

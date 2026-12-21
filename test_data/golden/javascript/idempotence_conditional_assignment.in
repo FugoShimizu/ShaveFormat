@@ -1,0 +1,11 @@
+/**
+ * 条件付の代入先を呼ぶ
+ * @param isReady 代入するか
+ */
+function alpha(isReady) { let box; if(isReady) box = beta("alpha beta gamma delta"); box.gamma(); }
+
+/**
+ * 内側の同名の変数と外側の変数を区別する
+ * @param isReady 代入するか
+ */
+function delta(isReady) { let box; if(isReady) { let box; box = beta("alpha beta gamma delta"); } box.gamma(); }

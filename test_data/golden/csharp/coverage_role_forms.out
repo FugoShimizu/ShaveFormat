@@ -1,0 +1,103 @@
+#if LEFT
+
+#warning "left"
+
+#elif RIGHT
+
+#warning "right"
+
+#endif
+
+class Empty;
+
+interface Marker;
+
+struct Point;
+
+enum Mode;
+enum Color { Red = 1, Green }
+
+class Shapes {
+	int value;
+
+	/**
+	 * <summary>作る</summary>
+	 */
+	public extern Shapes();
+
+	/**
+	 * <summary>片付ける</summary>
+	 */
+	extern ~Shapes();
+
+	/**
+	 * <summary>添字で読む</summary>
+	 * <param name="row">行</param>
+	 * <param name="column">列</param>
+	 * <returns>値</returns>
+	 */
+	int this[params int[] row, params int[] column] => row.Length;
+
+	/**
+	 * <summary>整数へ変換する</summary>
+	 * <param name="shapes">対象</param>
+	 * <returns>整数</returns>
+	 */
+	public static extern implicit operator int(Shapes shapes);
+
+	/**
+	 * <summary>足す</summary>
+	 * <param name="left">左</param>
+	 * <param name="right">右</param>
+	 * <returns>和</returns>
+	 */
+	public static extern Shapes operator +(Shapes left, Shapes right);
+
+	/**
+	 * <summary>並べる</summary>
+	 * <param name="first">先頭</param>
+	 * <param name="rest">残り</param>
+	 */
+	void Spread(params int[] first, params int[] rest) {
+		return;
+	}
+
+	/**
+	 * <summary>分解して選ぶ</summary>
+	 * <param name="value">値</param>
+	 * <returns>結果</returns>
+	 */
+	int Pick(object value) {
+		return value switch {
+			var (_, _) => 1,
+			_ => 0
+		};
+	}
+
+	/**
+	 * <summary>役割の並びを確かめる</summary>
+	 * <param name="items">要素</param>
+	 * <param name="pairs">対</param>
+	 */
+	void Roles(int[] items, (int, int)[] pairs) {
+		Action act = delegate {
+			Use(items);
+		};
+		static extern int Twice(int x);
+		var (_, _) = (1, 2);
+		Use(default, new Shapes { value = 1 }, from int a in items join int b in items on a equals b select a, act, Twice(1));
+		for(i = 0, j = 9; i < j; ++i, --j) Use(i);
+		foreach((_, _) in pairs) Use(pairs);
+		if(items is [1, 2] list) Use(list);
+		try {
+			Use(items);
+		} catch(Exception) {
+			Use(pairs);
+		}
+		return;
+	}
+}
+
+static class Extensions {
+	extension(string) {}
+}

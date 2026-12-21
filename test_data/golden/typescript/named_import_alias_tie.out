@@ -1,0 +1,3 @@
+import { a as x, a as y } from "alpha";
+import { type B, b } from "beta";
+import { B, b as x, b as y } from "gamma";

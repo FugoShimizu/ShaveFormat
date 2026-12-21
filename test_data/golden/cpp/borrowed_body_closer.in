@@ -1,0 +1,12 @@
+int count=1;
+extern "C" {
+alpha(Type) {
+ TOKEN
+ static Box values[] = {beta(one),beta(two)};
+
+ TAIL
+}
+beta(Type) { gamma(); }
+DELTA(Type)
+EPSILON(Type)
+}

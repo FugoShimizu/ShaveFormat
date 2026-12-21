@@ -1,0 +1,8 @@
+{
+	b: case [1]
+	in [String] then y
+	in [Integer] then g(c(<<~E)) end, a: <<~H }
+  t
+E
+  p
+H

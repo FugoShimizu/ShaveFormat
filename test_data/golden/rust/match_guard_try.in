@@ -1,0 +1,11 @@
+/**
+ * 条件付の節を評価する
+ * # Arguments
+ * * `value` - 照合する値
+ * # Returns
+ * 評価の結果
+ */
+fn alpha(value: Option<i32>) -> Result<(), ()> {
+match value { Some(1) if Ok::<bool, ()>(true)? => {} _ => {} }
+Ok(())
+}

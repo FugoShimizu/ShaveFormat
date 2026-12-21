@@ -1,0 +1,17 @@
+let alpha: Box<
+	AlphaAlphaAlpha
+> = value
+
+let beta: Box<
+	AlphaAlpha,
+	BetaBeta
+> = value
+
+let call = Box<
+	AlphaAlphaAlpha
+>()
+
+struct Box<
+	AlphaAlpha,
+	BetaBeta
+> {}

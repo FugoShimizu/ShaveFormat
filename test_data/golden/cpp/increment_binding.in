@@ -1,0 +1,79 @@
+struct Widget {
+	int v;
+
+	/**
+	 *
+	 * @return
+	 */
+	Widget operator++(int) {
+		return *this;
+	}
+};
+
+namespace N {
+	Widget w { 1 };
+	int k = 0;
+}
+
+#define MK(n) Widget n { 1 }
+
+/**
+ *
+ * @param c
+ */
+void g(int c) {
+	{
+		MK(c);
+		c++;
+	}
+	return;
+}
+
+/**
+ *
+ * @param c
+ */
+void f(int c) {
+	Widget w { 1 };
+	switch(int w = c; c) {
+	default:
+		w++;
+		break;
+	}
+	w++;
+	{
+		using N::k;
+		k++;
+	}
+	{
+		using N::w;
+		w++;
+	}
+	return;
+}
+
+#define LIMIT 10
+#define STEP 3
+
+/**
+ *
+ * @param s
+ * @return
+ */
+int m(int s) {
+	int u = 0;
+	for(int i = 0; i < LIMIT; i++) s += i;
+	s = s + STEP;
+	u++;
+	return s + u;
+}
+
+/**
+ *
+ * @return
+ */
+int main() {
+	f(0);
+	g(0);
+	return N::k;
+}

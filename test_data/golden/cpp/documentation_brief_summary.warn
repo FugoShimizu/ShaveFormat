@@ -1,0 +1,28 @@
+10:1: Violation: Documentation is missing a summary
+33:1: Violation: Documentation is missing a summary
+40:9: Violation: Documentation is missing a description for parameter 'a'
+47:1: Violation: Documentation is missing a summary
+51:40: Violation: Documentation is missing a description for parameter 'a'
+59:1: Violation: Documentation is missing a return-value description
+69:1: Violation: Documentation is missing a return-value description
+79:1: Violation: Documentation is missing a return-value description
+87:28: Violation: Documentation is missing a description for parameter 'a'
+91:12: Violation: Documentation is missing a description for parameter #1
+96:11: Violation: Documentation is missing a description for parameter #1
+103:12: Violation: Documentation is missing a description for parameter #1
+107:12: Violation: Documentation is missing a description for parameter #1
+111:14: Violation: Documentation is missing a description for parameter #1
+111:24: Violation: Documentation is missing a description for parameter #2
+115:11: Violation: Documentation is missing a description for parameter #1
+115:32: Violation: Documentation is missing a description for parameter #2
+119:10: Violation: Documentation is missing a description for parameter #1
+119:26: Violation: Documentation is missing a description for parameter #2
+123:12: Violation: Documentation is missing a description for parameter #1
+127:11: Violation: Documentation is missing a description for parameter #1
+138:31: Violation: Documentation is missing a description for parameter #1
+143:9: Violation: Documentation is missing a description for parameter #1
+157:25: Violation: Documentation is missing a description for parameter #2
+157:46: Violation: Documentation is missing a description for parameter #3
+165:13: Violation: Documentation is missing a description for parameter #1
+169:18: Violation: Documentation is missing a description for parameter #1
+173:6: Violation: Documentation is missing a description for parameter #1

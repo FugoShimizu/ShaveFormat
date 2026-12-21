@@ -1,0 +1,10 @@
+<?php
+$a = 1;
+
+if($a) echo "A"; // a // x? // > y
+
+echo "B";
+?>
+<p><?php echo max(1, 2); // a // x? // > y ?></p>
+<p>y</p><?php if($a) { // c ?>x<?php } else {	// d ?>z<?php } ?>
+<p><?php while($a) {		// e ?>w<?php } ?></p>

@@ -1,0 +1,111 @@
+use std::panic as stop;
+
+fn f() {
+	;a();;
+};;
+
+fn g() -> i32 {
+	x + 1
+}
+
+fn h() -> usize {
+	v.iter().count()
+}
+
+fn k() {
+	b()
+}
+
+fn m() -> i32 {
+	if c { 1 } else { 2 }
+}
+
+fn n() -> ! {
+	loop {}
+}
+
+#[rewrite]
+fn p() {
+	d();
+}
+
+fn q() -> String {
+	format!("{}", 1)
+}
+
+use other::process;
+
+fn imported_process() {
+	process::exit(0);
+}
+
+fn imported_standard_panic() {
+	stop!("stop");
+}
+
+enum EmptyFlow {}
+
+fn empty_match(x: EmptyFlow) {
+	match x {}
+}
+
+fn inner_attribute() {
+	#![rewrite]
+	g();
+}
+
+fn ordinary_after_attribute() {
+	g();
+}
+
+const SCOPE_VALUE: usize = first_namespace_with_a_name_long_enough_to_need_reference_wrapping::second_namespace_with_a_name_long_enough_to_need_reference_wrapping::VALUE;
+type ScopeType = first_namespace_with_a_name_long_enough_to_need_reference_wrapping::second_namespace_with_a_name_long_enough_to_need_reference_wrapping::Thing;
+use first_namespace_with_a_name_long_enough_to_need_reference_wrapping::second_namespace_with_a_name_long_enough_to_need_reference_wrapping::Thing;
+fn scope_calls() {
+    first_namespace_with_a_name_long_enough_to_need_reference_wrapping::second_namespace_with_a_name_long_enough_to_need_reference_wrapping::make::<u32>();
+    first_namespace_with_a_name_long_enough_to_need_reference_wrapping::second_namespace_with_a_name_long_enough_to_need_reference_wrapping::make!();
+    return;
+}
+
+/**
+ * 標準の非復帰の呼出を確かめる
+ */
+fn alpha_0() -> () {
+	todo!();
+}
+
+/**
+ * 標準の非復帰の呼出を確かめる
+ */
+fn alpha_1() -> () {
+	unimplemented!();
+}
+
+/**
+ * 標準の非復帰の呼出を確かめる
+ */
+fn alpha_2() -> () {
+	unreachable!();
+}
+
+/**
+ * 標準の非復帰の呼出を確かめる
+ */
+fn alpha_3() -> () {
+	std::process::exit(0);
+}
+
+/**
+ * 標準の非復帰の呼出を確かめる
+ */
+fn alpha_4() -> () {
+	std::process::abort();
+}
+
+/**
+ * 再定義したマクロの効果を推定しない
+ */
+fn alpha_shadow() -> () {
+	macro_rules! todo { () => { () } }
+	todo!();
+}

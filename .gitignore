@@ -1,0 +1,12 @@
+*.o
+*.shavefmt-*.tmp
+.DS_Store
+.claude/
+.env
+.tree-sitter-runtime/
+.vscode/
+__pycache__/
+build/
+build_*/
+graphify-out/
+vscode-extension/bin/

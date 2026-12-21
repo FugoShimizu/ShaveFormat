@@ -1,0 +1,50 @@
+1:1: Violation: Documentation is missing a summary
+4:11: Violation: Documentation is missing a description for parameter 'x'
+4:22: Violation: Documentation is missing a return-value description
+8:1: Violation: Documentation is missing a summary
+11:10: Violation: Documentation is missing a description for parameter 'x'
+11:22: Violation: Documentation is missing a return-value description
+15:1: Violation: Documentation is missing a summary
+18:19: Violation: Documentation is missing a description for parameter 'x'
+18:34: Violation: Documentation is missing a return-value description
+22:1: Violation: Documentation is missing a summary
+25:18: Violation: Documentation is missing a return-value description
+29:1: Violation: Documentation is missing a summary
+32:19: Violation: Documentation is missing a return-value description
+36:1: Violation: Documentation is missing a summary
+39:20: Violation: Documentation is missing a return-value description
+40:6: Review: Add an explicit type to this declaration
+44:1: Violation: Documentation is missing a summary
+47:18: Violation: Documentation is missing a return-value description
+51:1: Violation: Documentation is missing a summary
+54:16: Violation: Documentation is missing a return-value description
+58:1: Violation: Documentation is missing a summary
+61:16: Violation: Documentation is missing a description for parameter 'x'
+61:27: Violation: Documentation is missing a return-value description
+66:1: Violation: Documentation is missing a summary
+70:15: Violation: Documentation is missing a description for parameter 'x'
+70:26: Violation: Documentation is missing a return-value description
+74:1: Violation: Documentation is missing a summary
+78:12: Violation: Documentation is missing a description for parameter 'x'
+78:23: Violation: Documentation is missing a return-value description
+83:1: Violation: Documentation is missing a summary
+86:24: Violation: Documentation is missing a return-value description
+91:1: Violation: Documentation is missing a summary
+94:16: Violation: Documentation is missing a description for parameter 'x'
+94:35: Violation: Documentation is missing a return-value description
+99:1: Violation: Documentation is missing a summary
+102:24: Violation: Documentation is missing a return-value description
+107:1: Violation: Documentation is missing a summary
+110:21: Violation: Documentation is missing a return-value description
+115:1: Violation: Documentation is missing a summary
+118:18: Violation: Documentation is missing a description for parameter 'x'
+118:34: Violation: Documentation is missing a return-value description
+122:1: Violation: Documentation is missing a summary
+125:16: Violation: Documentation is missing a description for parameter 'x'
+125:28: Violation: Documentation is missing a return-value description
+129:1: Violation: Documentation is missing a summary
+132:16: Violation: Documentation is missing a description for parameter 'x'
+132:28: Violation: Documentation is missing a return-value description
+136:1: Violation: Documentation is missing a summary
+139:17: Violation: Documentation is missing a description for parameter 'x'
+147:4: Review: Add an explicit return type to this function

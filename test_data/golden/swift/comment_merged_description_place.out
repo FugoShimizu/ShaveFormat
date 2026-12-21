@@ -1,0 +1,9 @@
+let z = 0
+
+/**
+ * a
+ * merged
+ * - Parameter n: x
+ * tail
+ */
+func f(_ n: Int) {}

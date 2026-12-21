@@ -1,0 +1,25 @@
+case x when c(<<~E) then end
+  t
+E
+
+case x when c(<<~E) then else w end
+  t
+E
+
+if c(1) then y elsif c(<<~E) then end
+  t
+E
+
+case [1]
+in [Integer] if c(<<~E) then end
+  t
+E
+
+case [1]
+in [Integer] if c(<<~E) then else w end
+  t
+E
+
+case c(<<~E); in 1 then w end
+  t
+E

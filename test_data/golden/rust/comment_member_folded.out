@@ -1,0 +1,4 @@
+// B x
+// y
+struct A { b: i32 }
+struct C { b: i32, z: i32 } // B x // y

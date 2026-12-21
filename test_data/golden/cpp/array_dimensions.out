@@ -1,0 +1,5 @@
+int a[3][4];
+
+using T = int[][3];
+
+auto p = new int[2][3];

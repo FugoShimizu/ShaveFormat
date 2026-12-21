@@ -1,0 +1,121 @@
+/**
+ *
+ */
+void f() {
+	while(true) doThing();
+}
+
+/**
+ *
+ */
+void g() {
+	while(true) {
+		doThing();
+		if(stop) break;
+	}
+	return;
+}
+
+/**
+ *
+ */
+void h() {
+	// 既存の `while(true)` は不変
+	while(true) doThing();
+}
+
+/**
+ *
+ */
+void k() {
+	// 通常の for は対象外
+	for(int i = 0; i < 3; ++i) doThing(i);
+	return;
+}
+
+/**
+ * 回す
+ */
+void f() {
+	bool b = true;
+	while(true) g(b);
+}
+
+/**
+ *
+ */
+void LiteralWhile() {
+	while(2) {}
+}
+
+/**
+ *
+ */
+void LiteralFor() {
+	for(; 0X2;) {}
+}
+
+/**
+ *
+ */
+void LiteralDo() {
+	do {} while(-1);
+}
+
+/**
+ *
+ */
+void LiteralFloat() {
+	while(1.0) {}
+}
+
+/**
+ *
+ */
+void LiteralString() {
+	while("x") {}
+}
+
+/**
+ *
+ */
+void LiteralWrapped() {
+	while(2) {}
+}
+
+/**
+ *
+ */
+void LiteralZero() {
+	while(false) {}
+	return;
+}
+
+/**
+ *
+ */
+void LiteralBreak() {
+	while(2) break;
+	return;
+}
+
+/**
+ *
+ */
+void TrueFor() {
+	while(true) {}
+}
+
+/**
+ *
+ */
+void TrueForParen() {
+	while(true) {}
+}
+
+/**
+ *
+ */
+void OneFor() {
+	while(true) {}
+}

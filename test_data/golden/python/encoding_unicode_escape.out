@@ -1,0 +1,4 @@
+# coding: unicode_escape
+x = False and print("marker"), True # see docs
+
+print(x)

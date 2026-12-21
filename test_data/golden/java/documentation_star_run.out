@@ -1,0 +1,10 @@
+class Alpha {
+	/**
+	 * Beta gamma
+	 * @param a Delta
+	 * @return Eta
+	 */
+	int epsilon(int a) {
+		return zeta(a);
+	}
+}

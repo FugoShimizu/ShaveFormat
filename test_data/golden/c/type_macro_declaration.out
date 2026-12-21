@@ -1,0 +1,60 @@
+#define PTR char *
+
+/**
+ *
+ */
+void f() {
+	PTR a;
+	PTR b;
+	PTR const q = 0;
+	static const int s = 1;
+	return;
+}
+
+#define ALIAS PTR
+
+#undef PTR
+
+#define PTR int
+
+/**
+ *
+ */
+void rebound() {
+	PTR a, b;
+	ALIAS c, d;
+	return;
+}
+
+#define int void
+#define main Renamed
+
+/**
+ * マクロで定めた定義を保つ
+ * @return マクロで定める契約
+ */
+int main() {
+	f();
+}
+
+#undef int
+#undef main
+
+alpha int beta();
+int gamma(void) delta;
+int beta_long(void) alpha_beta_gamma;
+alpha theta int gamma_pair(int count);
+alpha theta Box *box_pair(int count);
+alpha Box *box_wrapped(unsigned int count) delta;
+int count_call(int count) delta(1);
+int count_calls(int count) delta(1) epsilon(2, 3);
+alpha theta int count_both(int count) delta(1);
+
+struct Hooks {
+	void *(epsilon *call)(int count);
+	void *(alpha_beta_gamma *next)(int count);
+};
+
+#define ALPHA_TYPE int *
+
+int (alpha *beta_pointer)(ALPHA_TYPE count);

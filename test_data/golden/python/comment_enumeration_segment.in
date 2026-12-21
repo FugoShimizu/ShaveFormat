@@ -1,0 +1,6 @@
+# 対応言語は C, C++, Java: 説明
+# 対応言語は C, C++, Java; 他は無い
+# 甲は a, b, c?
+# a, b, c: 甲
+# 対応言語は C，Java: x
+value: int = 1

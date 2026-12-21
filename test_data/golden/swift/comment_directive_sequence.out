@@ -1,0 +1,17 @@
+// 前の説明
+// 後の説明
+#if os(iOS)
+
+import Foundation
+
+#endif
+
+import Alpha
+
+// 最初の説明
+// 最後の説明
+#if DEBUG
+
+import Beta
+
+#endif

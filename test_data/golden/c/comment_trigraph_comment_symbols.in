@@ -1,0 +1,11 @@
+int   a; /* x *??/
+/ int   b; /* y */
+int   c;
+int   d; /??/
+* e */
+int   f;
+int   g; /??/
+/ h
+int   i;
+int   j; /* k */
+int   l; // m

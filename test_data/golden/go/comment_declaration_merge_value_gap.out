@@ -1,0 +1,8 @@
+package p
+
+// f は変数を使う
+func f() {
+	var a, c = 1, /* u */ 3
+	g(a, c)
+	return
+}

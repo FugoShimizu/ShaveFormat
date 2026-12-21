@@ -1,0 +1,11 @@
+class Box {
+	object item = Call(
+		this,
+		#if ALPHA
+		x => {
+			x.Go();
+		},
+		#endif
+		1
+	);
+}

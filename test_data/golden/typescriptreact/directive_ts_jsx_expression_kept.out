@@ -1,0 +1,22 @@
+declare namespace JSX {
+	interface IntrinsicElements { div: { onClick?: () => void } }
+	interface Element {}
+}
+
+declare function Foo(props: { bar: string }): JSX.Element;
+declare function first(): void;
+declare function second(): void;
+
+const view = (
+	<div
+		onClick={
+			() => {
+				first();
+				second();
+			}
+		}
+	>
+		{/* @ts-expect-error */}
+		<Foo />
+	</div>
+);

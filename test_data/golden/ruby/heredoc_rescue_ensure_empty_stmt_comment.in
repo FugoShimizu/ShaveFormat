@@ -1,0 +1,9 @@
+begin
+  x
+rescue c(<<~E)
+  t
+E
+  ; # k
+ensure
+  z
+end

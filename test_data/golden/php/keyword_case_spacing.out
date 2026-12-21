@@ -1,0 +1,28 @@
+<?php
+IF($a) ECHO 1;
+ELSE FOREACH($b AS $c) {}
+
+WHILE($a) {}
+While($a) {}
+
+DO {} WHILE($a);
+
+SWITCH($a) {
+CASE 1:
+	BREAK;
+DEFAULT:
+	ECHO 2;
+}
+
+/**
+ *
+ * @param $x
+ * @return
+ */
+FUNCTION alpha($x) {
+	RETURN $x;
+}
+
+FOREACH($b AS $c) {}
+
+FOR($i = 0; $i < 2; ++$i) {}

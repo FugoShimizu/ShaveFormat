@@ -1,0 +1,2 @@
+template<E<1 == N> = 0>
+void f();

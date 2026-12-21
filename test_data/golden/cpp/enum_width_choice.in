@@ -1,0 +1,10 @@
+enum class Small { A, B };
+enum class Exact { Alpha, Beta, Gamma };
+enum class Extra { Alpha, Beta, Gammas };
+enum class Colors { Red, Green, Blue, Cyan, Magenta, Yellow };
+enum { Low };
+enum:int{High};
+enum : unsigned { Delta, Omega, Kappa };
+enum : unsigned { North, South, Easter };
+typedef enum : unsigned char { Off, On } Kind;
+enum : int { Left, Right } side;

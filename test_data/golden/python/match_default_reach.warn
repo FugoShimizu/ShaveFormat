@@ -1,0 +1,6 @@
+1:5: Review: Add an explicit return type to this function
+1:7: Review: Add an explicit type to parameter 'x'
+8:5: Review: Add an explicit return type to this function
+8:7: Review: Add an explicit type to parameter 'x'
+15:5: Review: Add an explicit return type to this function
+15:7: Review: Add an explicit type to parameter 'x'

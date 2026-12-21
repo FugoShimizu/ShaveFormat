@@ -1,0 +1,83 @@
+/**
+ * Runs the step
+ */
+void step() {
+	#ifdef FAST
+	quick();
+	#else
+	slow();
+	#endif
+	return;
+}
+
+class Box {
+	#ifdef A
+
+	int a;
+
+	#elif B
+
+	int b;
+
+	#else
+
+	/* c */ int c;
+
+	#endif
+};
+
+struct Pair {
+	#if A
+
+	int a;
+
+	/* c */ #endif
+
+	#ifdef B
+
+	#ifdef C
+
+	int c;
+
+	/* c */ #endif
+
+	int b;
+
+	#endif
+
+	#if D
+
+	int d;
+
+	/* c */ #else
+
+	int e;
+
+	#endif
+};
+
+namespace space {
+	#if A
+
+	int n;
+
+	/* c */ #endif
+}
+
+/**
+ * Runs the guard
+ */
+void guard() {
+	step();
+	/* c */ #if A
+	step();
+	#endif
+	/* c */ #define LIMIT 1
+	return;
+}
+
+#if E
+
+int e;
+
+/* c */ #endif

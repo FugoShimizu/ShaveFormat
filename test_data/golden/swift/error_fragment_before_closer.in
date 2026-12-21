@@ -1,0 +1,8 @@
+func alpha() {
+if beta {
+if gamma {
+delta()
+@
+}
+}
+}

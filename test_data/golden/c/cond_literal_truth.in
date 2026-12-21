@@ -1,0 +1,16 @@
+/**
+ *
+ * @param c
+ * @param p
+ * @param b
+ * @return
+ */
+int f(bool c, int *p, bool b) {
+	static_assert(1, "x");
+	static_assert(0 || 1);
+	if(c ? 1 : false) return 1;
+	if((c ? 0 : p) || 1) return 2;
+	if(c ? 1U : false) return 3;
+	if(c ? 1 : b) return 4;
+	return 0;
+}

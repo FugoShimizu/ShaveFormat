@@ -1,0 +1,90 @@
+/** Merge. */
+void Merge(void) {
+	int b; // B x. n.
+	int d; /**< D x. n. */
+	use(b, d);
+}
+
+/** Reverse. */
+void Reverse(void) {
+	int b; /**< B x. n. */
+	int d; // D x. n.
+	use(b, d);
+}
+
+/** Both. */
+void Both(void) {
+	int b; /**< B x. n. */
+	int d; /*!< D x. n. */
+	use(b, d);
+}
+
+/** Lines. */
+void Lines(void) {
+	int b; ///< B x. n.
+	int d; //!< D x. n.
+	use(b, d);
+}
+
+/** Statement. */
+void Statement(void) {
+	int d = 0;
+	d = 1; /**< E x. n. */
+	use(d);
+}
+
+/** Local. */
+void Local(void) {
+	struct Pair {
+		int a; ///< A x.
+		int c; /**< C x. */
+	} p;
+	use(p);
+}
+
+/** Own. */
+void Own(void) {
+	int b = 0;
+	///< own x. n.
+	use(b);
+}
+
+/** Empty. */
+void Empty(void) {
+	///< lonely x. n.
+}
+
+/** Inline. */
+void Inline(void) { /**< in empty x. n. */ }
+
+/** Merged. */
+void Merged(void) {
+	int b;
+	///< own x. n.
+	int d;
+	use(b, d);
+}
+
+/** Continued. */
+void Continued(void) {
+	int a; /**< first line
+	 <b>bold</b> second */
+	use(a);
+}
+
+/** Compared. */
+void Compared(void) {
+	int a; /*!< x
+	 < 5 means low */
+	use(a);
+}
+
+void Proto(/**< empty word. next word. */);
+
+void Param(int a /**< first word. next word. */, int b /*!< bb word. nn word. */);
+
+enum Level {
+	Low, /**< a
+	 < b */
+	High
+};

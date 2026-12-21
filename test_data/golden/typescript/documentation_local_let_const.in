@@ -1,0 +1,19 @@
+export function head(items: number[]): number {
+	/** First item. */
+	let first: number = items[0];
+	return first;
+}
+
+/**
+ * Alpha
+ * @returns first
+ * @param value first value
+ */
+/**
+ * Beta
+ * @returns second
+ * @param value second value
+ */
+export const alpha = (value: number): number => {
+	return value;
+};

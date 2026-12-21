@@ -1,0 +1,8 @@
+<script>
+	function alpha() {
+		#foreach ($item in $items)
+		#if ($item.ready())
+		return;
+	}
+</script>
+<p>beta</p>

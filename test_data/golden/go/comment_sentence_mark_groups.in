@@ -1,0 +1,18 @@
+package p
+
+// f はグループ毎の対応と章番号の後の空白を渡す.
+func f() {
+	//go:generate say "hi
+	// there". Next. More
+	g()
+	a() // say "hi
+	// there". Next.
+	g()
+	// Say ‘I don’t. Know’. Next.
+	g()
+	// 第１章 ！.
+	g()
+	// 第１章 。.
+	g()
+	return
+}

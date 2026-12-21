@@ -1,0 +1,27 @@
+import { first as second } from "./values";
+
+/**
+ * 文の役割を並べる
+ * @param key 鍵
+ * @param box 箱
+ */
+function statements(key, box) {
+	const named = function* gen() {
+		yield 1;
+	};
+	const fragment = <><b /></>;
+	for(var index = 0 in box) use(index);
+	switch(key) {
+	case "a":
+		break;
+	default:
+		use(named);
+		use(fragment);
+	}
+	try {
+		use(second);
+	} finally {
+		use(box);
+	}
+	return;
+}

@@ -1,0 +1,98 @@
+/**
+ * 分岐値に応じて処理する
+ *
+ * # Arguments
+ * * `code` - 分岐値
+ */
+fn dispatch(code: i32) {
+	let run = || {
+		return;
+	};
+	match code {
+		0 => {
+			run();
+			return;
+		}
+		_ => {}
+	}
+	return;
+}
+
+/**
+ * 値の取得関数
+ *
+ * # Returns
+ * 取得した値
+ */
+fn escaped_return() -> i32 {
+	let a: i32 = g();
+	return r#a;
+}
+
+/**
+ * クロージャの束縛を区別する関数
+ *
+ * # Returns
+ * 取得した値
+ */
+fn closure_binding() -> i32 {
+	let a: i32 = g(|a| -> i32 { a });
+	return a;
+}
+
+/**
+ * タプルの導入を区別する関数
+ *
+ * # Returns
+ * 取得した値
+ */
+fn tuple_binding() -> i32 {
+	let a: i32 = g(|(a,): (i32,)| -> i32 { a });
+	return a;
+}
+
+/**
+ * 非復帰の標準呼出後の返戻を検出する
+ */
+fn alpha_terminal() -> () {
+	std::process::abort();
+	// 到達不能の返戻
+	return;
+}
+
+/**
+ * 標準マクロの後の返戻を検出する
+ */
+fn alpha_todo() -> () {
+	todo!();
+	// 到達不能の返戻
+	return;
+}
+
+/**
+ * 標準マクロの後の返戻を検出する
+ */
+fn alpha_unimplemented() -> () {
+	unimplemented!();
+	// 到達不能の返戻
+	return;
+}
+
+/**
+ * 標準マクロの後の返戻を検出する
+ */
+fn alpha_unreachable() -> () {
+	unreachable!();
+	// 到達不能の返戻
+	return;
+}
+
+/**
+ * 独自マクロの復帰を標準登録から推定しない
+ */
+fn alpha_shadow_macro() -> () {
+	macro_rules! todo { () => { () } }
+	todo!();
+	// 終了
+	return;
+}

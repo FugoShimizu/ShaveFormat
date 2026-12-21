@@ -1,0 +1,23 @@
+/**
+ *
+ * @param c
+ * @return
+ */
+function f(c) {
+	if(true) g();
+	if(false) g();
+	if(c ? true : false) g();
+	const a = c || 0;
+	return a;
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+function k(x) {
+	while(x, 1) g();
+	if(x, 0) g();
+	return 0;
+}

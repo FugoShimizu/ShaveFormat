@@ -1,0 +1,14 @@
+/**
+ * Pick the value
+ * @param value Value
+ * @return Value
+ */
+fun pick(value: Int): Int {
+	if(value > 0) print(value)
+	else {} // nothing to print
+	when(value) {
+		1 -> print(value)
+		else -> {} // nothing to print
+	}
+	return value
+}

@@ -1,0 +1,27 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 */
+	void Run() {
+		if(ready) {
+			#if ALPHA
+			Start();
+			#else
+			Stop();
+			#endif
+		}
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void Walk() {
+		if(ready)
+			#if ALPHA
+			Start();
+			#endif
+		Finish();
+		return;
+	}
+}

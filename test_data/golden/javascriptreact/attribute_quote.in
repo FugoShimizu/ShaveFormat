@@ -1,0 +1,17 @@
+const e = <a b='x' c='say "hi"' />;
+const markers = "";
+const markerText = <p>{" "}</p>;
+
+function alpha(count) { return <span class='a'>{count}</span>; }
+const single = <span class='a'>x</span>;
+const double = <span class="a">x</span>;
+const quoted = <span class='alpha"beta'>x</span>;
+const apostrophe = <span class="alpha'beta">x</span>;
+const both = <span class='alpha&apos;"beta' title="alpha&quot;'beta">x</span>;
+const multiline = <span class='alpha
+beta'>x</span>;
+const entities = <span class='alpha&amp;&#34;&#x27;beta'>x</span>;
+const backslash = <span class='alpha\nbeta\'>x</span>;
+const keyword = <class default='a' />;
+const member = <Box.default class='a' />;
+const ampersand = <p>&am{/* c */}p;</p>;

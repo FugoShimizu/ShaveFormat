@@ -1,0 +1,13 @@
+class A {
+	void f() throws {
+		int  x=1;
+	}
+
+	/**
+	 *
+	 */
+	void g() {
+		final int y = 2;
+		return;
+	}
+}

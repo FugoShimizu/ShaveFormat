@@ -1,0 +1,11 @@
+/**
+ *
+ */
+function block() {
+	// 外
+	{
+		class Box {}
+		use(Box);
+	}
+	return;
+}

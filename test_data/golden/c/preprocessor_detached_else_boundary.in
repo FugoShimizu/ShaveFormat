@@ -1,0 +1,15 @@
+/**
+ * alpha
+ * @param a alpha
+ * @param b beta
+ * @return count
+ */
+int alpha(int a, int b) {
+int count=0;
+#if FLAG
+if(a) { if(b) count=1; } else
+#endif
+count=2;
+// count
+return count;
+}

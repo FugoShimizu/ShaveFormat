@@ -1,0 +1,9 @@
+@Serializable sealed class Shape {
+	abstract val edges: Int
+}
+
+@Serializable data class Circle(val r: Double) : Shape()
+
+@Marker open class Box {
+	val count: Int = 1
+}

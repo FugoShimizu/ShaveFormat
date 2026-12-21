@@ -1,0 +1,16 @@
+void f(int a, int b) {
+	do
+	// 中
+	{ {
+		g();
+	} } while (a);
+	if (b) {
+		do
+		/** 内 */
+		{ {
+			g();
+		} } while (a);
+		h();
+	}
+	while (b) { { { h(); } } }
+}

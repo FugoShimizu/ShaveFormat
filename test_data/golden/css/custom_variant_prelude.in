@@ -1,0 +1,5 @@
+.alpha {color:red}
+@custom-variant dark (&:is(.dark *));
+@custom-variant alpha (&:where(.alpha, .alpha *));
+@custom-variant beta (&::-webkit-details-marker);
+.beta {color:blue}

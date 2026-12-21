@@ -1,0 +1,28 @@
+1:1: Review: Avoid `using namespace`; qualify names explicitly
+4:2: Violation: Make private: explicit
+5:2: Review: Reorder this member according to its role
+19:9: Violation: Replace the C-style cast with the appropriate C++ cast
+26:2: Review: Reorder this member according to its role
+89:1: Violation: Documentation is missing a summary
+100:1: Review: Avoid `using namespace`; qualify names explicitly
+110:9: Violation: Replace the C-style cast with the appropriate C++ cast
+128:12: Review: Inline immediately returned variable Value
+147:26: Violation: Documentation is missing a return-value description
+185:2: Review: Reorder this member according to its role
+187:2: Review: Reorder this member according to its role
+196:6: Review: Inline immediately returned variable α
+219:5: Review: Use the boolean-negation assignment required for this target
+236:2: Review: Reorder this member according to its role
+240:2: Review: Reorder this member according to its role
+244:2: Review: Reorder this member according to its role
+248:2: Review: Reorder this member according to its role
+253:2: Review: Reorder this member according to its role
+261:6: Review: Inline immediately returned variable α
+274:2: Review: Reorder this member according to its role
+285:2: Review: Reorder this member according to its role
+297:9: Review: Replace this constant macro with a language constant
+298:9: Review: Replace this constant macro with a language constant
+299:9: Review: Replace this constant macro with a language constant
+300:9: Review: Replace this constant macro with a language constant
+307:1: Review: Reorder access specifiers as private → protected → public
+325:1: Review: Reorder access specifiers as private → protected → public

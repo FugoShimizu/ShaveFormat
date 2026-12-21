@@ -1,0 +1,43 @@
+#
+# @return
+def foo
+	# doc comment
+	return 1
+end
+
+# doc
+# @return
+def f
+	return 1
+end
+
+# a
+# doc2
+# @param x
+# @return
+def g(x) = x
+
+# # not imported
+# part = parse(["=begin\n", "=end\n"])
+# =ending is not a terminator
+case line when /^=end/ then if in_part then end end # if in non-RD part
+
+x = 1
+
+# Single line
+class C end
+
+# Module line
+module M end
+
+# Constant line
+Y = 2
+
+# Reader line
+attr_reader :a
+
+# first
+# Body
+# last
+class Edges end
+class Symbols end

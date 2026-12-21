@@ -1,0 +1,13 @@
+6:12: Violation: Documentation is missing a description for parameter #1
+10:11: Violation: Documentation is missing a description for parameter #1
+10:23: Violation: Documentation is missing a description for parameter #2
+31:15: Violation: Documentation is missing a description for parameter 'value'
+31:27: Violation: Documentation is missing a description for parameter 'pointer'
+31:42: Violation: Documentation is missing a description for parameter 'nested'
+37:14: Violation: Documentation is missing a description for parameter 'array'
+37:34: Violation: Documentation is missing a description for parameter 'pointer'
+43:17: Violation: Documentation is missing a description for parameter 'callback'
+43:45: Violation: Documentation is missing a description for parameter 'pointer'
+48:18: Violation: Documentation is missing a description for parameter 'pointer'
+54:16: Violation: Documentation is missing a description for parameter 'value'
+54:45: Violation: Documentation is missing a description for parameter 'pointer'

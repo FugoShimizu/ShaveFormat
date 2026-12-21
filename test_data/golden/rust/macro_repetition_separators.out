@@ -1,0 +1,13 @@
+macro_rules! expr_list { ($($a: expr);*) => { f(); }; }
+macro_rules! trailing { ($($a: expr);+ $(;)?) => { f(); }; }
+macro_rules! bindings { ($($a: ident = $b: expr);* $(;)?) => { $(let $a = $b;) * }; }
+macro_rules! body { ($($a: expr);*) => { [$($a);*] }; }
+macro_rules! spaced { ($($a: expr); *) => { f(); }; }
+macro_rules! comma { ($($a: expr),*) => { [$($a),*] }; }
+macro_rules! arrow { ($($a: expr) =>*) => { f(); }; }
+macro_rules! word { ($($a: ident) and *) => { f(); }; }
+macro_rules! nested { ($($($a: expr),*);*) => { f(); }; }
+macro_rules! inner { ($($a: expr;) *) => { $($a;) * }; }
+macro_rules! between { ($a: expr; $b: expr) => { [$a; $b] }; }
+
+bindings!(x = 1; y = 2);

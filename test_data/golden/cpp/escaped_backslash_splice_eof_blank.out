@@ -1,0 +1,8 @@
+int a;
+
+#define A \\
+
+int b;
+
+#define B \\
+

@@ -1,0 +1,35 @@
+enum { count = 3 };
+
+/** Alpha */
+void alpha(void (*)(int value)) {}
+
+/** Beta */
+void beta(int [count], void (int value)) {}
+
+/** Gamma
+ * @param callback Callback
+ */
+void gamma(void (*callback)(int value)) {}
+
+/** Delta */
+void delta(void) {}
+
+/** Epsilon
+ * @param value Value
+ */
+void epsilon(int value, ...) {}
+
+/** Zeta */
+void zeta(int value, int *pointer, int **nested) {}
+
+/** Eta */
+void eta(int array[count], int (*pointer)[count]) {}
+
+/** Theta */
+void theta(void callback(int inner), void (*pointer)(int inner)) {}
+
+/** Iota */
+void iota(int ((*pointer))[count]) {}
+
+/** Kappa */
+void kappa(int value [[maybe_unused]], int *pointer [[maybe_unused]]) {}

@@ -1,0 +1,17 @@
+class Box {
+	void Alpha(object e, bool b, List<object> list) {
+		if (e is null || b) {
+			int  x=1;
+			Use( x );
+		}
+		else {
+			Use(  2 );
+		}
+		while(e  is not null && b) { Use( 3 ); }
+		foreach (var v in list.Where(z => z is null ?? b)) { Use( v ); }
+		Use(e  is null == b);
+		Use(e  is 1 | 2);
+		Use(e  is null & b);
+		Use((e is null) == b);
+	}
+}

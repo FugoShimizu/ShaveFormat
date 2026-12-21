@@ -1,0 +1,23 @@
+from __future__ import annotations, division
+from os import path,sep
+
+def roles(a, b, items):
+	for item in items:
+		print(item)
+	else:
+		print(a)
+	while a: a-=1
+	else:
+		print(b)
+	match a, b:
+		case {"left": 1, "right": 2}:
+			pass
+		case {**rest}:
+			print(rest)
+	try:
+		print(path, sep)
+	except ValueError as error:
+		print(error)
+	except KeyError, TypeError:
+		print(b)
+	return

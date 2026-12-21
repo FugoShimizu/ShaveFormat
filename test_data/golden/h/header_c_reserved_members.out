@@ -1,0 +1,7 @@
+struct S {
+	int class;
+	int new;
+};
+
+void f(int this, char *template);
+int delete();

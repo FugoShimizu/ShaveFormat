@@ -1,0 +1,7 @@
+const q: { a: string; b: string } = {
+	// @ts-expect-error
+	a: 1,
+	// @ts-ignore
+	b: 2,
+};
+export {};

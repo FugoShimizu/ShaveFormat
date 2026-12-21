@@ -1,0 +1,14 @@
+9:7: Review: Use the zero-test form required for this numeric type
+11:10: Review: Use the zero-test form required for this numeric type
+13:12: Review: Inline immediately returned variable Flag
+13:21: Review: Use the zero-test form required for this numeric type
+24:11: Review: Use the zero-test form required for this numeric type
+30:20: Review: Use the zero-test form required for this numeric type
+30:43: Review: Use the zero-test form required for this numeric type
+31:12: Review: Inline immediately returned variable Result
+31:27: Review: Use the zero-test form required for this numeric type
+42:11: Review: Use the zero-test form required for this numeric type
+53:11: Review: Use the zero-test form required for this numeric type
+81:2: Review: Merge the conditions of these identical branch bodies
+106:22: Review: Use the zero-test form required for this numeric type
+109:19: Review: Use the zero-test form required for this numeric type

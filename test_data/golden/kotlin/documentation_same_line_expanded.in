@@ -1,0 +1,1 @@
+/** abc */ fun alpha(count: Int): Int = count

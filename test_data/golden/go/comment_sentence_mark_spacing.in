@@ -1,0 +1,24 @@
+package p
+
+// f は文末記号の列の前の空白と記号だけの行を渡す.
+func f() {
+	// 甲 ！.
+	g()
+	// 甲 ！. 次
+	g()
+	// Xa） ! Next
+	g()
+	// Read 「x」 ? Next
+	g()
+	// Last.). Next.
+	g()
+	// Done. :)
+	g()
+	// Done. :) ok.
+	g()
+	// See above. ->
+	g()
+	// 甲。.-
+	g()
+	return
+}

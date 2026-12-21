@@ -1,0 +1,11 @@
+@mixin k($n) {
+  @-o-keyframes #{$n} {
+    @content;
+  }
+  @keyframes #{$n} {
+    @content;
+  }
+}
+@keyframes a {
+  50% { b: c; }
+}

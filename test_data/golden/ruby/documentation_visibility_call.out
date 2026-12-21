@@ -1,0 +1,59 @@
+class Box
+	#
+	def first
+	end
+
+	# Reads
+	# alpha(1)
+	# @param count
+	# @return
+	private def read(count)
+		return count
+	end
+
+	# Writes
+	# alpha(2)
+	# @param count
+	# @return
+	protected def write(count)
+		return count
+	end
+
+	# Shows
+	# alpha(3)
+	# @param count
+	# @return
+	public def show(count)
+		return count
+	end
+
+	# Builds
+	# alpha(4)
+	# @param count
+	# @return
+	private_class_method def self.build(count)
+		return count
+	end
+
+	# Makes
+	# alpha(5)
+	# @param count
+	# @return
+	public_class_method def self.make(count)
+		return count
+	end
+end
+
+module Tool
+	#
+	def first
+	end
+
+	# Runs
+	# alpha(6)
+	# @param count
+	# @return
+	module_function def run(count)
+		return count
+	end
+end

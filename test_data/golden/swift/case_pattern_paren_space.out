@@ -1,0 +1,12 @@
+/**
+ *
+ * - Parameter t:
+ */
+func f(t: (Int, Int)) {
+	if case (1, 2) = t {}
+	guard case (1, _) = t else {
+		return
+	}
+	while case (1, _) = t {}
+	return
+}

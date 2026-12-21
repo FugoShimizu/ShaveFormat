@@ -1,0 +1,39 @@
+var await = x => x;
+
+console.log(await(1));
+
+var yield = x => x;
+
+console.log(yield(1));
+
+const stopped = () => {
+	return;
+	1 + 0;
+};
+
+const generated = function*() {
+	yield;
+	2 + 0;
+	yield* alpha;
+	yield* [1, 2];
+	yield* "ab";
+	yield alpha * beta;
+};
+
+const logicalConstructor = new (A || B)(1);
+const conditionalConstructor = new (c ? A : B)(1);
+const nullishConstructor = new (A ?? B);
+const bareConstructor = new (A || B);
+const memberConstructor = new (c ? A.x : B.x)(1).value;
+const awaitedConstructor = async () => new (await load())(1);
+const calledConstructor = new (factory())(1);
+const plainConstructor = new A(1);
+
+z = new new Box().x;
+z = new new Box().x;
+z = new new Box().x;
+z = new new Box().x.y;
+z = new new Box()[alpha];
+z = new new Box(1).x(2);
+z = new (new Box).x;
+z = new new Box().x[alpha];

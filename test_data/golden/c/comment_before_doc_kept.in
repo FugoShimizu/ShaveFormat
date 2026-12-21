@@ -1,0 +1,21 @@
+// first
+// second
+/**
+ * Summary
+ * @param a value
+ * @return result
+ */
+int f(int a) {
+	return a;
+}
+// ========== Section ==========
+
+/**
+ * Summary
+ * @param b value
+ * @return result
+ */
+// between
+int g(int b) {
+	return b;
+}

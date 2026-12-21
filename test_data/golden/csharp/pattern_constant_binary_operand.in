@@ -1,0 +1,5 @@
+class Client {
+	bool IsClosed(object connection, bool stopped, bool disconnected) {
+		return stopped || connection is null || (connection is not null && disconnected);
+	}
+}

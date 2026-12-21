@@ -1,0 +1,6 @@
+# coding: windows-31j
+class C
+  def f(‡T, úJ)
+    [‡T, úJ, "‡T" == "úJ"]
+  end
+end

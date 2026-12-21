@@ -1,0 +1,2 @@
+val a = b[0][1]
+val c: Array<IntArray> = arrayOf(intArrayOf(1))

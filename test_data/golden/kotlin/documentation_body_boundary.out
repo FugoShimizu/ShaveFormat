@@ -1,0 +1,34 @@
+/**
+ * text
+ */
+fun alpha() {}
+
+/**
+ * text
+ */
+fun beta() {
+	return
+}
+
+class Box {
+	// Middle
+	/**
+	 * First
+	 * Last
+	 * @param x
+	 * @return
+	 */
+	fun f(x: Int): Int {
+		return x
+	}
+}
+
+/**
+ * Adds one
+ * eta(1)
+ * @param x
+ * @return
+ */
+fun eta(x: Int): Int {
+	return x + 1
+}

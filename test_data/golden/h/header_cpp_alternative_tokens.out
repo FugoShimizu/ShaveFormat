@@ -1,0 +1,2 @@
+int a = b and c;
+int z = d or e;

@@ -1,0 +1,11 @@
+let alpha = values.map { (var count) -> String in
+	var text = ""
+	while count > 0 {
+		count /= 10
+	}
+	return text
+}
+
+let beta = values.map { count -> String in
+	return text
+}

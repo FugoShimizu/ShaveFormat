@@ -1,0 +1,9 @@
+/**
+ * @defgroup Alpha
+ * @{
+ */
+
+/**
+ * Beta.
+ */
+void beta(void) {}

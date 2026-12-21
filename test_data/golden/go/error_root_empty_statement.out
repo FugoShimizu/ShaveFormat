@@ -1,0 +1,15 @@
+package alpha
+
+var beta = 1;;
+
+// gamma
+func gamma() {}
+
+;
+
+// delta
+func delta() {
+	epsilon := 2
+	_ = epsilon
+	return
+}

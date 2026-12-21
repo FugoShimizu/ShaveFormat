@@ -1,0 +1,2 @@
+struct HIDDEN Box {};
+Box Owner::Field;

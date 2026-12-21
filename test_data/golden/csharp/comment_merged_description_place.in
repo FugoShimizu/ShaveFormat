@@ -1,0 +1,6 @@
+class T {
+	/// <summary>a</summary>
+	/// <param name="n">x</param>
+	// merged
+	void F(int n) {}
+}

@@ -1,0 +1,35 @@
+<?php
+
+/**
+ * 値を返す
+ * @todo 残り
+ * @template T
+ * @used-by Box::alpha()
+ * @uses Box::beta()
+ * @copyright 2026 Alpha
+ * @author 作者
+ * @version 2
+ * @since 1
+ * @link https://example.com/
+ * @See Box
+ * @throws Exception 失敗
+ * @return int 結果
+ * @param int $b 後の値
+ * @internal 内部
+ * @param int $a 先の値
+ * @Deprecated 旧い
+ */
+function f(int $a, int $b): int {
+	return $a;
+}
+
+/**
+ * 項目を保つ
+ * @param
+ * 型の続き
+ * @param int $count 引数の値
+ * @return int 返す値
+ */
+function alpha(int $count): int {
+	return $count;
+}

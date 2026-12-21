@@ -1,0 +1,3 @@
+let v = 1; // @ts-ignore
+let w = 2;
+let z = 3; // @ts-ignore

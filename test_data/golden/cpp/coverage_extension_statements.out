@@ -1,0 +1,32 @@
+/**
+ * 命令を埋め込む
+ * @param x 入力
+ * @return 出力
+ */
+int Assemble(int x) {
+	int y;
+	__asm__ volatile("mov %1, %0" : "=r"(y) : "r"(x) : "memory");
+	asm goto("jmp %l0" : : : : Done);
+Done:
+	// 出力の返戻
+	return y;
+}
+
+/**
+ * 構造化例外を扱う
+ */
+void Guarded() {
+	__try {
+		__leave;
+	} __except(1) {}
+	__try {
+		Run();
+	} __finally {
+		Run();
+	}
+	// 終了
+	return;
+}
+
+void __cdecl Call(int *__restrict a, int *__sptr c, int *__uptr d, int *__unaligned e);
+char __based(Base) *Based;

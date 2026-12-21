@@ -1,0 +1,4 @@
+val  z=1
+fun beta(): {{ a }} {}
+
+v"abc def

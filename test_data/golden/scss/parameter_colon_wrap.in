@@ -1,0 +1,6 @@
+@mixin mmmmmmmm($aaaaaaaaaaaa: 1px, $b: 2px) {
+  width: $aaaaaaaaaaaa;
+}
+@function fffff($xxxxxxxxxxx: 1) {
+  @return $xxxxxxxxxxx;
+}

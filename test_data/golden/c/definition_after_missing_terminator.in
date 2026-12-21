@@ -1,0 +1,26 @@
+int count;
+
+void constructor
+beta(void)
+{
+	if (count)
+		return;
+	count = 1;
+}
+
+void
+gamma(void)
+{
+	count = 2;
+}
+
+/**
+ * 境界の内側の空文の確認関数
+ */
+void alpha(void) {
+;
+;
+// 終了
+return;
+}
+void beta(

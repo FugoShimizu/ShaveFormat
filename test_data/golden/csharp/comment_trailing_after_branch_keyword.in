@@ -1,0 +1,15 @@
+class A {
+	void F(int a) {
+		if (a == 1)
+			G(1);
+		else // 偽
+			G(2);
+		if (a == 1)
+			G(1);
+		else // 二文
+		{
+			G(2);
+			G(3);
+		}
+	}
+}

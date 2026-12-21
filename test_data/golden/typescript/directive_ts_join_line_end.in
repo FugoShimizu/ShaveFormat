@@ -1,0 +1,5 @@
+let // @ts-ignore
+v = 1;
+let w = 2;
+let /* @ts-ignore */
+z = 3;

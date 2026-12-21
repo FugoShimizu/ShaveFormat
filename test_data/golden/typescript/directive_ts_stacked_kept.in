@@ -1,0 +1,11 @@
+declare function take(x: number): void;
+declare const ok: boolean;
+declare const text: string;
+if (ok) {
+	// @ts-ignore
+	// @ts-expect-error
+	take(text);
+}
+// @ts-ignore
+// @ts-expect-error
+take(text);

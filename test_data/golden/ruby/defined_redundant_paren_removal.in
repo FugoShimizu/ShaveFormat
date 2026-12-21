@@ -1,0 +1,3 @@
+defined?(x)
+y = defined?(a)
+p defined?(a)

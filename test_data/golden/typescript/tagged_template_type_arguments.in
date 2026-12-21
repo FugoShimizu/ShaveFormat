@@ -1,0 +1,7 @@
+const Box = styled.div<{ alpha?: boolean }>`
+	color: ${alpha};
+`;
+const plain = tag<Alpha>`count ${count}`;
+const nested = tag<Box<Alpha>, Beta>`x`;
+const member = alpha.beta<Alpha>`x`;
+const untyped = tag`x`;

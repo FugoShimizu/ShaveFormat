@@ -1,0 +1,21 @@
+/// tail \\
+
+int alpha;
+int beta; ///< member \\
+
+int gamma; //!< width\.
+struct Box {
+	int count; ///< size. total \\
+
+	int total; ///< alpha\. beta
+};
+enum Mode {
+	Low, ///< alpha\\
+
+	High
+};
+enum Kind {
+	Soft, ///< beta. gamma\\
+
+	Hard
+};

@@ -1,0 +1,9 @@
+struct I {
+	/**
+	 *
+	 */
+	constexpr I() {
+		g();
+		return;
+	}
+};

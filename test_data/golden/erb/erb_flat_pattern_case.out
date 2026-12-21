@@ -1,0 +1,2 @@
+<% case a; in 1 then end %>
+<% case b; in 2 if c then end %>

@@ -1,0 +1,1 @@
+let r = await /x/g;

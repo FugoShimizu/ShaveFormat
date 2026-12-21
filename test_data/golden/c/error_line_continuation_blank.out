@@ -1,0 +1,21 @@
+/**
+ *
+ * @return
+ */
+int z() {
+	return 1;
+}
+
+#include <\
+
+/**
+ *
+ * @return
+ */
+int g() {
+	return 2;
+}
+
+#include <alpha \
+
+int w;

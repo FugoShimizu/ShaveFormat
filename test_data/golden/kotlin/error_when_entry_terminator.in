@@ -1,0 +1,4 @@
+fun f(){when(c){
+1 -> when(c){else -> a();};
+else@ -> run{b();c()};
+}}

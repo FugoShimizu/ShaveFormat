@@ -1,0 +1,21 @@
+package p
+
+func F(i int) int {
+	i += 1
+	i -= 1
+	return i
+}
+
+// Counts values
+func G() int {
+	// 値の返戻
+	return 1
+}
+
+// H returns the count.
+// @param box the box
+// @return the count
+func H(box int) int {
+	// 値の返戻
+	return box
+}

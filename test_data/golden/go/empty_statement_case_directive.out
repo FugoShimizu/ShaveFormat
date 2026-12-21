@@ -1,0 +1,10 @@
+package p
+
+// f
+func f(c chan int) {
+	select {
+	case <-c:
+	default:
+	}
+	return
+}

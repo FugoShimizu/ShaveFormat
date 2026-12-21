@@ -1,0 +1,22 @@
+def cached_property(function: type) -> type:
+	# 関数の返戻
+	return function
+
+object: type = dict
+
+class Custom:
+	@cached_property
+	def size(self: "Custom") -> int:
+		# 値の返戻
+		return 1
+
+	def reset(self: "Custom") -> None:
+		self.size = 1
+		# 終了
+		return
+
+class Shadowed(object):
+	def __init__(self: "Shadowed") -> None:
+		self.count = 1
+		# 終了
+		return

@@ -1,0 +1,8 @@
+class A:
+    x=1
+    def f(self):
+        x = "a" "b
+        y=2
+    z=3
+
+w  =  4

@@ -1,0 +1,3 @@
+let v = ["alphaKeyLongName": betaValueLongName, "k": v]
+var u: [alphaKeyTypeLongName: betaValueTypeLongName] = [:]
+let k = ["a": 1]

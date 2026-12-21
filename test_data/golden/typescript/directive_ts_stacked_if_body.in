@@ -1,0 +1,7 @@
+declare function bad(x: string): boolean;
+declare function y(x: string): void;
+// @ts-expect-error
+if (bad(1)) {
+	// @ts-expect-error
+	y(1);
+}

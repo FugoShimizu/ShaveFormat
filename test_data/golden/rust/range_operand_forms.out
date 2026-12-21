@@ -1,0 +1,14 @@
+/**
+ * 範囲の右辺と前置の包含の範囲を作る
+ * @param lo 始まり
+ * @param hi 終わり
+ */
+fn iota(lo: i32, hi: &i32) {
+	let p = lo..-1;
+	let q = lo..*hi;
+	let r = ..=7;
+	let s = ..-lo;
+	let t = lo.. ..lo;
+	let u = lo..#[cfg(kappa)] (2,);
+	use_all(p, q, r, s, t, u);
+}

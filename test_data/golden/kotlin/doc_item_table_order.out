@@ -1,0 +1,36 @@
+/**
+ * 値を返す
+ * @param a 先の値
+ * @param b 後の値
+ * @return 結果
+ * @throws IllegalStateException 失敗
+ * @property name 名前
+ * @property size 大きさ
+ * @since 1
+ * @sample Foo.bar
+ */
+fun f(a: Int, b: Int): Int {
+	return a
+}
+
+/**
+ * 値を確かめる
+ * @param a 値
+ * @return 真偽
+ * @throws IllegalStateException 失敗
+ * @property name 名前
+ */
+fun g(a: Int): Boolean {
+	return a > 0
+}
+
+/**
+ * 項目を保つ
+ * @param count 引数の値
+ * @param
+ * 型の続き
+ * @return 返す値
+ */
+fun alpha(count: Int): Int {
+	return count
+}

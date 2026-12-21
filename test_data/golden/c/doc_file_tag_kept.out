@@ -1,0 +1,9 @@
+/**
+ *
+ * @param a
+ * @return
+ * @file a.c
+ */
+int f(int a) {
+	return a;
+}

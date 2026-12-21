@@ -1,0 +1,12 @@
+.v {
+	a: -webkit-calc((1px)+(2px));
+	b: -moz-calc($a+$b);
+	c: -WEBKIT-CALC((1px)-(2px));
+	d: -webkit-calc(foo($a+$b) - #{$c+$d});
+	e: -webkit-calc(1px + min($a+$b, "s"));
+	f: calc(-webkit-calc($a+$b));
+	g: min(-webkit-calc($a+$b), 1px);
+	h: -o-calcx($a+$b);
+	i: --x-calc($a+$b);
+	j: -calc($a+$b);
+}

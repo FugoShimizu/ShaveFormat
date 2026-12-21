@@ -1,0 +1,9 @@
+/**
+ * \short Adds.
+ * \exception E 先の失敗
+ * \tparam T Type.
+ * \param x First.
+ * \result Sum.
+ * \throw E Never.
+ */
+template<typename T> T f(T x) { return x; }

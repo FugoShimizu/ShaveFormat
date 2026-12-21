@@ -1,0 +1,20 @@
+#
+# @param alpha_value_long_name
+# @param beta
+# @return
+def parenless alpha_value_long_name: 1,
+beta: 2
+	return beta
+end
+
+#
+# @param alpha_value_long_name
+# @param beta
+# @return
+def parened(
+	alpha_value_long_name:
+	1,
+	beta: 2
+)
+	return beta
+end

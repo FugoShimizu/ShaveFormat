@@ -1,0 +1,14 @@
+/**
+ * 数値と呼出の結果を返す
+ * @return 値の配列
+ */
+async function alpha() {
+  const box: unknown =
+    await beta<typeof import("./alpha")>(
+      3,
+      7,
+    );
+  const count: number = (1 + 2);
+  // 値の配列の返戻
+  return [box, count];
+}

@@ -1,0 +1,21 @@
+<?php
+class A {
+	/**
+	 *
+	 * @throws \E\X
+	 */
+	public function f(): void {
+		g();
+		return;
+	}
+
+	/**
+	 *
+	 * @param $a
+	 * @return
+	 * @inheritdoc
+	 */
+	public function h($a) {
+		return $a;
+	}
+}

@@ -1,0 +1,16 @@
+/**
+ * Mode settings
+ */
+struct Mode {
+	/**
+	 * Whether the mode is enabled
+	 */
+	static var isEnabled: Bool {
+		get {
+			return flag
+		}
+		set {
+			toggle(newValue)
+		}
+	}
+}

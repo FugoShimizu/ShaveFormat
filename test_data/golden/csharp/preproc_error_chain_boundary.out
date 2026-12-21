@@ -1,0 +1,13 @@
+class Builder {
+	void Configure(Options options) {
+		options
+		#if DEBUG
+		.LogTo(
+			message => System.Diagnostics.Debug.WriteLine($"{nameof(Configure)} {message} with a long enough text", "storage"),
+			Level.Debug
+		)
+		.EnableDetailedErrors().EnableSensitiveDataLogging()
+		#endif
+		.EnableThreadSafetyChecks().UseLoggerFactory(factory);
+	}
+}

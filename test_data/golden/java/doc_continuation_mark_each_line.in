@@ -1,0 +1,9 @@
+class C {
+	/**
+	 * First line.
+	 * <dl>
+	</dl> *
+	 * Second line.
+	 */
+	int value;
+}

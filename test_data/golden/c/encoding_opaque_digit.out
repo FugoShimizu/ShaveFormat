@@ -1,0 +1,2 @@
+int alpha = 1;
+const char *text = "café0";

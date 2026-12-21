@@ -1,0 +1,7 @@
+if c(<<~E) then
+  t
+E
+  ; # k
+  y
+  z
+end

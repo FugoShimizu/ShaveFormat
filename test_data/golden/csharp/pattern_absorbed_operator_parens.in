@@ -1,0 +1,11 @@
+class C {
+	bool F(object a, bool b, bool c) {
+		return (a is null || b) && c;
+	}
+	bool G(object a, bool b, bool c) {
+		return c && !(a is not null || b);
+	}
+	bool H(object a, bool b) {
+		return (a is null) || b;
+	}
+}

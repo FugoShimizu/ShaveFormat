@@ -1,0 +1,63 @@
+/**
+ * 分岐値に応じて処理する
+ * - Parameter code: 分岐値
+ */
+func dispatch(code: Int) {
+	let run = { () -> Void in
+		return
+	}
+	switch code {
+	case 0:
+		run()
+		return
+	default:
+		break
+	}
+	return
+}
+
+/**
+ * 値の取得関数
+ * - Returns: 取得した値
+ */
+func escapedReturn() -> Int {
+	let a: Int = g()
+	return `a`
+}
+
+/**
+ * クロージャの束縛を区別する関数
+ * - Returns: 取得した値
+ */
+func closureBinding() -> Int {
+	let a: Int = g { (a: Int) -> Int in a }
+	return a
+}
+
+/**
+ * 外側の値を捕捉する関数
+ * - Returns: 取得した値
+ */
+func capturedBinding() -> Int {
+	let a: Int = g { (b: Int) -> Int in a }
+	return a
+}
+
+/**
+ * 非復帰宣言の末尾を検査する
+ */
+func alphaNever() -> Swift.Never {
+	fatalError()
+	// 到達不能の返戻
+	return
+}
+
+/**
+ * 値を返す関数の末尾を検査する
+ * - Returns: 数
+ */
+func alphaValue() -> Int {
+	fatalError()
+	// 値の返戻
+	return 0
+}

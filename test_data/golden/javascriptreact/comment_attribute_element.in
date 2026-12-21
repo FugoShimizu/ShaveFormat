@@ -1,0 +1,26 @@
+function A() {
+  return (
+    <div>
+      <Outer
+        prop={
+          <Inner>
+            {
+              // d
+              y
+            }
+          </Inner>
+        }
+      />
+    </div>
+  );
+}
+
+const attr = (
+	<div>
+		<span>aaaaaaaaaaaaaaaaaaaa</span>
+		<input
+			// attr comment
+			value={x}
+		/>
+	</div>
+);

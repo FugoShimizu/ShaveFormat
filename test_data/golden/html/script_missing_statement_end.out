@@ -1,0 +1,7 @@
+<script>
+	const alpha = 1;
+
+	${beta}
+
+	const gamma = 2;
+</script>

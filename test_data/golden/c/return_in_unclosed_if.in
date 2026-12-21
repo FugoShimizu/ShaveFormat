@@ -1,0 +1,10 @@
+#if A
+
+void f(void)
+{
+  g();
+}
+
+int s(int a)
+{
+  g(a);

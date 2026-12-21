@@ -1,0 +1,7 @@
+int a = 0; // note ??/
+int hidden = 1;
+int beta = 2;
+int c; // c ??/
+int f(void) {
+	return 0;
+}

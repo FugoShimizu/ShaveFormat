@@ -1,0 +1,24 @@
+const hex = 0XDEAD_BEEF;
+const bin = 0B1010;
+const oct = 0O17;
+const exp = 1E10;
+const small = 1.5E-3;
+const big = 123n;
+const hexBig = 0XFFn;
+const alpha = 0XFEn;
+const beta = 0B101n;
+const count = 0O17n;
+const legacy = 017;
+const modern = 0O17;
+const plain = 019;
+const grouped = 1_000;
+const many = 100000;
+const half = .5;
+const tail = 1.50;
+const whole = 1.0;
+const a = "x";
+const b = "it's \"q\" \n";
+
+const s = `a
+//b`;
+// c

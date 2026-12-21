@@ -1,0 +1,13 @@
+package p
+
+// F
+//go:noinline
+func F(a int) int {
+	return a
+}
+
+// G は値
+//go:noinline
+func G(a int) int {
+	return a
+}

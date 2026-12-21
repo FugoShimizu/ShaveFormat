@@ -1,0 +1,7 @@
+// Gamma
+/**
+ * Beta
+ * @addtogroup Alpha
+ * @{
+ */
+void beta() {}

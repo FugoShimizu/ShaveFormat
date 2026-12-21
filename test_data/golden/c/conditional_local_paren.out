@@ -1,0 +1,23 @@
+#if A
+
+/**
+ *
+ * @return
+ */
+int f() {
+	int r;
+	return r;
+}
+
+/**
+ *
+ * @return
+ */
+int g() {
+	#if B
+	int s;
+	#endif
+	return (s);
+}
+
+#endif

@@ -1,0 +1,16 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 */
+	void Run() {
+		if(ready) Start();
+		else {
+			#if ALPHA
+			Stop();
+			#else
+			Pause();
+			#endif
+		}
+		return;
+	}
+}

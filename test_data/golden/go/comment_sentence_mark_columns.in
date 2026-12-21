@@ -1,0 +1,50 @@
+package p
+
+// f は文末記号の列を渡す.
+func f() {
+	// (Set a。. next)
+	g()
+	// (Set a．. next)
+	g()
+	// Say "Set a。." now
+	g()
+	// [(x)。. y]
+	g()
+	// Set a。.
+	g()
+	// a。.? b
+	g()
+	// Wait?.. Continue.
+	g()
+	// 全角？. 次
+	g()
+	// Use café. Next
+	g()
+	// Updates count_. Next
+	g()
+	// Read the users'. Next.
+	g()
+	// Set x =。.
+	g()
+	// 処理.？次
+	g()
+	// 全角？?次
+	g()
+	// Read. ) Next
+	g()
+	// Returns `nil`. Next
+	g()
+	// 甲?.．.？乙
+	g()
+	// 甲?.．？,乙
+	g()
+	// 甲。.？乙
+	g()
+	// 甲?.．!=x
+	g()
+	// 甲。？乙
+	g()
+	// 甲。？,乙
+	g()
+	return
+}

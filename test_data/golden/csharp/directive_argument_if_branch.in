@@ -1,0 +1,16 @@
+class Box {
+    void Run() {
+        Call(this,
+#if ALPHA
+            2
+#else
+            3
+#endif
+        );
+        Call(this,
+#if ALPHA
+            count
+#endif
+        );
+    }
+}

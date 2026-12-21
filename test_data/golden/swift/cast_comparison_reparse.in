@@ -1,0 +1,1 @@
+func alpha(_ value: Any, _ other: Any) -> Bool { return (value as! Int) >= (other as! Int) }

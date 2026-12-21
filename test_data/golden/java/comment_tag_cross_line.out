@@ -1,0 +1,13 @@
+class A {
+	// m <i
+	// a b j>k
+	// n
+	int e;
+
+	/**
+	 * Doc <i
+	 * c  d j>k
+	 * next
+	 */
+	void f() {}
+}

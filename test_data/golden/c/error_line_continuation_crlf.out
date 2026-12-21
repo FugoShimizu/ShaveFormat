@@ -1,0 +1,25 @@
+int z = 1;
+
+#include < \
+  foo  bar
+
+int w = 2;
+
+#include <  \
+  \
+  x  y
+
+int v = 3;
+
+#include < a
+
+b \
+  foo  bar
+
+int u = 4;
+
+#include < \
+ a
+
+b
+int  t  =  5;

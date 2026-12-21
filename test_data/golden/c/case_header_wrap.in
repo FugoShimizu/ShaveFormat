@@ -1,0 +1,7 @@
+void f(int x) {
+	switch(x) {
+	case ALPHA_VALUE_LONG_NAME + BETA_VALUE_LONG_NAME:
+		g();
+		break;
+	}
+}

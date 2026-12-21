@@ -1,0 +1,7 @@
+# coding: cesu-8
+y = "í ½í¸€"
+puts y.bytesize
+puts DATA.read.bytesize
+__END__
+ðŸ˜€
+í ½

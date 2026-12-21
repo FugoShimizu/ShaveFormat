@@ -1,0 +1,19 @@
+class B {
+	/**
+	 * {@inheritdoc}
+	 * @param a
+	 * @return
+	 */
+	int f(int a) {
+		return a;
+	}
+
+	/**
+	 * {@inheritDoc}
+	 * @param a
+	 * @return
+	 */
+	int g(int a) {
+		return a;
+	}
+}

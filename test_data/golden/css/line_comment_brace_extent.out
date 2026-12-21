@@ -1,0 +1,65 @@
+.alpha {
+	top: 0;
+	// beta {
+  left : 1px ;
+}
+	right: 2px;
+}
+
+.gamma {
+	bottom: 3px;
+}
+
+.theta {
+	top: 0;
+	// iota
+}
+
+left : 1px ;
+}
+.kappa { bottom : 3px }
+
+.lambda {
+	right: 2px;
+}
+
+.mu {
+	top: 0;
+	// nu { left : 1px }
+	right: 2px;
+}
+
+.xi {
+	top: 0;
+	// omicron /* rho
+  left : 1px ;
+  */ pi {
+  right : 2px ;
+}
+	bottom: 3px;
+}
+
+// delta {
+epsilon { top : 0 }
+}
+
+zeta {
+	left: 1px;
+}
+
+eta {
+	right: 2px;
+}
+
+@media screen {
+	.sigma {
+		top: 0;
+		// tau
+	}
+}
+
+.upsilon {
+	top: 0;
+	// phi "}" ;
+	left: 1px;
+}

@@ -1,0 +1,23 @@
+class Box {
+	bool Alpha(bool x, object e, bool b) {
+		return x  &&  e is null || b;
+	}
+	bool Beta(bool a, object e, bool b) {
+		return a  ||  e  is null && b;
+	}
+	void Gamma(bool x, object e, bool b, int c) {
+		Use(x  &&  e is null || b, c  +  1);
+	}
+	bool Delta(bool x, object e, bool b, bool c) {
+		return (x  &&  e is null || b)  &&  c;
+	}
+	bool Epsilon(bool x, object e, bool b) {
+		return !(x  &&  e is null || b);
+	}
+	bool Zeta(bool y, bool x, object e, bool b) {
+		return y  ||  x  &&  e is null || b;
+	}
+	bool Eta(bool x, object e, bool b) {
+		return x  ==  e is null || b;
+	}
+}

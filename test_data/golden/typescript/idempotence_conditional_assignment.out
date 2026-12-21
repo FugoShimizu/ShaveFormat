@@ -1,0 +1,11 @@
+/**
+ * 条件付の代入先を呼ぶ
+ * @param isReady 代入するか
+ */
+function alpha(isReady: boolean): void {
+	let box: Box;
+	if(isReady) {
+		box = beta("alpha beta gamma delta");
+	}
+	box.gamma();
+}

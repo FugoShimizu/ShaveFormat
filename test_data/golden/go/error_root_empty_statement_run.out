@@ -1,0 +1,12 @@
+package alpha
+
+var beta = 1;;;;
+var gamma = 2; /* delta */ ; ;
+
+// epsilon
+func epsilon() {};;;
+
+;;
+
+var zeta = 3
+var eta = 4; ; ; ; /* theta */

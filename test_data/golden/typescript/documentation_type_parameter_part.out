@@ -1,0 +1,14 @@
+/**
+ * 箱
+ */
+// 要素
+class Box<T, U> {}
+
+/**
+ *
+ * @param a
+ * @return
+ */
+function alpha(/** p */ a: number): number {
+	return a;
+}

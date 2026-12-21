@@ -1,0 +1,55 @@
+package p
+
+//go:generate sh -c "cd && make clean"
+//go:generate protoc --go_out=
+//go:generate --go_opt=paths=source_relative x.proto
+//go:generate mockgen -destination=mocks/s.go -package=mocks
+//go:generate Store
+//go:generate rm -rf ./gen/
+//go:generate goimports -w
+//go:generate go run
+//go:generate -flag
+//go:generate protoc -I
+//go:generate --go_out=
+//go:generate foo.proto
+var X = 1
+
+// f は --go_out=
+// を渡す
+func f() {
+	// Generate with protoc --go_out=
+	// foo.proto
+	g()
+	// Path ./gen/
+	g()
+	// Run cd
+	// && make
+	// Then rm -r ./gen/
+	g()
+	// Read
+	// Return
+	g()
+	// Read (once)
+	// Return
+	g()
+	// Use 50%
+	// Then stop
+	g()
+	// Wait
+	// then go
+	g()
+	// then go
+	g()
+	// 処理
+	// 続行
+	g()
+	// (see ./gen/) Done
+	g()
+	// Run "go run " now
+	g()
+	g() // Run cd // first // Then build
+	// Read it
+	// Next
+	g() // x. Read // y // z
+	return
+}

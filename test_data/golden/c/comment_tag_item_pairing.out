@@ -1,0 +1,7 @@
+struct s {
+	/**
+	 * Gen (see
+	 * \ref foo_bar)
+	 */
+	int x;
+};

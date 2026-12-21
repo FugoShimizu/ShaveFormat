@@ -1,0 +1,17 @@
+class Box {
+	bool Alpha(object item, bool flag) {
+		return (item is Box or (Empty)) == flag;
+	}
+
+	bool Beta(int[] item, bool flag) {
+		return (item is [1, 2]) == flag;
+	}
+
+	int Gamma(object item) {
+		return (item is Create(1)) ? 1 : 0;
+	}
+
+	int Epsilon(object item) {
+		return (item is null) ? 1 : 0;
+	}
+}

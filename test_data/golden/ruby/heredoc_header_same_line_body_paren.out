@@ -1,0 +1,28 @@
+#
+# @param a
+# @return
+def f(a = <<~E) return y
+  t
+E
+end
+
+#
+# @param a
+# @return
+def h(a = <<~E) return y
+  t
+E
+rescue
+	return z
+end
+
+x { |q, a = <<~E| y; z
+  t
+E
+}
+
+begin
+	g(<<~E); y
+  t
+E
+end

@@ -1,0 +1,9 @@
+/**
+ *
+ * @param a
+ * @return
+ * \copydoc g
+ */
+int f(int a) {
+	return a;
+}

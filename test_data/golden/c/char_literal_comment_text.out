@@ -1,0 +1,8 @@
+/**
+ *
+ * @param count
+ * @return
+ */
+int alpha(int count) {
+	return count + 'ab/* c */';
+}

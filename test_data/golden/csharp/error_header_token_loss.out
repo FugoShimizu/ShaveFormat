@@ -1,0 +1,13 @@
+class A {
+	void F() where {
+		int  x=1;
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void G() {
+		int y = 2;
+		return;
+	}
+}

@@ -1,0 +1,7 @@
+until g(<<~E) do end
+  t
+E
+
+while g(<<~E) do end
+  t
+E

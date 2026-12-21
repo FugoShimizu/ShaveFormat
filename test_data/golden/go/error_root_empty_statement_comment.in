@@ -1,0 +1,7 @@
+package alpha
+
+var beta=1 /* gamma */ ;;
+var delta=2 /* epsilon */;; var zeta=3
+var eta=4; /* theta */ ;  /* iota */
+var kappa=5; /* lambda */ /* mu */ ;
+var nu=6; /* xi */ /* omicron */ ; ;  // pi

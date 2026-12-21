@@ -1,0 +1,114 @@
+protocol Feed {
+	associatedtype Item = @Sendable () -> Void
+
+	func next(a: Int) -> @Sendable () -> Void
+
+	subscript(index: Int = b?) -> @Sendable () -> Void! {
+		get
+	}
+
+	subscript(index: Int) {
+		get
+	}
+}
+
+typealias Callback = @Sendable () -> Void
+typealias Producer = () -> sending @MainActor () -> Void
+
+enum Mode {
+	case on, off
+}
+
+enum Box {
+	case none()
+	case value(Int)
+	case pair(Int, Int)
+}
+
+struct Holder {
+	init(a: Int = b?)
+}
+
+macro Stringify(a: Int = b?) = b?
+
+/**
+ * 式の役割を並べる
+ * - Parameter a: 値
+ * - Parameter b: 任意の値
+ * - Parameter c: 呼出先
+ * - Returns: 呼出先
+ */
+func roles(a: Int?, b: Any, c: @Sendable () -> Void!) async throws -> @Sendable () -> Void! {
+	var g = 0
+	g = a?
+	let d: @Sendable () -> Void! = c
+	use(d)
+	let e: (x: @Sendable () -> Void, y: Int) = (x: c, y: 1)
+	use(e)
+	let f = { (h: @Sendable () -> Void!) -> @Sendable () -> Void! in
+		h
+	}
+	use(f)
+	let p: (Int, Int) = (1, 2)
+	use(p)
+	let w: [Int] = []
+	use(w)
+	let z: (any Shape)? = nil
+	use(z)
+	for item in await stream() {
+		use(item)
+	}
+	let q: Vector<4> = make()
+	use(q)
+	let v: [Int: @Sendable () -> Void] = [:]
+	use(v)
+	run {
+		use(a)
+	} first: {
+		use(b)
+	} second: {
+		use(c)
+	}
+	use(
+		Box<Int>() {
+			use(a)
+		} first: {
+			use(a)
+		} second: {
+			use(a)
+		}
+	)
+	use(
+		{ (self) in
+			self
+		}
+	)
+	use(
+		{ [weak u = a?] in
+			u
+		}
+	)
+	if case let h as Int = b, case let i as Int = b {
+		use(h, i)
+	}
+	guard case let j as Int = b, case let k as Int = b else {
+		return c
+	}
+	while case let l as Int = b, case let m as Int = b {
+		use(l, m)
+	}
+	repeat {
+		use(g)
+	} while case let n as Int = b, case let o as Int = b
+	repeat {
+		use(g)
+	} while a?
+	switch a? {
+	default:
+		break
+	}
+	use(a? as Int, a? is Int, c as @Sendable () -> Void, c is @Sendable () -> Void, try a?, await a?, consume a?, unsafe a?)
+	use(a?, b?)
+	use(a? ?? a?, a? ? a? : a?, "\(a?)", "\(label: a)", "\(label:)", f(label:), j, k)
+	return a?
+}

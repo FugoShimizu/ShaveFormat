@@ -1,0 +1,11 @@
+int x;
+
+/** @inheritDoc */
+int f(int a) {
+	return a;
+}
+
+/** \copydoc g */
+int h(int a) {
+	return a;
+}

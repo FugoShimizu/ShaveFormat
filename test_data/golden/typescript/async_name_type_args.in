@@ -1,0 +1,4 @@
+const a = async<number>(1);
+const n = new async<number>();
+async<number>(2).then(f);
+function async<T>(v: T) { return v; }

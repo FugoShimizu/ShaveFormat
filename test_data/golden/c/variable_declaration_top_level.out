@@ -1,0 +1,51 @@
+int A;
+int B;
+int C;
+int D;
+
+#ifdef FEATURE
+
+int E;
+int F;
+
+#endif
+
+/**
+ *
+ */
+void Foo() {
+	const int X = 1, Y = 2;
+	return;
+}
+
+/**
+ *
+ */
+void Bar() {
+	const int A = 1, B = 2, C = 3;
+	const float X = 1.0F, Y = 2.0F;
+	return;
+}
+
+struct Box {
+	unsigned alpha: 3;
+	unsigned: 5;
+	unsigned beta: 1;
+	int: 0;
+	unsigned: 2;
+	unsigned gamma: 2;
+	unsigned: 1;
+	int count;
+	int total;
+};
+
+struct WidthBox {
+	unsigned: 1 + 1;
+	unsigned: true ? 2 : 3;
+	[[maybe_unused]] unsigned: 1;
+};
+
+union Bits {
+	unsigned: 1;
+	unsigned alpha: 2;
+};

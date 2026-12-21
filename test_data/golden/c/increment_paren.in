@@ -1,0 +1,43 @@
+void f(int x, int *p) {
+	(x)++;
+	(*p)++;
+	++(*p);
+	(p[0])--;
+}
+
+/**
+ * 数える
+ */
+void Count(void) {
+	int x = 0;
+	(x++);
+	((x--));
+	for(; x < 2; (x++)) x = 1;
+}
+
+/**
+ * 別名の組込演算を確認する
+ */
+void AliasNames(void) {
+ size_t Value;
+ Value++;
+ int8_t Narrow;
+ Narrow++;
+ ptrdiff_t Offset;
+ Offset++;
+ // 終了
+ return;
+}
+
+/**
+ * 変更前の位置を返す
+ * @param alpha 対象
+ * @return 変更前の位置
+ */
+int *TerminalPointer(int alpha[]) { return ({ alpha++; }); }
+
+/**
+ * 文の式の値を捨てる
+ * @param alpha 対象
+ */
+void DiscardedBlock(int alpha[]) { ({ alpha++; }); return; }

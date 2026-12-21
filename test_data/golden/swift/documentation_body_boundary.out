@@ -1,0 +1,24 @@
+/**
+ * text
+ */
+func alpha() {}
+
+/**
+ * text
+ */
+func beta() {
+	return
+}
+
+struct Box {
+	// Middle
+	/**
+	 * First
+	 * Last
+	 * - Parameter x:
+	 * - Returns:
+	 */
+	func f(x: Int) -> Int {
+		return x
+	}
+}

@@ -1,0 +1,13 @@
+/**
+ *
+ * @param n
+ * @param a
+ * @return
+ */
+fun f(n: Int, a: Boolean): Any {
+	return when(n) {
+		1 -> if(a) "a" else "b"
+		n + 1 -> if(a) "c" else "d" // c1 // c2
+		else -> 6
+	}
+}

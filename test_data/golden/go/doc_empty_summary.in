@@ -1,0 +1,18 @@
+package p
+
+// 。
+func F() {}
+
+/* 。 */
+func A() {}
+
+//
+func G() {}
+
+/*
+。
+*/
+type T int
+
+// .
+var V = 1

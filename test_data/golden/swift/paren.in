@@ -1,0 +1,31 @@
+func h() {
+	g(a / (b * c))
+	g(a * (b % c))
+	g(a * (b + c))
+	g(a & (b + c))
+	g(a | (b + c))
+	g(a & (b * c))
+	g(a << (b + c))
+	g(a + (b << c))
+	g(a & (b | c))
+	g(a | (b & c))
+	g(a & (b < c))
+	g(a | (b == c))
+	g(a < (b + c))
+	g(a + (b < c))
+	g((a < b) < c)
+	g(a < (b < c))
+	g(a & (b == c))
+	g((a & b) < c)
+	g(a && (b || c))
+	g(a || (b && c))
+	g((a << 3) >> 2)
+	g(y-(-x))
+	g((x!)-y)
+	g((a ?? b) ?? c)
+}
+
+if case (.some(let alpha)) = left, case (.some(let beta)) = right { pair(alpha,beta) }
+while case (.some(let alpha)) = left, flag, case (.some(let beta)) = right { pair(alpha,beta) }
+guard case (.some(let alpha)) = left, case (.some(let beta)) = right else { fail() }
+if case (.none) = left { fail() } else if case (.some(let alpha)) = left, case (.some(let beta)) = right { pair(alpha,beta) }

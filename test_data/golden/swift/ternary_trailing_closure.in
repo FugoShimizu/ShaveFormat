@@ -1,0 +1,7 @@
+let alpha = count ? beta : gamma.first { $0 > 0 }
+let delta = beta ?? gamma.first { $0 > 0 }
+let total = count ? beta : (gamma.reduce(0) { $0 + $1 })
+let other = beta ?? (gamma.first { $0 > 0 })
+if count ? beta : gamma.isEmpty {
+	print(alpha)
+}

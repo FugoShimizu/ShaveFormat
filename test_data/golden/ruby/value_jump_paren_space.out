@@ -1,0 +1,17 @@
+x.each do |a|
+	next (+a) if a
+	break (+a) if a
+end
+
+#
+# @return
+def g
+	return yield(1) + 1
+end
+
+#
+# @param x
+# @return
+def h(x)
+	return (- 1.abs)
+end

@@ -1,0 +1,8 @@
+def f(a)
+  # own
+  ; # k
+end
+f do
+  # own
+  ;
+end

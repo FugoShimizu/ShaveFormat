@@ -1,0 +1,8 @@
+const count=1;
+alpha {
+}
+beta("gamma") {
+ delta() {
+ }
+}
+const total=2;

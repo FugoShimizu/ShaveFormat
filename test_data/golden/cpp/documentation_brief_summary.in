@@ -1,0 +1,132 @@
+/**
+ * @brief 足す
+ * @param a 左
+ * @return 和
+ */
+int Add(int a) {
+	return a;
+}
+
+/**
+ * @param b the first
+ *   value to add
+ * @return the sum
+ */
+int Sub(int b) {
+	return b;
+}
+
+/**
+ * @brief Sum
+ * @param x value
+ * @return result
+ */
+int f(
+	// header
+	int x) {
+	return x;
+}
+
+void /**
+ * Purpose
+ */ HeaderDoc() {}
+
+void ParamDoc(/**
+ * Purpose
+ * @param a Value
+ */ int a) {}
+
+template<class T> void /**
+ * Purpose
+ * @tparam T Type
+ */ HeaderTemplate() {}
+
+void ParamSkeleton(/** @param a */ int a) {}
+
+/** S @inheritdocExtra
+ * @param b Beta
+ * @param a Alpha
+ */
+int InheritancePrefix(int a,int b){return a+b;}
+
+/** Use `@inheritdoc` here
+ * @param b Beta
+ * @param a Alpha
+ */
+int InheritanceCode(int a,int b){return a+b;}
+
+/** Use {@link @inheritdoc} here
+ * @param b Beta
+ * @param a Alpha
+ */
+int InheritanceReference(int a,int b){return a+b;}
+
+/** @inheritdoc */
+void ActualInheritance(int a){}
+
+/** Alpha */
+void alpha(void (*)(int count)) {}
+
+/** Beta
+ * @param count Nested
+ */
+void beta(void (*)(int count)) {}
+
+constexpr int count = 3;
+
+/** Gamma */
+void gamma(int [count]) {}
+
+/** Delta */
+void delta(int = count) {}
+
+/** Epsilon */
+void epsilon(int = 42, double = 1.0) {}
+
+/** Zeta */
+void zeta(void (&)(int count), void (*const)(int count)) {}
+
+/** Eta */
+void eta(int (&)[count], int (*)[count]) {}
+
+/** Theta */
+void theta(void (*[count])(int value)) {}
+
+/** Iota */
+void iota(void (*(*)(int count))(int value)) {}
+
+/** Kappa
+ * @param callback Callback
+ */
+void kappa(void (*callback)(int count) = nullptr) {}
+
+/** Lambda
+ * @tparam T Type
+ */
+template<class T> void lambda(T = T()) {}
+
+/** Mu */
+void mu(int = Add(1)) {}
+
+/** Nu */
+void nu(void) {}
+
+/** Xi
+ * @param value Value
+ */
+void xi(int value, ...) {}
+
+/** Omicron
+ * @param value Value
+ */
+void omicron(int value, void (*)(int count), int = 42) {}
+
+class Box {
+public:
+/** Alpha */
+void alpha(int = 42) {}
+/** Call */
+void operator()(int = 42) {}
+/** Box */
+Box(int = 42) {}
+};

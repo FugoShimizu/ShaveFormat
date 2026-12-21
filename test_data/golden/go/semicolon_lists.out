@@ -1,0 +1,73 @@
+package p
+
+import ("reflect"; "strconv")
+// LB37close
+import ()
+
+const (
+	First = iota
+	Second
+)
+
+type Pair struct {
+	A int
+	B string `json:"b;key"`
+}
+
+type (
+	Number int
+	Text string
+)
+
+var (
+	Count = 1
+	Name = "value"
+)
+
+// Values
+func Values() string {
+	return strconv.Itoa(Second) + reflect.TypeOf(Pair{}).Field(1).Tag.Get("json")
+}
+
+// Alpha
+func Alpha() int {
+	const (
+		a = iota
+		b = iota
+	)
+	return a + b
+}
+
+// Beta
+func Beta() int {
+	const (
+		a = 1
+	)
+	return a
+}
+
+// Gamma
+func Gamma() int {
+	var (
+		a = 1
+		b = 2
+	)
+	return a + b
+}
+
+// Delta
+func Delta() int {
+	var (
+		a = 1
+	)
+	return a
+}
+
+// Epsilon
+func Epsilon() int {
+	const (
+		a = iota
+		b
+	)
+	return a + b
+}

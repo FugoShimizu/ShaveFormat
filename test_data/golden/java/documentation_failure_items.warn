@@ -1,0 +1,6 @@
+29:4: Violation: Add the required comment before this `return`
+31:3: Violation: Add the required comment before this `return`
+42:4: Violation: Add the required comment before this `return`
+44:3: Violation: Add the required comment before this `return`
+91:2: Violation: Documentation is missing a summary
+96:17: Violation: Documentation is missing a description for parameter 'x'

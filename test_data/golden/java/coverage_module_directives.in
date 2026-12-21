@@ -1,0 +1,1 @@
+module app.shapes { requires transitive java.base; exports app.shapes; opens app.shapes.internal; uses app.shapes.Shape; provides app.shapes.Shape with app.shapes.Circle; }

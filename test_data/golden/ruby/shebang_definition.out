@@ -1,0 +1,7 @@
+# #!
+# /usr/bin/env ruby
+# @param a
+# @return
+def f(a)
+	return a
+end

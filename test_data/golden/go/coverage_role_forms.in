@@ -1,0 +1,29 @@
+package p
+
+const Limit int = 1
+
+type Point struct {
+	X,Y int
+}
+
+// Size 外部で実装する
+func (p Point) Size() int
+
+// Pairs 型仮引数を並べる
+func Pairs[K,V any](values ...int){
+	return
+}
+
+// Sum 名前の無い可変長の仮引数を受ける
+func Sum(...int) {
+	return
+}
+
+// Kind 型で分ける
+func Kind(value any) {
+	switch value.(type) {
+	case int,string:
+		return
+	}
+	return
+}

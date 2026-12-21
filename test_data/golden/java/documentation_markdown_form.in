@@ -1,0 +1,20 @@
+class A {
+	/// 足す
+	///
+	/// @param a 左
+	/// @return 和
+	int Add(int a) {
+		return a;
+	}
+}
+
+class B {
+	/// Adds one.
+	///
+	///     kappa(1);
+	/// @param x value
+	/// @return sum
+	int kappa(int x) {
+		return x + 1;
+	}
+}

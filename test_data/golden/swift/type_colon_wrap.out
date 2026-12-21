@@ -1,0 +1,19 @@
+struct S<
+	TTTTTTTTTTTTTTTT:
+	Equatable
+> {}
+
+extension Array where Element:
+Equatable {}
+
+let fn: (
+	_ xxxxxxxxxxxxxxxx:
+	Int
+) -> Int = g
+
+let c = { (
+	xxxxxxxxxxxxxxxx:
+	Int
+) in
+	xxxxxxxxxxxxxxxx
+}

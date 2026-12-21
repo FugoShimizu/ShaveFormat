@@ -1,0 +1,64 @@
+2:2: Violation: Documentation is missing a summary
+10:10: Violation: Documentation is missing a return-value description
+10:22: Violation: Documentation is missing a description for parameter 'a'
+79:9: Violation: Documentation is missing a return-value description
+79:23: Violation: Documentation is missing a description for parameter 'x'
+89:9: Violation: Documentation is missing a return-value description
+89:24: Violation: Documentation is missing a description for parameter 'x'
+98:9: Violation: Documentation is missing a return-value description
+98:29: Violation: Documentation is missing a description for parameter 'x'
+102:2: Violation: Documentation is missing a summary
+107:2: Violation: Documentation is missing a summary
+111:2: Violation: Documentation is missing a summary
+116:2: Violation: Documentation is missing a summary
+123:2: Violation: Documentation is missing a summary
+128:2: Violation: Documentation is missing a return-value description
+128:21: Violation: Documentation is missing a description for parameter 'x'
+132:2: Violation: Documentation is missing a summary
+137:2: Violation: Documentation is missing a return-value description
+137:21: Violation: Documentation is missing a description for parameter 'x'
+141:2: Violation: Documentation is missing a summary
+146:2: Violation: Documentation is missing a return-value description
+146:23: Violation: Documentation is missing a description for parameter 'x'
+150:2: Violation: Documentation is missing a summary
+155:2: Violation: Documentation is missing a return-value description
+155:22: Violation: Documentation is missing a description for parameter 'x'
+159:2: Violation: Documentation is missing a summary
+164:2: Violation: Documentation is missing a return-value description
+164:20: Violation: Documentation is missing a description for parameter 'x'
+168:2: Violation: Documentation is missing a summary
+173:2: Violation: Documentation is missing a return-value description
+173:21: Violation: Documentation is missing a description for parameter 'x'
+177:2: Violation: Documentation is missing a summary
+182:2: Violation: Documentation is missing a return-value description
+182:20: Violation: Documentation is missing a description for parameter 'x'
+186:2: Violation: Documentation is missing a summary
+191:2: Violation: Documentation is missing a return-value description
+191:21: Violation: Documentation is missing a description for parameter 'x'
+195:2: Violation: Documentation is missing a summary
+203:2: Violation: Documentation is missing a return-value description
+203:22: Violation: Documentation is missing a description for parameter 'x'
+207:2: Violation: Documentation is missing a summary
+218:2: Violation: Documentation is missing a return-value description
+218:24: Violation: Documentation is missing a description for parameter 'x'
+222:2: Violation: Documentation is missing a summary
+230:2: Violation: Documentation is missing a return-value description
+230:21: Violation: Documentation is missing a description for parameter 'x'
+234:2: Violation: Documentation is missing a summary
+242:2: Violation: Documentation is missing a return-value description
+242:21: Violation: Documentation is missing a description for parameter 'x'
+246:2: Violation: Documentation is missing a summary
+257:2: Violation: Documentation is missing a return-value description
+257:22: Violation: Documentation is missing a description for parameter 'x'
+261:2: Violation: Documentation is missing a summary
+266:2: Violation: Documentation is missing a return-value description
+266:25: Violation: Documentation is missing a description for parameter 'x'
+354:2: Violation: Documentation is missing a summary
+359:2: Violation: Documentation is missing a return-value description
+359:34: Violation: Documentation is missing a description for parameter 'x'
+363:2: Violation: Documentation is missing a summary
+368:2: Violation: Documentation is missing a return-value description
+368:20: Violation: Documentation is missing a description for parameter 'x'
+372:2: Violation: Documentation is missing a summary
+377:2: Violation: Documentation is missing a return-value description
+377:26: Violation: Documentation is missing a description for parameter 'x'

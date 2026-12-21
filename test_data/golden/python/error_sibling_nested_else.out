@@ -1,0 +1,9 @@
+if total:
+	?
+	omega()
+else:
+	if count:
+		alpha = 1
+		beta = 2
+
+omega()

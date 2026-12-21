@@ -1,0 +1,5 @@
+// @ts-nocheck
+const value: number = "s";
+const first = 1;
+// @ts-nocheck
+const second: number = "t";

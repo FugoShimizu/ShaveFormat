@@ -1,0 +1,14 @@
+exec alpha() in scope
+exec alpha.beta in scope, local
+exec alpha[0] in scope
+exec "alpha" + "beta" in scope
+exec alpha in scope
+exec "alpha" in scope
+exec alpha
+exec alpha(beta, gamma) in scope, local
+exec alpha + beta in scope, local
+
+print alpha, beta
+print "alpha"
+print alpha(), beta
+print >> scope, alpha

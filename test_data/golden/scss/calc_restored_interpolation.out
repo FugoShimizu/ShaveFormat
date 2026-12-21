@@ -1,0 +1,7 @@
+.u {
+	a: min(#{red}, $b+$c);
+	b: max(#{red} 1px, $b+$c);
+	c: calc(#{$a /* k */ + $b});
+}
+
+$v: min(#{"s"}, $b+$c);

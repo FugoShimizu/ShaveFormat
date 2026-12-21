@@ -1,0 +1,10 @@
+/**
+ * Adds
+ * # Arguments
+ * * `n` - x
+ * # Returns
+ * Sum
+ */
+fn f(n: i32) -> i32 {
+	return n;
+}

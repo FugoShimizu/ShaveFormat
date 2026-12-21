@@ -1,0 +1,32 @@
+const d = f<typeof import("x"), B>(y);
+const q = 1;
+const e = f<typeof import("x"), B>(y);
+
+f<typeof import("x"), B>(y);
+await f<typeof import("x"), B>(y);
+alpha.f<typeof import("x"), B>(y);
+new Box<typeof import("x"), B>(y);
+f<typeof import("x")>(y);
+f<A, typeof import("x"), B>(y);
+f<typeof import("x").alpha, B>(y);
+f<Box<typeof import("x")>, B>(y);
+f<typeof import("x"), B>(y).alpha;
+f<typeof import("x"), B>(y)(z);
+f<typeof import("x"), B>(y)[0];
+f<A, B>(y);
+
+/**
+ *
+ * @return
+ */
+function g() {
+	return f<typeof import("x"), B>(y);
+}
+
+/**
+ *
+ * @return
+ */
+async function h() {
+	return await f<typeof import("x"), B>(y);
+}

@@ -1,0 +1,6 @@
+struct t {
+	/** Linked list. */
+	struct a *h, *t;
+};
+/** Count. */
+int h, t;

@@ -1,0 +1,3 @@
+from typing import *
+
+x: Annotated[int, a|b]

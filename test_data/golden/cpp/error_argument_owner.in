@@ -1,0 +1,1 @@
+void alpha(){ CHECK(( Same< Box::Wrap<Type, Box::List<Value> >::Type, int >::value )); }

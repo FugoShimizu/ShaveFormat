@@ -1,0 +1,7 @@
+package p
+
+import (
+	// #include <stdio.h>
+	"C"
+	"fmt"
+)

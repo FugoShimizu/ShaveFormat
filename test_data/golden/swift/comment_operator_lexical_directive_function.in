@@ -1,0 +1,6 @@
+func f() {
+	#error("z") /* note
+	   more */
+	let t = "u +/* v"
+	print(t)
+}

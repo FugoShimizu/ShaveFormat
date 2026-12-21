@@ -1,0 +1,6 @@
+// Copyright 2026
+// @ts-ignore
+if(x) y("s");
+else z();
+
+y("real bug");

@@ -1,0 +1,5 @@
+const name: Node|null =
+parent.children.find(child => child.type === "computed_property_name" || child.type === "string") ?? null;
+
+const label =
+parent.children.find(child => child.type === "computed_property_name" || child.type === "property_identifier_name");

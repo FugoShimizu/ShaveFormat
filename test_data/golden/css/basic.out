@@ -1,0 +1,154 @@
+ @charset "Shift_JIS";
+
+a {
+	color: red;
+}
+
+@charset "utf-8";
+
+.card {
+	display: flex;
+	flex-direction: column;
+	padding: 12px 8px;
+/* card close */
+}
+
+.card .title {
+	font-weight: bold;
+	color: #333;
+}
+
+@media (max-width: 600px) {
+	.card {
+		padding: 8px 4px;
+	}
+}
+
+.space > * + * {
+	margin-top: calc(.5rem*(1 - var(--x)));
+	margin-bottom: calc(1rem*(2) * (3));
+	padding: calc(1em*var(--y));
+}
+
+.sign-values {
+	b: - 1px;
+	--b: - 1px;
+	c: + 1px;
+	--c: + 1px;
+	d: -1px;
+	e: +1px;
+	f: - 1;
+	g: + 1;
+}
+
+.math-sides {
+	width: min(1px +(2px), 3px);
+	height: calc(1px +(2px));
+	--w: clamp(1px, 2px -(1px), 3px);
+	top: calc(1px+ (2px));
+	bottom: calc(var(--a) +(2px));
+	left: calc(1px + (2px));
+	right: calc(1px * (2px));
+	margin: calc(1px +(2px) -(3px));
+}
+
+.math-comments {
+	q: calc(1px /* c */ +(2px));
+	r: calc(1px +/* c */(2px));
+}
+
+@keyframes x {
+	to {
+		--pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp:
+		vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv;
+	}
+}
+
+.foo {
+	color: red margin: 0;
+}
+
+.bar {
+	--x: ;
+}
+
+a {
+	color: red;
+	margin: 0;
+}
+
+.b {
+	padding: 1px;
+}
+
+a {
+	opacity: opacity: 0.5;
+}
+
+.baz {
+	--payload: alpha: beta;
+}
+
+.grid-lines {
+	display: grid;
+	grid-template-columns: [start] 1fr [inner] minmax(0, 30rem) [edge] 1fr [end];
+	grid-template-rows: auto [row];
+	grid-template-rows: repeat(2, [top] 12px [bottom]);
+	grid-auto-columns: 1fr 2fr;
+}
+
+.\32 1unit, .word\+tail, .\000032unit, #\32 key > \61 tag {
+	color: red;
+}
+
+@alpha1 alpha @beta;
+
+@alpha alpha @beta {
+	.alpha {
+		color: @gamma;
+	}
+}
+
+@container (width > 1px) {
+	.alpha {
+		width: 1px;
+	}
+}
+
+@alpha (1);
+
+@media (min-width: calc(1px /* c */ +(2px))) {
+	.m {
+		x: 1;
+	}
+}
+
+.glued {
+	s: calc(1px /* a */ +(2px) /* b */ +(3px));
+}
+
+@media (min-width: calc(1px /* a */ +(2px) /* b */ +(3px))) {
+	.m {
+		x: 1;
+	}
+}
+
+@media not -moz-pref("alpha") {
+	:root {
+		--a: 1;
+	}
+}
+
+@media (min-width: 1px) and alpha(1 2) {
+	.m {
+		x: 1;
+	}
+}
+
+@import url("alpha.css") screen and alpha(1);
+
+@supports not alpha(x) {
+	.m {
+		x: 1;
+	}
+}

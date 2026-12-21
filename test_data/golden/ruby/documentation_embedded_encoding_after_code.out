@@ -1,0 +1,17 @@
+x = 1
+
+# 説明
+# coding: latin-1
+# @param a
+# @return
+def f(a)
+	return a
+end
+
+# 説明
+# coding: latin-1
+# @param a
+# @return
+def g(a)
+	return a
+end

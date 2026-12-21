@@ -1,0 +1,43 @@
+class Box {
+	ALPHA
+
+public:
+
+	explicit Box(int *ptr = nullptr);
+};
+
+class Other {
+	BETA(int count READ count)
+
+public:
+
+	Other(int *ptr);
+};
+
+class Third {
+	ALPHA
+beta:
+
+	void alpha();
+
+private gamma:
+
+	void beta();
+
+public:
+
+	Third(int *ptr);
+};
+
+class Fourth {
+	ALPHA
+	int *ptr;
+};
+
+class Bits {
+	using Width = unsigned;
+
+	Width count: 2;
+};
+
+typedef Box::Value (CALL *alpha)(Box::One first, Box::Two second, Box::Three third);

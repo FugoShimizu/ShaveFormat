@@ -1,0 +1,62 @@
+#define S R"(a\
+b)"
+const char *s = S;
+auto SpliceText = R"tag(// note ??/
+still a raw string)tag";
+auto SpacedText = R"tag(a\ 
+b)tag";
+const wchar_t *alpha0 = LR\
+"tag(A
+"
+B)tag";
+const wchar_t *alpha1 = LR\
+"tag(A
+"
+B)tag";
+const wchar_t *alpha2 = LR\"tag(A
+"
+B)tag";
+const char *alpha3 = R\
+"tag(A
+"
+B)tag";
+const char *alpha4 = R\
+"tag(A
+"
+B)tag";
+const char *alpha5 = R\"tag(A
+"
+B)tag";
+const char32_t *alpha6 = UR\
+"tag(A
+"
+B)tag";
+const char32_t *alpha7 = UR\
+"tag(A
+"
+B)tag";
+const char32_t *alpha8 = UR\"tag(A
+"
+B)tag";
+const char8_t *alpha9 = u8R\
+"tag(A
+"
+B)tag";
+const char8_t *alpha10 = u8R\
+"tag(A
+"
+B)tag";
+const char8_t *alpha11 = u8R\"tag(A
+"
+B)tag";
+const char16_t *alpha12 = uR\
+"tag(A
+"
+B)tag";
+const char16_t *alpha13 = uR\
+"tag(A
+"
+B)tag";
+const char16_t *alpha14 = uR\"tag(A
+"
+B)tag";

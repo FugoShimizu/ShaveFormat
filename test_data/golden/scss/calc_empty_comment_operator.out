@@ -1,0 +1,6 @@
+.a {
+	p: calc($a + $b);
+	q: calc($a + $b);
+	r: calc(5px - 2px);
+	s: calc($a + $b);
+}

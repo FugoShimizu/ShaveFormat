@@ -1,0 +1,7 @@
+package p
+
+// counts the values
+// @param box the box
+type Counter struct {
+	Box int
+}

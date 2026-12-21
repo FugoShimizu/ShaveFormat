@@ -1,0 +1,5 @@
+const a = `${{ a: 1 }.a}`;
+const b = `${{ a: 1 }.a}`;
+const c = `${x}${{ x }.x}`;
+const d = `{{ ${x} }}`;
+const e = `${`${{ y: 2 }.y}`}`;

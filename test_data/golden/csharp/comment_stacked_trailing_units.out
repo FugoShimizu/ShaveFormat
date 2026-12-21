@@ -1,0 +1,7 @@
+class T {
+	/**
+	 * <summary></summary>
+	 * <param name="x"></param>
+	 */
+	[Theory] [InlineData(1)] [InlineData(2)] public void F(int x) {} // 1 digit (x) still 3-3-3 // 2 digit // Next
+}

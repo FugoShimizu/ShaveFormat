@@ -1,0 +1,13 @@
+<% def alpha; end %>
+<p>x</p><%
+#
+# @return
+def beta
+	return 1
+end
+%>
+<%
+a = 1
+b = 2
+%>
+<%= a + b %>

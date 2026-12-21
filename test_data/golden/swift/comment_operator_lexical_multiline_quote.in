@@ -1,0 +1,5 @@
+func f() -> Int {
+	let a = y +/* use """ here */1
+	let t = "p +/* q"
+	return a
+}

@@ -1,0 +1,58 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Alpha(int item, bool flag) {
+		return item is > 0 and < 10 == flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	int Beta(object item) {
+		return item is Box ? 1 : 0;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	int Gamma(object item) {
+		return item is null or Box ? 1 : 0;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Delta(object item, bool flag) {
+		return (item is Box) || flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Epsilon(object item, bool flag) {
+		return (item is null) == flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Zeta(object item) {
+		return (item is Box.Empty) is bool;
+	}
+}

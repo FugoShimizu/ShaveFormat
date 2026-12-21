@@ -1,0 +1,19 @@
+/**
+ * Read the value.
+ * @throws IllegalStateException if the value is missing.
+ * @return Value.
+ */
+fun read(): Int {
+	return 1
+}
+
+/**
+ * Write the value.
+ * @param value Value.
+ * @return Written value.
+ * @see read
+ * @throws IllegalStateException if the value is invalid.
+ */
+fun write(value: Int): Int {
+	return value
+}

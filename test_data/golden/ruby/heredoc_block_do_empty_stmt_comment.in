@@ -1,0 +1,5 @@
+a.each(<<~E) do
+  t
+E
+  ; # k
+end

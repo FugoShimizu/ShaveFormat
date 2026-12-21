@@ -1,0 +1,8 @@
+/**
+ * Adds.
+ * @Param x First.
+ * @RETURN Sum.
+ */
+fun f(x: Int): Int {
+	return x
+}

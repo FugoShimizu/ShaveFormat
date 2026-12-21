@@ -1,0 +1,30 @@
+if false
+elsif c(<<~E, <<~F); y
+  t
+E
+  u
+F
+end
+case 0
+when c(<<~E), c(<<~F) then y
+  t
+E
+  u
+F
+end
+case ["t\n", "u\n"]
+in [<<~E, <<~F] then y
+  t
+E
+  u
+F
+else z
+end
+begin
+  raise "x"
+rescue k(<<~E), k(<<~F); y
+  t
+E
+  u
+F
+end

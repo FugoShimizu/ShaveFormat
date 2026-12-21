@@ -1,0 +1,4 @@
+int alpha;
+
+var s = @"abc
+

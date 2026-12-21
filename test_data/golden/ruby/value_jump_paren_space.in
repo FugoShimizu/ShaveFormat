@@ -1,0 +1,10 @@
+x.each do |a|
+  next(+a) if a
+  break(+a) if a
+end
+def g
+  yield(1) + 1
+end
+def h(x)
+  return(- 1.abs)
+end

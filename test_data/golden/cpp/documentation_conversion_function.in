@@ -1,0 +1,74 @@
+struct Box {
+	operator int();
+};
+
+Box::operator int() { return 1; }
+
+struct Text {
+	operator const char*() const;
+};
+
+Text::operator const char*() const { return "text"; }
+
+struct Counter {
+	operator long&();
+};
+
+Counter::operator long&() { return total; }
+
+struct Outer {
+	struct Inner {
+		operator bool() const;
+	};
+};
+
+Outer::Inner::operator bool() const { return true; }
+
+template<class T> struct Holder {
+	operator T() const;
+};
+
+template<class T> Holder<T>::operator T() const { return T(); }
+
+struct Adder {
+	int operator+(int x);
+};
+
+int Adder::operator+(int x) { return x; }
+
+struct Gauge {
+	operator double();
+};
+
+Gauge::operator double() { report(); }
+
+struct Sink {
+	operator void() { work(); }
+	operator auto() { work(); }
+	operator decltype(auto)() { work(); }
+	operator void*() { work(); }
+};
+
+struct Drain {
+	operator void();
+};
+
+Drain::operator void() { work(); }
+
+struct Guess {
+	operator auto();
+};
+
+Guess::operator auto() { work(); }
+
+struct Exact {
+	operator decltype(auto)();
+};
+
+Exact::operator decltype(auto)() { work(); }
+
+struct Hole {
+	operator void*();
+};
+
+Hole::operator void*() { work(); }

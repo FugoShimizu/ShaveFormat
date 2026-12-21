@@ -1,0 +1,3 @@
+let a = !((try f()).g())
+let b = !(try f())
+let c = -(await f())

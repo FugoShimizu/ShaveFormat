@@ -1,0 +1,54 @@
+/**
+ * 減算
+ * /// <reference path="y" />
+ * 通常
+ * @param a
+ * @return
+ */
+function g(a: number): number {
+	return a;
+}
+
+/**
+ * 前
+ * /// <reference path="x" />
+ * 後
+ * @param a
+ * @return
+ */
+function h(a: number): number {
+	return a;
+}
+
+/**
+ * 外
+ * /// <reference path="z" />
+ * 内
+ * @param a
+ * @return
+ */
+function k(a: number): number {
+	return a;
+}
+
+/**
+ * 乗算
+ * 項
+ * /// <reference path="w" />
+ * @param a
+ * @return
+ */
+function m(a: number): number {
+	return a;
+}
+
+/**
+ * 除算
+ * /// <reference path="v" /> 参照する
+ * 後続の説明
+ * @param a
+ * @return
+ */
+function n(a: number): number {
+	return a;
+}

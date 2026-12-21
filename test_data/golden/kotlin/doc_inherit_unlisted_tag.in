@@ -1,0 +1,6 @@
+val x = 1
+
+/** @inheritDoc */
+fun f(a: Int): Int {
+	return a
+}

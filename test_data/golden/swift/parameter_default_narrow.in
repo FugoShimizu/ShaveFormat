@@ -1,0 +1,24 @@
+/**
+ * Long
+ * - Parameter alpha: One
+ * - Parameter b: Two
+ */
+func h(alpha: Int = 1111111111 + 2222222222, b: Int = 2) {}
+
+/**
+ * Closure
+ * - Parameter alpha: One
+ * - Parameter b: Two
+ */
+func k(alpha: Int = 1111111111 + 2222222222, b: () -> Int = { return 1 }) {}
+
+class A {
+	/**
+	 * Init
+	 * - Parameter alpha: One
+	 * - Parameter b: Two
+	 */
+	init(alpha: Int = 1111111111 + 2222222222, b: Int = 2) {}
+
+	subscript(alpha: Int = 1111111111 + 2222222222, b: Int = 2) -> Int { 1 }
+}

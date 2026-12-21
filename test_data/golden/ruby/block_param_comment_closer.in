@@ -1,0 +1,7 @@
+[1].each do |q|
+  # own
+end
+
+[1].each do |q
+# own
+| end

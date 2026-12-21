@@ -1,0 +1,79 @@
+/**
+ *
+ * @return
+ */
+template<class T> bool operator||(T, int) {
+	return false;
+}
+
+/**
+ *
+ * @return
+ */
+template<class T> bool operator||(T, bool) {
+	return true;
+}
+
+struct Widget {};
+
+namespace N {
+	Widget w;
+}
+
+int q = 0;
+
+struct S {
+	#if 1
+	static Widget q;
+	#endif
+
+	/**
+	 *
+	 * @return
+	 */
+	int g() {
+		return q || 1;
+	}
+
+	int h();
+};
+
+Widget S::q {};
+
+/**
+ *
+ * @return
+ */
+int S::h() {
+	return q || 1;
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+int f(int x) {
+	int w = x;
+	{
+		using N::w;
+		if(w || 1) return 11;
+	}
+	{
+		enum E { w };
+		if(w || 1) return 12;
+	}
+	{
+		enum class F { w };
+		if(w || 1) return 13;
+	}
+	return 10 + w;
+}
+
+/**
+ *
+ * @return
+ */
+int main() {
+	return f(0) + S().g() + S().h();
+}

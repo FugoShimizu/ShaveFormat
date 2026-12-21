@@ -1,0 +1,6 @@
+template<class T> bool Alpha() requires(!Beta<T>)&&Gamma<T> { return true; }
+
+template<class T> bool Delta() requires Beta<T>||(sizeof(T)<9) { return false; }
+
+template<class T> requires ((sizeof(T)*8)>4)&&(sizeof(T)<9)
+using Box = T;

@@ -1,0 +1,5 @@
+declare function f(a: number, b: number): void;
+declare const s: string;
+// @ts-expect-error
+f(1,
+	s);

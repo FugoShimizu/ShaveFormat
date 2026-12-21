@@ -1,0 +1,39 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Alpha(object item, bool flag) {
+		return (item is Box or (Empty)) == flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Beta(int[] item, bool flag) {
+		return (item is [1, 2]) == flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	int Gamma(object item) {
+		return (item is Create(1)) ? 1 : 0;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	int Epsilon(object item) {
+		return item is null ? 1 : 0;
+	}
+}

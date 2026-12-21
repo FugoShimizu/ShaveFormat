@@ -1,0 +1,13 @@
+7:4: Review: Add an explicit return type to this function
+8:2: Review: Merge the conditions of these identical branch bodies
+8:7: Review: Use a strict inequality with an equivalent adjusted boundary
+9:3: Violation: Add the required comment before this `return`
+11:7: Review: Use a strict inequality with an equivalent adjusted boundary
+12:3: Violation: Add the required comment before this `return`
+14:7: Review: Use a strict inequality with an equivalent adjusted boundary
+15:3: Violation: Add the required comment before this `return`
+18:3: Violation: Add the required comment before this `return`
+20:2: Violation: Add the required comment before this `return`
+27:2: Review: Merge the conditions of these identical branch bodies
+36:2: Review: Merge the conditions of these identical branch bodies
+63:12: Review: Use a strict inequality with an equivalent adjusted boundary

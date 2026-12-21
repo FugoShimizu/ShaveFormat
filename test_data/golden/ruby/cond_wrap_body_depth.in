@@ -1,0 +1,12 @@
+if alpha_value_long_name && beta_value_long_name
+  g
+  h
+end
+while alpha_value_long_name && beta_value_long_name
+  g
+  h
+end
+unless alpha_value_long_name && beta_value_long_name
+  g
+  h
+end

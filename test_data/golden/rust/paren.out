@@ -1,0 +1,89 @@
+/**
+ *
+ */
+fn h() {
+	g(a / (b * c));
+	g(a * (b % c));
+	g(a * (b + c));
+	g(a & b + c);
+	g(a | b + c);
+	g(a ^ b + c);
+	g(a & b * c);
+	g(a & (b | c));
+	g(a | b & c);
+	g(a << b + c);
+	g(a << (b >> c));
+	g(a + b & c);
+	g(a & (b < c));
+	g(a | (b == c));
+	g(a < b + c);
+	g(a + (b < c));
+	g((a < b) < c);
+	g(a < (b < c));
+	g(a & (b == c));
+	g(a & b < c);
+	g(a && (b || c));
+	g(a || b && c);
+	return;
+}
+
+/**
+ *
+ */
+fn f(a: i32, b: i32, c: i32, p: &[i32]) -> i32 {
+	let x = (a + b) * c;
+	let y = p[(b + c) as usize] * a;
+	return x + y;
+}
+
+/**
+ *
+ */
+fn h() -> i32 {
+	return 5;
+}
+
+/**
+ *
+ */
+fn f(x: i32) -> i32 {
+	return {
+		x
+	} & 1;
+}
+
+/**
+ *
+ */
+fn g() -> i32 {
+	let v = unsafe {
+		h()
+	} + 1;
+	return loop {
+		break 3
+	} + v;
+}
+
+/**
+ *
+ */
+fn main() {
+	println!("{} {}", f(3), g());
+	return;
+}
+
+/**
+ *
+ */
+fn f(a: i32, bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb: i32, cccccccccccccccccccccccccccccccc: i32) -> i32 {
+	return if a == 0 {
+		1
+	} else if bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb == cccccccccccccccccccccccccccccccc &&
+	aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb, cccccccccccccccccccccccccccccccc) {
+		2
+	} else if a == 3 {
+		3
+	} else {
+		4
+	};
+}

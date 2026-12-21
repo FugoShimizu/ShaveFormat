@@ -1,0 +1,11 @@
+class A {
+	/** @inheritDoc */
+	public int f(int a) {
+		return a;
+	}
+
+	/** {@inheritDoc} */
+	public int g(int a) {
+		return a;
+	}
+}

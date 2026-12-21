@@ -1,0 +1,12 @@
+<!-- alpha
+var count = 1; <!-- beta
+
+if(count) {
+	<!-- gamma
+	f(count);
+	g(count);
+	--> delta
+}
+--> epsilon
+
+h();

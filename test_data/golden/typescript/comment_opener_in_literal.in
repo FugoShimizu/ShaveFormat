@@ -1,0 +1,2 @@
+const r = /\/*/g;
+const t = `a /* b`;

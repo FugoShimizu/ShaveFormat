@@ -1,0 +1,5 @@
+a.each(<<~E) do # k
+  t
+E
+  y
+end

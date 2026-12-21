@@ -1,0 +1,9 @@
+class Block {
+	void Run() {
+		/** 外 */
+		{
+			class Box {}
+			use(new Box());
+		}
+	}
+}

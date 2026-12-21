@@ -1,0 +1,6 @@
+class Routine {
+	/**
+	 * <summary><summary>Run the routine.</summary></summary>
+	 */
+	void Run() {}
+}

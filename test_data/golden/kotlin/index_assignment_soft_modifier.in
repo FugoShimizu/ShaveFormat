@@ -1,0 +1,7 @@
+/**
+ * 書く
+ */
+fun f() {
+	data[key] = value
+	g()
+}

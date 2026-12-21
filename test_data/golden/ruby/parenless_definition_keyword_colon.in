@@ -1,0 +1,7 @@
+def parenless alpha_value_long_name: 1, beta: 2
+	beta
+end
+
+def parened(alpha_value_long_name: 1, beta: 2)
+	beta
+end

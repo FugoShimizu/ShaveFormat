@@ -1,0 +1,10 @@
+a {
+  font: bold {
+    family: x;
+  }
+}
+b {
+  font: {
+    family: x;
+  }
+}

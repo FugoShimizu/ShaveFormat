@@ -1,0 +1,11 @@
+def alpha(count)
+	if count
+		count + += count
+	end
+	unless count
+		count + += count
+	end
+	while count
+		count + += count
+	end
+end

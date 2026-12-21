@@ -1,0 +1,6 @@
+.w {
+	a: foo($a*/* k */$b);
+	b: foo($a==/* k */$b);
+	c: foo($a >/* k */$b);
+	d: foo($a +/* k */$b);
+}

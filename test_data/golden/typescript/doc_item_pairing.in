@@ -1,0 +1,5 @@
+/**
+ * Alpha (Beta. Gamma
+ * @param x Delta)
+ */
+function f(x: number): void {}

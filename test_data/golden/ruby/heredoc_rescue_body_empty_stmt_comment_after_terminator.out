@@ -1,0 +1,7 @@
+begin
+	w
+rescue
+	x(<<~E) # k
+  t
+E
+end

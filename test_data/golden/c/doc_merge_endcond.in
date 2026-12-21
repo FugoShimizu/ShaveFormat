@@ -1,0 +1,7 @@
+/// \cond X
+extern int a;
+/// \endcond
+
+/// Get the timer.
+/// \return Value.
+int h(void);

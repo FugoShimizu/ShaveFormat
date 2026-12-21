@@ -1,0 +1,49 @@
+class C {
+	/**
+	 * 和
+	 * 前
+	 * 後
+	 * @param a
+	 * @return
+	 */
+	// a */ b
+	int f(int a) {
+		return a;
+	}
+
+	/**
+	 * 前
+	 * @param a
+	 * @return
+	 */
+	// a */ b
+	int g(int a) {
+		return a;
+	}
+}
+
+class Between {
+	// Middle
+	/**
+	 * First
+	 * Last
+	 * @param x
+	 * @return
+	 */
+	int f(int x) {
+		return x;
+	}
+}
+
+class HeaderBetween {
+	// middle
+	/**
+	 * First
+	 * Second
+	 * @param x
+	 * @return
+	 */
+	@Deprecated public int alpha(int x) {
+		return x;
+	}
+}

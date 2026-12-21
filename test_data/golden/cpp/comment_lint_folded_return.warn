@@ -1,0 +1,2 @@
+7:2: Review: Merge the conditions of these identical branch bodies
+15:4: Violation: Add the required comment before this `return`

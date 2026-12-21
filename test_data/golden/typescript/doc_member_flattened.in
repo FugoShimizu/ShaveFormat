@@ -1,0 +1,4 @@
+function f(o: {
+	/** Doc a. */
+	a: number
+}): void {}

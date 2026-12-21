@@ -1,0 +1,28 @@
+/**
+ * /// <reference path="z" />
+ * @param a
+ * @return
+ */
+function h(a: number): number {
+	return a;
+}
+
+/**
+ * /// <reference path="y" />
+ * 通常
+ * @param a
+ * @return
+ */
+function g(a: number): number {
+	return a;
+}
+
+/**
+ * 加算
+ * /// <reference path="x" />
+ * @param a
+ * @return
+ */
+function f(a: number): number {
+	return a;
+}

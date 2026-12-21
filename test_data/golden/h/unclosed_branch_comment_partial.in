@@ -1,0 +1,4 @@
+int  alpha;
+// note
+#if BETA
+int gamma;

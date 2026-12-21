@@ -1,0 +1,24 @@
+// say (hi
+/// there). Next. More
+fn f() {}
+
+fn g() {
+	// say "hi
+	//! there". Next. More
+	h();
+}
+
+/// say (hi
+// there). Next. More
+fn h() {}
+
+/// say "a\。，b"
+/// Next
+fn i() {}
+/// (a <![。CDATA[x]]> b)
+/// (a <。![CDATA[x]]> b)
+/// (a <!。[CDATA[x]]> b)
+fn j() {}
+/// （甲 a\。&#65292;乙）
+/// （a&#92;。,b）
+fn k() {}

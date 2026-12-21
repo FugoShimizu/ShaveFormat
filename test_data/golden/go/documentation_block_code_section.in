@@ -1,0 +1,31 @@
+/*
+Package p does things.
+
+	bool:   %t
+	int:    %d
+*/
+package p
+
+// Alpha adds one.
+//	x := Alpha(1)
+func Alpha(x int) int {
+	return x + 1
+}
+
+//	y := Beta(1)
+//
+// Beta adds two.
+func Beta(x int) int {
+	return x + 2
+}
+
+/*
+Gamma adds three.
+
+	z := Gamma(1)
+
+	w := Gamma(z)
+*/
+func Gamma(x int) int {
+	return x + 3
+}

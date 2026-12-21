@@ -1,0 +1,168 @@
+struct Box {
+	operator int();
+};
+
+/**
+ *
+ * @return
+ */
+Box::operator int() {
+	return 1;
+}
+
+struct Text {
+	operator const char *() const;
+};
+
+/**
+ *
+ * @return
+ */
+Text::operator const char *() const {
+	return "text";
+}
+
+struct Counter {
+	operator long &();
+};
+
+/**
+ *
+ * @return
+ */
+Counter::operator long &() {
+	return total;
+}
+
+struct Outer {
+	struct Inner {
+		operator bool() const;
+	};
+};
+
+/**
+ *
+ * @return
+ */
+Outer::Inner::operator bool() const {
+	return true;
+}
+
+template<class T> struct Holder {
+	operator T() const;
+};
+
+/**
+ *
+ * @return
+ */
+template<class T> Holder<T>::operator T() const {
+	return T();
+}
+
+struct Adder {
+	int operator+(int x);
+};
+
+/**
+ *
+ * @param x
+ * @return
+ */
+int Adder::operator+(int x) {
+	return x;
+}
+
+struct Gauge {
+	operator double();
+};
+
+/**
+ *
+ * @return
+ */
+Gauge::operator double() {
+	report();
+}
+
+struct Sink {
+	/**
+	 *
+	 */
+	operator void() {
+		work();
+		return;
+	}
+
+	/**
+	 *
+	 */
+	operator auto() {
+		work();
+		return;
+	}
+
+	/**
+	 *
+	 */
+	operator decltype(auto)() {
+		work();
+		return;
+	}
+
+	/**
+	 *
+	 * @return
+	 */
+	operator void *() {
+		work();
+	}
+};
+
+struct Drain {
+	operator void();
+};
+
+/**
+ *
+ */
+Drain::operator void() {
+	work();
+	return;
+}
+
+struct Guess {
+	operator auto();
+};
+
+/**
+ *
+ */
+Guess::operator auto() {
+	work();
+	return;
+}
+
+struct Exact {
+	operator decltype(auto)();
+};
+
+/**
+ *
+ */
+Exact::operator decltype(auto)() {
+	work();
+	return;
+}
+
+struct Hole {
+	operator void *();
+};
+
+/**
+ *
+ * @return
+ */
+Hole::operator void *() {
+	work();
+}

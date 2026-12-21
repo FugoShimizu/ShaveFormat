@@ -1,0 +1,5 @@
+int f(int k) {
+	int v = k; /* 1. it is set before
+	2. it is set in the options */
+	return v;
+}

@@ -1,0 +1,3 @@
+const single = <a href='/alpha?beta=1&gamma=two'>x</a>;
+const entity = <a title="alpha &amp; beta &copy">x</a>;
+const link = <a href="&h=8&r=2&q=80">x</a>;

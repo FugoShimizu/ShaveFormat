@@ -1,0 +1,20 @@
+fn f() {
+	let a = 1 +;
+	// c
+}
+
+fn alpha(){
+#[allow(unused)] ;
+let count:i32=1;
+}
+
+fn beta(){
+#[allow(unused)] /* alpha */ #[warn(unused)] ;
+let count:i32=2;
+}
+
+fn gamma(){
+#[allow(unused)] ;
+}
+
+fn delta(){#![allow(unused)] ; #[allow(unused)] let count:i32=3;}

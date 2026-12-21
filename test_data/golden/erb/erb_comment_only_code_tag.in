@@ -1,0 +1,6 @@
+<%-#
+   # ERB macro which converts
+   #-%>
+<%- if a -%>
+A
+<%- end -%>

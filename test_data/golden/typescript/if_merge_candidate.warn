@@ -1,0 +1,20 @@
+8:3: Review: Merge the conditions of these identical branch bodies
+21:10: Review: Add an explicit return type to this function
+21:25: Review: Add an explicit type to parameter 'x'
+23:2: Review: Merge the conditions of these identical branch bodies
+37:10: Review: Add an explicit return type to this function
+37:19: Review: Add an explicit type to parameter 'o'
+39:2: Review: Merge the conditions of these identical branch bodies
+51:10: Review: Add an explicit return type to this function
+51:23: Review: Add an explicit type to parameter 'o'
+53:2: Review: Merge the conditions of these identical branch bodies
+64:10: Review: Add an explicit return type to this function
+66:2: Review: Merge the conditions of these identical branch bodies
+78:10: Review: Add an explicit return type to this function
+80:2: Review: Merge the conditions of these identical branch bodies
+110:2: Review: Merge the conditions of these identical branch bodies
+121:4: Review: Use the increment or decrement form required for this target
+122:12: Review: Use a strict inequality with an equivalent adjusted boundary
+123:12: Review: Use the zero-test form required for this numeric type
+124:2: Review: Merge the conditions of these identical branch bodies
+127:2: Review: Merge the conditions of these identical branch bodies

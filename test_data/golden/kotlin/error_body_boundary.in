@@ -1,0 +1,4 @@
+val count=1
+internal fun alpha(): {{ Box.name() }} {
+}
+return {{ Box.name() }}(

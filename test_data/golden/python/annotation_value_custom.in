@@ -1,0 +1,4 @@
+class Annotated(Generic[T, U]):
+	pass
+
+w: Annotated[int, str | None]

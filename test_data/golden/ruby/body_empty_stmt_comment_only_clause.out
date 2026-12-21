@@ -1,0 +1,19 @@
+# own
+while c do end
+
+# own
+until c do end # k
+
+# own
+if c then z elsif d then end
+
+# own
+case x when 1 then when 2 then z end
+
+begin
+	z
+rescue
+# own
+ensure
+	z
+end

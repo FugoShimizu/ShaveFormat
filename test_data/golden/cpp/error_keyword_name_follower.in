@@ -1,0 +1,17 @@
+extern "C" try { g(); } catch(...) { h(); }
+
+int  first;
+
+struct  Holder {
+	int  count;
+	try { g(); } catch(...) { h(); }
+};
+
+void run()
+{
+	x try { g(); } catch(...) { h(); }
+}
+
+x try { g(); } catch(...) { h(); }
+
+int  last;

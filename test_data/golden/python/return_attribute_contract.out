@@ -1,0 +1,30 @@
+def replaced() -> None:
+	import sys
+	sys.exit = lambda: None
+	sys.exit()
+	# 通常復帰後の返戻
+	return
+
+def original() -> None:
+	import sys
+	sys.exit()
+	# 標準の終了後の返戻
+	return
+
+def alpha_terminal() -> None:
+	import os
+	os.abort()
+	# 到達不能の返戻
+	return
+
+from typing import NoReturn
+
+def alpha_never() -> NoReturn:
+	raise RuntimeError()
+	# 到達不能の返戻
+	return
+
+def alpha_value() -> int:
+	raise RuntimeError()
+	# 値の返戻
+	return 0

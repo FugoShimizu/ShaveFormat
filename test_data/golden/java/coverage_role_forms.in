@@ -1,0 +1,31 @@
+interface Limits {
+	int LOW = 1, HIGH = 2;
+}
+
+class Inner extends Outer.Nested {
+	/**
+	 * 外側から作る
+	 * @param outer 外側
+	 */
+	Inner(Outer outer) {
+		outer . super();
+		return;
+	}
+
+	/**
+	 * 役割の並びを確かめる
+	 * @param value 値
+	 * @param reader 読込先
+	 * @throws Exception 読めない場合
+	 */
+	void roles(Object value, Reader reader) throws Exception {
+		for (int i=0,j=9;i<j;++i,--j) {
+			use(i);
+		}
+		use(value instanceof String, value instanceof String text ? text : "", (Runnable & Serializable) () -> {});
+		try(reader) {
+			use(reader);
+		}
+		return;
+	}
+}

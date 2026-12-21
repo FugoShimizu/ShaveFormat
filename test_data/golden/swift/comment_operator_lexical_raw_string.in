@@ -1,0 +1,8 @@
+f0(y +/* x"# */0, "c +/* d")
+let b1 = y
+let a2 = y +/* """ */2
+let b3 = y
+func g4() {
+	let a4 = y */* a"b"c */4
+	let t5 = #"p +/* q"#
+}

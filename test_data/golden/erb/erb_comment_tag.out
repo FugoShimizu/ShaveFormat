@@ -1,0 +1,12 @@
+<p><%# note %></p>
+<%# x %><%= y %>
+<% if x %>A<%# c %>B<% end %>
+a<%# x %>b<%# y %>c
+<% items.each do |i| %><%# c %><%= i %><% end %>
+<% if z %>
+<%# own line %>
+<% end %>
+<%# a
+ * b %>
+xy
+end

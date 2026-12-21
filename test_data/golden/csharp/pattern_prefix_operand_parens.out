@@ -1,0 +1,34 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	unsafe bool Alpha(int* item, int count) {
+		return item is (&count);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	unsafe int Beta(int* item, int count) {
+		return item switch {
+			(&count) => 1,
+			_ => 0
+		};
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	bool Gamma(int item, int count) {
+		return item is -count or ~count;
+	}
+}

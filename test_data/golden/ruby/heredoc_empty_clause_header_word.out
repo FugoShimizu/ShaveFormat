@@ -1,0 +1,29 @@
+if c(1) then y elsif c(<<~E)
+  t
+E
+end
+
+if c(1) then y elsif c(<<~E)
+  t
+E
+end
+
+case x when c(<<~E)
+  t
+E
+end
+
+case x when c(<<~E)
+  t
+E
+end
+
+case x when c(<<~E)
+  t
+E
+else w end
+
+if c(1) then y elsif c(<<~E)
+  t
+E
+else w end

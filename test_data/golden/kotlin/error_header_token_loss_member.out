@@ -1,0 +1,15 @@
+class C {
+	internal fun alpha(): {{ Box.name() }} {
+	}
+
+/**
+ *
+ */
+fun beta() {
+	val y = 2
+	return
+}
+
+}
+
+val w = 4

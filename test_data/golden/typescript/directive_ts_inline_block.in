@@ -1,0 +1,4 @@
+declare function f(v: number): void;
+declare const s: string;
+const a = /* @ts-ignore */ 1;
+f(s);

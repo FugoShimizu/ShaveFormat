@@ -1,0 +1,27 @@
+namespace  N;
+
+class C
+{
+	void F()
+	{
+		try
+		{
+			G();
+		}
+#if DEBUG
+		catch (E e)
+		{
+			Log(e);
+#else
+		catch (E)
+		{
+#endif
+			throw;
+		}
+	}
+
+	void H()
+	{
+		int  x  =  1;
+	}
+}

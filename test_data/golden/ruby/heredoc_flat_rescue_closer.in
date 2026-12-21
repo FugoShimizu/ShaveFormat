@@ -1,0 +1,2 @@
+f(<<~A); begin; a; rescue A; end
+A

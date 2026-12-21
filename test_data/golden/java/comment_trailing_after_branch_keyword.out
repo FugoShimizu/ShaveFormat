@@ -1,0 +1,20 @@
+class A {
+	/**
+	 *
+	 * @param a
+	 */
+	void f(boolean a) {
+		if(a) g(1);
+		else g(2); // 偽
+		if(a) g(1);
+		else { // 二文
+			g(2);
+			g(3);
+		}
+		if(a) {
+			g(1);
+			g(3);
+		} else g(2); // 閉じの後
+		return;
+	}
+}

@@ -1,0 +1,21 @@
+/**
+ * 式の形を並べる
+ * @param x 値
+ */
+void Expressions(int x) {
+	use(alignof(int), _Generic(x, int: 1, default: 0), offsetof(struct S, a), __extension__ 0);
+	use('a', "a" "b", false, NULL);
+	[[maybe_unused]] use(x);
+	for(int i = 0; i < 3; ++i) continue;
+	// 終了
+	return;
+}
+
+alignas(16) int Aligned;
+_Thread_local _Atomic(long) Counter = 0;
+static _Atomic(int) *Flag;
+struct S Designated = { .a = 1, [0 ... 2] = 3 };
+
+extern "C" {
+	int g();
+}

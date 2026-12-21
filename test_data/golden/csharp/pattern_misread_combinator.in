@@ -1,0 +1,15 @@
+class Box {
+	void Alpha(object e, bool b, int a, int c, bool x) {
+		Use(e  is A || b is C or D);
+		Use(e  is A or B && c is D or E);
+		Use((e  is A || b is C or D)  &&  x);
+		Use(e  is > a ? b : c);
+		Use(e  is > 5 is bool);
+		Use(e  is > 5 as object);
+		Use(x  &&  e is > a ? b : c);
+	}
+
+	void Beta(object e, int a, int b) {
+		Use( e  is > a..b);
+	}
+}

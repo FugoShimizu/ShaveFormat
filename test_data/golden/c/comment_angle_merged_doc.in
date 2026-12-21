@@ -1,0 +1,9 @@
+int g;
+
+/**
+ * Doc
+ */
+// <b 。 x>y
+int f(int a) {
+	return a;
+}

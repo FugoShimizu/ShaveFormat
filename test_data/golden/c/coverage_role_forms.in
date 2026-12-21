@@ -1,0 +1,38 @@
+typedef int Count,* CountPointer;
+
+struct Outer {
+	struct {
+		int inner;
+	};
+	union {
+		int whole;
+		float part;
+	} value;
+	enum:int{Small,Large}size;
+};
+
+enum Color Selected;
+union Pair Stored;
+enum {Off,On};
+enum : int {Low, High};
+
+#if LEFT
+#define SIDE 1
+#elif RIGHT
+#define SIDE 2
+#else
+#define SIDE 3
+#endif
+
+/**
+ * 役割の並びを確かめる
+ * @param a 値
+ * @param b 値
+ */
+[[gnu::cold]] void Roles(int a, int b) {
+    int y,z;
+	__asm__("add %2, %3" : "=r"(y), "=r"(z) : "r"(a), "r"(b));
+	use(a?:b,sizeof(int [2][3]));
+	// 終了
+	return;
+}

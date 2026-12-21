@@ -1,0 +1,15 @@
+#include "alpha.h"
+
+Box
+gamma(
+ Tag AlphaBox value
+ )
+/*
+入力の確認
+名前の確認
+型の確認
+値の確認
+*/
+{ delta(); }
+
+int count=1;

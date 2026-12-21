@@ -1,0 +1,10 @@
+declare function take(
+	first: string,
+	second: number
+): void;
+
+// @ts-expect-error
+take(
+	"a long string argument that does not fit",
+	"s"
+);

@@ -1,0 +1,4 @@
+24:2: Violation: Add the required comment before this `return`
+32:15: Review: Replace this jump with structured control flow
+43:15: Review: Replace this jump with structured control flow
+48:2: Violation: Remove the unreachable trailing `return`

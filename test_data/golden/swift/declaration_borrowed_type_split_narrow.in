@@ -1,0 +1,9 @@
+func alpha() {
+	var a, b: Int
+	print(a)
+}
+
+func beta() {
+	var a, b, c: Int
+	print(a, b, c)
+}

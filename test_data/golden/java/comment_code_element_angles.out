@@ -1,0 +1,11 @@
+class A {
+	/**
+	 *
+	 * @param a x
+	 * <pre>
+	 * q >> 8;   0 <= n < c.
+	 * </pre>
+	 * @param b y
+	 */
+	void f(int a) {}
+}

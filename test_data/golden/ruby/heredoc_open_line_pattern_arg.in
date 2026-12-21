@@ -1,0 +1,15 @@
+f(<<~E, (case [1]; in [Integer] then 2 end))
+  t
+E
+
+f((case [1]; in [Integer] then end), <<~E)
+  t
+E
+
+f(<<~E, [(case [1]; in [Integer] then 2 end)])
+  t
+E
+
+x = [(case [1]; in [Integer] then 2 end), <<~E]
+  t
+E

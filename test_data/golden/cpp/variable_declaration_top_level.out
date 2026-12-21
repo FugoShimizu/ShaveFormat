@@ -1,0 +1,159 @@
+int A;
+int B;
+int C;
+int D;
+
+namespace Ns {
+	int E;
+	int F;
+}
+
+namespace {
+	int G;
+	int H;
+}
+
+class K {
+	#ifdef Y
+
+	int P;
+	int Q;
+
+	#endif
+
+	int R;
+	int S;
+
+	/**
+	 *
+	 */
+	void M() {
+		const int X = 1, Y = 2;
+		return;
+	}
+};
+
+decltype([] {}) First, Second;
+
+struct Shared {
+	decltype([] {}) First, Second;
+};
+
+struct S {
+	int A;
+	int B;
+} while名;
+
+struct T {
+	int A;
+	int B;
+} elseName;
+
+struct U {
+	int A;
+	int B;
+} finally_value;
+
+class A {
+public:
+
+	virtual ~A() = 0;
+};
+
+struct EmptyDeclarations {
+	int B;
+};
+
+union EmptyUnion {
+	int B;
+};
+
+struct Box {
+	unsigned alpha: 3;
+	unsigned: 5;
+	unsigned beta: 1;
+	int: 0;
+	unsigned: 2;
+	unsigned gamma: 2;
+	unsigned [[maybe_unused]]: 1;
+	int count;
+	int total;
+};
+
+struct WidthBox {
+	unsigned: 1 + 1;
+	unsigned: true ? 2 : 3;
+	[[maybe_unused]] unsigned: 1;
+	unsigned: 1;
+	unsigned [[maybe_unused]] [[deprecated]]: 1 + 1;
+};
+
+union Bits {
+	unsigned: 1;
+	unsigned alpha: 2;
+};
+
+struct MethodBox {
+	MethodBox() = default;
+	MethodBox(const MethodBox &) = delete;
+	virtual ~MethodBox() = 0;
+	bool operator==(const MethodBox &) const = default;
+	void alpha() = delete;
+
+	virtual int beta() = 0;
+};
+
+void deleted_alpha() = delete;
+void deleted_gamma(int) = delete;
+
+struct OuterBox {
+	OuterBox();
+	~OuterBox();
+};
+
+struct PairBox {
+	friend bool operator==(const PairBox &, const PairBox &);
+};
+
+OuterBox::OuterBox() = default;
+OuterBox::~OuterBox() = default;
+bool operator==(const PairBox &, const PairBox &) = default;
+
+struct FriendBox {
+	friend bool operator==(FriendBox, FriendBox) = default;
+};
+
+void deleted_reason() = delete("reason");
+
+struct ReasonBox {
+	void alpha() = delete("reason");
+};
+
+struct CastBox {
+	operator int();
+
+	operator bool() = delete;
+};
+
+CastBox::operator int() = default;
+
+struct TextBox {
+	/**
+	 *
+	 * @return
+	 */
+	operator const char *() const {
+		return text;
+	}
+
+	/**
+	 *
+	 * @return
+	 */
+	operator int &() {
+		return count;
+	}
+
+	const char *text;
+	int count;
+};

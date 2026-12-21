@@ -1,0 +1,15 @@
+class Alpha {
+	public required int Count { get; set; }
+
+	/**
+	 * <summary>値を数える</summary>
+	 * <param name="beta">値</param>
+	 */
+	void Tally(Box beta) {
+		var required = beta.Count;
+		var with = beta with { Count = required };
+		++required;
+		Use(with);
+		return;
+	}
+}

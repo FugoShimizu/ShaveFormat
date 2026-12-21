@@ -1,0 +1,14 @@
+class B {
+	/**
+	 * {@inheritdoc}
+	 */
+	int f(int a) {
+		return a;
+	}
+	/**
+	 * {@inheritDoc}
+	 */
+	int g(int a) {
+		return a;
+	}
+}

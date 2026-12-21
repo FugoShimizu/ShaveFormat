@@ -1,0 +1,8 @@
+/**
+ * Adds.
+ * - parameter x: ？First.
+ * - RETURNS: ！Sum.
+ */
+func f(x: Int) -> Int {
+	return x
+}

@@ -1,0 +1,34 @@
+g(a && (b || c! > d));
+g(a ?? (b || c!.d));
+g((a || b as T) && c);
+g((a || b satisfies T) && c);
+g(await (a as T));
+g((await f<T>(a)).b);
+g(<T>a < b);
+g(<T>(a < b));
+g(-f<T>(a));
+g(-f<T>(a) * b);
+g(a + f<T>`b`);
+g(f`\unicode \x`);
+
+type A = import("a").B[];
+type B = readonly import("a").C["d"][];
+type C = keyof import("a").D<E>;
+type D = import("a")<E>;
+
+interface N { a?: B, in2?: C, in?: D }
+interface O { get in2(): B, set e(f: B) }
+
+@(a ?? b)
+class L {
+	static accessor c = 1;
+}
+
+abstract class M extends L {
+	protected abstract override readonly d: C;
+}
+
+let p = a;
+
+in2 = b;
+c = a in b;

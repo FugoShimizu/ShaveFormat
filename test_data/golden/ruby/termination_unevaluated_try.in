@@ -1,0 +1,25 @@
+def f(n)
+  case n
+  when 1
+    if n.zero?
+    else
+      g do
+        h
+      end
+    end
+  end
+end
+
+def k(n)
+  case n
+  when 1
+    if n.zero?
+    else
+      begin
+        h
+      ensure
+        j
+      end
+    end
+  end
+end

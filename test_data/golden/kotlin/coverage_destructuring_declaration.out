@@ -1,0 +1,9 @@
+/**
+ * 名前で分解する
+ * @param pair 対
+ */
+fun split(pair: Pair<Int, Int>) {
+	(val first, val second) = pair
+	println(first, second)
+	return
+}

@@ -1,0 +1,2 @@
+# coding: unicode_escape
+alpha = "\N{LATIN SMALL LETTER E WITH ACUTE}"

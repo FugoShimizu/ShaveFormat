@@ -1,0 +1,115 @@
+class A {
+	/// <summary>説明 & </summary>
+	public int F(int a) {
+		return a;
+	}
+
+	/// <summary>a &lt; b &foo; c</summary>
+	public int G(int a) {
+		return a;
+	}
+
+	/**
+	 * <summary>a &amp; b</summary>
+	 * <param name="a"></param>
+	 * <returns></returns>
+	 */
+	public int H(int a) {
+		return a;
+	}
+
+	/// <summary>Text</remarks>
+	public int I(int a) {
+		return a;
+	}
+
+	/// <summary><b>Text</summary></b>
+	public int J(int a) {
+		return a;
+	}
+
+	/// <summary a="1" a="2">Text</summary>
+	public int K(int a) {
+		return a;
+	}
+
+	/// <summary><!-- a--b --></summary>
+	public int L(int a) {
+		return a;
+	}
+
+	/**
+	 * <summary><b>Text</b><!-- note --></summary>
+	 * <param name="a"></param>
+	 * <returns></returns>
+	 */
+	public int M(int a) {
+		return a;
+	}
+
+	/// <summary lang>Read</summary>
+	public int N(int a) {
+		return a;
+	}
+
+	/// <summary lang=en>Read</summary>
+	public int O(int a) {
+		return a;
+	}
+
+	/// <summary lang="a<b">Read</summary>
+	public int P(int a) {
+		return a;
+	}
+
+	/// <summary a="1"b="2">Read</summary>
+	public int Q(int a) {
+		return a;
+	}
+
+	/// <summary>Read</summary extra="x">
+	public int R(int a) {
+		return a;
+	}
+
+	/// <summary / >
+	public int S(int a) {
+		return a;
+	}
+
+	/// <summary>Read <see cref="a"b="c"/></summary>
+	public int T(int a) {
+		return a;
+	}
+
+	/// <summary>Read</summary>
+	/// <param name="a" x>Alpha</param>
+	public int U(int a) {
+		return a;
+	}
+
+	/**
+	 * <summary lang>Read</summary>
+	 */
+	public int V(int a) {
+		return a;
+	}
+
+	/**
+	 * <summary lang="en">Read <c>a</c><br/></summary>
+	 * <param name="a"></param>
+	 * <returns></returns>
+	 */
+	public int Z(int a) {
+		return a;
+	}
+
+	/**
+	 * <summary>説明</summary>
+	 * <param name="x">Text</param>
+	 * <returns></returns>
+	 */
+	public int Alpha(int x) {
+		return x;
+	}
+}

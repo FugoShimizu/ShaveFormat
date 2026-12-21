@@ -1,0 +1,11 @@
+package p
+
+// doc "x
+//go:generate y". Next
+func i() {}
+
+func j() {
+	// doc "x
+	//go:generate y". Next
+	g()
+}

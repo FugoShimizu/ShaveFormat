@@ -1,0 +1,13 @@
+#define for_each(type, node, list) \
+	for_each_(type, node, (list), node##_slot_)
+
+struct hook {
+	/** The list node. */
+	struct node link;
+	/** The signal number. */
+	int sig;
+	/** The callback. */
+	hook_fn *fn;
+	/** Flag for one-shot hooks. */
+	atomic flag armed;
+};

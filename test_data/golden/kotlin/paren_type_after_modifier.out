@@ -1,0 +1,40 @@
+/**
+ *
+ * @param content
+ * @param other
+ * @param block
+ */
+@Composable fun Screen(content: @Composable () -> Unit, other: @Composable RowScope.() -> Unit, block: suspend () -> Unit) {
+	val a = b();
+	{
+		1
+	}()
+	super<Polygon>.draw()
+	super<Rectangle>@Square.draw()
+	return
+}
+
+typealias Alpha = @Mark () -> Unit
+typealias Beta = @Mark (count: Int) -> Unit
+typealias Gamma = (@Mark () -> Unit)?
+typealias Delta = @Mark suspend () -> Unit
+typealias Epsilon = @Mark(1) (count: Int) -> Unit
+typealias Zeta = Box<(@Mark () -> Unit)?>
+typealias Eta = @Mark(values=[]) () -> Unit
+typealias Theta = @Mark(1) () -> Unit
+
+/**
+ *
+ * @return
+ */
+fun alpha(): @Mark (count: Int) -> Unit = { count ->
+	beta(count)
+}
+
+/**
+ *
+ * @return
+ */
+fun beta(): @Mark (count: Int) -> Unit = { count ->
+	alpha(count)
+}

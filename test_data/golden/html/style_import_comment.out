@@ -1,0 +1,16 @@
+<style>/* @importSuffix */
+</style>
+<div>A</div>
+<div>B</div>
+<svg><style>/* @import */
+</style></svg>
+<div>A</div>
+<div>B</div>
+<style>
+	alpha {
+		content: "@import";
+		--alpha: @importSuffix;
+	}
+</style>
+<div>A</div>
+<div>B</div>

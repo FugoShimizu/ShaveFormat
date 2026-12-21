@@ -1,0 +1,127 @@
+/**
+ *
+ * @param b
+ * @return
+ */
+bool A(bool b) {
+	return (new int) && b;
+}
+
+/**
+ *
+ * @return
+ */
+int *C() {
+	return new int + 1;
+}
+
+/**
+ *
+ * @return
+ */
+int D() {
+	return (new int)[0];
+}
+
+/**
+ *
+ * @param b
+ * @return
+ */
+bool E(bool b) {
+	return new int(1) && b;
+}
+
+/**
+ *
+ */
+template<class ...T> void F() {
+	h(((new T) && ...));
+}
+
+/**
+ *
+ */
+template<class ...T> void G() {
+	h((new T, ...));
+}
+
+/**
+ *
+ * @param b
+ * @param c
+ * @return
+ */
+bool H(bool b, bool c) {
+	return (b + new int) && c;
+}
+
+/**
+ *
+ * @param b
+ * @return
+ */
+bool I(bool b) {
+	return (*new int) && b;
+}
+
+/**
+ *
+ * @param b
+ * @return
+ */
+bool J(bool b) {
+	return (!new int) && b;
+}
+
+/**
+ *
+ * @param p
+ * @param c
+ * @return
+ */
+bool K(int *p, bool c) {
+	return (p == new int) && c;
+}
+
+/**
+ *
+ * @param c
+ * @return
+ */
+bool L(bool c) {
+	return (&*new int) && c;
+}
+
+/**
+ *
+ * @param b
+ * @return
+ */
+int M(int b) {
+	return (*new int) & b;
+}
+
+/**
+ *
+ * @return
+ */
+int N() {
+	return (*new int) * 2;
+}
+
+/**
+ *
+ * @param p
+ * @return
+ */
+bool O(int *p) {
+	return new int < p;
+}
+
+/**
+ *
+ */
+template<class ...T> void P() {
+	h(((*new T) && ...));
+}

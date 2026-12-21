@@ -1,0 +1,6 @@
+int Sum(int alpha) {
+  int beta=alpha;
+  beta = alpha +* ;
+  return beta+1;
+}
+int Next(int count){return count+1  ;}

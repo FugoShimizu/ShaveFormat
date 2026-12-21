@@ -1,0 +1,3 @@
+<% begin %><% b; c %><% end %>
+<% [1].each do |i| %><% b; c %><% end %>
+<% while x %><% b; c %><% end %>

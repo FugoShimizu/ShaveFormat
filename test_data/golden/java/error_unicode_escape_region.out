@@ -1,0 +1,32 @@
+class A {
+	void f() {
+		int y = 1 \u0031;
+		int z = 2;
+	}
+
+	void g() {
+		int y = 1 \u005c;
+		int z = 2;
+	}
+
+	void h() {
+		int y = 1   \u005c   ;
+		int z = 2;
+	}
+
+	void k() {
+		int y  =  1 \u005c\u005c;
+		int  z = 2;
+	}
+
+	void m() {
+		int y = 1 \u005c\u000d\u000a  ;
+		int z = 2;
+	}
+
+	void n() {
+		int y = 1 \u005c\u000d
+		;
+		int z = 2;
+	}
+}

@@ -1,0 +1,7 @@
+d {
+	color: blue;
+}
+
+a, b, c { /* Trailing */
+	color: red;
+}

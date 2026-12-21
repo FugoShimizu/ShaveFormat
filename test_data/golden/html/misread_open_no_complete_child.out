@@ -1,0 +1,4 @@
+<p>alpha</p>
+{% if alpha < beta %}
+<b>gamma</b>
+{% endif %}

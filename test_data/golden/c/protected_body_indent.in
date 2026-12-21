@@ -1,0 +1,24 @@
+#include  "box.h"
+
+static void alpha(int a)
+{
+	int count = a;
+	int box;
+
+	if (a) {
+		count = 1;
+	} else {
+#if BETA
+		box = beta(
+#else
+		box = gamma(0,
+#endif
+		      count);
+	}
+}
+
+static void delta(int a)
+{
+	if (a)
+		count = 2;
+}

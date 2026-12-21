@@ -1,0 +1,70 @@
+(alpha, beta), gamma = [[10, 20], 30]
+p alpha +1
+count, (delta, epsilon) = [10, [20, 30]]
+p delta +1
+first, *rest = [1, 10, 20]
+p rest +[3]
+
+# 値の表示関数
+# @param left 表示する値
+# @param right 残りの値
+# @param last 残りの値
+# @return 表示の結果
+def show((left, (right, last)))
+	p right +1
+end
+show([10, [20, 30]])
+
+[[10, [20, 30]]].each { |(left, (right, last))| p right +1 }
+
+for item in [10]
+	p item +1
+end
+p item +1
+
+case [10, 20]
+in [left, right] then p left +1
+end
+case { slot: 10 }
+in { slot: } then p slot +1
+end
+case 10
+in Integer => number then p number +1
+end
+10 => target
+p target +1
+10 in result
+p result +1
+/(?<text>10)/ =~ "10"
+p text +"x"
+/(?'other'10)/ =~ "10"
+p other +"x"
+
+class Box < StandardError
+	# 値の加算関数
+	# @param value 加える値
+	# @return 加算した値
+	def +(value) = 10 + value
+end
+
+begin
+	raise Box
+rescue => error
+	p error +1
+end
+
+# 値の返戻関数
+# @param value 返す値
+# @return 受取値
+def unknown(value) = value
+p unknown +1
+
+/(?x:# (?<unknown>10)
+)(?<captured>10)/ =~ "10"
+
+p unknown +1
+p captured +"x"
+
+/[^^](?<tail>10)/ =~ "a10"
+
+p tail +"x"

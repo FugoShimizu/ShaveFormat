@@ -1,0 +1,5 @@
+void f() {
+	int  s = 1; int  t = a ??/
++  b;
+	int u;
+}

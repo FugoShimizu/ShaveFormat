@@ -1,0 +1,43 @@
+class Forms {
+	/**
+	 * <summary>式の形を並べる</summary>
+	 * <param name="value">値</param>
+	 * <param name="items">要素</param>
+	 */
+	unsafe void Expressions(object value, int[] items) {
+		Func<int, int> twice = delegate(int x) {
+			return x * 2;
+		};
+		Use(new { A = 1 }, value as string, value is int, 'a', checked(items.Length + 1), default(int), items?[0]);
+		Use(stackalloc int[3], stackalloc[] { 1, 2 }, $"{value,5}", """raw""", "text"u8, sizeof(int), typeof(int), +items.Length);
+		Use(__makeref(value), __reftype(reference), __refvalue(reference, int));
+		Use(value ?? throw new ArgumentException(), point with { X = 1 }, [..items]);
+		Point created = new();
+		ref int first = ref items[0];
+		checked {
+			Use(first);
+		}
+		fixed(int* pointer = items) {
+			Use(pointer);
+		}
+		lock(items) {
+			Use(items);
+		}
+		using(var stream = Open()) {
+			Use(stream);
+		}
+		unsafe {
+			Use(created);
+		}
+		foreach(var item in items) {
+			if(item > 0) continue;
+			Use(item);
+		}
+		try {
+			Use(value);
+		} catch(Exception error) when(error.Message != null) {
+			Use(error);
+		}
+		return;
+	}
+}

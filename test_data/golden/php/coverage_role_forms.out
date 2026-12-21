@@ -1,0 +1,58 @@
+<?php
+namespace {
+	echo "$items[-1]";
+}
+
+namespace App {
+	enum Color {
+		case Red;
+	}
+
+	interface Named {
+		public string $name {
+			get;
+		}
+	}
+
+	class Box {
+		const int LIMIT = 1;
+
+		public string $label {
+			set(string $value) {
+				$this->label = strtolower($value);
+			}
+		}
+
+		/**
+		 * 箱を作る
+		 * @param mixed $size 寸法
+		 */
+		public function __construct(public $size) {
+			return;
+		}
+	}
+
+	/**
+	 * 役割の並びを確かめる
+	 * @param object $value 値
+	 * @param mixed ...$rest 残り
+	 */
+	function roles(object $value, ...$rest): void {
+		$copy = clone($value, ["label" => "x"]);
+		pick(name: $copy);
+		$empty = <<<TEXT
+		TEXT;
+		$raw = <<<'TEXT'
+		TEXT;
+		for($i = 0; $i < 3; ++$i):
+			pick($i);
+			pick($empty, $raw);
+		endfor;
+		try {
+			pick($rest);
+		} catch(Exception) {
+			return;
+		}
+		return;
+	}
+}

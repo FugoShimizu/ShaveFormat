@@ -1,0 +1,48 @@
+#if A(B || C) && \
+    /* CA */ // CB
+    !D(F)
+
+int x;
+
+#endif
+
+#if A && // logical end
+    B
+
+int invalid_plain;
+
+#endif
+
+#if A && // continued comment \
+    B
+    C
+
+int invalid_spliced;
+
+#endif
+
+#if defined A A
+int extra_condition;
+#elif defined B B
+int extra_branch;
+#endif
+
+#ifdef TAIL
+
+int tail_a;
+
+#else TAIL
+
+int tail_b;
+
+#endif TAIL // closing
+
+int after_tail;
+
+if ((count = Beta(values[index], FLAG
+|OTHER
+#endif
+#ifdef NEXT /* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+value */
+)) >= 0)
+return 0;

@@ -1,0 +1,183 @@
+/**
+ *
+ */
+void h() {
+	RAW_CALL(1 + 2);
+	raw_call(1 + 2);
+	MixedCall(1 + 2);
+	RAW_CALL(1 + 2, 3, 4 + 5);
+	(F(a & b));
+	(F(a && b));
+	(F(a * b));
+	(F(a < b));
+	(F(a > b));
+	(F(a >> b));
+	F(a + b);
+	g(1);
+	g(g(1));
+	g(g(1));
+	g(1 + 2);
+	(T(x));
+	g((T(x)));
+	(T(x[1]));
+	(T(*x));
+	g((b) * c);
+	g((b) & c);
+	g(a / (b * c));
+	g(a % (b * c));
+	g(a * (b % c));
+	g(a - (b + c));
+	g(a - (b - c));
+	g(a - b * c);
+	g(a * (b + c));
+	g(a + b - c);
+	g(a * b % c);
+	g(a - (b + c) * d);
+	g(a / (b * c));
+	g(a + b);
+	g(a & b + c);
+	g(a | b + c);
+	g(a ^ b + c);
+	g(a & b * c);
+	g(a & (b | c));
+	g(a | b & c);
+	g(a << b + c);
+	g(a << (b >> c));
+	g(a + b & c);
+	g(a & b + c);
+	g(a & b < c);
+	g(a | b == c);
+	g(a < b + c);
+	g(a + (b < c));
+	g(a < b < c);
+	g(a < (b < c));
+	g(a & b == c);
+	g((a & b) < c);
+	g(a && (b || c));
+	g(a || b && c);
+	g(a && (b && c));
+	g(a || (b || c));
+	g(a && b && c);
+	g(a && (b || c) || d);
+	g(a && b || c);
+	g(x && (a || b || d));
+	g(a || b || d);
+	g(x && (a || (b || d)));
+	g(-(-9));
+	g(y - -1);
+	g(y + +1);
+	g(((d *(b))-a) * 3);
+	g(((d) - a) * 2);
+	g((int)(y));
+	g((char *)(p));
+	g((T)(y));
+	g((T) - 1);
+	g((b) + c);
+	g((p)->x);
+	(b) -= c;
+	g((b) && c);
+	g((b) & (1U << c));
+	g((b) && (c != 0));
+	g((b) & c[0]);
+	g((b) | c << 1);
+	g(!b && (c) && (b == c));
+	for(i = 0; i < n; ++i) (void)p;
+	for(i, n; i, n; i, n) (void)p;
+	i, n;
+	p, (i, n);
+	g((i, n));
+	p, (i, n), p;
+	g((double)(SUM) / 2);
+	g((long)-y + (long)!y + (long)*p);
+	g((void *)&y);
+	return;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param c
+ * @param p
+ * @return
+ */
+int f(int a, int b, int c, int *p) {
+	int x = (a + b) * c, y = p[b + c] * a, z = -p[b - c] + !p[b + c], w = a - 1;
+	if(x = f(a, b, c, p)) return 1;
+	return x;
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+int f(int x) {
+	if(x) return 1;
+	if((x = 1) == 2) return 1;
+	if(x) return 1;
+	return 0;
+}
+
+/**
+ *
+ * @return
+ */
+int f() {
+	int x = a.b.c + g().h + a[0].b + p->q->r + f(1) + a.b(2) + (1).x + (*p).x + a.b.c + "abc"[1] + s.max(a, b) + g()(1) + a[0](2);
+	return x;
+}
+
+/**
+ * 末尾の空文の型を保つ
+ * @return 式の大きさ
+ */
+unsigned long TerminalEmpty() {
+	return sizeof(
+		{
+			1;
+			;
+		}
+	);
+}
+
+typedef long Count;
+
+/**
+ *
+ * @param p
+ * @param x
+ */
+void CastOperands(long *p, long x) {
+	g((Count)*p);
+	g((Count)&x);
+	g((Count)++*p);
+	g((Count)--x);
+	g((Count)++x);
+	g((Count)--x);
+	g(1 + (Count)*p * 2);
+	g((Count)*p++);
+	g(sizeof(Count) * x);
+	return;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+long CommaReturn(long a, long b) {
+	return a, b;
+}
+
+/**
+ *
+ * @param i
+ * @param n
+ */
+void CommaUpdate(int i, int n) {
+	++i, ++n;
+	for(;; ++i, ++n) break;
+	return;
+}

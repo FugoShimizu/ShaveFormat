@@ -1,0 +1,32 @@
+using Count = int;
+
+namespace alpha {
+	using Count = int;
+}
+
+struct Box {
+	int value;
+};
+
+Count first = (Count)(1, 2);
+alpha::Count second = (alpha::Count)(1, 2);
+Box third = (Box)(Box{ 1 });
+
+/**
+ * 値の変換関数
+ * @param value 変換する値
+ * @return 変換後の値
+ */
+template<class T> T Convert(int value) {
+	return (T)(value);
+}
+
+/**
+ * 値の呼出関数
+ * @param Count 呼出先
+ * @param value 渡す値
+ * @return 呼出の結果
+ */
+int Call(int (*Count)(int), int value) {
+	return (Count)(value);
+}

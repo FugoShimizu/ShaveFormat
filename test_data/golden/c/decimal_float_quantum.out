@@ -1,0 +1,6 @@
+_Decimal64 a = 10.0E-1DD;
+_Decimal64 b = 1.00E2DD;
+_Decimal32 c = 0.00E-10DF;
+_Decimal128 d = 1.5E3DL;
+_Decimal64 e = 1.0DD;
+_Decimal32 f = 1E100DF;

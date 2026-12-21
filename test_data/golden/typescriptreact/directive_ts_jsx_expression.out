@@ -1,0 +1,8 @@
+declare namespace JSX {
+	interface IntrinsicElements { div: {} }
+	interface Element {}
+}
+
+declare function Foo(props: { bar: string }): JSX.Element;
+
+const view = (<div>{/* @ts-expect-error */}<Foo bar={1} /></div>);

@@ -1,0 +1,21 @@
+class C {
+	/**
+	 * <summary>TODO</summary>
+	 */
+	public void A() {}
+	/**
+	 * <summary>note</summary>
+	 */
+	public void B() {}
+	/**
+	 * <summary>head</summary>
+	 * <param name="a"></param>
+	 */
+	public void D(int a) {}
+	/**
+	 * <summary>Alpha
+	 * Beta
+	 * Gamma</summary>
+	 */
+	public void E() {}
+}

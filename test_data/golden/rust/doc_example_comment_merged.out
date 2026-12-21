@@ -1,0 +1,51 @@
+/**
+ *
+ */
+fn g() {}
+
+/**
+ * Example (do not run):
+ * ```
+ * std::process::exit(1);
+ * ```
+ */
+pub fn sub(a: i32, b: i32) -> i32 {
+	return a - b;
+}
+
+/**
+ * Alpha
+ */
+pub fn alpha(count: i32) -> i32 {
+	return count;
+}
+
+/**
+ * Summary
+ * Additional
+ */
+pub fn beta() {}
+/**
+ * Example:
+ * ```
+ * let count = 1;
+ * ```
+ * Additional
+ */
+pub fn gamma() {}
+
+/**
+ * `count` names the value
+ */
+pub fn delta(count: i32) -> i32 {
+	return count;
+}
+
+/**
+ * Adds one
+ * assert_eq!
+ * (theta(1), 2);
+ */
+pub fn theta(x: i32) -> i32 {
+	return x + 1;
+}

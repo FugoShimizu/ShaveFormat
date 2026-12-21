@@ -1,0 +1,10 @@
+begin; f(<<~E); rescue A then
+  t
+E
+end
+
+begin; f(<<~E); rescue A
+  t
+E
+  x
+end

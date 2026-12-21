@@ -1,0 +1,6 @@
+/**
+ * Point on the plane
+ * @param y Vertical position
+ * @param x Horizontal position
+ */
+class Point(val x: Int, val y: Int)

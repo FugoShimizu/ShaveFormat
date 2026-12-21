@@ -1,0 +1,12 @@
+class A {
+	/**
+	 *
+	 * @param o
+	 */
+	void f(Object o) {
+		synchronized(o) {
+			g();
+		}
+		return;
+	}
+}

@@ -1,0 +1,49 @@
+.a {
+	background: url(http://x/*y*/z.png);
+}
+
+.b {
+	background: URL(http://x/y.png);
+}
+
+.c {
+	background: url(a/*b);
+}
+
+.d {
+	color: red;
+}
+
+@media screen {
+	.e {
+		color: red;
+	}
+}
+
+.alpha {
+	background: url(../alpha.svg) 0 -1px no-repeat;
+}
+
+.beta {
+	background: url(?alpha=beta);
+	mask: url(#alpha);
+}
+
+.gamma {
+	background: url(#{$alpha});
+}
+
+@import url(alpha\ );
+
+@namespace alpha URL(beta\	);
+
+.alpha {
+	background: Url(gamma\  );
+	mask: image-set(url(delta\ ) 1x);
+	--alpha: url(epsilon\ );
+}
+
+.delta {
+	background: url(a{b.png);
+	mask: url(a}b.png);
+}

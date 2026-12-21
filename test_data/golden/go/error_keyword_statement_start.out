@@ -1,0 +1,13 @@
+package main
+
+func f() {
+	a := 1
+	if for x {}
+	g( a )
+}
+
+func h() {
+	b := 2;
+	if for x {}
+	g( b )
+}

@@ -1,0 +1,20 @@
+<p   >alpha</p>
+<% String s = "<i>  q  </i>"; %>
+<p   >beta</p>
+<%= '<b>  a   b  </b> <i>  c  </i>' %>
+<p   >gamma</p>
+<%-- <div>  q  </div> --%>
+<p   >delta</p>
+<%--
+<i>  q  </i>
+<b>  r  </b>
+--%>
+<p   >epsilon</p>
+<% String s = "<i>  q  </i>"; if (x > y) t = "<b>  r  </b>"; %>
+<%-- a > b <i>  q  </i> --%>
+<p   >zeta</p>
+<% x %> <div>  theta  </div>
+<div>  iota  </div> <% y %>
+<% z %><div>  kappa  </div>
+<%-- <i>  q  </i>
+<p   >eta</p>

@@ -1,0 +1,6 @@
+globalThis.await = x => x;
+globalThis.b = 3;
+globalThis.x = 2;
+globalThis.g = 1;
+console.log(await (b));
+console.log(typeof (await /x/g));

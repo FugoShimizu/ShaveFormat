@@ -1,0 +1,9 @@
+a {
+	color: red;
+	// note
+	background: blue;
+}
+
+.alpha {
+	color: blue;
+}

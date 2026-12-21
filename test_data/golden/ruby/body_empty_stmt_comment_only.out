@@ -1,0 +1,6 @@
+# own
+# @param a
+def f(a) end # k
+
+# own
+f do end

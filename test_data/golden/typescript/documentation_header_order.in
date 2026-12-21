@@ -1,0 +1,43 @@
+/** 減算 */
+function g(
+	/// <reference path="y" />
+	// 通常
+	a: number
+): number {
+	return a;
+}
+
+function h(
+	// 前
+	/// <reference path="x" />
+	// 後
+	a: number
+): number {
+	return a;
+}
+
+// 外
+function k(
+	/// <reference path="z" />
+	// 内
+	a: number
+): number {
+	return a;
+}
+
+/** 乗算 */
+function m(
+	/** 項 */
+	/// <reference path="w" />
+	a: number
+): number {
+	return a;
+}
+
+/** 除算 */
+function n(
+	/// <reference path="v" /> 参照する。後続の説明。
+	a: number
+): number {
+	return a;
+}

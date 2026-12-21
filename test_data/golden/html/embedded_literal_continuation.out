@@ -1,0 +1,20 @@
+<div>
+	<script>
+		const s = `a
+b
+  c`;
+	</script>
+	<style>
+		.a {
+			content: "x\
+y";
+		}
+	</style>
+</div>
+<script>
+	// script note
+	const selfNumber = <A p={1} />;
+</script>
+<SCRIPT>
+	const alpha = "{{ '<tag>' }}";
+</SCRIPT>

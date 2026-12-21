@@ -1,0 +1,48 @@
+/**
+ * 呼出先として使用する
+ */
+void ObserveGoto() {}
+
+/**
+ * 多重ループから脱出して終了する
+ */
+void Outside() {
+	while(true) while(true) goto Done;
+Done:
+	// 終了
+	return;
+}
+
+/**
+ * 多重ループ脱出後の終了を省略する
+ */
+void Missing() {
+	while(true) while(true) goto Done;
+Done:
+	ObserveGoto();
+	return;
+}
+
+/**
+ * 内側だけを脱出して外側を継続する
+ */
+void Inside() {
+	while(true) {
+		while(true) goto Next;
+	Next:
+		ObserveGoto();
+	}
+}
+
+/**
+ * 無限ループ後の終了を検査する
+ */
+void Unreachable() {
+	while(true) {
+		while(true) goto Next;
+	Next:
+		ObserveGoto();
+	}
+	// 終了
+	return;
+}

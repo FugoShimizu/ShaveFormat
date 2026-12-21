@@ -1,0 +1,9 @@
+<!doctype html>
+<html>
+	<body>
+		<div>x<span> <b>y</b> </span>z</div>
+		<div>x<span><b>y</b></span>z</div>
+		<div>x<span> <template><p>a</p></template> </span>y</div>
+		<div>x<span><div>block</div></span>y</div>
+	</body>
+</html>

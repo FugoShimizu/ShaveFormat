@@ -1,0 +1,17 @@
+/**
+ * Adds
+ * @return
+ */
+function alpha() {
+	return 1;
+}
+
+/**
+ * Begins
+ * Ends
+ */
+function beta() {}
+/**
+ * Keeps
+ */
+function gamma() {}

@@ -1,0 +1,30 @@
+val String.doubled: Int get() = length * 2
+
+/**
+ * 繰り返す
+ * @return 繰り返した文字列
+ */
+fun String.twice(): String {
+	return this + this
+}
+
+/**
+ * 空の枝を確かめる
+ * @param flag 条件
+ */
+fun branch(flag: Boolean) {
+	if(flag)
+	else println(flag)
+	return
+}
+
+/**
+ * 値の処理
+ */
+fun alpha() {
+	@Beta("value") count { _, _ ->
+		first()
+		second()
+	}
+	return
+}

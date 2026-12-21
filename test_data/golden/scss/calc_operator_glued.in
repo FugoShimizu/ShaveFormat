@@ -1,0 +1,36 @@
+.k {
+	h: calc((1px)+(2px));
+	d: calc(var(--a)+var(--b));
+	w: clamp(1px, (1px)-(2px), 3px);
+	n: calc((1px)+ (2px));
+	m: min($a+$b, 1px);
+	r: ROUND(up, $a+$b);
+	a: min((1px)+(2px), 3px);
+	j: max(var(--a)+var(--b), 1px);
+	z: min(foo("s"), $a+$b);
+}
+
+$y: calc($a+$b);
+
+.s {
+	f: foo($a+$b);
+	q: math.min($a+$b, 1px);
+	g: calc(foo($a+$b));
+	e: max("s"+$b, 1px);
+	b: min(true, $a+$b);
+	c: max(#FFF, $a+$b);
+	l: min((1, 2), $a+$b);
+	o: min($x: $a+$b);
+	t: max($a+$b, $c...);
+	u: min($a==$b, $a+$b);
+	i: calc(#{$a+$b});
+	h: min(false, $a+$b);
+	n: min(null, $a+$b);
+}
+
+.c {
+	p: calc($a/* k */+ $b);
+	v: calc($a +/* k */$b);
+	x: calc($a/* k */+$b);
+	m: min($a/* k */+ $b, 1px);
+}

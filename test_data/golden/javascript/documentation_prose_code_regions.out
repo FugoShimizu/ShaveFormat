@@ -1,0 +1,58 @@
+/**
+ * Example:
+ * const a = 1;
+ */
+function f() {}
+/**
+ * 使用例
+ * 値を保持
+ * const value = "甲乙，丙"；
+ * `value` の説明
+ * 続き
+ */
+function example() {}
+/**
+ * 使用例
+ * ```python
+ * value = """甲  
+ * 乙"""
+ * ```
+ */
+function trailingExample() {}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+function f(x) {
+	return /* First */ /* Second */ x;
+}
+
+/**
+ * {@link String First Second}
+ */
+function inlineReference() {}
+/**
+ * 説明
+ * [図](a.png)
+ * @param {number} [x=1] - Text
+ */
+function alpha(x = 1) {}
+/**
+ * 計算
+ * &#65311;乙
+ * &#65311;乙
+ * .&#65311;
+ * 乙
+ * .&#46;乙
+ * ..&#46;乙
+ * .&#46;.乙
+ * &#32;	x
+ * &#9; x
+ * &#32;? 乙
+ * &#32;? 乙
+ * 甲？
+ * &#33;::
+ */
+function beta() {}

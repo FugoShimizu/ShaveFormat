@@ -1,0 +1,6 @@
+class B {
+	void M() {
+		A& x = y; // c
+		f();
+	}
+}

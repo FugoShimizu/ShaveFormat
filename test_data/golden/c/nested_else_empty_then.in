@@ -1,0 +1,7 @@
+void alpha(void) {
+	if (a) {
+		if (b) {} else { if (c) { x(); } else { y(); } }
+	} else {
+		z();
+	}
+}

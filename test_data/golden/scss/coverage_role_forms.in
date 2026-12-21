@@ -1,0 +1,12 @@
+@mixin pick($name) {
+	@if theme-#{$name} {
+		.light {
+			color:white
+		}
+	}
+	@else if mode-#{$name} {
+		.dark {
+			color: black;
+		}
+	}
+}

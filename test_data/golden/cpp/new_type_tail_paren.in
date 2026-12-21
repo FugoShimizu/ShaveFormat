@@ -1,0 +1,15 @@
+bool A(bool b) {return (new int) && b;}
+int *C() {return (new int) + 1;}
+int D() {return (new int)[0];}
+bool E(bool b) {return (new int(1)) && b;}
+template<class... T> void F() {h(((new T) && ...));}
+template<class... T> void G() {h(((new T), ...));}
+bool H(bool b, bool c) {return (b + new int) && c;}
+bool I(bool b) {return (*new int) && b;}
+bool J(bool b) {return (!new int) && b;}
+bool K(int *p, bool c) {return (p == new int) && c;}
+bool L(bool c) {return (&*new int) && c;}
+int M(int b) {return (*new int) & b;}
+int N() {return (*new int) * 2;}
+bool O(int *p) {return (new int) < p;}
+template<class... T> void P() {h(((*new T) && ...));}

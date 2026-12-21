@@ -1,0 +1,8 @@
+struct S {
+    /// Does.
+    /// - parameters:
+    ///     - body: The callback.
+    func f(_ body: I) {
+        g()
+    }
+}

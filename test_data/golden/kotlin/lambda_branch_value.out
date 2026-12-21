@@ -1,0 +1,5 @@
+val format: ((Int) -> String)? = if(enabled) {
+	{ value ->
+		"$value"
+	}
+} else null

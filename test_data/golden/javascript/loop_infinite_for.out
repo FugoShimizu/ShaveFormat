@@ -1,0 +1,134 @@
+/**
+ *
+ */
+function eventLoop() {
+	// 無限イベントループ
+	while(true) {
+		const evt = queue.pop();
+		if(!evt) break;
+		dispatch(evt);
+	}
+	return;
+}
+
+/**
+ *
+ */
+function labeled() {
+// label 付き
+outer:
+	while(true) for(const x of items) if(done(x)) break outer;
+	return;
+}
+
+/**
+ *
+ */
+function existingWhile() {
+	// 既存の while(true) は不変
+	while(true) doWork();
+}
+
+/**
+ *
+ * @param items
+ */
+function forOf(items) {
+	// for-of は対象外
+	for(const x of items) use(x);
+	return;
+}
+
+/**
+ *
+ * @param n
+ */
+function regularFor(n) {
+	// 通常 for は対象外
+	for(let i = 0; i < n; ++i) use(i);
+	for(; i, n;) use(n);
+	for(i, n; i, n; i, n) use(n);
+	for(const x of (i, n)) use(x);
+	for((let[0], n);;) break;
+	for((let[0]);;) break;
+	return;
+}
+
+/**
+ *
+ */
+function LiteralWhile() {
+	while(2) {}
+}
+
+/**
+ *
+ */
+function LiteralFor() {
+	for(; 0X2;) {}
+}
+
+/**
+ *
+ */
+function LiteralDo() {
+	do {} while(-1);
+}
+
+/**
+ *
+ */
+function LiteralFloat() {
+	while(1.0) {}
+}
+
+/**
+ *
+ */
+function LiteralString() {
+	while("x") {}
+}
+
+/**
+ *
+ */
+function LiteralWrapped() {
+	while(2) {}
+}
+
+/**
+ *
+ */
+function LiteralZero() {
+	while(false) {}
+	return;
+}
+
+/**
+ *
+ */
+function LiteralBreak() {
+	while(2) break;
+	return;
+}
+
+/**
+ *
+ */
+function TrueFor() {
+	while(true) {}
+}
+
+/**
+ *
+ */
+function TrueForParen() {
+	while(true) {}
+}
+
+/**
+ *
+ */
+function OneFor() {
+	while(true) {}
+}

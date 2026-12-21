@@ -1,0 +1,21 @@
+package p
+
+// f は入れ違いの括弧と行を跨ぐ引用と疑問の記号の前の空白を渡す
+func f() {
+	// Xa?
+	// Next
+	g()
+	// Xa!
+	g()
+	// A (B [ C)
+	// D ]
+	// E
+	// F
+	g()
+	// say "hi
+	// there"
+	// Next
+	// More
+	g()
+	return
+}

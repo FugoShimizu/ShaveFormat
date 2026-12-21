@@ -1,0 +1,436 @@
+#
+# @return
+def update
+	w
+	return transaction do
+		x
+		# y の説明
+		y
+	end
+rescue StandardError => e
+	return z
+end
+
+#
+# @return
+def update2
+	w
+	return items.each { |i|
+		x
+		# y2 の説明
+		y
+	}
+ensure
+	z
+end
+
+#
+# @return
+def output_value
+	return puts "x"
+end
+
+#
+# @return
+def assignment_value
+	return (x = 1)
+end
+
+#
+# @return
+def rescued_value
+	begin
+		return 1
+	rescue
+		return 2
+	ensure
+		h()
+	end
+end
+
+#
+# @return
+def rescued_else
+	begin
+		1
+	rescue
+		return 2
+	else
+		return 3
+	ensure
+		h()
+	end
+end
+
+#
+# @return
+def assignment_update
+	return (x += 1)
+end
+
+#
+# @return
+def self.rescued_else
+	1
+rescue
+	return 2
+else
+	return 3
+ensure
+	h()
+end
+
+# 読む
+# @param path [String] 経路
+# @return [String] 本文
+def read(path)
+	return load(path)
+rescue ArgumentError => e
+	return report(e)
+rescue IOError => e
+	return log(e)
+ensure
+	close
+end
+
+x = bar, foo rescue 1
+
+#
+# @param options
+# @param name
+# @return
+def parse(options, name)
+	opt = options[name] and (options[name] = Integer(opt)) rescue nil
+	return options
+end
+
+#
+# @return
+def f
+	g = -> { return 1 }
+	return puts g.call
+end
+
+#
+# @param a
+# @return
+def f(a)
+	return (
+		(+"x#{a}").tap do |s|
+			s << "y"
+		end
+	)
+end
+
+#
+# @param a
+# @return
+def g(a)
+	return ((+"x").concat(a))
+end
+
+#
+# @param a
+# @return
+def h(a)
+	return (a + 1).tap { |s| p s }
+end
+
+#
+# @return
+def f1
+	x = 1
+	return (- 1.abs)
+end
+
+#
+# @return
+def f2
+	x = 1
+	return (+ 1.to_s)
+end
+
+#
+# @return
+def f3
+	x = 1
+	return -2 ** 2
+end
+
+#
+# @return
+def f4
+	x = 1
+	return -1
+end
+
+#
+# @return
+def f5
+	x = 1
+	return -x.abs
+end
+
+#
+# @return
+def f6
+	x = 1
+	return -1.abs
+end
+
+#
+# @return
+def g1
+	x = 1
+	return -x + 1
+end
+
+#
+# @return
+def g3
+	x = 1
+	return -x.abs + 1
+end
+
+#
+# @return
+def g6
+	x = 1
+	return (+x * 2)
+end
+
+#
+# @return
+def g7
+	x = 1
+	return (- 1.abs + 1)
+end
+
+#
+# @return
+def g8
+	x = 1
+	return (+1 + 2)
+end
+
+#
+# @return
+def h1
+	x = 1
+	return (+ 1.to_s.freeze.frozen?)
+rescue NoMethodError
+	return :err
+end
+
+#
+# @return
+def h2
+	x = 1
+	return (+1.to_s.freeze.frozen?)
+end
+
+#
+# @return
+def h3
+	x = 1
+	y = + 1[0]
+	return y
+end
+
+#
+# @return
+def h5
+	x = 1
+	return (- 1[0] + 2)
+end
+
+p [f1, f2, f3, f4, f5, f6, g1, g3, g6, g7, g8, h1, h2, h3, h5]
+
+# 標準の非復帰の呼出を確かめる
+def alpha_raise
+	raise "never"
+end
+
+# 標準の非復帰の呼出を確かめる
+def alpha_fail
+	fail "never"
+end
+
+# 標準の非復帰の呼出を確かめる
+def alpha_throw
+	throw :alpha
+end
+
+# 標準の非復帰の呼出を確かめる
+def alpha_exit
+	exit(0)
+end
+
+# 標準の非復帰の呼出を確かめる
+def alpha_immediate
+	exit!(0)
+end
+
+# 標準の非復帰の呼出を確かめる
+def alpha_abort
+	abort "alpha"
+end
+
+# 標準の非復帰の呼出を確かめる
+def alpha_bare
+	raise
+end
+
+# 捕捉した例外を再送出する
+def alpha_rescue
+	raise "never"
+rescue => e
+	raise e
+end
+
+# 全ての枝で送出する
+# @param flag 条件
+def alpha_branch(flag)
+	if flag then raise "alpha" else fail "beta" end
+end
+
+class Box
+	# 標準名を独自のメソッドで隠す
+	# @param value 値
+	# @return 値
+	def raise(value)
+		# 値の返戻
+		return value
+	end
+
+	# 独自のメソッドを呼ぶ
+	# @return 値
+	def alpha
+		# 値の返戻
+		return raise 1
+	end
+end
+
+# タグ付の脱出から復帰する
+# @return 脱出の値
+def alpha_caught
+	# 脱出の値の返戻
+	return catch(:alpha) { throw :alpha }
+end
+
+# ブロックからの送出を捕捉しない
+def alpha_catch_raise
+	catch(:alpha) { raise "never" }
+end
+
+class Alpha
+	alias raise puts
+
+	# 別名の解決が未確定なら終端を推定しない
+	# @return 値
+	def alpha
+		raise "alpha"
+	end
+end
+
+class Beta
+	define_method(:raise) { |value| value }
+
+	# 動的な再定義を標準へ戻さない
+	# @return 値
+	def alpha
+		raise "alpha"
+	end
+end
+
+class Gamma
+	if ready
+		observe
+		# 条件付のメソッドの定義
+		# @param value 値
+		# @return 値
+		def raise(value)
+			# 値の返戻
+			return value
+		end
+	end
+
+	# 条件付の導入を標準へ戻さない
+	# @return 値
+	def alpha
+		raise "alpha"
+	end
+end
+
+# 計算したタグの脱出先を推定しない
+# @param tag 脱出のタグ
+# @return 値
+def alpha_dynamic_tag(tag)
+	catch(:alpha) { throw tag }
+end
+
+# 別名の宣言を標準呼出の実行にしない
+# @return 値
+def alpha_alias_declaration
+	alias leave raise
+	# 値の返戻
+	return 1
+end
+
+# 受手の引数無呼出も非復帰として扱う
+def alpha_receiver
+	raise.to_s
+end
+
+# 非復帰の後の本体へ返戻を補わない
+def alpha_prefix
+	raise "never"
+	begin
+		1
+	end
+end
+
+# 入子の例外処理も同じ効果を使う
+def alpha_nested
+	begin
+		raise "alpha"
+	rescue
+		fail "beta"
+	ensure
+		observe
+	end
+end
+
+# 逆条件の全ての枝で送出する
+# @param flag 条件
+def alpha_unless(flag)
+	unless flag then raise "alpha" else fail "beta" end
+end
+
+# 切替の全ての枝で送出する
+# @param flag 条件
+def alpha_case(flag)
+	case flag when true then raise "alpha" else fail "beta" end
+end
+
+# パターン照合の全ての枝で送出する
+# @param flag 条件
+def alpha_pattern(flag)
+	case flag
+	in true then raise "alpha"
+	else fail "beta"
+	end
+end
+
+class Delta
+	# クラス内でも標準の呼出は送出する
+	def alpha
+		raise "alpha"
+	end
+end
+
+# 連鎖した全ての枝で非復帰の呼出を行う
+# @param flag 条件
+def alpha_chain(flag)
+	if flag then raise 1 elsif other then fail 2 else abort end
+end

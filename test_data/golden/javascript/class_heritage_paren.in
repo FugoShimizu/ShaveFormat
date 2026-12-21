@@ -1,0 +1,11 @@
+class A extends (await x) {}
+class B extends (-x) {}
+class C extends (a ? b : c) {}
+class D extends (a + b) {}
+class E extends (x++) {}
+class F extends (a.b) {}
+class G extends (f()) {}
+class H extends (x) {}
+class I extends (new B) {}
+class J extends (new B()) {}
+class K extends (a?.b) {}

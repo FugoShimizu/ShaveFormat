@@ -1,0 +1,6 @@
+if (count) # {
+	beta();
+} else {
+	count = 1;
+	count = 2;
+}

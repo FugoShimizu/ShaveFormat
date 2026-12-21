@@ -1,0 +1,146 @@
+package p
+
+//go:generate sh -c test $?
+//go:generate -eq 0 || exit 1
+//go:generate sh -c!
+//go:generate test -f x
+//go:generate mytool -x a?
+//go:generate -y b
+var X = 1
+
+// f は値の記号を渡す
+func f() {
+	// Use -I
+	// here
+	g()
+	// Call f(.) now
+	g()
+	// Run [..] now
+	g()
+	// Set x =
+	// Next
+	g()
+	// Wait
+	// next
+	g()
+	// Wait
+	// next
+	g()
+	// Use x?
+	// y: z here
+	g()
+	// Really?!
+	// Yes
+	g()
+	return
+}
+
+// s は区切子の文字種を確かめる
+func s() {
+	// 文字コード：UTF-8
+	g()
+	// 戻値：true
+	g()
+	// 文字コード：UTF-8
+	g()
+	// 開始は 10：30
+	g()
+	// 言語は C++：対応
+	g()
+	// 割合は 50%：上限
+	g()
+	// 甲！！
+	g()
+	// 甲！！
+	g()
+	// 甲 a：= b
+	g()
+	// 甲 a！
+	// = b
+	g()
+	// 甲 std：：vector
+	g()
+	// 甲 `10:30`
+	g()
+	// 対応言語は C, C++, Java である
+	g()
+	// 対応言語は C, C++, Java である
+	g()
+	// 甲？！
+	// x
+	g()
+	// 甲！？
+	// x
+	g()
+	// 甲，？
+	// 乙
+	g()
+	// 本当です！？
+	// 次の文です
+	g()
+	// 本当です！？
+	// 次の文です
+	g()
+	// 本当です！？
+	// 次の文です
+	g()
+	// 本当です！？
+	// 次の文です
+	g()
+	// 本当です！？
+	// 次の文です
+	g()
+	// 甲？
+	// 乙
+	g()
+	// 甲？，
+	// x
+	g()
+	// 甲？，
+	// x
+	g()
+	// 甲！，
+	// x
+	g()
+	// 甲：？
+	// x
+	g()
+	// 甲？：
+	// x
+	g()
+	// 甲，？
+	// 乙
+	g()
+	// 甲，！
+	g()
+	// a?
+	// 乙
+	g()
+	// 甲 (a, b)？
+	// 乙
+	g()
+	// 甲 [x, y] z！
+	// 乙
+	g()
+	// 甲 (a, b)？
+	// x
+	g()
+	// 甲
+	// a?
+	// 乙
+	g()
+	// abc?
+	// 乙
+	g()
+	// 甲？！
+	// x
+	g()
+	// 甲！？
+	// x
+	g()
+	// abc:def
+	g()
+	// abc;def
+	g()
+	return
+}

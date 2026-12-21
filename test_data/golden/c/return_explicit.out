@@ -1,0 +1,386 @@
+/**
+ * 値を渡す
+ * @param a 値
+ */
+void f(int a) {
+	g(a);
+	return;
+}
+
+/**
+ * 繰り返す
+ */
+void h() {
+	while(true) g(1);
+}
+
+/**
+ * 止める
+ */
+void k() {
+	abort();
+	return;
+}
+
+/**
+ * 何もしない
+ */
+void e() {}
+
+/**
+ * 起動する
+ * @return 終了状態
+ */
+int signed main() {
+	g(2);
+	return 0;
+}
+
+/**
+ * 後判定の本体で終える
+ * @param c 条件
+ */
+void postStop(int c) {
+	do return;
+	while(c);
+}
+
+_Noreturn int StopRequired();
+_Noreturn int FailRequired();
+int MaybeRequired();
+
+/**
+ * 評価に伴う終端を確かめる
+ */
+void RequiredCondition() {
+	if(StopRequired()) use();
+}
+
+/**
+ * 評価に伴う終端を確かめる
+ */
+void OrdinaryCondition() {
+	if(MaybeRequired()) use();
+	return;
+}
+
+/**
+ * 評価に伴う終端を確かめる
+ */
+void RequiredArgument() {
+	use(StopRequired());
+}
+
+/**
+ * 評価に伴う終端を確かめる
+ */
+void RequiredInitializer() {
+	const int n = StopRequired();
+	use(n);
+}
+
+/**
+ * 評価に伴う終端を確かめる
+ */
+void RequiredLoop() {
+	while(StopRequired()) use();
+}
+
+/**
+ * 評価に伴う終端を確かめる
+ * @param a 条件
+ */
+void ShortCircuit(int a) {
+	a && StopRequired();
+	return;
+}
+
+/**
+ * 評価に伴う終端を確かめる
+ * @param a 条件
+ */
+void BothBranches(int a) {
+	a ? StopRequired() : FailRequired();
+}
+
+/**
+ * 評価に伴う終端を確かめる
+ * @param a 条件
+ */
+void OneBranch(int a) {
+	a ? StopRequired() : 0;
+	return;
+}
+
+/**
+ * 評価に伴う終端を確かめる
+ */
+void UnevaluatedSize() {
+	sizeof(StopRequired());
+	return;
+}
+
+/**
+ * 条件枝の節を持つ切替
+ * @param x 条件
+ */
+void conditional_cases(int x) {
+	switch(x) {
+		#ifdef FLOW_CASE
+	case 1:
+		return;
+		#endif
+	default:
+		return;
+	}
+}
+
+/**
+ * 導入前の標準名は普通の呼出
+ */
+void UnintroducedExit() {
+	exit(0);
+	return;
+}
+
+void abort(); // 標準と同形の宣言
+
+/**
+ * 標準と同形の宣言だけでは導入しない
+ */
+void UnintroducedDeclaration() {
+	abort();
+	return;
+}
+
+#include <stddef.h>
+
+/**
+ * 他の標準ヘッダだけでは終了の宣言を導入しない
+ */
+void UnrelatedHeader() {
+	exit(0);
+	return;
+}
+
+#include <stdlib.h>
+
+_Noreturn void IncludedStop();
+
+/**
+ * インクルード後の標準の終了
+ */
+void IncludedExit() {
+	exit(0);
+}
+
+/**
+ * インクルード後の非復帰の契約
+ */
+void IncludedContract() {
+	IncludedStop();
+}
+
+/**
+ * インクルード後の実引数の必須評価
+ */
+void IncludedArgument() {
+	use((abort(), 1));
+}
+
+/**
+ * 導入した標準の終了
+ */
+void IncludedAbort() {
+	abort();
+}
+
+void abort(); // 標準と同形の宣言
+
+/**
+ * 標準の導入後の再宣言
+ */
+void RedeclaredAbort() {
+	abort();
+}
+
+/**
+ * 標準名を仮引数で隠す
+ * @param abort 復帰する呼出
+ */
+void ShadowedAbort(void (*abort)()) {
+	abort();
+	return;
+}
+
+#define abort() work()
+
+/**
+ * マクロ置換後の非復帰を仮定しない
+ */
+void ReplacedAbort() {
+	abort();
+}
+
+#undef abort
+
+/**
+ * マクロ取消後の標準の終了
+ */
+void RestoredAbort() {
+	abort();
+}
+
+void exit(signed int); // 標準と同形の宣言
+
+/**
+ * int 型の指定子も標準の再宣言として追跡する
+ */
+void RedeclaredExit() {
+	exit(0);
+}
+
+#define FlowMacro(x) use(x)
+
+#include <stddef.h>
+
+/**
+ * 未展開の呼出の効果は本文から推測しない
+ */
+void InputMacro() {
+	FlowMacro(1);
+}
+
+/**
+ * 未展開の実引数を必須評価と推測しない
+ */
+void MacroArgument() {
+	FlowMacro((abort(), 1));
+}
+
+#undef FlowMacro
+
+/**
+ * 取消後は通常の名前の呼出
+ */
+void CancelledMacro() {
+	FlowMacro(1);
+	return;
+}
+
+#if FLOW_CHOICE
+
+#define FlowConditional(x) use(x)
+
+#else
+
+#undef FlowConditional
+
+#endif
+
+/**
+ * 条件枝の合流後は置換が未確定
+ */
+void ConditionalMacro() {
+	FlowConditional(1);
+}
+
+enum { noreturn = 16 };
+
+__attribute__((aligned(noreturn))) void ArgumentTarget();
+
+/**
+ * 属性の契約を確認する
+ */
+void ArgumentToken() {
+	ArgumentTarget();
+	return;
+}
+
+void PostfixTarget() __attribute__((noreturn));
+
+/**
+ * 属性の契約を確認する
+ */
+void PostfixContract() {
+	PostfixTarget();
+}
+
+void PostfixAliasTarget() __attribute__((__noreturn__));
+
+/**
+ * 属性の契約を確認する
+ */
+void PostfixAliasContract() {
+	PostfixAliasTarget();
+}
+
+__attribute__((noreturn)) void PrefixTarget();
+
+/**
+ * 属性の契約を確認する
+ */
+void PrefixContract() {
+	PrefixTarget();
+}
+
+__attribute__((aligned(16))) void AlignedTarget();
+
+/**
+ * 属性の契約を確認する
+ */
+void OrdinaryAlignment() {
+	AlignedTarget();
+	return;
+}
+
+__declspec(noreturn) void MicrosoftTarget();
+
+/**
+ * 属性の契約を確認する
+ */
+void MicrosoftContract() {
+	MicrosoftTarget();
+}
+
+/**
+ * 標準名を関数ポインタの仮引数で隠す
+ * @param exit 復帰する呼出
+ */
+void ShadowedExit(void (*exit)(int)) {
+	exit(0);
+	return;
+}
+
+#include <stddef.h>
+#include <stdlib.h>
+
+/**
+ * 標準の非復帰の呼出を確かめる
+ */
+void alpha_0() {
+	_Exit(0);
+}
+
+/**
+ * 標準の非復帰の呼出を確かめる
+ */
+void alpha_1() {
+	quick_exit(0);
+}
+
+/**
+ * 標準の非復帰の呼出を確かめる
+ */
+void alpha_2() {
+	unreachable();
+}
+
+/**
+ * 仮引数で標準名を隠す
+ * @param quick_exit 呼出先
+ */
+void alpha_shadow(void (*quick_exit)(int)) {
+	quick_exit(0);
+	return;
+}

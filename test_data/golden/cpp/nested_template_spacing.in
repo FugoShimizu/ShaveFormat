@@ -1,0 +1,8 @@
+std::vector<std::vector<int>> alpha;
+std::vector<std::vector<std::vector<int>>> beta;
+void gamma() {
+ auto count=std::make_shared<std::vector<int>>();
+ std::unique_ptr<std::vector<int>> value;
+ using Type=std::pair<int,std::pair<int,int>>;
+ delta<Box<int>>(1);
+}

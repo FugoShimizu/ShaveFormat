@@ -1,0 +1,5 @@
+case x
+in [<<~E] # k
+  t
+E
+end

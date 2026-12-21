@@ -1,0 +1,47 @@
+#!/usr/bin/env kotlin
+@file:JvmName("Shapes")
+
+package app.shapes
+
+import app.util.*
+
+const val LIMIT = 1
+
+expect class Platform
+
+class Box<out T>(val item: T) : Holder by DefaultHolder() {
+	lateinit var label: String
+
+	@get:JvmName("size")
+	val size: Int = 0
+}
+
+/**
+ * 型を調べる
+ * @param value 値
+ * @return 一致すれば真
+ */
+inline fun <reified T> check(value: Any): Boolean {
+	return value is T
+}
+
+/**
+ * 形を並べる
+ * @param items 要素
+ * @param action 処理
+ * @param value 値
+ * @param holder 保持者
+ */
+fun <T> forms(vararg items: Int, crossinline action: () -> Unit, value: T & (Any), holder: (Holder)?) {
+	val (first, second) = Pair(0B1010, 1U)
+	val numbers: List<in Number> = listOf(*items.toTypedArray())
+	val twice = fun(x: Int): Int {
+		return x * 2
+	}
+	println("$first ${second}", numbers, twice, value, holder)
+	when (first) {
+		is Int if first > 0 -> println(first)
+		else -> action()
+	}
+	return
+}

@@ -1,0 +1,11 @@
+val x = 1
+
+/**
+ *
+ * @param a
+ * @return
+ * @inheritDoc
+ */
+fun f(a: Int): Int {
+	return a
+}

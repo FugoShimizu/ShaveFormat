@@ -1,0 +1,5 @@
+const Box = styled.div<{ alpha?: boolean }>`
+	color: ${alpha};
+`;
+
+const view = <Box alpha>text</Box>;

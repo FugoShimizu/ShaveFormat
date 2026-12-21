@@ -1,0 +1,8 @@
+# coding: cesu-8
+x = "è¡¨"
+
+puts x.bytesize
+puts DATA.read.bytesize
+
+__END__
+abcÿ

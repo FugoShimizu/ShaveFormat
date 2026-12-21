@@ -1,0 +1,8 @@
+/**
+ * {@inheritDoc}
+ * 甲 (乙
+ * 丙) 丁
+ * @param a
+ * @param o
+ */
+function f(a: number, o: { x: number }): void {}

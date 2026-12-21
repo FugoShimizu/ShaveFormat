@@ -1,0 +1,33 @@
+/**
+ * 値を返す
+ * @deprecated 旧い
+ * @template T
+ * @param a 先の値
+ * @param b 後の値
+ * @return 結果
+ * @throws {Error} 失敗
+ * @since 1
+ * @version 2
+ * @author 作者
+ * @See Box
+ * @todo 残り
+ * @tutorial 手引
+ */
+function f<T>(a: T, b: T): T {
+	return a;
+}
+
+/**
+ * 項目を保つ
+ * @template
+ * 型の続き
+ * @param count 引数の値
+ * @param {number}
+ * 方向の続き
+ * @param
+ * 値の続き
+ * @return 返す値
+ */
+function alpha(count: number): number {
+	return count;
+}

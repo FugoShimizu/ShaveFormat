@@ -1,0 +1,13 @@
+class Box {
+	unsafe bool Alpha(int* item, int count) {
+		return item is (&count);
+	}
+
+	unsafe int Beta(int* item, int count) {
+		return item switch { (&count) => 1, _ => 0 };
+	}
+
+	bool Gamma(int item, int count) {
+		return item is (-count) or (~count);
+	}
+}

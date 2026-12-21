@@ -1,0 +1,44 @@
+#ifndef C_HEADER_H
+#define C_HEADER_H
+#define ALPHA_RAW R"(x)" R"tag(y)tag"
+#include <alpha@interface>
+#include <alpha#import>
+#include <alpha\
+@interface>
+#include_next <alpha#import>
+
+struct Pair {
+	int a;
+	int b;
+};
+
+const char *alpha0 = R"(x)";
+const char *alpha1 = R"tag(x)tag";
+const char8_t *alpha2 = u8R"(x)";
+const char8_t *alpha3 = u8R"tag(x)tag";
+const char16_t *alpha4 = uR"(x)";
+const char16_t *alpha5 = uR"tag(x)tag";
+const char32_t *alpha6 = UR"(x)";
+const char32_t *alpha7 = UR"tag(x)tag";
+const wchar_t *alpha8 = LR"(x)";
+const wchar_t *alpha9 = LR"tag(x)tag";
+const char *alpha10 = R"(x)" R"tag(y)tag";
+const char *alpha11 = R"(a\t  b)";
+const char *alpha12 = R"(a" /*alpha*/ "b)";
+const char *alpha13 = "value@interface";
+const char *alpha14 = R"tag(value@interface)tag";
+int sum(void);
+static inline int twice(int x) { return x * 2; }
+
+#endif
+
+#/* Shared C.
+ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx */
+
+alpha int beta(void);
+int gamma(void) delta;
+int beta_long(void) alpha_beta_gamma;
+struct Hooks{void*(epsilon *call)(int count);void*(alpha_beta_gamma *next)(int count);};
+
+#define ALPHA_TYPE int *
+int (alpha *beta_pointer)(ALPHA_TYPE count);

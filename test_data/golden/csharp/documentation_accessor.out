@@ -1,0 +1,22 @@
+class A {
+	int _x;
+
+	/**
+	 * <summary>値</summary>
+	 */
+	int P {
+		/**
+		 * <summary>取得</summary>
+		 */
+		get {
+			return _x;
+		}
+		/**
+		 * <summary>設定</summary>
+		 */
+		set {
+			_x = value;
+			return;
+		}
+	}
+}

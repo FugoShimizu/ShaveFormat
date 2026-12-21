@@ -1,0 +1,10 @@
+void Apply(void) {
+	Run(^(int a, int b) { return a + b; });
+	Run(^{ return; });
+	Run(^int(int count) { return count; });
+	Run(^{ Run(^{ return; }); });
+
+// 終了
+return;
+
+}

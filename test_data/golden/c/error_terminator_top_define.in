@@ -1,0 +1,6 @@
+int  alpha  =  1 2
+#ifdef X
+#define Q 1
+;
+#endif
+int  beta;

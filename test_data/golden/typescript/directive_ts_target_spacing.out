@@ -1,0 +1,5 @@
+declare function take(value: number): void;
+declare const text: string;
+
+// @ts-expect-error
+take(text);

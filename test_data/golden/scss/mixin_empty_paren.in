@@ -1,0 +1,18 @@
+@mixin m() {
+  ;color: red;;
+}
+@mixin empty() {;;};;
+@mixin spaced ( ) {}
+@include empty();
+@include spaced( );
+@include ns.empty( );
+@mixin n($a) { width: $a; };;
+@function f() {
+  @return 1px;
+};;
+.a {
+  @include m();
+  @include n(2px);
+  height: f();;
+};;
+.last { @include m() }

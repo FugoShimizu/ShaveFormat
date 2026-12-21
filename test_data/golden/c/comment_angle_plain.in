@@ -1,0 +1,13 @@
+int a;
+// <b 。 x>y
+int b;
+// z <a 。>w
+int c;
+// z <br 。/>w
+int d;
+// x<y の時。z>w の時。
+int e;
+// a "<b x. y>" c
+int f;
+// a "<b x. y" c
+int g;

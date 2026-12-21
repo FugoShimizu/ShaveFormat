@@ -1,0 +1,4 @@
+int count;
+decltype(auto) alpha((count));
+decltype(auto) beta { (count) };
+static decltype(auto) gamma((count));

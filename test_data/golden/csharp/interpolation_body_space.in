@@ -1,0 +1,14 @@
+class Box {
+    void F() {
+        W($"{a} ({b}) x");
+        W($@"{a} ({b}) x");
+        W($"{a} =");
+        W($"{a}  ->");
+        W($"{a} return");
+        W($" ({a})");
+        W($"{count} }} x");
+        W($"""
+            {alpha.Package} ({beta.Market}) on {gamma}
+            """);
+    }
+}

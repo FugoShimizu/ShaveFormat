@@ -1,0 +1,6 @@
+case x
+in [<<~E]
+  t
+E
+  ; # k
+end

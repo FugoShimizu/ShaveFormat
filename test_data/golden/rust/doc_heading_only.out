@@ -1,0 +1,13 @@
+/**
+ *
+ * # Examples
+ */
+fn alpha() {}
+/**
+ *
+ * # Examples
+ * ```
+ * alpha();
+ * ```
+ */
+fn beta() {}

@@ -1,0 +1,49 @@
+const f2 = <p>a{" "}b</p>; // c
+const x = a / <p>a{" " /* m */}b</p>;
+const y = 2;
+const z = cond ? <p>a{" "}b</p> : null; // d
+const many = <p>&amp; a b c</p>;
+
+const disputed = <p>a&#32;
+	x</p>;
+
+const nested = <div>
+	<p>a&#32;
+		x</p>
+	<b>q</b>
+</div>;
+
+const a = <div><span /><p className="x" /></div>; // t
+const b = <p className="x" />; // s
+// a
+// b
+const f = <p>a{" "}b</p>;
+const markers = "";
+const markerText = <p>{" "}</p>;
+// number note
+const selfNumber = <A p={1} />;
+// object note
+const selfObject = <A p={{ a: 1, b: 2 }} />;
+
+/**
+ *
+ * @param count
+ * @return
+ */
+function alpha(count) {
+	return <span class="a">{count}</span>;
+}
+
+const single = <span class="a">x</span>;
+const double = <span class="a">x</span>;
+const quoted = <span class='alpha"beta'>x</span>;
+const apostrophe = <span class="alpha'beta">x</span>;
+const both = <span class='alpha&apos;"beta' title="alpha&quot;'beta">x</span>;
+
+const multiline = <span class="alpha
+beta">x</span>;
+
+const entities = <span class="alpha&amp;&#34;&#x27;beta">x</span>;
+const backslash = <span class="alpha\nbeta\">x</span>;
+const keyword = <class default="a" />;
+const member = <Box.default class="a" />;

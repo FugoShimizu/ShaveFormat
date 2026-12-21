@@ -1,0 +1,3 @@
+void alpha() {
+	gamma(# /* epsilon */ , ({beta(  ); delta(  );}));
+}

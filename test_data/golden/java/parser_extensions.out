@@ -1,0 +1,11 @@
+class Alpha {
+	/**
+	 * 名前を使う
+	 * @param value 値
+	 * @param names 名前
+	 */
+	void run(Object value, String @Beta... names) {
+		if(value instanceof Outer.Box(int count, var name)) use(count, name);
+		return;
+	}
+}

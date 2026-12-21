@@ -1,0 +1,40 @@
+<?php
+namespace App;
+
+include "a.php";
+include_once "b.php";
+require "c.php";
+require_once "d.php";
+
+trait Greets {
+	use Hello, World {
+		Hello::greet insteadof World;
+		World::greet as protected wave;
+	}
+
+	var $legacy;
+
+	public string $name {
+		get => strtoupper($this->name);
+	}
+}
+
+/**
+ * 式の形を並べる
+ * @param int|string $value 値
+ * @param array $items 要素
+ * @return never 戻らない
+ */
+function forms(int|string $value, array $items): never {
+	$copy = clone $value;
+	$quiet = @file_get_contents("x");
+	$safe = $value?->name;
+	$first = $value{ 0 };
+	$last = $items[0]{ $first + 1 };
+	print "x";
+	$listing = `ls`;
+	$callable = strlen(...);
+	$partial = str_replace(?, "b", $value);
+	namespace\helper(...$items);
+	exit(1);
+}

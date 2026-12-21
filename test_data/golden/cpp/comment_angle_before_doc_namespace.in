@@ -1,0 +1,9 @@
+namespace N {
+// <b 。 x>y
+/**
+ * Doc
+ */
+int f(int a) {
+	return a;
+}
+}

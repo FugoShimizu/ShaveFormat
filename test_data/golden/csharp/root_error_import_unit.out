@@ -1,0 +1,9 @@
+using System;
+
+{
+	if (ready)
+	{
+		var box = new Box()
+		{
+			Count = 1,
+			Size = 2,

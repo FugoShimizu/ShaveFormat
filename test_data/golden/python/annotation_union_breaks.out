@@ -1,0 +1,9 @@
+x: (
+	AAAAAAA|
+	BBBBBBB
+)
+
+y: list[
+	AAAAAAA|
+	BBBBBBB
+]

@@ -1,0 +1,2 @@
+17:2: Violation: Add the required comment before this `return`
+25:2: Review: Inline immediately returned variable $a

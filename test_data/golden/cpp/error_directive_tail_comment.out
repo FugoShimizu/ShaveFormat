@@ -1,0 +1,3 @@
+void alpha() {
+	gamma(# /* delta */, [](int   count){beta(  );return    count;});
+}

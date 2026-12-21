@@ -1,0 +1,12 @@
+def f
+	x = <<~E
+    #{A = 1}
+  E
+	x
+end
+
+#
+# @return
+def g
+	return y
+end

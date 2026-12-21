@@ -1,0 +1,8 @@
+/**
+ *
+ * @param count
+ */
+void alpha(int count) {
+	if(count) default:;
+	return;
+}

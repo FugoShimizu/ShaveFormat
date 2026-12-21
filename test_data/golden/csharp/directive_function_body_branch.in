@@ -1,0 +1,41 @@
+partial class Box {
+    /**
+     * <summary>条件で選ぶ値を返す</summary>
+     * <returns>選んだ値</returns>
+     */
+    int Run()
+#if ALPHA
+    {
+        // 第１の値の返戻
+        return 1;
+    }
+#elif BETA
+        => 2;
+#else
+    {
+        // 既定の値の返戻
+        return 3;
+    }
+#endif
+    int Pick(int value)
+#if ALPHA
+    => value;
+#else
+    => -value;
+#endif
+    void Write(int value)
+    // 見出の説明
+#if ALPHA
+    {
+        F(value);
+    }
+#else
+    => G(value);
+#endif
+    partial void Notify(int value)
+#if ALPHA
+    ;
+#else
+    ;
+#endif
+}

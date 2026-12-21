@@ -1,0 +1,127 @@
+package p
+
+import "fmt"
+
+// ExampleHello
+func ExampleHello() {
+	fmt.Println("a  b")
+	fmt.Println("日本  語")
+	return
+// Output:
+// a b
+// 日本語
+}
+
+// ExampleUnordered
+func ExampleUnordered() {
+	fmt.Println(1)
+	return
+// Unordered output: 1
+}
+
+// f
+func f(x int) int {
+	if x > 0 {
+		return 1
+	// 分岐の終わり注記
+	}
+	return 0
+// 関数の終わり
+}
+
+// Examplefoo
+func Examplefoo() {
+	return
+// Output: A
+// B
+}
+
+// Exampleé
+func Exampleé() {
+	return
+// Output: A
+// B
+}
+
+// ExampleArg
+func ExampleArg(x int) {
+	return
+// Output: A
+// B
+}
+
+// ExampleVariadic
+func ExampleVariadic(x ...int) {
+	return
+// Output: A
+// B
+}
+
+// ExampleResult
+func ExampleResult() int {
+	return 1
+// Output: A
+// B
+}
+
+// ExampleNamedResult
+func ExampleNamedResult() (value int) {
+	return 1
+// Unordered output: A
+// B
+}
+
+type ExampleType struct {}
+
+// ExampleMethod
+func (ExampleType) ExampleMethod() {
+	return
+// Output: A
+// B
+}
+
+// Example
+func Example() {
+	return
+// Output: A
+// B
+}
+
+// Example_suffix
+func Example_suffix() {
+	return
+// Output: A
+// B
+}
+
+// ExampleÉ
+func ExampleÉ() {
+	return
+// Output: A
+// B
+}
+
+// Exampleǅ
+func Exampleǅ() {
+	return
+// Output: A
+// B
+}
+
+// ExampleEmptyResult
+func ExampleEmptyResult() () {
+	return
+// Output: A
+// B
+}
+
+// ExampleGeneric
+func ExampleGeneric[T any]() {
+	return
+// Output: A
+// B
+}
+
+func ExampleNoBody()
+// Output: A
+// B

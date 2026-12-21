@@ -1,0 +1,96 @@
+a = (p 1)
+b = (c = (p 1))
+d and (p 1)
+e and (d = p 1)
+f && (p 1)
+g ? (p 1) : (q 2)
+[(p 1), 2]
+h + (p 1)
+(p 1) + h
+(p 1).i
+j = !(p 1)
+!(p 1)
+k[(p 1)]
+l (p 1)
+l((p 1), 2)
+m = (n = 1, 2)
+o = (alias p q)
+(p 1; ;)
+(not a)
+(a and b)
+(b if a)
+(a..) if b
+(b if a..)
+(r.s)::T
+(r = 1)::T
+((a..b)..1)
+(if a then b end)
+l ({ u: 1 })
+l (if a then b end)
+l (u do
+	v
+	w
+end)
+while (u do
+	v
+	w
+end)
+	x
+	y
+end
+for i in (p 1)
+	x
+	y
+end
+for i in (u do v end)
+	x
+	y
+end
+while begin; (x = p do z end); end
+	x
+	y
+end
+for i in (if z then (-> do z end) end)
+	x
+	y
+end
+while (x = p { z })
+	x
+	y
+end
+begin
+rescue (if a then b end)
+	x
+end
+(begin
+	x
+	y
+end) while z
+defined? (a; b)
+not (a; b)
+
+#
+# @return
+def f
+	yield (a + b).to_s
+	yield (-1).to_s
+	return (+a), 1
+end
+
+#
+# @return
+def g = if a then b end
+
+#
+# @param x
+# @return
+def h(x = if a then b end) = x
+
+#
+# @param x
+# @return
+def i(x) = while a do b; c end
+
+#
+# @return
+def j = (p 1)

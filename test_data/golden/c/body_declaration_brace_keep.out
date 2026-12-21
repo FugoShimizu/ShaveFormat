@@ -1,0 +1,51 @@
+/**
+ *
+ * @param a
+ */
+void f(int a) {
+	if(a == 1) {
+		struct S {
+			int m;
+		};
+	}
+	if(a == 2) {
+		enum E { A };
+	}
+	if(a == 3) {
+		typedef int T;
+	}
+	if(a == 4) {
+		union U {
+			int m;
+		};
+	}
+	if(a == 1) if(a == 2) {} else {}
+	if(a == 1) if(a == 2) {} else {}
+	if(a == 1) do {} while(a == 2);
+	if(a == 1) do {} while(a == 2);
+	return;
+}
+
+/**
+ *
+ * @param a
+ */
+void g(int a) {
+	if(a == 1) [[vendor::hint]] {
+		h();
+		h();
+	} else [[vendor::hint]] {
+		h();
+	}
+	while(a == 2) [[vendor::hint]] {
+		h();
+	}
+	for(int i = 0; i < a; ++i) [[vendor::hint]] {
+		h();
+	}
+	if(a == 3) [[vendor::hint]] if(a == 4) {
+		h();
+		h();
+	}
+	return;
+}

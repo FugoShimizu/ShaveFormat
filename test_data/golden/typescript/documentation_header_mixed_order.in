@@ -1,0 +1,29 @@
+/** 加算 */
+function add(
+	// 前
+	a: number,
+	/** 次 */
+	b: number,
+): number {
+	return a + b;
+}
+
+function sub(
+	// 前
+	a: number,
+	/** 次 */
+	b: number,
+): number {
+	return a - b;
+}
+
+/** 乗算 */
+// 後
+function mul(
+	// 前
+	a: number,
+	/** 次 */
+	b: number,
+): number {
+	return a * b;
+}

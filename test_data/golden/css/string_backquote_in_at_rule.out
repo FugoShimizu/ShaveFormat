@@ -1,0 +1,5 @@
+@ch`arset  "a";
+
+a {
+	color: red;
+}

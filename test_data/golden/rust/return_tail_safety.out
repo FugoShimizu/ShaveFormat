@@ -1,0 +1,150 @@
+/**
+ *
+ */
+fn simple(x: i32) -> i32 {
+	return x + 1;
+}
+
+/**
+ *
+ */
+fn place(x: Data) -> i32 {
+	return x.value;
+}
+
+/**
+ *
+ */
+fn borrowed_local(x: &String) -> usize {
+	return x.len();
+}
+
+/**
+ *
+ */
+fn borrowed() -> usize {
+	(&String::from("x")).len()
+}
+
+/**
+ *
+ */
+fn projected() -> i32 {
+	make().value
+}
+
+/**
+ *
+ */
+fn drop_order() -> i32 {
+	let guard = Guard::new();
+	make().value
+}
+
+/**
+ *
+ */
+fn compared() -> bool {
+	String::from("a") == "a"
+}
+
+/**
+ *
+ */
+fn opaque() -> String {
+	format!("{}", 1)
+}
+
+/**
+ *
+ */
+fn macro_scope(x: i32) -> i32 {
+	opaque!();
+	x
+}
+
+/**
+ *
+ */
+#[rewrite]
+fn attributed(x: i32) -> i32 {
+	x
+}
+
+/**
+ *
+ */
+#[allow(unused)]
+fn printed(x: i32) -> i32 {
+	println!("{}", x);
+	return 2;
+}
+
+/**
+ *
+ */
+fn printed_return() -> i32 {
+	println!("{}", { return 1; });
+	2
+}
+
+/**
+ *
+ */
+fn printed_try(x: Option<i32>) -> Option<i32> {
+	println!("{}", x?);
+	return Some(0);
+}
+
+/**
+ *
+ */
+fn printed_opaque() -> i32 {
+	println!("{}", opaque!());
+	1
+}
+
+/**
+ *
+ */
+fn printed_cfg() -> i32 {
+	println!("{}", { #[cfg(feature = "x")] return 1; 2 });
+	3
+}
+
+/**
+ *
+ */
+fn indexed_group(x: [i32; 1]) -> i32 {
+	return x[0];
+}
+
+/**
+ *
+ */
+fn field_group(x: Data) -> i32 {
+	return x.value;
+}
+
+/**
+ *
+ */
+fn deref_group(x: &i32) -> i32 {
+	return *x;
+}
+
+/**
+ *
+ */
+fn assign_group(x: &mut i32) -> () {
+	*x = 1;
+	return;
+}
+
+/**
+ * トークン列のマクロ
+ */
+fn opaque_tokens() {
+	m!(opaque!(), opaque![], opaque!{});
+	return;
+}

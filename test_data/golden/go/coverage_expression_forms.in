@@ -1,0 +1,14 @@
+package p
+
+import ."fmt"
+
+// forms 式の形を並べる
+func forms(xs []int, m Map[int, string], d time.Duration) {
+	for _, x := range xs[1 : 2] {
+		if x>0 {
+			continue
+		}
+	}
+	Println('a', "\n", Sum[[]int], m, d, Join(xs ...))
+	return
+}

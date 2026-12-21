@@ -1,0 +1,4 @@
+auto alpha=1._tag;
+auto beta=.1_tag;
+auto gamma=0xa_tag;
+auto delta=1e2_tag;

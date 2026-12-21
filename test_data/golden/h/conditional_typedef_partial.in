@@ -1,0 +1,14 @@
+#ifndef ALPHA_H
+#define ALPHA_H
+typedef struct { int count; } Item;
+#if (USE_BETA == 1)
+typedef struct BoxTag
+#else
+typedef struct
+#endif
+{
+  int count;
+} Box;
+#define GAMMA   1
+int  delta(void);
+#endif

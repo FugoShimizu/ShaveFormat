@@ -1,0 +1,7 @@
+begin
+  x
+rescue c(<<~E) then
+  t
+E
+  y
+end

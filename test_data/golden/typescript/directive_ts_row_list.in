@@ -1,0 +1,7 @@
+declare function f(n: number): number;
+const o = {
+	// @ts-expect-error
+	a: f("s"),
+	b: 2,
+};
+f("real bug");

@@ -1,0 +1,17 @@
+class A {
+	/**
+	 *
+	 * @param x
+	 */
+	void f(int x) {
+		switch(x) {
+		case Foo(
+			int alphaValueLongName,
+			int betaValueLongName,
+			int gamma
+		) -> g();
+		default -> h();
+		}
+		return;
+	}
+}

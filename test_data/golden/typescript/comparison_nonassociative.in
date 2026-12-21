@@ -1,0 +1,19 @@
+const result = (alpha < bravo) > (charlie);
+const sequence = (alpha < bravo) > (charlie, delta);
+const logical = (alpha < bravo) > (charlie || delta);
+const tagged = (alpha < bravo) > `text`;
+const reversed = (alpha > bravo) > charlie;
+x = (alphaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa < bravooooooooooooooooooooooooooooooooooooooooooooooo) > charlieeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee;
+y = (alpha < bravo) > -charlie;
+z = (alpha < bravo) > [charlie];
+({ a } = obj);
+const g = (x << 2) < 3;
+const x = (a ?? b)<string>;
+const y = (a || b)<T>;
+
+function f(x: any, kind: string) {
+	if(typeof x == "string") return 1;
+	if(typeof x == kind) return 4;
+	if(typeof x != new String("undefined")) return 5;
+	if(typeof x == typeof kind) return 6;
+}

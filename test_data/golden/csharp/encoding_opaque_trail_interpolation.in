@@ -1,0 +1,5 @@
+class Box {
+	string  M(int count) {
+		return $"•{count}";
+	}
+}

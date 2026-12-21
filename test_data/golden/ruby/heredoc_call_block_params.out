@@ -1,0 +1,12 @@
+g(
+	<<~E, 1) do |q| y; z
+  t
+E
+	w
+end
+
+g(
+	<<~E) { |qqqqqqqqqq, rrrrrrrrrrrr| y
+  t
+E
+}

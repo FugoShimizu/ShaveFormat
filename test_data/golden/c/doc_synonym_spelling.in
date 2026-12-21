@@ -1,0 +1,8 @@
+/**
+ * \brief Adds.
+ * \exception E 先の失敗
+ * \param a First.
+ * \returns Sum.
+ * @exception E Never.
+ */
+int add(int a) { return a; }

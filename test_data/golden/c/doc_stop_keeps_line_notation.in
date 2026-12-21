@@ -1,0 +1,12 @@
+int x;
+
+/// \copydoc g
+/// 説明
+int f(int a) {
+	return a;
+}
+
+/// 説明 \code x
+int h(int a) {
+	return a;
+}

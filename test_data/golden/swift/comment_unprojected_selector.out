@@ -1,0 +1,10 @@
+/**
+ *
+ */
+func alpha() {
+	beta()
+	// first
+	// second
+	#selector(alpha)
+	return
+}

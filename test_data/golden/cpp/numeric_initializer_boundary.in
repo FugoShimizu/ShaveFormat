@@ -1,0 +1,8 @@
+auto SpacedUserLiteral = - 1_km;
+auto SpacedUserDecimal = + 1.5_deg;
+int Grouped = 1'000'000;
+unsigned Mask = 0b1010'0101u;
+double Wide = 1.50bf16;
+double HexWide = 0x1.8p1f16;
+double HexWider = 0x10.0p-4f128;
+int beta=0x01;

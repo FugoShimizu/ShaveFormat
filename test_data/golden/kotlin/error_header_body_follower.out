@@ -1,0 +1,14 @@
+val count = 1
+
+internal fun alpha(): {{ Box.name() }} {
+}
+{ val  q=1 }
+
+val z = 3
+
+internal fun beta(): {{ Box.name() }} {
+}
+{
+}
+
+val y = 4

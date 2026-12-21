@@ -1,0 +1,1 @@
+<% def f %><% def self.g; A = 1; end %><% end %><%-1.abs %>

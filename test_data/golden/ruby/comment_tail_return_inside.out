@@ -1,0 +1,20 @@
+#
+# @return
+def f
+	# a
+	return case x when 1 then b end
+end
+
+#
+# @return
+def g
+	# c
+	return (if x then else d end)
+end
+
+#
+# @return
+def h
+	# e
+	return (while x do end)
+end

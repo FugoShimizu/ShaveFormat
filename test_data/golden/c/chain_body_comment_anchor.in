@@ -1,0 +1,14 @@
+/**
+ * 最初の一致を探す
+ * @param items 項目
+ * @param count 項目の数
+ * @return 一致した位置
+ */
+int find_first(const int *items, int count) {
+	for(int index = 0; index < count; ++index) if(items[index] == expected_value_for_search) {
+		// 一致した位置の返戻
+		return index;
+	}
+	// 一致しない事の返戻
+	return -1;
+}

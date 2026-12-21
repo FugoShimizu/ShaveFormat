@@ -1,0 +1,13 @@
+const alpha: JSX.Element = (
+	<Box>
+		{
+			count ?
+			beta ?
+			// note: alpha
+			// beta
+			(<span title="alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi">x</span>) :
+			(<i>y</i>) :
+			(<b>z</b>)
+		}
+	</Box>
+);

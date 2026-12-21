@@ -1,0 +1,16 @@
+class A {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 */
+	void F(int a) {
+		if(a == 1) G(1);
+		else G(2); // 偽
+		if(a == 1) G(1);
+		else { // 二文
+			G(2);
+			G(3);
+		}
+		return;
+	}
+}

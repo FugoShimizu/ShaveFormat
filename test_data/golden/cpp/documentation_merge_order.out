@@ -1,0 +1,651 @@
+/**
+ * ========== 算術 ==========
+ * @param A
+ * @param B
+ * @return
+ */
+int Add(int A, int B) {
+	return A + B;
+}
+
+/**
+ * 表を返す
+ * ====
+ * 見出しの下線
+ * @return
+ */
+int Table() {
+	return 1;
+}
+
+// 前の注記
+/**
+ * 概要
+ * 後の注記
+ * @param A
+ * @return
+ */
+int Mid(int A) {
+	return A;
+}
+
+/**
+ * 行形式の概要
+ * 行形式の後の注記
+ * @param A
+ * @return
+ */
+int Line(int A) {
+	return A;
+}
+
+/**
+ * Doc A
+ */
+/**
+ * Doc B
+ */
+template<class T> class X {
+	T x;
+};
+
+/**
+ *
+ * @param x
+ * @param y
+ * @return
+ */
+int Both(int x, int y) {
+	return x + y;
+}
+
+/**
+ * First
+ * ========== S ==========
+ * Second
+ */
+void Separated() {}
+/**
+ * Single summary
+ */
+void SingleSummary() {}
+/**
+ * First
+ * Second
+ */
+void SplitSummary() {}
+/**
+ * First
+ * Second
+ * @param a Alpha
+ */
+void DocBoundary(int a) {}
+
+/**
+ * First
+ * Second
+ * @param a Alpha
+ * @return Value
+ */
+int MixedDocs(int a) {
+	return a;
+}
+
+/**
+ * First
+ * Second
+ * @return Value
+ */
+void ReturnDocs() {}
+/**
+ * First
+ * Second
+ * @throws Error Failure
+ */
+void ThrowDocs() {}
+/**
+ * First
+ * @custom Hint
+ * Second
+ */
+void CustomDocs() {}
+
+/**
+ * First
+ * Second
+ * @tparam T Type
+ */
+template<class T> void TypeDocs() {}
+
+/**
+ * Body summary
+ * 本体の注記
+ */
+void BodyComment() {}
+/**
+ * 本体だけの注記
+ */
+void BodyOnly() {}
+/**
+ * A
+ * ========== X ==========
+ * B
+ */
+void Trailing() {}
+/**
+ * A
+ * ========== X ==========
+ * B
+ */
+void BodyBoundary() {}
+/**
+ * A
+ * ========== X ==========
+ * B
+ */
+void HeaderBoundary() {}
+/**
+ * A
+ * <reference path="unregistered" />
+ * B
+ * @param a Alpha
+ */
+void Covered(int a) {}
+/**
+ *
+ * @param x
+ * @param Ghost
+ */
+void LiteralTag(int x) {}
+// @param Ghost
+/**
+ * Existing
+ * @param x Value
+ * @param Other
+ */
+void MixedLiteralTags(int x) {}
+/**
+ * Summary
+ * @param [out] x Value
+ * @arg ghost
+ */
+void DirectionAndUnknown(int x) {}
+/**
+ * \code
+ * @param Example
+ * \endcode
+ */
+void LiteralCode() {}
+
+/**
+ * \brief Adds
+ * @short Details
+ * \short More
+ * @param a: First
+ * @return: Sum
+ * \returnMore Other
+ */
+int TaggedSummary(int a) {
+	return a;
+}
+
+/**
+ * First
+ * @param x Extra
+ */
+void alpha(int x) {}
+/**
+ * First
+ * @param x Extra
+ */
+void beta(int x) {}
+/**
+ * Summary
+ * @param x First
+ * @param y Extra
+ */
+void gamma(int x, int y) {}
+/// A uses `*/`
+void delta() {}
+// A uses `*/`
+/**
+ * Summary
+ */
+void epsilon() {}
+/// A uses `*/`
+/// @param x
+void zeta(int x) {}
+/// A uses `*/`
+void eta() {}
+
+// Middle
+/**
+ * First
+ * Last
+ * After
+ * @param x
+ * @return
+ */
+int Between(int x) {
+	return x;
+}
+
+// Middle line
+/**
+ * First line
+ * Last line
+ * @param x
+ * @return
+ */
+int BetweenLines(int x) {
+	return x;
+}
+
+// Middle mixed
+/**
+ * First mixed
+ * Last mixed
+ * @param x
+ * @return
+ */
+int BetweenMixed(int x) {
+	return x;
+}
+
+/**
+ * Called by alpha
+ * TODO beta?
+ * @param value
+ * @return
+ */
+int StackedBefore(int value) {
+	return value;
+}
+
+/**
+ * Summary
+ * Alpha
+ * Beta
+ * @param value
+ * @return
+ */
+int StackedAfter(int value) {
+	return value;
+}
+
+/**
+ * Alpha
+ * Beta
+ * @param value
+ * @return
+ */
+int StackedHeader(int value) {
+	return value;
+}
+
+/**
+ * (Alpha // Beta)
+ * Gamma
+ */
+void StackedParens() {}
+/**
+ * `Alpha // Beta`
+ * Gamma
+ */
+void StackedCode() {}
+/**
+ * if (value == 1){
+ * Alpha
+ */
+void StackedUnpaired() {}
+/**
+ * Alpha //
+ */
+void StackedEnd() {}
+/**
+ * (Alpha
+ * Beta // Gamma)
+ * Delta
+ * Epsilon
+ */
+void StackedAcrossLines() {}
+/**
+ * (Alpha
+ * Beta // Gamma)
+ * Delta
+ * Epsilon
+ */
+void StackedAcrossNotations() {}
+/*!
+ * \code alpha
+ */
+/**
+ * Beta
+ */
+void Alpha0() {}
+/*!
+ * \docbookonly alpha
+ */
+/**
+ * Beta
+ */
+void Alpha1() {}
+/*!
+ * \dot alpha
+ */
+/**
+ * Beta
+ */
+void Alpha2() {}
+/*!
+ * \f$alpha
+ */
+/**
+ * Beta
+ */
+void Alpha3() {}
+/*!
+ * \f(alpha
+ */
+/**
+ * Beta
+ */
+void Alpha4() {}
+/*!
+ * \f[alpha
+ */
+/**
+ * Beta
+ */
+void Alpha5() {}
+/*!
+ * \f{alpha
+ */
+/**
+ * Beta
+ */
+void Alpha6() {}
+/*!
+ * \htmlonly alpha
+ */
+/**
+ * Beta
+ */
+void Alpha7() {}
+/*!
+ * \latexonly alpha
+ */
+/**
+ * Beta
+ */
+void Alpha8() {}
+/*!
+ * \link alpha
+ */
+/**
+ * Beta
+ */
+void Alpha9() {}
+/*!
+ * \manonly alpha
+ */
+/**
+ * Beta
+ */
+void Alpha10() {}
+/*!
+ * \msc alpha
+ */
+/**
+ * Beta
+ */
+void Alpha11() {}
+/*!
+ * \rtfonly alpha
+ */
+/**
+ * Beta
+ */
+void Alpha12() {}
+/*!
+ * \startuml alpha
+ */
+/**
+ * Beta
+ */
+void Alpha13() {}
+/*!
+ * \verbatim alpha
+ */
+/**
+ * Beta
+ */
+void Alpha14() {}
+/*!
+ * \xmlonly alpha
+ */
+/**
+ * Beta
+ */
+void Alpha15() {}
+/**
+ * Alpha
+ * \code alpha @endcode
+ */
+void Beta0() {}
+/**
+ * Alpha
+ * \docbookonly alpha @enddocbookonly
+ */
+void Beta1() {}
+/**
+ * Alpha
+ * \dot alpha @enddot
+ */
+void Beta2() {}
+/**
+ * Alpha
+ * \f$alpha @f$
+ */
+void Beta3() {}
+/**
+ * Alpha
+ * \f(alpha @f)
+ */
+void Beta4() {}
+/**
+ * Alpha
+ * \f[alpha @f]
+ */
+void Beta5() {}
+/**
+ * Alpha
+ * \f{alpha @f}
+ */
+void Beta6() {}
+/**
+ * Alpha
+ * \htmlonly alpha @endhtmlonly
+ */
+void Beta7() {}
+/**
+ * Alpha
+ * \latexonly alpha @endlatexonly
+ */
+void Beta8() {}
+/**
+ * Alpha
+ * \link alpha @endlink
+ */
+void Beta9() {}
+/**
+ * Alpha
+ * \manonly alpha @endmanonly
+ */
+void Beta10() {}
+/**
+ * Alpha
+ * \msc alpha @endmsc
+ */
+void Beta11() {}
+/**
+ * Alpha
+ * \rtfonly alpha @endrtfonly
+ */
+void Beta12() {}
+/**
+ * Alpha
+ * \startuml alpha @enduml
+ */
+void Beta13() {}
+/**
+ * Alpha
+ * \verbatim alpha @endverbatim
+ */
+void Beta14() {}
+/**
+ * Alpha
+ * \xmlonly alpha @endxmlonly
+ */
+void Beta15() {}
+/**
+ * \f$alpha\f$ @f$beta@f$
+ * Beta
+ */
+void Gamma() {}
+/*!
+ * \f$alpha\f$ @f$beta
+ */
+/**
+ * Beta
+ */
+void Delta() {}
+/**
+ * \verbatim \code @endverbatim
+ * Beta
+ */
+void Epsilon() {}
+/*!
+ * \link alpha @endlink \htmlonly beta
+ */
+/**
+ * Beta
+ */
+void Zeta() {}
+/**
+ * Alpha
+ * \linkage alpha
+ */
+void Eta() {}
+/*!
+ * \startuml alpha \endstartuml
+ */
+/**
+ * Beta
+ */
+void Theta() {}
+/**
+ * Alpha
+ * <code> beta
+ */
+void Iota() {}
+/**
+ * Alpha
+ * ``` beta
+ */
+void Kappa() {}
+/*!
+ * \link alpha
+ */
+/**
+ * \endlink
+ */
+void Lambda() {}
+/**
+ * \linkage alpha
+ * Beta
+ */
+void Mu() {}
+/**
+ * \link alpha @endlink
+ * Beta
+ */
+void Nu() {}
+/**
+ * \ref Alpha is used
+ * Beta
+ */
+void Xi() {}
+/**
+ * \p value is used
+ * Beta
+ */
+void Omicron() {}
+/**
+ * \htmlonly alpha \endhtmlonly
+ * Beta
+ */
+void Pi() {}
+/**
+ * \f(x\f) alpha
+ * Beta
+ */
+void Rho() {}
+/**
+ * Beta
+ * \note alpha
+ */
+void Sigma() {}
+/**
+ * \details alpha
+ * Beta
+ */
+void Tau() {}
+/**
+ * \\code alpha
+ * Beta
+ * @param a x
+ * @param b y
+ */
+void Upsilon(int a, int b) {}
+/**
+ * \@code alpha
+ * Beta
+ * @param a x
+ * @param b y
+ */
+void Phi(int a, int b) {}
+/**
+ * Alpha \f(a. b\f) beta
+ */
+void Psi() {}
+/**
+ * \cite key alpha
+ * Beta
+ */
+void Omega() {}
+/**
+ * Alpha \code x \\endcode beta
+ * @param a Pa
+ * @param b Pb
+ */
+void Heta(int a, int b) {}
+/**
+ * Use `\code` here
+ * @param a Pa
+ * @param b Pb
+ */
+void San(int a, int b) {}
+/**
+ * Alpha
+ * ```
+ * \code
+ * ```
+ * @param a Pa
+ * @param b Pb
+ */
+void Koppa(int a, int b) {}
+/**
+ * Alpha \htmlonly <p>A. B.</p> \endhtmlonly beta
+ */
+void Sho() {}

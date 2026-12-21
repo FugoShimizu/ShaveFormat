@@ -1,0 +1,11 @@
+# frozen_string_literal: 説明
+# 二文目です
+MAGIC_PROSE = 1
+
+# 説明
+# frozen_string_literal: true
+puts 1
+# Wait..?!
+# Continue
+# Warn_indent: true
+puts 2

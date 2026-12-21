@@ -1,0 +1,13 @@
+#define ADD(a, b) \
+    ((a) + \
+     (b))
+#define   NAME   value
+const char *Raw = R"(keep\
+this)";
+int F(int X) {
+    return ADD(X, \
+        1);
+}
+
+const char *s = R"(ab)";
+int x = 1;

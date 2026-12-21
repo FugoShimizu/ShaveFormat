@@ -1,0 +1,47 @@
+const a = 1;
+const b = 2;
+let c, d;
+let e = 5, f = 6;
+
+function foo() {
+	let x = 1;
+	let y = 2;
+}
+
+function foo() {
+	let a = 1;
+	let b = 2;
+	a += 1;
+	b += 1;
+	let c = 3;
+	let d = 4;
+	c += 1;
+	d += 1;
+}
+
+(function(window) {
+var class2type = {};
+var toString = class2type.toString;
+var
+	document = window.document,
+	version = "2.1.1",
+	jQuery = function(selector, context) {
+		return new jQuery.fn.init(selector, context);
+	},
+	rtrim = /x/g;
+jQuery.x = 1;
+})(window);
+
+let
+a = 1,
+b = 2;
+let // c
+/* d */ e = 3;
+let
+{ f } = { f: 4 };
+console.log(a, b, e, f);
+const g = () => (({ id: 1 }));
+using=alpha;
+using(alpha);
+using.beta=alpha;
+using[0]=1;

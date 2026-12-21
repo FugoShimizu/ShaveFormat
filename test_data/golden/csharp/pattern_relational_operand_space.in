@@ -1,0 +1,13 @@
+class Box {
+	bool Alpha(int item, int low, int high, bool flag) {
+		return item is >(flag ? low : high);
+	}
+
+	bool Beta(int item, int low, int high) {
+		return item is not <=(low == high ? low : high) and >=(low < high ? 0 : 1);
+	}
+
+	int Gamma(int item, int low, int high, bool flag) {
+		return item switch { <(flag ? low : high) => 1, _ => 0 };
+	}
+}

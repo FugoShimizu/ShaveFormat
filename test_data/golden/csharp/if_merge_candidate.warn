@@ -1,0 +1,8 @@
+13:4: Review: Merge the conditions of these identical branch bodies
+18:4: Review: Merge the conditions of these identical branch bodies
+34:2: Violation: Documentation is missing a summary
+58:3: Review: Merge the conditions of these identical branch bodies
+69:5: Review: Use the increment or decrement form required for this target
+70:13: Review: Use a strict inequality with an equivalent adjusted boundary
+73:3: Review: Merge the conditions of these identical branch bodies
+76:3: Review: Merge the conditions of these identical branch bodies

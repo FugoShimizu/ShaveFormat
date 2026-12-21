@@ -1,0 +1,33 @@
+package main
+
+var hex = 0XDEAD_BEEF
+var bin = 0B1010
+var oct = 0O17
+var exp = 1E10
+var hexfloat = 0X1P-2
+var imag = 3i
+var imagFloat = 1.50i
+var imagWhole = 1.0i
+var imagGrouped = 1_000i
+var imagHex = 0X00FFi
+var imagBin = 0B0101i
+var imagOct = 0O17i
+var imagDec = 017i
+var imagHexFloat = 0X1P1i
+var trailingHex float64 = 0X1.P+2
+var leadingHex float64 = -0X.8P-2
+var letterHex float64 = 0X.AP0
+var fractionHex float64 = 0X1.FP-1
+var Slice = []int{ 1, 2 }
+var Empty = []int{}
+var Grid = [][]int{ { 1, 2 }, { 3 }, {} }
+var Lookup = map[string]string{ "left": "{x}", "right": "y;z" }
+
+var Functions = []func() int{
+	func() int {
+		return 2
+	},
+	func() int {
+		return 3
+	},
+}

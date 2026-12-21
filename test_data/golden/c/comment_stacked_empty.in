@@ -1,0 +1,7 @@
+int x; // Alpha // 。
+int y; // 。 // Beta
+int z; // a // 。 // b
+enum E {
+	A, // Alpha
+	B, // 。
+};

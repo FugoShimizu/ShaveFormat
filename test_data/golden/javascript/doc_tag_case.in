@@ -1,0 +1,6 @@
+/**
+ * Adds.
+ * @Param a First.
+ * @RETURNS Sum.
+ */
+function add(a) { return a; }

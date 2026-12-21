@@ -1,0 +1,9 @@
+/**
+ *
+ * @return
+ */
+int alpha() {
+	return 1;
+}
+
+BETA(alpha)

@@ -1,0 +1,19 @@
+<?php function alpha() { ?>x<?php } ?>
+<p>alpha</p>
+<?php
+/**
+ * Render.
+ * @param int $count
+ */
+function gamma($count) {
+?>
+<div>x</div>
+<?php
+}
+?>
+<?php if ($alpha) { ?>
+<b>alpha</b>
+<?php
+function beta($count) { if ($count) { ?>gamma<?php } }
+?>
+<?php } ?>

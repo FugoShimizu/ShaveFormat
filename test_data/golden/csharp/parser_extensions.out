@@ -1,0 +1,31 @@
+#pragma checksum "alpha\path.cs" "{00000000-0000-0000-0000-000000000000}" "00"
+
+internal ref partial struct Box {}
+
+unsafe class Alpha {
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	int Read(int* count) {
+		return *(int*)count;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <returns></returns>
+	 */
+	int ReadCall() {
+		return *Beta();
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 */
+	void Write(int* count) {
+		*count++ = 1;
+		return;
+	}
+}

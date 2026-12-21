@@ -1,0 +1,69 @@
+template<typename T> concept Shape = requires(T t) {
+	t.Area();
+	typename T::Unit;
+	{ t.Size() } noexcept -> Same<int>;
+};
+
+template<typename T> requires Shape<T> && Small<T> || Large<T> int Measure(T t);
+
+struct Widget {
+	explicit(true) Widget(int x);
+
+	virtual void Draw() const & override;
+	void Paint(this Widget &self) final;
+	void Close() throw();
+};
+
+/**
+ * 生成と呼出を並べる
+ * @param n 要素数
+ * @return 状態
+ */
+Task Generate(int n) {
+	use(new int[n], value.template Get<int>(), alignof(int), offsetof(Widget, x), __extension__ 0);
+	use(Point{ .x = 1, [0] = 2, [1 ... 2] = 3 }, _Generic(n, int: 1, default: 0));
+	[[likely]] co_yield n;
+	template for(auto x : list) use(x);
+	co_return;
+}
+
+/**
+ *
+ * @param v
+ */
+void Branch(int v) {
+	if(v) [[unlikely]] {
+		fail();
+	}
+	if(v) [[likely]] {
+		fail();
+		fail();
+	} else [[unlikely]] {
+		fail();
+	}
+	while(v) [[likely]] {
+		fail();
+	}
+	for(int i = 0; i < v; ++i) [[unlikely]] {
+		fail();
+		fail();
+	}
+	return;
+}
+
+consteval {
+	Check();
+}
+
+[[=1]] int Annotated;
+alignas(16) int Aligned;
+
+#ifdef A
+
+int a;
+
+#elifdef B
+
+int b;
+
+#endif

@@ -1,0 +1,8 @@
+struct A {
+	/// B x. y.
+	b: i32,
+}
+struct C {
+	b: i32, // B x. y.
+	z: i32,
+}

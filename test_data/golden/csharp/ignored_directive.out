@@ -1,0 +1,10 @@
+#:package Newtonsoft.Json@13.0.3
+#:package Humanizer @ 2.14.1
+#:property LangVersion=preview
+#:property Nullable =enable
+#:sdk Microsoft.NET.Sdk.Web
+#:project ../Shared/Shared.csproj
+#:package Serilog
+#:package
+
+class Program {}

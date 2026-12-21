@@ -1,0 +1,10 @@
+class A {
+	var v: Int {
+		/**
+		 * 取得
+		 */
+		get {
+			return 1
+		}
+	}
+}

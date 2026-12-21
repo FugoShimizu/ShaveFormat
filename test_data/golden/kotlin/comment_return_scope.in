@@ -1,0 +1,78 @@
+/**
+ * 分岐値に応じて処理する
+ * @param Code 分岐値
+ */
+fun Dispatch(Code: Int) {
+	/**
+	 * 処理する
+	 */
+	fun Run() {
+		return
+	}
+	when(Code) {
+		0 -> {
+			Run()
+			return
+		}
+		else -> {}
+	}
+	return
+}
+
+val MissingType = externalValue
+val ExplicitType: Int = externalValue
+
+/**
+ * 値の取得関数
+ * @return 取得した値
+ */
+fun EscapedReturn(): Int {
+	val a: Int = g()
+	return `a`
+}
+
+/**
+ * ラムダの束縛を区別する関数
+ * @return 取得した値
+ */
+fun ExplicitBinding(): Int {
+	val a: Int = g { a: Int -> a }
+	return a
+}
+
+/**
+ * 暗黙の仮引数が未確定の関数
+ * @return 取得した値
+ */
+fun UncertainBinding(): Int {
+	val it: Int = g { it }
+	return it
+}
+
+/**
+ * 非復帰の標準呼出後の返戻を検出する
+ */
+fun alpha_terminal(): Unit {
+	kotlin.system.exitProcess(0)
+	// 到達不能の返戻
+	return
+}
+
+/**
+ * 非復帰宣言の末尾を検査する
+ */
+fun AlphaNever(): kotlin.Nothing {
+	throw Error()
+	// 到達不能の返戻
+	return
+}
+
+/**
+ * 値を返す関数の末尾を検査する
+ * @return 数
+ */
+fun AlphaValue(): Int {
+	throw Error()
+	// 値の返戻
+	return 0
+}

@@ -1,0 +1,12 @@
+/**
+ * text
+ * body
+ */
+template<class T> void Alpha() {
+	return;
+}
+
+/**
+ * text
+ */
+void Beta() try {} catch(...) {}

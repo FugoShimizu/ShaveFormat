@@ -1,0 +1,95 @@
+package p
+
+// f は対応の単位と記号の分離と括弧類の空白を渡す
+func f() {
+	a() // say "hi // there" // Next // More
+	g()
+	a() // say "hi // there" // Next // More
+	g()
+	//go:generate say "hi
+	//go:generate there"
+	//go:generate Next
+	//go:generate More
+	g()
+	// say "hi
+	//go:generate there"
+	//go:generate Next
+	//go:generate More
+	g()
+	// say“hi
+	//go:generate there”
+	//go:generate Next
+	//go:generate More
+	g()
+	//go:generate echo "A B
+	// C"
+	// D
+	// E
+	g()
+	// say "hi
+	// there"
+	// Next
+	// More
+	g()
+	a() // Xa? // 」 // 甲
+	g()
+	// x‘ab ’c d’
+	// Next
+	// More
+	g()
+	// x‘ab’ c’
+	// Next
+	// More
+	g()
+	// ‘my users’ files
+	// x’
+	// Next
+	// More
+	g()
+	// users’ files
+	// Next
+	// More
+	g()
+	// it’s‘x y’
+	// Next
+	// More
+	g()
+	// Say《a b》
+	// Next
+	// More
+	g()
+	// Say〝a
+	// b〟
+	// Next
+	// More
+	g()
+	// Say„a
+	// b“
+	// Next
+	// More
+	g()
+	// Say“a“b c”d”
+	// Next
+	// More
+	g()
+	// 甲→（乙）
+	// Next
+	// More
+	g()
+	// 第１章（乙）
+	// Next
+	// More
+	g()
+	// 第１章「総則」
+	// Next
+	// More
+	g()
+	// 第１節！
+	// Next
+	g()
+	// 甲「乙
+	g()
+	// Say〝a〟b
+	g()
+	return
+}

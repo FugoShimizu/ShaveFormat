@@ -1,0 +1,6 @@
+int f(int a) {
+	return  a ??/ 
++ 1;
+}
+int  b = a ??/ 
++ 1;

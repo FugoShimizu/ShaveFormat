@@ -1,0 +1,58 @@
+package p
+
+func f() {
+	// line sentence a. line sentence b.
+	g()
+	// line newline a
+	// line newline b
+	g()
+	// line both a. line both b
+	// line both c
+	g()
+	g() // trail sentence a. trail sentence b.
+	//go:generate kept sentence a. kept sentence b.
+	g()
+	//go:generate kept newline a
+	//go:generate kept newline b
+	g()
+	//go:generate kept both a. kept both b
+	//go:generate kept both c
+	g()
+	g() //go:generate ktrail sentence a. ktrail sentence b.
+	/* block sentence a. block sentence b. */
+	g()
+	/* block newline a
+	block newline b */
+	g()
+	/* block both a. block both b
+	block both c */
+	g()
+	g() /* btrail sentence a. btrail sentence b. */
+	g() /* btrail newline a
+	btrail newline b */
+	g() /* btrail both a. btrail both b
+	btrail both c */
+	h(1, /* bin sentence a. bin sentence b. */ 2)
+	h(1, /* bin newline a
+	bin newline b */ 2)
+	/*line kb sentence a. kb sentence b. */
+	g()
+	/*line kb newline a
+	kb newline b */
+	g()
+	/*line kb both a. kb both b
+	kb both c */
+	g()
+	g() /*line kbt sentence a. kbt sentence b. */
+	g() /*line kbt newline a
+	kbt newline b */
+	g() /*line kbt both a. kbt both b
+	kbt both c */
+	h(1, /*line kbin sentence a. kbin sentence b. */ 2)
+	h(1, /*line kbin newline a
+	kbin newline b */ 2)
+	h(1, /*line kbin both a. kbin both b
+	kbin both c */ 2)
+	h(1, /* bin both a. bin both b
+	bin both c */ 2)
+}

@@ -1,0 +1,14 @@
+Unknown (*alpha)(void);
+Unknown beta();
+
+using Box = int;
+
+Box (*gamma)();
+
+/**
+ *
+ */
+void delta() {
+	Unknown (*epsilon)(void);
+	return;
+}

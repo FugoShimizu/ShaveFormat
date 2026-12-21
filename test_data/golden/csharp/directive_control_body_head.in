@@ -1,0 +1,18 @@
+class Box {
+    void Run() {
+        if (ready)
+#if ALPHA
+            Start();
+#else
+            Stop();
+#endif
+    }
+
+    void Walk() {
+        if (ready)
+#if ALPHA
+            Start();
+#endif
+        Finish();
+    }
+}

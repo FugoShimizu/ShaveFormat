@@ -1,0 +1,6 @@
+#define F(a) \
+
+struct s {
+	/** Value of a. */
+	int x;
+};

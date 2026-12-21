@@ -1,0 +1,21 @@
+class A {
+	val isLeaf: Boolean
+	/**
+	 * 葉か
+	 */
+	get() {
+		return true
+	}
+
+	val size: Int
+	/**
+	 * 大きさ
+	 */
+	get() = 1
+
+	var count: Int = 0
+	/**
+	 * 非公開
+	 */
+	private set
+}

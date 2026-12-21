@@ -1,0 +1,6 @@
+int a; // copy to C: \tmpchar b;
+long c;
+/* x */ short d; // y
+double e;
+
+#define A 1 float f;

@@ -1,0 +1,42 @@
+package app.shapes;
+
+import java.util.List;
+
+sealed interface Shape extends Comparable<Shape>, Cloneable permits Circle, Square {}
+
+record Point(int x, int y) {}
+
+@Generated(value="tool") final class Circle implements Shape {
+	/**
+	 * 円を作る
+	 */
+	Circle() {
+		super();
+		return;
+	}
+
+	/**
+	 * 形を調べる
+	 * @param value 値
+	 * @return 説明
+	 * @throws Exception 読めない場合
+	 */
+	String describe(Circle this, Object value) throws Exception {
+		assert value != null : "value";
+		try(final Reader reader = open()) {
+			reader.read();
+		}
+		if(value instanceof Point(int x, var y) && x > y) use(super.toString());
+		final List<? extends @NonNull Number> numbers = List.of();
+		final int size = switch(value) {
+		case Point p when p.x() > 0 -> 1;
+		default -> {
+			yield 0;
+		}
+		};
+		final String text = """
+			multiline
+			""", formatted = STR."size \{size}";
+		return text + formatted + numbers;
+	}
+}

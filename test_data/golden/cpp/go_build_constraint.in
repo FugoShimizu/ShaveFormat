@@ -1,0 +1,16 @@
+//go:build	linux
+#include <cstdio>
+
+int marker;
+//go:build Description
+int f(int x) { return x; }
+
+int other;
+// Description
+int g(int x) { return x; }
+
+int first;
+//
+int second;
+//go:build
+int third;

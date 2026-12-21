@@ -1,0 +1,13 @@
+/**
+ *
+ * - Parameter count:
+ */
+@Test(
+	"alpha beta gamma delta epsilon zeta eta theta lambda",
+	arguments: [1, 2, 3]
+) func alpha(count: Int) {
+	beta(count)
+	// 前の説明
+	// 後の説明
+	#expect(count > 0)
+}

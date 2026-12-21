@@ -1,0 +1,7 @@
+g(<<~A); def f(a) return y end
+  t
+A
+
+g(<<~A); begin y; rescue StandardError then end
+  t
+A

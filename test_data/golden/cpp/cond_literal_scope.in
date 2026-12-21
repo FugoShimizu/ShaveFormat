@@ -1,0 +1,95 @@
+struct Widget {};
+
+bool operator||(Widget, int);
+bool operator||(Widget, bool);
+
+struct Base {
+	Widget Total;
+};
+
+namespace N {
+	Widget Total2;
+}
+
+typedef int Count;
+
+using Ptr = int *;
+
+int Total;
+int Table[4];
+void h(Widget Total);
+bool c(int);
+
+/**
+ *
+ * @param x
+ * @return
+ */
+int f(int x) {
+	Count n = x;
+	Ptr p = &n;
+	if(n || 1) return 1;
+	if(p || 1) return 2;
+	if(Total || 1) return 3;
+	if(Table || 1) return 4;
+	if(c(x) ? 1 : n + 1) return 5;
+	auto a = x;
+	if(a || 1) return 6;
+	auto l = [&] -> bool {
+		return n || 1;
+	};
+	auto m = [n = x] -> bool {
+		return n || 1;
+	};
+	return l() + m();
+}
+
+/**
+ *
+ * @return
+ */
+int g() {
+	using namespace N;
+	return Total || 1;
+}
+
+struct Holder : Base {
+	/**
+	 *
+	 * @return
+	 */
+	bool Get() {
+		return Total || 1;
+	}
+
+	/**
+	 *
+	 * @return
+	 */
+	bool Own() {
+		return Value || 1;
+	}
+
+	int Value;
+};
+
+struct Plain {
+	/**
+	 *
+	 * @return
+	 */
+	bool Get() {
+		return Value || 1;
+	}
+
+	bool Other();
+	int Value;
+};
+
+/**
+ *
+ * @return
+ */
+bool Plain::Other() {
+	return Total || 1;
+}

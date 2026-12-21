@@ -1,0 +1,43 @@
+/**
+ * 値を更新する
+ * @param a 先の枝の条件
+ * @param c 後の枝の条件
+ * @param x 対象の値
+ */
+fun Update(a: Boolean, c: Boolean, x: Counter) {
+	if(a) {
+		g()
+	} else if(c) {
+		-x += 2
+	}
+	if(a) {
+		g()
+	} else if(c) {
+		h()
+	} else {
+		!x -= 2
+	}
+	while(a) {
+		--x *= 2
+	}
+	-x.y += 2
+	// 終了
+	return
+}
+
+/**
+ * 値を更新する
+ * @param c 枝の条件
+ */
+fun Update(c: Boolean) {
+	if(c) {
+		x
+	} += 1
+	val y = -if(c) {
+		p
+	} else {
+		q
+	} + 1
+	// 終了
+	return
+}

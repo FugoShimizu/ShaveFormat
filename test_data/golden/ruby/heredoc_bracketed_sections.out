@@ -1,0 +1,36 @@
+#
+# @param x
+# @return
+def alpha(x)
+	v = [begin
+	rescue
+		b(<<~A) end]
+  t
+A
+	return w
+end
+
+#
+# @param x
+# @return
+def beta(x)
+	v = [case x
+	in 1 then a
+	else b(<<~A) end]
+  t
+A
+	return w
+end
+
+#
+# @param x
+# @return
+def gamma(x)
+	v = [1, lambda do
+		a
+	ensure
+		b(<<~A) end]
+  t
+A
+	return w
+end

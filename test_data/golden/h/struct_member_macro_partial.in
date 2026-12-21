@@ -1,0 +1,5 @@
+struct Alpha
+{
+    int  count;
+    BETA
+};

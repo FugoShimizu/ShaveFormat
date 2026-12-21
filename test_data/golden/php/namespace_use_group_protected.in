@@ -1,0 +1,3 @@
+<?php
+use A\{D, C, @ B};
+use E\{Z,Y};

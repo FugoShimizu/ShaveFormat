@@ -1,0 +1,11 @@
+// Configure ---
+// LPC
+// Therefore
+/**
+ * Setup X
+ * \defgroup G Grp
+ * \ingroup H
+ * @{
+ * Text
+ */
+static void f() {}

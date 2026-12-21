@@ -1,0 +1,12 @@
+class Pointers {
+	/**
+	 * <summary>関数ポインタを受け取る</summary>
+	 * <param name="callback">呼出先</param>
+	 * <param name="native">外部の呼出先</param>
+	 * <param name="span">範囲</param>
+	 * <param name="slot">参照</param>
+	 */
+	unsafe void Pointers(delegate* <int,void> callback, delegate* unmanaged[Cdecl] < int, void > native, scoped Span<int> span, ref int slot) {
+		return;
+	}
+}

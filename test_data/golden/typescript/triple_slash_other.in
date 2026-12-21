@@ -1,0 +1,12 @@
+/// <reference path="a.ts" />
+///<amd-module name="m" />
+/// 通常の説明
+///
+/// <reference path="d.ts" /> 参照する。次の文
+const x: number = 1;
+/// <reference path="b.ts" />
+function f(): void {}
+function g(
+	/// <reference path="c.ts" />
+	x: number,
+): void {}

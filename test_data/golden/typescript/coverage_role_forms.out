@@ -1,0 +1,83 @@
+export { first as second };
+
+declare module "assets";
+
+interface Shape extends Base, Other { (x: number), new (x: number), area(), label }
+
+type Upper<T> = { [K in keyof T as Uppercase<K>]: T[K] };
+type Named = [first: number, second?: string];
+type Query = typeof create<string>;
+
+declare namespace Empty.Space;
+
+class Mixed extends Left, Right {}
+
+abstract class Figure<T> extends Base<T> {
+	abstract area();
+
+	/**
+	 * 位置を受け取る
+	 * @param x 位置
+	 * @param y 既定の位置
+	 */
+	constructor(private x: number, y?: number = 1) {
+		super();
+		return;
+	}
+}
+
+function overload(x: number);
+
+/**
+ * 値を生成する
+ * @return 反復子
+ */
+function* produce(): Generator<number> {
+	yield 1;
+	return;
+}
+
+/**
+ * 文の役割を並べる
+ * @param key 鍵
+ * @param box 箱
+ */
+function statements(key: string, box: object): void {
+	const named = function* gen(): Generator<number> {
+		yield 1;
+	};
+	const make = create<string>;
+	for(var index = 0 in box) use(index);
+	switch(key) {
+	case "a":
+	case "b":
+		use(named, make, (key: string));
+		break;
+	default:
+		use(key);
+		use(box);
+	}
+	switch(key) {
+	default:
+	}
+	try {
+		use(key);
+	} catch {
+		use(box);
+	}
+	try {
+		use(key);
+	} finally {
+		use(box);
+	}
+	try {
+		use(key);
+	} catch(error: unknown) {
+		use(error);
+	}
+	return;
+}
+
+declare const alpha: string;
+declare var beta: number;
+declare function gamma(): void;

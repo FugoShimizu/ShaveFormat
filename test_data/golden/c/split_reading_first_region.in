@@ -1,0 +1,8 @@
+int x = 1; // a\ 
+x = 2;
+/**
+ * 頭の分からない呼出を含む分岐
+ */
+void alpha(void) {
+	if (x) LOCK(x) beta(); else gamma();
+}

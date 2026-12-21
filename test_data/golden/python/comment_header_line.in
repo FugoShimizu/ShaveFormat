@@ -1,0 +1,17 @@
+def f():
+    try:  # t
+        g()
+    except E:  # e
+        h()
+    else:  # o
+        k()
+    finally:  # f
+        m()
+
+# ========== ASCIIと日本語 ==========
+mixed_section = 1
+# 「ASCIIと日本語」
+# 『Alpha  Beta』
+# 【日本語 と 日本語】
+# ========== 「ASCIIと日本語」 ==========
+quoted_spacing = 2

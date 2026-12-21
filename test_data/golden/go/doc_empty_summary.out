@@ -1,0 +1,14 @@
+package p
+
+// F
+func F() {}
+// A
+func A() {}
+// G
+func G() {}
+
+//
+type T int
+
+//
+var V = 1

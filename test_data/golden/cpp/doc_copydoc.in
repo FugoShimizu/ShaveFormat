@@ -1,0 +1,2 @@
+/** \copydoc g */
+int f(int a) { return a; }

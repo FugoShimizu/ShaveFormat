@@ -1,0 +1,15 @@
+g(<<~A); begin y ensure z end
+  t
+A
+
+g(<<~A); begin y; rescue then z else w ensure v end
+  t
+A
+
+g(<<~A).each do |q| y; rescue then z else w ensure v end
+  t
+A
+
+g(<<~A); begin y; rescue Foo then else w end
+  t
+A

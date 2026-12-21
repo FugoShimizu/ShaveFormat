@@ -1,0 +1,22 @@
+int; (*fp)(int);
+int; (*other)(int);
+
+int alpha;
+
+class BETA(T) { int count; };
+
+long gamma;
+
+namespace alpha {
+	int count;
+
+	class BETA(T) { long value; };
+
+	long other;
+}
+
+int epsilon;
+
+class DELTA(T) { void alpha(int count) { count * count; } };
+
+long zeta;

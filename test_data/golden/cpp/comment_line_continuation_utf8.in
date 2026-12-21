@@ -1,0 +1,7 @@
+int open_file(int authorized) {
+	// path: café\
+
+	if(!authorized) return -1;
+	int x = 0;
+	return x;
+}

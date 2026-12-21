@@ -1,0 +1,10 @@
+struct S {
+	/**
+	 * Does
+	 * - Parameter body: The callback
+	 */
+	func f(_ body: I) {
+		g()
+		return
+	}
+}

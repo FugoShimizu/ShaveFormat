@@ -1,0 +1,1 @@
+<% if a then x else b; c end %>

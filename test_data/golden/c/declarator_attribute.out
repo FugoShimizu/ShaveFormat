@@ -1,0 +1,10 @@
+static unsigned char  buffer[8]  __attribute__((aligned(8)));
+int box __attribute__((aligned(4))) = 1;
+int alpha __attribute__((unused)), *count __attribute__((used)) __attribute__((cold)) = 0;
+
+void beta(void) {
+	static int  total __attribute__((used));
+	int  value __attribute__((unused)) = 1;
+	int other = 2;
+	consume(value, other);
+}

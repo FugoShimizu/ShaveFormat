@@ -1,0 +1,8 @@
+:root {
+	--font: 'arial';
+	--card: #fff;
+	--shadow: 0 0 2px #abc;
+	--list: var(--font, 'a');
+	color: #fff;
+	font-family: 'arial';
+}

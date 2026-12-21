@@ -1,0 +1,5 @@
+// @ts-expect-error
+// @ts-expect-error
+const p: { a: string, b: string } = { a: 1, b: 2 };
+
+export {};

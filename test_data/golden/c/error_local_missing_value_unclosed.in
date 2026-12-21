@@ -1,0 +1,8 @@
+int f(void) {
+	int  x  =  ;
+	int  y  =  1, z = ;
+	return  x;
+}
+
+int g(void) {
+	return h(

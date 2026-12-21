@@ -1,0 +1,6 @@
+internal class Scene {
+	internal var alpha, beta: Node!
+}
+
+let turn: Double = -value.pi / 4.5
+node = (child() as! Node)

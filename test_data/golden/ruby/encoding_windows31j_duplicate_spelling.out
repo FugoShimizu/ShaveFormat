@@ -1,0 +1,10 @@
+# coding: windows-31j
+class C
+	#
+	# @param ‡T
+	# @param úJ
+	# @return
+	def f(‡T, úJ)
+		return [‡T, úJ, "‡T" == "úJ"]
+	end
+end

@@ -1,0 +1,136 @@
+#pragma once
+
+#if defined(__cplusplus)
+
+extern "C" {
+
+#endif
+
+int f(int a);
+
+struct S {
+	int a;
+};
+
+#if defined(__cplusplus)
+
+} // extern "C"
+
+#endif
+
+#ifdef __cplusplus
+
+// C linkage
+extern "C" { // again
+
+#endif
+
+void g();
+
+#ifdef __cplusplus
+
+}
+
+#endif
+
+/* lead */ #define GLOB "src/*.c"
+
+# // After linkage // Extra
+
+#if defined(__cplusplus)
+
+extern "C" {
+
+#endif
+
+int CALL_MODE api(int value);
+
+#if defined(__cplusplus)
+
+}
+
+#endif
+
+#ifdef __cplusplus
+
+extern "C++" { // first // second
+
+#endif
+
+int cpp_linkage();
+
+#ifdef __cplusplus
+
+} // third // fourth
+
+#endif
+
+#if defined(__cplusplus)
+
+extern R"tag(C++)tag" {
+
+#endif
+
+int raw_linkage();
+
+#if defined(__cplusplus)
+
+}
+
+#endif
+
+#ifdef __cplusplus
+
+extern "C" "++" {
+
+#endif
+
+int concatenated_linkage();
+
+#ifdef __cplusplus
+
+}
+
+#endif
+
+#ifndef ALPHA_H
+
+#define ALPHA_H
+
+#ifdef __cplusplus
+
+extern "C" {
+
+#endif
+
+#include "alpha.h"
+
+#define COUNT 3
+
+int alpha();
+
+#ifdef __cplusplus
+
+}
+
+#endif
+
+#endif
+
+#if !defined(__cplusplus)
+
+#else
+
+extern "C" {
+
+#endif
+
+int beta();
+
+#if !defined(__cplusplus)
+
+#else
+
+}
+
+#endif

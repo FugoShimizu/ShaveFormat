@@ -1,0 +1,6 @@
+/**
+ * abc
+ * @param count
+ * @return
+ */
+fun alpha(count: Int): Int = count

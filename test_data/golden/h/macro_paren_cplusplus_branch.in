@@ -1,0 +1,6 @@
+#ifdef __cplusplus
+#define COUNT 2 || 1
+#endif
+#if BETA && (GAMMA > COUNT)
+int alpha;
+#endif

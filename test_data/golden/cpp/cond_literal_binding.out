@@ -1,0 +1,267 @@
+struct Widget {};
+
+/**
+ *
+ * @return
+ */
+template<class T> int operator||(T, int) {
+	return 0;
+}
+
+/**
+ *
+ * @return
+ */
+template<class T> int operator||(T, bool) {
+	return 1;
+}
+
+int w = 0;
+
+struct S {
+	static Widget w;
+	static int x;
+};
+
+Widget S::w;
+int S::x = w || 1;
+
+namespace N {
+	Widget w;
+	extern int y;
+}
+
+int N::y = w || 1;
+Widget v;
+constexpr bool R = requires(int v) { v + 1; };
+
+/**
+ *
+ * @param c
+ * @return
+ */
+int sw(int c) {
+	Widget w;
+	switch(int w = c; c) {
+	default:
+		if(w || true) return 2;
+		break;
+	}
+	return w || 1;
+}
+
+/**
+ *
+ * @param c
+ * @return
+ */
+int sw2(int c) {
+	Widget w;
+	switch(int w = c) {
+	default:
+		break;
+	}
+	return w || 1;
+}
+
+/**
+ *
+ * @return
+ */
+int rq() {
+	return v || 1;
+}
+
+/**
+ *
+ * @param a
+ * @return
+ */
+int id(int a) {
+	return a;
+}
+
+/**
+ *
+ * @param a
+ * @return
+ */
+int bad(int a) {
+	return a + 100;
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+int (*h(int x))(int v) {
+	if(x || true) return v || 1 ? bad : id;
+	return id;
+}
+
+struct Plain {
+	Widget t;
+	int g();
+};
+
+struct Known {
+	int g();
+};
+
+int t = 0;
+
+/**
+ *
+ * @return
+ */
+int Plain::g() {
+	return t || 1;
+}
+
+/**
+ *
+ * @return
+ */
+int Known::g() {
+	return t || true;
+}
+
+struct Outer {
+	static Widget u;
+
+	struct Inner {
+		int f();
+	};
+};
+
+Widget Outer::u;
+int u = 0;
+
+/**
+ *
+ * @return
+ */
+int Outer::Inner::f() {
+	return u || 1;
+}
+
+#define MEMBER m
+
+struct Hidden {
+	Widget MEMBER;
+	int g();
+};
+
+int m = 0;
+
+/**
+ *
+ * @return
+ */
+int Hidden::g() {
+	return m || 1;
+}
+
+namespace A {
+	int q;
+
+	namespace B {
+		namespace M {
+			Widget q;
+		}
+
+		/**
+		 *
+		 * @return
+		 */
+		int f() {
+			using namespace M;
+			return q || 1;
+		}
+	}
+}
+
+/**
+ *
+ * @param w
+ * @return
+ */
+int &rf(Widget w) {
+	static int r = 1, s = 0;
+	if(w || 1) return r;
+	return s;
+}
+
+enum class E { w };
+
+struct Enumerated {
+	int g();
+
+	using enum E;
+};
+
+/**
+ *
+ * @return
+ */
+int Enumerated::g() {
+	return w || 1;
+}
+
+using Count = int;
+
+struct Base {
+	using Count = Widget;
+};
+
+struct Derived : Base {
+	Count n;
+
+	/**
+	 *
+	 * @return
+	 */
+	int f() {
+		return n || 1;
+	}
+};
+
+/**
+ *
+ * @param c
+ * @param n
+ * @return
+ */
+int neg(bool c, int n) {
+	if(c ? 1 : -n) return 1;
+	return 0;
+}
+
+int tv = 0;
+
+/**
+ *
+ * @param x
+ * @return
+ */
+auto ft(int x) -> int (*)(Widget tv) {
+	if(tv || true) return nullptr;
+	return nullptr;
+}
+
+/**
+ *
+ * @return
+ */
+int main() {
+	Plain p;
+	Known k;
+	Outer::Inner i;
+	Hidden d;
+	Enumerated e;
+	Widget q;
+	Derived dv;
+	int r = S::x + N::y * 2 + sw(0) * 4 + sw2(0) * 8 + rq() * 16 + h(0)(0) * 32 + p.g() * 64 + k.g() * 128;
+	return (r + i.f() * 3 + d.g() * 5 + A::B::f() * 7 + neg(false, 1) * 11 + rf(q) * 13 + e.g() * 17 + dv.f() * 19) % 251;
+}

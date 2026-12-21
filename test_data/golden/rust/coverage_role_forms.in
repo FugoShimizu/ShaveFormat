@@ -1,0 +1,56 @@
+extern crate alloc as heap ;
+
+use ::{ first, second };
+
+mod sibling;
+
+#[path="x.rs"]
+mod other;
+
+extern "C" {
+	static COUNTER: i32;
+
+	fn printf(format: *const u8, args: ...) -> i32;
+}
+
+extern "C";
+
+struct Unit();
+struct Buffer<const N: usize = 4> { data: [u8; N] }
+
+enum Shape {
+	Point { x: i32 },
+	Pair(i32),
+	Empty = 1,
+}
+
+trait Draw {
+	fn draw();
+}
+
+impl Draw for Unit;
+
+type Callback = fn(i32) -> i32;
+type Duration = ::Duration;
+
+/**
+ * 役割の並びを確かめる
+ * # Arguments
+ * * `value` - 値
+ */
+fn roles(value: Option<i32>) {
+	let data = [0; 4];
+	let later;
+	let Some(inner) = value else {
+		return;
+	};
+	match inner {
+		number if number>0 => run(number),
+		..=0 => run(0),
+		5.. => run(5),
+		_ => run(data[0])
+	}
+	later = ::std::Duration::default();
+	run(later);
+	return;
+}

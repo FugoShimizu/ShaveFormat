@@ -1,0 +1,24 @@
+class A {
+	/** 和 */
+	int add(
+		// 前
+		int a,
+		// 中
+		int m,
+		/** 次 */
+		int b,
+		// 後
+		int c
+	) {
+		return a + b;
+	}
+
+	int sub(
+		// 前
+		int a,
+		/** 次 */
+		int b
+	) {
+		return a - b;
+	}
+}

@@ -1,0 +1,18 @@
+def alpha(x)
+v = [begin; rescue; b(<<~A) end]
+  t
+A
+w
+end
+def beta(x)
+v = [case x; in 1 then a; else b(<<~A) end]
+  t
+A
+w
+end
+def gamma(x)
+v = [1, lambda do; a; ensure; b(<<~A); end]
+  t
+A
+w
+end

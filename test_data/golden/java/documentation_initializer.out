@@ -1,0 +1,25 @@
+class A {
+	// 静的
+	static {
+		load();
+	}
+
+	// 通常
+	static {
+		next();
+	}
+
+	// 実体
+	{
+		init();
+	}
+
+	// 通常の実体
+	{
+		reset();
+	}
+
+	{
+		clear();
+	}
+}

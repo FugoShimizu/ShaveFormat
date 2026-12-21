@@ -1,0 +1,14 @@
+while 1.. do
+	x
+	y
+end
+
+until 1.. do
+	x
+	y
+end
+
+if 1.. then
+	x
+	y
+end

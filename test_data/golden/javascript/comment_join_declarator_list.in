@@ -1,0 +1,8 @@
+let // e
+v = 1, w = 2;
+export // f
+const p = 1, q = 2;
+let // g
+m = 1,
+	n = 2;
+v++; w++; m++; n++;

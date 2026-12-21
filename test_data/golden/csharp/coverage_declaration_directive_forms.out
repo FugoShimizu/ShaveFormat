@@ -1,0 +1,83 @@
+#! /usr/bin/env dotnet
+#define TRACE
+
+#undef DEBUG
+
+#nullable enable
+
+extern alias Legacy;
+
+using System;
+
+[assembly: AssemblyVersion("1.0")]
+
+namespace App.Shapes;
+
+#region Shapes
+
+#if !DEBUG
+
+#warning "release"
+
+#elif TRACE
+
+#error "trace"
+
+#else
+
+#line 10
+
+#endif
+
+#endregion
+
+class Derived(int size) : Base(size) {
+	/**
+	 * <summary>寸法を受け取る</summary>
+	 * <param name="width">幅</param>
+	 * <param name="height">高さ</param>
+	 */
+	public Derived(int width, int height) : this(width) {
+		return;
+	}
+
+	/**
+	 * <summary>参照を返す</summary>
+	 * <param name="items">要素</param>
+	 * <returns>先頭の参照</returns>
+	 */
+	[return: NotNull] ref int Slot(int[] items) {
+		return ref items[0];
+	}
+
+	/**
+	 * <summary>明示的に実装する</summary>
+	 */
+	void IShape.Draw() {
+		return;
+	}
+}
+
+static class Extensions {
+	/**
+	 * <summary>長さを返す</summary>
+	 * <param name="text">対象</param>
+	 * <returns>長さ</returns>
+	 */
+	public static int Size(this string text) {
+		return text.Length;
+	}
+
+	extension(string text) {
+		public bool IsEmpty => text.Length == 0;
+	}
+}
+
+class Tagged {
+	#if TRACE
+	[Serializable]
+	#endif
+	int value;
+}
+
+record Point(int X) : Base(X);

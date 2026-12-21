@@ -1,0 +1,6 @@
+export function t(): number {
+	const x = 1; // @ts-expect-error
+	function k() {}
+	k();
+	return x;
+}

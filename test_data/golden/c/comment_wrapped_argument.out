@@ -1,0 +1,19 @@
+/**
+ * 呼出の例の関数
+ */
+void Example() {
+	Call(
+		FirstArgument,
+		// about second
+		SecondArgument,
+		ThirdArgument
+	// after third
+	);		// after call
+	return;
+}
+
+enum Box {
+	Alpha, ///< First ///< Next
+	Beta, //!< Middle //!< Continue
+	Gamma ///< Last ///< Finish
+};

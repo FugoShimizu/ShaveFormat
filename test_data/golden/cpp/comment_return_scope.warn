@@ -1,0 +1,2 @@
+16:2: Violation: Add the required comment before this `return`
+27:2: Violation: Remove the unreachable trailing `return`

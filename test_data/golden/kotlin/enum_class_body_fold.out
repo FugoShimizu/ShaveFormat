@@ -1,0 +1,100 @@
+enum class Color { Red, Green }
+enum class Level(val code: Int) { Low(1), High(2) }
+
+enum class Mode {
+	On,
+	Off;
+
+	/**
+	 *
+	 */
+	fun f() {}
+}
+
+enum class Op(val code: Int) {
+	Plus(1) {
+		/**
+		 *
+		 */
+		override fun g() {}
+	},
+
+	Minus(2);
+
+	/**
+	 *
+	 */
+	open fun g() {}
+}
+
+enum class Store {
+	Empty;
+
+	val size: Int = 0
+}
+
+enum class NoEntries {
+	;
+	/**
+	 *
+	 */
+	fun f() {}
+}
+
+enum class OneEntry {
+	Alpha;
+
+	/**
+	 *
+	 */
+	fun f() {}
+}
+
+enum class Empty { ; }
+enum class Bare {}
+
+enum class FieldOnly {
+	;
+	val count = 1
+}
+
+enum class Companion {
+	;
+	companion object {
+		val count = 1
+	}
+}
+
+enum class Pair {
+	Alpha,
+	Beta;
+
+	/**
+	 *
+	 */
+	fun f() {}
+}
+
+enum class Trail { Alpha, Beta; }
+enum class Inline { Alpha /* note */; }
+enum class Ended { Alpha; } // note
+
+enum class Noted {
+	Alpha /* note */;
+
+	/**
+	 *
+	 */
+	fun f() {}
+}
+
+enum class Marked {
+	Alpha; // note
+
+	/**
+	 *
+	 */
+	fun f() {}
+}
+
+enum class Tail { Alpha, Beta }

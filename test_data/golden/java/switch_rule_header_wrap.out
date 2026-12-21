@@ -1,0 +1,14 @@
+class A {
+	/**
+	 *
+	 * @param x
+	 * @return
+	 */
+	int f(int x) {
+		return switch(x) {
+		case 1 -> alphaValueLongName +
+		betaValueLongName;
+		default -> 0;
+		};
+	}
+}

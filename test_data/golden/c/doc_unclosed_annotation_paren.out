@@ -1,0 +1,8 @@
+/**
+ * CHECK-LABEL: @pick(
+ * @param a
+ * @return
+ */
+int pick(int a) {
+	return a;
+}

@@ -1,0 +1,6 @@
+begin
+	x
+rescue c(<<~E) => e # k
+  t
+E
+end

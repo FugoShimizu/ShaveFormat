@@ -1,0 +1,34 @@
+/**
+ * インクルードの前の検査
+ * @param a
+ * @param b
+ */
+void Before(int a, int b) {
+	assert(a + b > 0 && a);
+	return;
+}
+
+#include "common.h"
+
+/**
+ * 未読のインクルードの後の検査
+ * @param a
+ * @param b
+ */
+void Unread(int a, int b) {
+	assert(a+b>0&&a);
+	assert(a + b);
+	return;
+}
+
+#undef assert
+
+/**
+ * 取消の後の検査
+ * @param a
+ * @param b
+ */
+void Cancelled(int a, int b) {
+	assert(a + b > 0 && a);
+	return;
+}

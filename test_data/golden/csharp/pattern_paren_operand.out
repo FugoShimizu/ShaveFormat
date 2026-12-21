@@ -1,0 +1,97 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Alpha(object item, bool flag) {
+		return (item is null) || flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Beta(object item, bool flag) {
+		return (item is not null) && flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Gamma(int count, bool flag) {
+		return count is > 0 || flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Delta(object item, bool flag) {
+		return item is int number || flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Epsilon(object item, bool flag) {
+		return flag || item is null;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	bool Zeta(object item, bool flag) {
+		return flag || (item is null) || flag;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Eta(object item) {
+		return item is (1 | 2);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Theta(object item) {
+		return item is (true && false);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Iota(object item) {
+		return item is not (1 | 2);
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Kappa(object item) {
+		return item is 1 + 2;
+	}
+}

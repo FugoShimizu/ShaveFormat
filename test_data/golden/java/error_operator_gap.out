@@ -1,0 +1,5 @@
+class Box {
+	void alpha(int count) {
+		count ++alpha;
+	}
+}

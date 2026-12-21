@@ -1,0 +1,10 @@
+try:
+	$
+	omega()
+except Gamma:
+	$
+	delta()
+finally:
+	epsilon()
+
+omega()

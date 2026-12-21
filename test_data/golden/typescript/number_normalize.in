@@ -1,0 +1,4 @@
+const alpha = 42n;
+const beta = 0xfen;
+const count = 0b101n;
+const value = 0o17n;

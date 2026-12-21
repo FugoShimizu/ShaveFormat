@@ -1,0 +1,11 @@
+int g;
+
+/**
+ * Doc
+ * <b 。 x>y
+ * @param a
+ * @return
+ */
+int f(int a) {
+	return a;
+}

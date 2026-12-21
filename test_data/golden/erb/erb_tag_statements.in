@@ -1,0 +1,5 @@
+<% def alpha; end %>
+<p>x</p><% def beta; 1; end %>
+<% a = 1
+b = 2 %>
+<%= a+b %>

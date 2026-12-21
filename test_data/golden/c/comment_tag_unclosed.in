@@ -1,0 +1,10 @@
+int f(void);
+// <b 。 x
+int a;
+int g; // x<yの時に返す。
+// n<mなら真。偽なら続ける。
+int b;
+// i <jの時。次へ。
+int c;
+// a<b なら真。偽。
+int d;

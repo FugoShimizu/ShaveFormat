@@ -1,0 +1,7 @@
+a.each do
+  x
+rescue c(<<~E)
+  t
+E
+  ; # k
+end

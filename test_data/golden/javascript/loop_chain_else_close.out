@@ -1,0 +1,13 @@
+/**
+ * 連鎖の後の節の閉じの段
+ */
+function f() {
+	if(ready) {
+		for(
+			const entry of collected_entries_of_group
+		) while(entry.next) advance(entry);
+	} else {
+		act(first_argument, second_argument);
+	}
+	return;
+}

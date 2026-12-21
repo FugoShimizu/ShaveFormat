@@ -1,0 +1,5 @@
+11:2: Violation: Add the required comment before this `return`
+17:2: Review: Inline immediately returned variable a
+24:2: Review: Inline immediately returned variable a
+58:2: Violation: Remove the unreachable trailing `return`
+65:2: Violation: Remove the unreachable trailing `return`

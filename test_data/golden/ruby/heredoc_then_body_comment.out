@@ -1,0 +1,6 @@
+if c(<<~E) # k
+  t
+E
+	y
+	z
+end

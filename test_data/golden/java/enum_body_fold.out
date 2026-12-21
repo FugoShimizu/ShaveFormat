@@ -1,0 +1,91 @@
+enum Color { RED, GREEN }
+enum Level { LOW(1), HIGH(2) }
+
+enum Mode {
+	ON,
+	OFF;
+
+	/**
+	 *
+	 */
+	void f() {}
+}
+
+enum Op {
+	PLUS(1) {
+		/**
+		 *
+		 */
+		void g() {}
+	},
+
+	MINUS(2);
+
+	/**
+	 *
+	 */
+	void g() {}
+}
+
+enum Store {
+	EMPTY;
+
+	int size = 0;
+}
+
+enum NoEntries {
+	;
+	/**
+	 *
+	 */
+	void f() {}
+}
+
+enum OneEntry {
+	Alpha;
+
+	/**
+	 *
+	 */
+	void f() {}
+}
+
+enum Empty { ; }
+enum Bare {}
+
+enum FieldOnly {
+	;
+	int count = 1;
+}
+
+enum Pair {
+	ALPHA,
+	BETA;
+
+	/**
+	 *
+	 */
+	void f() {}
+}
+
+enum Trail { ALPHA, BETA; }
+enum Inline { ALPHA /* note */; }
+enum Ended { ALPHA; } // note
+
+enum Noted {
+	ALPHA /* note */;
+
+	/**
+	 *
+	 */
+	void f() {}
+}
+
+enum Marked {
+	ALPHA; // note
+
+	/**
+	 *
+	 */
+	void f() {}
+}

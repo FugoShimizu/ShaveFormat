@@ -1,0 +1,40 @@
+/**
+ * 値を求める
+ * @param a 加える値
+ * @param c 枝の条件
+ * @param s 範囲
+ */
+fun Update(a: Int, c: Boolean, s: IntRange) {
+	val v1 = -if(c) {
+		p
+	} else {
+		q
+	} as T
+	val v2 = a + if(c) {
+		x
+	} else {
+		y
+	} is T
+	val v3 = a + if(c) {
+		x
+	} else {
+		y
+	} in s
+	val v4 = a + if(c) {
+		x
+	} else {
+		y
+	} !in s
+	val v5 = -if(c) {
+		p
+	} else {
+		q
+	} as? T
+	val v6 = a + if(c) {
+		x
+	} else {
+		y
+	} !is T
+	// 終了
+	return
+}

@@ -1,0 +1,29 @@
+while c
+  # own
+  ;
+end
+until c
+  # own
+  ; # k
+end
+if c
+  z
+elsif d
+  # own
+  ;
+end
+case x
+when 1
+  # own
+  ;
+when 2
+  z
+end
+begin
+  z
+rescue
+  # own
+  ;
+ensure
+  z
+end

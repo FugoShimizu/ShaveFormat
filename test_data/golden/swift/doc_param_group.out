@@ -1,0 +1,7 @@
+/**
+ * Adds
+ * - Parameter a: First
+ * - Parameter b: Second
+ * - Parameter c:
+ */
+func add(a: Int, b: Int, c: Int) {}

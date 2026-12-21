@@ -1,0 +1,10 @@
+module;
+#include <vector>
+export module Shapes.Round : Circle;
+import <string>;
+
+import : Base;
+export int Area(int r);
+export { int Perimeter(int r); }
+module : private;
+int Hidden;

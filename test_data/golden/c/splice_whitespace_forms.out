@@ -1,0 +1,8 @@
+int a; /* copy to C: \tmp\ */
+char b;
+long c; /* x *\ */ // / short d; /* y
+double e;
+
+#define A 1 \  
+
+float f;

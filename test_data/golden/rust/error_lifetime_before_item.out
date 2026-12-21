@@ -1,0 +1,4 @@
+'a, fn g() {
+	let y = 2;
+	return;
+}

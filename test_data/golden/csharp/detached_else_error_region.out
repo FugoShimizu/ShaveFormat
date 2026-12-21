@@ -1,0 +1,18 @@
+class A {
+	int F(int t) {
+		#if X
+		if(t > 0) return ComputeFastPathWithLongName(
+			firstArgumentValue,
+			secondArgumentValue,
+			thirdArgumentValue,
+			fourthValue,
+			fifthValue,
+			sixth
+		);
+		else
+		#endif
+		{
+			return t;
+		}
+	}
+}

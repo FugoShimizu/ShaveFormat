@@ -1,0 +1,25 @@
+class Box {
+	bool Alpha(int item, bool flag) {
+		return (item is > 0 and < 10) == flag;
+	}
+
+	int Beta(object item) {
+		return (item is Box) ? 1 : 0;
+	}
+
+	int Gamma(object item) {
+		return (item is null or Box) ? 1 : 0;
+	}
+
+	bool Delta(object item, bool flag) {
+		return (item is Box) || flag;
+	}
+
+	bool Epsilon(object item, bool flag) {
+		return (item is null) == flag;
+	}
+
+	bool Zeta(object item) {
+		return (item is Box.Empty) is bool;
+	}
+}

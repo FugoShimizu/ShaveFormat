@@ -1,0 +1,16 @@
+/**
+ *
+ */
+func alpha() {
+	var a
+	var b: Int = 1
+	print(a, b)
+	return
+}
+
+struct Box {
+	var a
+	var b: Int = 1
+	var c: Int
+	var d: Int
+}

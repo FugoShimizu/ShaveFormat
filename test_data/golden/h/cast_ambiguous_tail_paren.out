@@ -1,0 +1,8 @@
+/**
+ *
+ * @param s
+ * @return
+ */
+int f(int s) {
+	return s - ((short)(y)) + (short)x * (short)(y);
+}

@@ -1,0 +1,15 @@
+namespace Alpha {
+	#line 11 "a.txt"
+
+	[Beta]
+	#line default
+	[Gamma("x")] public partial class Box {
+		int count;
+	}
+}
+
+[Delta]
+#line default
+class Item {
+	int size;
+}

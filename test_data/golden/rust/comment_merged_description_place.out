@@ -1,0 +1,9 @@
+use std::io;
+
+/**
+ * a
+ * merged
+ * # Arguments
+ * * `n` - x
+ */
+fn f(n: i32) {}

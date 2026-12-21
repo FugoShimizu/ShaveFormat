@@ -1,0 +1,14 @@
+class Box {
+	bool Alpha(int e) {
+		return e  is 1 < 2;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="e"></param>
+	 * <returns></returns>
+	 */
+	bool Beta(int e) {
+		return e is 1 << 2;
+	}
+}

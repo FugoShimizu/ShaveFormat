@@ -1,0 +1,19 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="count"></param>
+	 */
+	void Alpha(object item, int count) {
+		Use(count is 1 + 2 + 3);
+		Use(count is 1 * 2 + 3);
+		Use(count is (1 + 2) * 3);
+		Use(item is "a" + "b" + "c");
+		Use(item is Box<Alpha> beta);
+		Use(item is int or string);
+		Use(count is > 0 and < 10);
+		Use(item is not null);
+		Use(count is A.B or C.D);
+		return;
+	}
+}

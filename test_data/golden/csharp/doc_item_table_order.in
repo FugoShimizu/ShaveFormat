@@ -1,0 +1,17 @@
+class Box {
+	/**
+	 * <permission cref="Box">権限</permission>
+	 * <exception cref="E">失敗</exception>
+	 * <value>値</value>
+	 * <returns>結果</returns>
+	 * <param name="b">後の値</param>
+	 * <typeparam name="T">型</typeparam>
+	 * <example>例</example>
+	 * <remarks>補足</remarks>
+	 * <param name="a">先の値</param>
+	 * <summary>値を返す</summary>
+	 */
+	T F<T>(T a, T b) {
+		return a;
+	}
+}

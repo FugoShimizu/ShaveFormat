@@ -1,0 +1,2 @@
+const char *text = "‚±‚ñ‚É‚¿‚Í\n";
+const char *note = "Résumé\n";

@@ -1,0 +1,41 @@
+class Box {
+	bool Alpha(object item, bool flag) {
+		return (item is null) || flag;
+	}
+
+	bool Beta(object item, bool flag) {
+		return (item is not null) && flag;
+	}
+
+	bool Gamma(int count, bool flag) {
+		return (count is > 0) || flag;
+	}
+
+	bool Delta(object item, bool flag) {
+		return (item is int number) || flag;
+	}
+
+	bool Epsilon(object item, bool flag) {
+		return flag || (item is null);
+	}
+
+	bool Zeta(object item, bool flag) {
+		return flag || (item is null) || flag;
+	}
+
+	bool Eta(object item) {
+		return item is (1 | 2);
+	}
+
+	bool Theta(object item) {
+		return item is (true && false);
+	}
+
+	bool Iota(object item) {
+		return item is not (1 | 2);
+	}
+
+	bool Kappa(object item) {
+		return item is (1 + 2);
+	}
+}

@@ -1,0 +1,8 @@
+const A = () => (
+	<div>
+		{
+			// note
+		}
+		<span>x</span>
+	</div>
+);

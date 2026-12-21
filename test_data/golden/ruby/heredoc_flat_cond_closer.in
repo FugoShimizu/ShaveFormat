@@ -1,0 +1,2 @@
+f(<<~A); if x; a; b; end
+A

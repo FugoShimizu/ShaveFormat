@@ -1,0 +1,16 @@
+y = "it's \"q\""
+z = r"a\d"
+w = f'{v} \n'
+x = f"{d['key']}"
+m = f"hi {n}"
+b = b"bytes"
+r = r"\d+"
+
+f("//\"")
+
+a = "a'b"
+b = "a'b"
+
+async def alpha(value):
+	result = Box(text=f'{{"a": {{"b": {{"c": "d", "e": {value}}}}}}}')
+	return
