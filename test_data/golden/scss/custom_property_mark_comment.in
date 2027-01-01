@@ -1,0 +1,8 @@
+.alpha{--beta//gamma
+:-->/*delta*/;color:red}
+.alpha{--beta/*gamma*/:-->/*}*/;color:red}
+.alpha{--beta//gamma
+: {delta:zeta;
+theta:iota;};color:red}
+.alpha{--beta: //gamma
+1px;color:red}

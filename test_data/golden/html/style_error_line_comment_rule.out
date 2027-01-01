@@ -1,0 +1,16 @@
+<style>
+	.alpha {
+		color: red;
+	}
+
+	.beta ! gamma {
+		color: blue;
+	}
+
+	// alpha,
+.delta {color:red;}
+
+	.epsilon {
+		color: blue;
+	}
+</style>

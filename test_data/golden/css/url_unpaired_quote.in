@@ -1,0 +1,2 @@
+.a{b:url(data:x,a'b);c:d}
+.e{f:url(a b"c);g:url(h'i);j:url(k'l)}

@@ -1,0 +1,19 @@
+auto a = [&known = peers] {
+	return known;
+};
+
+auto b = [=, &known = peers] {
+	return known;
+};
+
+auto c = [this, &known = peers, other, count = 1] {
+	return known;
+};
+
+auto d = [&known = *peers, item = &peers] {
+	return known;
+};
+
+auto e = [&known] {
+	return known;
+};

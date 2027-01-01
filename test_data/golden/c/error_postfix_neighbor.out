@@ -1,0 +1,3 @@
+void alpha(int count) {
+	count++ beta;
+}

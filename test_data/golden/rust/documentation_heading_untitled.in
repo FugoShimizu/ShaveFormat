@@ -1,0 +1,11 @@
+/// # 
+/// ```
+fn alpha(count: i32) {}
+
+/// #
+/// a
+fn beta(count: i32) {}
+
+/// #。
+/// a
+fn gamma(count: i32) {}

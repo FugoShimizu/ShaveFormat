@@ -1,0 +1,10 @@
+type Expression = `\${{${string}}}`;
+type Line = `a\n${number}`;
+
+const alpha = `${d}
+
+${x}`;
+
+const beta = `a ${d}
+
+${x}`;

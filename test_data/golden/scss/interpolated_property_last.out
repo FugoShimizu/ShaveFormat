@@ -1,0 +1,9 @@
+$alpha: "x";
+
+.beta {
+	margin-#{$alpha}: 1px;
+}
+
+.gamma {
+	--#{$alpha}: 2px;
+}

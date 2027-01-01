@@ -1,0 +1,15 @@
+struct Engine {
+	void Export(int value);
+};
+
+void Before(Engine *engine, int *count) {
+	engine->Export((*count));
+}
+
+#include "unread.h"
+
+void After(Engine *engine, Graph &graph, int *count) {
+	engine->Export((*count));
+	graph.Write((*count), 1);
+	Export((*count));
+}

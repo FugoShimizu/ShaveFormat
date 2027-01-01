@@ -1,0 +1,32 @@
+/**
+ * Adds
+ * @return
+ */
+function alpha() {
+	return 1;
+}
+
+/**
+ * Begins
+ * Ends
+ */
+function beta() {}
+/**
+ * Keeps
+ */
+function gamma() {}
+
+/**
+ *
+ * @param a
+ */
+function outer(a) /* detail */ {
+	/**
+	 *
+	 * @param x
+	 */
+	function inner(x) {}
+	return;
+}
+
+next();

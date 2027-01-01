@@ -1,0 +1,14 @@
+BEGIN
+class Texts;
+void  show(Texts* a);
+
+BEGIN
+class QTexts;
+void  show(QTexts* a);
+
+BEGIN
+enum class QTextsWidget;
+void  find(QTextsWidget* a) {
+  QTextsWidget* b;
+  show( b );
+}

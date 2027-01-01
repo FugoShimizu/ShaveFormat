@@ -1,0 +1,25 @@
+class Box {
+	bool Alpha(int count, bool flag) {
+		return (count is > 0) ? flag : !flag;
+	}
+
+	bool Beta(int count) {
+		return (count is > 5) is bool;
+	}
+
+	object Gamma(int count) {
+		return (count is >= 5) as object;
+	}
+
+	bool Delta(int count, bool flag) {
+		return flag && (count is < 0) || !flag;
+	}
+
+	void Epsilon(object e, bool b, int a, int c, bool x) {
+		Use(e  is > a ? b : c);
+		Use(e  is > 5 is bool);
+		Use(e  is > 5 as object);
+		Use(x  &&  e is > a ? b : c);
+		Use( e  is > a..b);
+	}
+}

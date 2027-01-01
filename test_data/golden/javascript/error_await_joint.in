@@ -1,0 +1,4 @@
+async function F() {
+await
+g())
+}

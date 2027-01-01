@@ -1,0 +1,26 @@
+<script>
+	document.write("<script src='a.js'><\/script>");
+// -->
+</script>
+<script>// <!--
+document.write( "<script src='a.js'><\/script>" );
+--></script>
+<p class="a">x</p>
+<script>
+	let y = ; // a
+
+	f("<script>");
+</script>
+<script>
+// <!-- a
+document.write("<script src='a.js'><\/script>");
+var x = 3;
+while(x-->0) f(x);
+</script>
+<p>a</p>
+<script>
+f(/* <!-- */ 1, "<script>"
+// -->
+);
+g("<script>");
+</script>

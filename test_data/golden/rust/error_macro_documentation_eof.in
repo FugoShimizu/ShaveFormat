@@ -1,0 +1,5 @@
+macro_rules!alpha{()=>{///説明
+    }}
+
+
+!{{beta!struct Gamma

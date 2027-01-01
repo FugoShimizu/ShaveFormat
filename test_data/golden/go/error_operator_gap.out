@@ -1,0 +1,31 @@
+package box
+
+func alpha(count int) {
+	count ++alpha
+}
+
+func beta(gamma int) {
+	alpha(gamma)
+	gamma ++alpha
+	/* 次の
+	 * 呼出 */ ;
+	alpha(gamma)
+}
+
+func delta(gamma int) {
+	alpha(gamma)
+	alpha(
+		epsilonEpsilonEpsilonEpsilonEpsilonEpsilon,
+		zetaZetaZetaZetaZetaZetaZetaZetaZetaZeta,
+		/* 次の
+		 * 値 */ etaEtaEtaEtaEtaEtaEtaEtaEtaEtaEtaEta theta,
+	)
+	alpha(gamma beta) /* 次の
+	 * 呼出 */ ;
+}
+
+func zeta(eta int) {
+	for theta := 0 @ 1; theta < eta; theta++ {
+		alpha(theta)
+	}
+}

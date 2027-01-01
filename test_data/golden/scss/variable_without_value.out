@@ -1,0 +1,15 @@
+$alpha:;
+$beta: 1;
+
+.a {
+	$gamma:;
+	d: e;
+}
+
+$色: 1px;
+$beta色: 2px;
+
+.b {
+	width: $色;
+	height: f($beta色);
+}

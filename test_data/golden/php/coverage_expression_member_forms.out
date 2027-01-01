@@ -1,0 +1,62 @@
+<?php
+namespace App;
+
+include "a.php";
+include_once "b.php";
+require "c.php";
+require_once "d.php";
+
+trait Greets {
+	use Hello, World {
+		Hello::greet insteadof World;
+		World::greet as protected wave;
+		Hello::wave insteadof World, Other, \Extra\Wave;
+		Hello::close as final;
+		World::open as final shut;
+		print as protected list;
+		World::close as match;
+	}
+
+	const static = 1;
+	const int final = 2;
+
+	var $legacy;
+
+	public string $name {
+		get => strtoupper($this->name);
+	}
+}
+
+/**
+ * 式の形を並べる
+ * @param int|string $value 値
+ * @param array $items 要素
+ * @return never 戻らない
+ */
+function forms(int|string $value, array $items): never {
+	$copy = clone $value;
+	$quiet = @file_get_contents("x");
+	$safe = $value?->name;
+	$first = $value{0};
+	$last = $items[0]{$first + 1};
+	list($copy,,) = $items;
+	list(, $last) = $items;
+	print "x";
+	$listing = `ls`;
+	$total = `wc {$listing} {$listing}`;
+	$callable = strlen(...);
+	$partial = str_replace(?, "b", $value);
+	namespace\helper(...$items);
+	exit(1);
+}
+
+/**
+ *
+ * @param $g
+ */
+function h($g = fn() => 1) {}
+
+$o->__halt_compiler();
+$o?->__halt_compiler();
+
+echo 42;

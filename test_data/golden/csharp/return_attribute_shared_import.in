@@ -1,0 +1,53 @@
+using System.Diagnostics.CodeAnalysis;
+
+abstract class Caller {
+	public abstract class Inner {
+		[DoesNotReturn] public abstract void Halt();
+
+		/**
+		 * <summary>外側の型と同じ取込が指す標準の属性</summary>
+		 */
+		public void CallHalt() {
+			Halt();
+		}
+	}
+
+	[DoesNotReturn] public abstract void Stop();
+
+	/**
+	 * <summary>取り込んだ標準の属性</summary>
+	 */
+	public void CallStop() {
+		Stop();
+	}
+}
+
+namespace Near {
+	using Own;
+
+	abstract class First {
+		[DoesNotReturn] public abstract void Short();
+
+		/**
+		 * <summary>近い範囲で取り込んだ属性</summary>
+		 */
+		public void CallShort() {
+			Short();
+		}
+	}
+
+	abstract class Second {
+		[DoesNotReturn] public abstract void Long();
+
+		/**
+		 * <summary>前の型と同じ取込が指す属性</summary>
+		 */
+		public void CallLong() {
+			Long();
+		}
+	}
+}
+
+namespace Own {
+	class DoesNotReturnAttribute : System.Attribute {}
+}

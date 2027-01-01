@@ -1,0 +1,143 @@
+class T {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 */
+	void F(int a) {
+		if(a == 1) {
+			int x = 1;
+		}
+		return;
+	}
+}
+
+class T {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 */
+	void F(int a) {
+		if(a == 1) {
+			/**
+			 * <summary></summary>
+			 */
+			void Local() {}
+		}
+		return;
+	}
+}
+
+class A {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 * <param name="b"></param>
+	 * <param name="c"></param>
+	 */
+	void f(bool a, bool b, bool c) {
+		if(a) {
+			if(b) x();
+			else if(c) y();
+		} else z();
+		if(a) {
+			if(b) x();
+		} else z();
+		if(a) x();
+		else if(b) y();
+		else z();
+		if(a) {
+			using(b) while(c) {
+				x();
+				y();
+			}
+		} else z();
+		return;
+	}
+}
+
+class A {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 * <param name="b"></param>
+	 */
+	void f(bool a, bool b) {
+		if(a) {
+			if(b) x();
+			else y();
+		}
+		while(a) {
+			do x();
+			while(b);
+		}
+		if(a) x();
+		else {
+			do y();
+			while(b);
+		}
+		if(a) if(b) {} else {}
+		if(a) if(b) {} else {}
+		if(a) do {} while(b);
+		if(a) do {} while(b);
+		return;
+	}
+}
+
+class C {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 * <param name="b"></param>
+	 */
+	void F(bool a, bool b) {
+		if(a) if(b) {
+			int x = Read(), /* first */ y = Read();
+			/* second */ Use(x, y);
+		}
+		return;
+	}
+}
+
+class Registry {
+	/**
+	 * <summary></summary>
+	 * <param name="SourceText"></param>
+	 * <param name="Position"></param>
+	 * <param name="LanguageMode"></param>
+	 * <param name="Handlers"></param>
+	 */
+	void Register(string SourceText, int Position, int LanguageMode, System.Collections.Generic.List<int> Handlers) {
+		if(
+			Position < SourceText.Length && SourceText[Position] != '\n' &&
+			ShouldBreakAfterExpandedBrace("\n}", SourceText.Substring(Position), LanguageMode)
+		) Handlers.Add(Position);
+		return;
+	}
+}
+
+class Labels {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 * <param name="y"></param>
+	 */
+	void Run(bool a, int[] y) {
+		if(a) {
+		b:
+			Call(1, 2);
+		}
+		while(a) {
+		c:
+			if(a) goto c;
+		}
+		while(true) {
+		d:
+			Call(3, 4);
+		}
+		foreach(int x in y) {
+		e:
+			Call(x, 0);
+		}
+		if(a) Call(5, 6);
+	}
+}

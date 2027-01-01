@@ -1,0 +1,57 @@
+class Alpha {
+	var beta = 1
+	#if GAMMA
+	/* delta */ var epsilon = 1
+	#endif
+	/* zeta */ }
+
+func eta() -> Int {
+	theta()
+	#if IOTA
+	return 1
+	#endif
+	/* kappa */ }
+
+func lambda() {
+	#if MU
+	nu()
+	#if XI
+	omicron()
+	#endif
+	/* pi */ #endif
+	if rho {
+		sigma()
+		#if TAU
+		upsilon()
+		#endif
+		/* phi */ } else { chi() }
+}
+
+func psi() {
+	switch omega {
+	case 1: alpha()
+	#if BETA
+	gamma()
+	#endif
+	/* delta */ case 2: epsilon()
+	default: zeta()
+	}
+}
+
+let eta = {
+	theta()
+	#if IOTA
+	kappa()
+	#endif
+	/* lambda */ }
+
+func tau() {
+	#if UPSILON
+	#endif
+	/* phi */ /* chi */ { psi() }()
+	#if OMEGA
+	#else
+	/* alpha */
+	/* beta */ { gamma() }()
+	#endif
+}

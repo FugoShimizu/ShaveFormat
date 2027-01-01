@@ -1,0 +1,9 @@
+fn alpha() {
+	let  beta=1
+	let gamma = 2;
+	delta(gamma);
+}
+
+}
+
+static EPSILON: i32 = 3;

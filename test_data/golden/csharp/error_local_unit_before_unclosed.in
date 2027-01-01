@@ -1,0 +1,18 @@
+class A
+{
+	void F()
+	{
+		int  y  =  1 1;
+		int  z  =  2;
+	}
+}
+
+class B
+{
+	void H()
+	{
+		if (x)
+		{
+		return;
+	}
+}

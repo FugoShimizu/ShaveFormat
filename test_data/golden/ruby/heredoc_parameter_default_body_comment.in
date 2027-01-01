@@ -1,0 +1,11 @@
+def f(a = <<~E)
+  t
+E
+  # own
+end
+def g(a = <<~E)
+  t
+E
+  # own
+  ;
+end

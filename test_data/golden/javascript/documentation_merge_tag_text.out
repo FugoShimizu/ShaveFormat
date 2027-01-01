@@ -1,0 +1,20 @@
+x();
+
+/**
+ * Doc
+ * @see foo
+ */
+function f() {}
+/**
+ * Run
+ * @b
+ */
+function g() {}
+/**
+ *
+ * @param b
+ * @param: b text
+ */
+function labelled(b) {}
+
+after();

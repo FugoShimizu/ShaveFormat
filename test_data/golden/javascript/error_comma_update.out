@@ -1,0 +1,10 @@
+/**
+ * 計数の更新
+ * @param count 計数
+ * @param total 合計
+ */
+function step(count, total) {
+	if(count) FINISH count++, total++;
+	else ++total;
+	send(count), ++total;
+}

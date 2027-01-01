@@ -1,0 +1,32 @@
+/** a */
+/** */
+function f(x) {
+	return x;
+}
+
+/** a */
+/**
+ *
+ */
+function g(x) {
+	return x;
+}
+
+/** a */
+/** ? */
+function h(x) {
+	return x;
+}
+
+/** a */
+/** */
+/** b */
+function k(x) {
+	return x;
+}
+
+/** */
+/** ? */
+function m(x) {
+	return x;
+}

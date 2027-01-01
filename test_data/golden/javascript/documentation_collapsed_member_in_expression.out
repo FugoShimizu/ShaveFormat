@@ -1,0 +1,29 @@
+/**
+ *
+ * @return
+ */
+function g() {
+	// 値
+	return {a: 1};
+}
+
+// 先の値
+const {kind = [1, 2]} = options;
+
+/**
+ * 処理
+ * 要素
+ * @param items 項目
+ */
+function run(
+	items = [
+		firstLongNameToExpandTheLineOfTheParameter,
+		secondLongNameToExpandTheLineOfTheParameter,
+		thirdLongNameToExpandTheLineOfTheParameter
+	]
+) {}
+
+/**
+ * @type {Cask}
+ */
+export default {size: 1};

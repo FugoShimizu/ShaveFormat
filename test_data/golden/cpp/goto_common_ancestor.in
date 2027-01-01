@@ -1,0 +1,3 @@
+void Alpha(int count){while(true){while(true){if(count) goto Done;}}Done:count=0;}
+
+void Beta(int count){Done:while(true){if(count) goto Done;}}

@@ -1,0 +1,15 @@
+void f(int a) {
+	)
+	b();
+}
+
+int Hold(int count){
+	b( );
+	BEGIN_PICK(count, 2)
+	case 1:
+		b( );
+		break;
+	}
+}
+
+int last;

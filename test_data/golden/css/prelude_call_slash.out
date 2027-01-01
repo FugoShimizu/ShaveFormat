@@ -1,0 +1,11 @@
+@alpha beta(gamma) /delta;
+@alpha 1/* k *// 2;
+@alpha 5%/beta;
+@alpha beta/ gamma;
+@alpha beta /gamma;
+@alpha "beta"/gamma;
+@alpha (beta)/gamma;
+
+@alpha beta(gamma) /delta {
+	color: red;
+}

@@ -1,0 +1,4 @@
+void f() {
+	g(aaaaaaaaaa.*bbbbbbbbbb);
+	g(aaaaaaaaaa->*bbbbbbbbbb);
+}

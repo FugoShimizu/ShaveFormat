@@ -1,0 +1,15 @@
+if(a) b();
+#if X
+else;
+#endif
+
+c();
+
+if(d) e();
+#if X
+else f();
+#else
+else;
+#endif
+
+g();

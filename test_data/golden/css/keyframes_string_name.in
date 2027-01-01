@@ -1,0 +1,3 @@
+@keyframes "alpha  beta"{from{color:red}to{color:blue}}
+@KEYFRAMES "alpha  beta"{FROM,50%{color:red}TO{color:blue}}
+@-webkit-keyframes animate .t{50%{a:b}}

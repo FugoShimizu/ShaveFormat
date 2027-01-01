@@ -1,0 +1,33 @@
+class A {
+	/**
+	 *
+	 * @return
+	 */
+	static get a() {
+		return 1;
+	}
+
+	@b static c = 1;
+	static async = 2;
+	static static;
+	d = 3;
+	get; // k
+
+	/**
+	 *
+	 * @return
+	 */
+	*e() {}
+
+	static set;
+
+	/**
+	 *
+	 * @return
+	 */
+	*f() {}
+	/**
+	 *
+	 */
+	g() {} // l
+}

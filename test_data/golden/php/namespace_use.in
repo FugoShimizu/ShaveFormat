@@ -1,0 +1,89 @@
+<?php
+
+namespace App\Service;
+
+use App\Model\Item;
+use App\Model\Item as Alias;
+use function App\Helper\{alpha, bravo};
+use const App\Config\{LIMIT, OFFSET};
+
+labelA:
+echo Item::class;
+
+namespace ImportedStops;
+
+use function \exit as Stop;
+
+/**
+ * 名前空間のインポートした標準関数で終える
+ */
+function importedStop() {
+	sToP(0);
+}
+
+namespace LocalStops;
+
+/**
+ * 別の名前空間のインポートを参照せず戻る
+ */
+function localStop() {
+	Stop(0);
+}
+
+namespace MixedImports;
+
+use Other\{function quit as stop, T, const V};
+
+/**
+ * グループでインポートした別対象の関数から戻る
+ */
+function mixedStop() {
+	stop(0);
+}
+
+namespace LateImports;
+
+/**
+ * 定義の後のインポートを適用せず戻る
+ */
+function beforeImport() {
+	stop(0);
+}
+
+use function \exit as stop;
+
+namespace New\List;
+
+use App\Final;
+use App\Match as Matcher;
+use function Print\send;
+use const App\Default\{Class\LIMIT, OFFSET};
+
+new\make();
+print\send(include\load(), echo\COUNT);
+$item = new App\Match(static\LIMIT);
+$isList = $item instanceof App\List;
+namespace\print(\Function\Use\call());
+send(list: 1, new: 2, include : 3, array: yield\next(), default: 5);
+
+namespace LeadingGroups;
+
+use \App\Model\{Item, Order};
+use function \App\Helper\{alpha, bravo};
+use const \App\Config\{LIMIT, OFFSET};
+
+namespace CommentedNames;
+
+use App\{ // 対象
+Model\Item};
+$item = // 呼出
+Model\item();
+$count = // 接頭辞
+namespace\count();
+
+namespace SpacedGroups;
+
+use App \{Alpha,Beta};
+use Vendor
+\{Gamma,Delta};
+$next=Alpha::class;

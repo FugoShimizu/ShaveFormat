@@ -1,0 +1,14 @@
+/**
+ *
+ */
+function f(): void {
+	g(
+		aaaaaaaaaa as
+		Bbbbbbbbbb
+	);
+	g(
+		aaaaaaaaaa satisfies
+		Bbbbbbbbbb
+	);
+	return;
+}

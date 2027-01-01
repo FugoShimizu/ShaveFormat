@@ -1,0 +1,9 @@
+a = f { |x = (-> { 1 })| x }
+b = f { |x: (-> { 1 })| x }
+c = f { |x = (-1)| x }
+d = f { |x = (-y)| x }
+e = f { |x = not(y)| x }
+g = f { |x = (y || z)| x }
+h = f { |x = (y if z)| x }
+i = f { |x = (y rescue z)| x }
+j = f { |x = (alias y z)| x }

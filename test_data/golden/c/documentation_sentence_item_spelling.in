@@ -1,0 +1,8 @@
+/** window. \return true if run */
+bool a(void);
+
+/// window). \return true if run
+bool b(void);
+
+/** window). \param x y */
+bool c(int x);

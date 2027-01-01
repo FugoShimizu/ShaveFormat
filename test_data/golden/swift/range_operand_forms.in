@@ -1,0 +1,25 @@
+let a = 0 ... -1
+let b = 0 ..< -x
+let c = 0 ... .max
+let d = 0 ... √x
+let e = 0 ... x
+let f = -1 ..< x!
+let g = a[1 ... -y]
+let  a = x[..<(.b)]
+let c = x[...(.d)]
+let e = x[..<(f)]
+let g = x[(.h)...]
+let i = x[..<(-1)]
+let j = x[...(-y)]
+let  a = b?...c
+let d = b? ..< c
+let e = b? ... -c
+let k = x.+ ... y
+let l = b..< ..< c
+
+switch v {
+case 0 ... -1:
+	h()
+default:
+	k()
+}

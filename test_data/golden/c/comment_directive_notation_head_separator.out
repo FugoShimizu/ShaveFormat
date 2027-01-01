@@ -1,0 +1,15 @@
+/**
+ * //go:build alpha
+ * @return
+ */
+int f() {
+	return 0;
+}
+
+/**
+ * //go:build
+ * @return
+ */
+int g() {
+	return 0;
+}

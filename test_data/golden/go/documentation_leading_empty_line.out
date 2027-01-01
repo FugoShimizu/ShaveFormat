@@ -1,0 +1,6 @@
+package p
+
+// F does a
+func F() {}
+// G does b
+func G() {}

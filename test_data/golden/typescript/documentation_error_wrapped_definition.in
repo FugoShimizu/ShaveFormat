@@ -1,0 +1,19 @@
+/**
+ * 説明
+ * @return 戻値
+ * @param b 後
+ * @param a 先
+ */
+export function alpha(a: number, b: number): number {
+	return a + ;
+}
+
+/**
+ * 説明
+ * @return 戻値
+ * @param b 後
+ * @param a 先
+ */
+function beta(a: number, b: number): number {
+	return a + ;
+}

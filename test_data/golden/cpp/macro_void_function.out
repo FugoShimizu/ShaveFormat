@@ -1,0 +1,27 @@
+/**
+ *
+ * @param delta
+ */
+ALPHA
+void BETA gamma(int delta) {
+	epsilon(delta);
+	return;
+}
+
+ALPHA
+void BETA zeta();
+
+ALPHA void BETA eta();
+
+ALPHA
+void BETA *theta();
+
+/**
+ *
+ * @param kappa
+ * @return
+ */
+ALPHA
+int BETA iota(int kappa) {
+	return kappa;
+}

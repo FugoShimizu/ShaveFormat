@@ -1,0 +1,2 @@
+<?php if($a) foo() ?>
+<?php else bar(); ?>

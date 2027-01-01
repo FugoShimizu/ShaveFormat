@@ -1,0 +1,9 @@
+class A {
+	private(
+		set
+	) var bbbbbbbbb = 1
+
+	nonisolated(
+		unsafe
+	) var ccccc = 1
+}

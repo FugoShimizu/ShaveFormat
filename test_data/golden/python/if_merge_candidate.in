@@ -1,0 +1,19 @@
+if a:
+	f()
+
+if b:
+	f()
+
+if c:
+	f()
+
+if a:
+	f()
+elif b:
+	f()
+elif c:
+	f()
+
+if a:
+	if b:
+		f()

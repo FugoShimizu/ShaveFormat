@@ -1,0 +1,5 @@
+@media print {
+	a {
+		color: red /* e */ /* d */ ;
+	}
+}

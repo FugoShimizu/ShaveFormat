@@ -1,0 +1,3 @@
+<?php
+$a = match($b) { 1 => g(), default => h() /* c */, };
+$a = match($b) { 1 => g(), default => h(/* d */), };

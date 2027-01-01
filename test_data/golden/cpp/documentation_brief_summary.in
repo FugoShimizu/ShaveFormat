@@ -1,0 +1,65 @@
+/**
+ * @brief 足す
+ * @param a 左
+ * @return 和
+ */
+int Add(int a) {
+	return a;
+}
+
+/**
+ * @param b the first
+ *   value to add
+ * @return the sum
+ */
+int Sub(int b) {
+	return b;
+}
+
+/**
+ * @brief Sum
+ * @param x value
+ * @return result
+ */
+int f(
+	// header
+	int x) {
+	return x;
+}
+
+void /**
+ * Purpose
+ */ HeaderDoc() {}
+
+void ParamDoc(/**
+ * Purpose
+ * @param a Value
+ */ int a) {}
+
+template<class T> void /**
+ * Purpose
+ * @tparam T Type
+ */ HeaderTemplate() {}
+
+void ParamSkeleton(/** @param a */ int a) {}
+
+/** @returns 値 */ int Legacy() {
+	// 値の返戻
+	return 1;
+}
+
+/**
+ * 明示した後置戻値の取得関数
+ * @return
+ */
+auto ExplicitResult() -> int {
+	return 1;
+}
+
+auto DeclaredResult() -> int; // 明示した後置戻値を持つ関数の宣言
+
+/** 上の説明 */
+/// 最後の説明
+[[nodiscard]] /** 文中の説明 */ int Embedded(int z) {
+	return z;
+}

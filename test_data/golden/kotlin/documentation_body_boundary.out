@@ -1,0 +1,64 @@
+/**
+ * 取込
+ */
+import alpha.Beta
+
+/**
+ * text
+ */
+fun alpha() {}
+
+/**
+ * text
+ */
+fun beta() {
+	return
+}
+
+class Box {
+	/**
+	 * First
+	 */
+	// Middle
+	/**
+	 * Last
+	 * @param x
+	 * @return
+	 */
+	fun f(x: Int): Int {
+		return x
+	}
+}
+
+/**
+ * Adds one
+ * eta(1)
+ * @param x
+ * @return
+ */
+fun eta(x: Int): Int {
+	return x + 1
+}
+
+/**
+ * 甲
+ */
+fun theta() {}
+
+/**
+ *
+ * @param a
+ */
+fun outer(a: Int) /* detail */ {
+	/**
+	 *
+	 * @param x
+	 */
+	fun inner(x: Int) {}
+	return
+}
+
+/**
+ *
+ */
+fun after() {}

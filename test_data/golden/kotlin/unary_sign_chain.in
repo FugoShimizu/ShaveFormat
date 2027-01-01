@@ -1,0 +1,7 @@
+fun f(a: Int, b: Boolean): Boolean {
+	return - -a > 0 && ! !b
+}
+
+fun f(c: Boolean, x: Int, y: Int): Boolean {
+	return !(!c) && -(-x) > y - (-1)
+}

@@ -1,0 +1,55 @@
+/**
+ *
+ */
+func alpha() {
+	/* gamma */ beta()
+	return
+}
+
+/**
+ *
+ */
+func delta() {
+	beta()
+	/* epsilon */ gamma()
+	return
+}
+
+/**
+ *
+ * - Returns:
+ */
+func zeta() -> Int {
+	/* eta */ return 1
+}
+
+/**
+ *
+ */
+func theta() {
+	if iota {
+		/* kappa */ beta()
+	}
+	return
+}
+
+/**
+ *
+ */
+func lambda() {
+	switch iota {
+	case 1:
+		/* mu */ beta()
+	}
+	return
+}
+
+/**
+ *
+ */
+func nu() {
+	let xi = {
+		/* omicron */ beta()
+	}
+	return
+}

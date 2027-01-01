@@ -1,0 +1,58 @@
+class Alpha
+	#
+	# @param gamma
+	# @return
+	def Beta=(gamma)
+		return (@delta = gamma)
+	end
+
+	#
+	# @param gamma
+	# @return
+	def self.Beta= gamma
+		return (@@delta = gamma)
+	end
+
+	alias Epsilon= Beta=
+end
+
+theta = iota 1 rescue iota 2
+
+class Receiver
+	#
+	# @param a
+	# @return
+	def self=(a)
+		return (@a = a)
+	end
+
+	#
+	# @param a
+	# @return
+	def self.self=(a)
+		return (@a = a)
+	end
+
+	alias self= b
+	alias b self=
+
+	undef self=
+end
+
+puts :done
+
+kappa = iota 1 rescue iota 2 do |item|
+	iota item
+end
+
+mu = 3
+alpha = beta 1 rescue beta x { |i| i }
+
+finish
+
+alpha = beta 1 rescue beta 2 do end.f
+alpha = beta 1 rescue beta 2 do end&.f
+
+p((alpha = beta 1 rescue beta 2))
+
+finish

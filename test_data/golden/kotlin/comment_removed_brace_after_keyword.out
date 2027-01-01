@@ -1,0 +1,11 @@
+/**
+ *
+ * @param a
+ */
+fun f(a: Int) {
+	do g(3) // 繰返
+	while(a > 0)
+	do /* 繰返 */ g(4)
+	while(a > 0)
+	return
+}

@@ -1,0 +1,61 @@
+int marked beta, second;
+alpha measurement_type sampled = 1;
+alpha measurement_type counts[2] = {1, 2};
+alpha gamma paired_type paired(int count);
+static marked() int empty(int count);
+static marked(1) int filled(int count);
+static noted(char *) measurement_type pointed(int count);
+static noted(mark) measurement_type counted = 1, summed = 2;
+int marked() listed(int count, int size);
+int sealed(mark) tallied = 1, summed = 2;
+int sealed(mark) ranked[2], sorted[2];
+
+struct Guarded {
+	int count beta(second), other;
+};
+
+/**
+ * 件数の測定関数
+ * @param count 元の件数
+ * @return 件数
+ */
+alpha measurement_type measured(int count) {
+	// 件数の返戻
+	return count;
+}
+
+/**
+ * 件数の照合関数
+ * @param count 元の件数
+ * @return 件数
+ */
+alpha gamma measurement_type matched(int count) {
+	// 件数の返戻
+	return count;
+}
+
+/**
+ * 件数の注記関数
+ * @param count 元の件数
+ * @return 件数
+ */
+noted(mark) measurement_type annotated(int count) {
+	// 件数の返戻
+	return count;
+}
+
+/**
+ * 件数の消去関数
+ * @param count 元の件数
+ */
+noted(mark) void cleared(int count) {
+	measured(count);
+	return;
+}
+
+/**
+ * 呼出の定義関数
+ */
+define_call(read, int, file, char marked *, buffer) {
+	return 0;
+}

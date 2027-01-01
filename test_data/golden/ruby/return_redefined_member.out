@@ -1,0 +1,85 @@
+module Process
+	# 値を其の儘返す
+	# @param value 値
+	# @return 値
+	def self.abort(value)
+		return value
+	end
+
+	class << self
+		# 値を其の儘返す
+		# @param value 値
+		# @return 値
+		def exit(value)
+			return value
+		end
+	end
+end
+
+class << Process
+	# 値を其の儘返す
+	# @param value 値
+	# @return 値
+	def exec(value)
+		return value
+	end
+end
+
+# 値を其の儘返す
+# @param value 値
+# @return 値
+def Kernel.exec(value)
+	return value
+end
+
+if alpha
+	# 値を其の儘返す
+	# @param value 値
+	# @return 値
+	def Kernel.abort(value)
+		return value
+	end
+end
+
+# 呼び出す
+# @return 値
+def beta
+	return Process.abort("a")
+end
+
+# 呼び出す
+# @return 値
+def gamma
+	return Process.exit(1)
+end
+
+# 呼び出す
+# @return 値
+def delta
+	return Process.exec("a")
+end
+
+# 呼び出す
+# @return 値
+def epsilon
+	return Kernel.exec("a")
+end
+
+# 呼び出す
+def zeta
+	Kernel.abort("a")
+end
+
+# 呼び出す
+def eta
+	Process.exit!(1)
+end
+
+# 値を返す
+# @param x 値
+# @return 値
+def self.def(x)
+	return x
+end
+
+after = 1

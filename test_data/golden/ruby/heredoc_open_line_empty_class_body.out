@@ -1,0 +1,3 @@
+class A < f(<<~E); end
+  t
+E

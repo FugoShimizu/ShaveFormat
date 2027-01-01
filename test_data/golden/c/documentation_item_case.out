@@ -1,0 +1,10 @@
+/**
+ * 足す
+ * @Param a 左
+ * @Return 和
+ * @param a
+ * @return
+ */
+int f(int a) {
+	return a;
+}

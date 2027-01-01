@@ -1,0 +1,37 @@
+#include <csetjmp>
+#include <exception>
+
+/**
+ * 保存した位置へ戻る
+ * @param point 位置
+ */
+void alpha(std::jmp_buf point) {
+	std::longjmp(point, 1);
+}
+
+/**
+ * 保存した例外を送出する
+ * @param error 例外
+ */
+void beta(std::exception_ptr error) {
+	std::rethrow_exception(error);
+}
+
+/**
+ * 処理中の例外と纏めて送出する
+ */
+void gamma() {
+	std::throw_with_nested(1);
+}
+
+/**
+ * 送出を捕捉する
+ * @param error 例外
+ */
+void delta(std::exception_ptr error) {
+	try {
+		std::rethrow_exception(error);
+	} catch(...) {
+		work();
+	}
+}

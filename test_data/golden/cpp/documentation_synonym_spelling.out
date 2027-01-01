@@ -1,0 +1,11 @@
+/**
+ * \short Adds
+ * @tparam T Type
+ * @param x First
+ * @return Sum
+ * @throws E 先の失敗
+ * @throws E Never
+ */
+template<typename T> T f(T x) {
+	return x;
+}

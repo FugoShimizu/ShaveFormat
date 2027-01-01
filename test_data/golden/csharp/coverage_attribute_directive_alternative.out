@@ -1,0 +1,28 @@
+class Tagged {
+	#if TRACE
+	[Serializable]
+	#else
+	[Obsolete]
+	#endif
+	int value;
+
+	#if TRACE
+	[Serializable]
+	#if DEBUG
+	[Obsolete]
+	[NonSerialized]
+	#endif
+	#endif
+	int count;
+}
+
+namespace Outer {
+	#if TRACE
+	public
+	#else
+	internal
+	#endif
+	static class Inner {
+		int Count;
+	}
+}

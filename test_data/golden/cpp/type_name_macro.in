@@ -1,0 +1,12 @@
+void alpha(char *gamma) {
+  beta=*(__IO uint16_t *) gamma;
+  beta=(__RO __IO uint32_t*)gamma;
+  beta=(const __IO uint32_t *) gamma;
+  beta=(ICONV_CONST char **) &gamma;
+  beta=(__IO unsigned int *)gamma;
+  beta=(__IO struct Box *) gamma;
+  beta=(ALIGNED(4) uint32_t*) gamma;
+  beta=(uint32_t __IO*)gamma;
+  beta=sizeof( __IO uint32_t );
+  beta=((__IO uint32_t *)gamma)[1];
+}

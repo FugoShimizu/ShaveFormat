@@ -1,0 +1,35 @@
+<svg>
+	<script>
+		if(a &amp;&amp; b &lt; c) d("&nbsp;x", "&lt;b>"); // e > f
+	</script>
+	<style>
+		a > b {
+			content: "x&amp;";
+		}
+	</style>
+</svg>
+<math>
+	<style>
+		c > d {
+			color: red;
+		}
+	</style>
+</math>
+<script>
+	if(a && b) c("&amp;");
+</script>
+<svg>
+	<style>
+		a > b {
+			c: d;
+		}
+	</style>
+</svg>
+<svg>
+	<style>
+		b {
+			t: "";
+		}
+	</style>
+</svg>
+<div>next</div>

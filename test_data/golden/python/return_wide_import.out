@@ -1,0 +1,8 @@
+from os import *
+
+def alpha() -> None:
+	abort()
+
+def beta(abort) -> None:
+	abort()
+	return

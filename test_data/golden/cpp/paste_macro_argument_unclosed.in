@@ -1,0 +1,5 @@
+#define P(...) a##__VA_ARGS__
+
+P(0xab};
+
+int  w = 0xcd;

@@ -1,0 +1,17 @@
+struct state *next(struct state *state);
+
+/**
+ * 計数の更新
+ * @param count 計数
+ * @param state 状態
+ */
+void step(int count, struct state *state) {
+	LOG("s")
+	count++;
+	LOG(1)
+	state->depth--;
+	SLOT(count)++;
+	owner(state)->depth++;
+	++next(state)->depth;
+	++count;
+}

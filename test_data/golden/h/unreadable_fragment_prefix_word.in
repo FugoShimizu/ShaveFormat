@@ -1,0 +1,8 @@
+int count;
+
+/**
+ * Close the handle
+ * @param fp handle
+ */
+EXPORT_API
+int close_handle(Handle *fp);

@@ -1,0 +1,22 @@
+const alpha: Beta = await
+gamma(1);
+
+const kappa = await /gamma/g; // one
+
+if(delta) {
+	await
+	epsilon();
+}
+
+const zeta: Beta = await
+eta(), theta = 2;
+
+await (iota);
+await <Beta>iota;
+await /* two
+ */ epsilon();
+await /kappa/ // three
+lambda;
+
+const mu: Beta = await /nu/
+xi;

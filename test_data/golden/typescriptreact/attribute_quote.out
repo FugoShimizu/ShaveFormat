@@ -1,0 +1,37 @@
+const A = () => <a href="https://example.com/p?a=1&b=2">text</a>;
+
+const attr = (
+	// before tag end
+	<div>
+		<span>aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</span>
+		<span>aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</span>
+		<li key={i}>item</li>
+	</div>
+);
+
+const markers = "";
+const markerText = <p>{" "}</p>;
+
+/**
+ *
+ * @param count
+ * @return
+ */
+function alpha(count: number): JSX.Element {
+	return <span class="a">{count}</span>;
+}
+
+const single = <span class="a">x</span>;
+const double = <span class="a">x</span>;
+const quoted = <span class='alpha"beta'>x</span>;
+const apostrophe = <span class="alpha'beta">x</span>;
+const both = <span class='alpha&apos;"beta' title="alpha&quot;'beta">x</span>;
+
+const multiline = <span class="alpha
+beta">x</span>;
+
+const entities = <span class="alpha&amp;&#34;&#x27;beta">x</span>;
+const backslash = <span class="alpha\nbeta\">x</span>;
+const keyword = <class default="a" />;
+const member = <Box.default class="a" />;
+const comment = <span class="<!-- alpha -->">x</span>;

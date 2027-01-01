@@ -1,0 +1,10 @@
+package a
+
+// b
+func b() {
+	/* d */ c()
+	/* f */ e(1)
+	g( /* h */ )
+	i()
+	return
+}

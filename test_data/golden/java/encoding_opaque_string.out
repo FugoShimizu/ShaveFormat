@@ -1,0 +1,7 @@
+class Box {
+	String alpha = "È";
+}
+
+class Box {
+	String caf√© = "È";
+}

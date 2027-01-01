@@ -1,0 +1,7 @@
+func f() { let aaaaaaaa = 1, bbbbbbbb = 2 /* c */ }
+func g() { let aaaaaaaa = 1 /* d */, bbbbbbbb = 2 }
+func h() { let aaaaaaaa = 1; let bbbbbbbb = 2 /* e */ }
+func i() { let a = 1, b = 2, c = 3, d = 4, e = 5 /* j */ }
+func k() { var aaaaaaaa /* l */, bbbbbbbb: Int }
+func m() { var aaaaaaaa, bbbbbbbb /* n */, cccccccc: Int }
+func o() { var aaaaaaaa, bbbbbbbb /* p */: Int }

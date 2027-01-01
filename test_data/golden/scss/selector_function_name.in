@@ -1,0 +1,3 @@
+$alpha:".beta";
+@import url(gamma.css) supports(selector(#{$alpha}:hover));
+.delta{epsilon:selector($alpha+1);}

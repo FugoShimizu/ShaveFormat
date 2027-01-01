@@ -1,0 +1,7 @@
+<?php
+if($a):
+	b();
+else:
+/* c */ endif;
+
+if($d): /* e */ endif;

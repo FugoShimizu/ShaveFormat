@@ -1,0 +1,13 @@
+/**
+ * <summary>
+ * Text
+ * </summary>
+ */
+void Load() {
+	Open();
+	return;
+}
+
+struct Box {
+	int width; ///< count of cells
+};

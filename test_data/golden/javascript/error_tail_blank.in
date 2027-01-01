@@ -1,0 +1,6 @@
+f(1; let  c=4; )
+let  d=5;
+function f() {
+	do return/* a
+b */c while(d);
+}

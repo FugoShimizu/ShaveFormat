@@ -1,0 +1,13 @@
+<?php
+class A {
+    public string $b {
+        /** 値の取得 */
+        get => $this->b;
+        /** 値の設定 */
+        set(string $value) {
+            static $c = 0;
+            static $d = 0;
+            $this->b = $value . $c . $d;
+        }
+    }
+}

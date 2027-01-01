@@ -1,0 +1,63 @@
+a = foo(- 2.abs)
+b = foo(- 2.abs, 3)
+c = foo(- 2.abs)
+d = foo(- 2.abs)
+e = foo.bar(- 1.5.floor)
+g = foo(+a)
+h = foo.bar(+a)
+i = foo -a.b
+j = foo *a
+k = foo & b
+l = foo & b
+m = foo.bar & b
+n = foo - 2.abs
+o = a - 2.abs
+q = a + b
+r = foo -2
+s = foo << a
+
+#
+# @return
+def t
+	return (- 2.abs)
+end
+
+#
+# @return
+def u
+	return (- 2.abs)
+end
+
+#
+# @return
+def v
+	yield(- 2.abs)
+	return 1
+end
+
+#
+# @return
+def w
+	return 2.abs
+end
+
+x = foo(- 2.abs) # alpha
+y = foo(- 2.abs) # beta
+
+!puts(+a) # gamma
+
+mask = 6
+
+puts 1 if !(mask & a)
+
+puts 2 unless !(mask - 1)
+puts 3 unless !(mask * 2)
+puts 4 unless !(mask ** 2)
+
+puts 5 if !foo &a
+
+[1].each { |bit| p bit if !(bit & mask) }
+foo mask - 1, 2
+puts(+a => b)
+
+finish

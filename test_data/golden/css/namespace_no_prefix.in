@@ -1,0 +1,11 @@
+@namespace svg url(http://www.w3.org/2000/svg);
+|alpha{beta:gamma}
+[|alpha]{beta:gamma}
+alpha:not(|beta){gamma:delta}
+alpha |beta{gamma:delta}
+alpha|beta{gamma:delta}
+|*{beta:gamma}
+[alpha |= "beta"]{gamma:delta}
+svg|a { color: red; }
+a[xlink|href] { color: blue; }
+*|b { x: y; }

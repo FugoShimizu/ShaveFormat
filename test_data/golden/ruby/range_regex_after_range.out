@@ -1,0 +1,3 @@
+puts alpha if /a/../b../
+puts beta if /c/../d../
+puts gamma if /e/../f/

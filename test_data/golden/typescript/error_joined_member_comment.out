@@ -1,0 +1,4 @@
+class Alpha {
+	static beta 3; // gamma
+	delta = 4;
+}

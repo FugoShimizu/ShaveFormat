@@ -1,0 +1,2 @@
+var alpha = typeof(Dictionary<,>);
+int[,] beta = new int[,]{{1, 2}};

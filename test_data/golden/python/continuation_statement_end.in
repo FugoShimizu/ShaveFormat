@@ -1,0 +1,15 @@
+def recover():
+	try:
+		connect(1)
+	except ConnectionError as connection_error_name:
+		raise
+
+def connect(delta):
+	while delta:
+		alpha_beta_gamma + delta_epsilon_zeta
+		# own a
+	alpha_beta_gamma + delta_epsilon_zeta
+	# own b
+alpha=1 \
+ # next
+beta=2

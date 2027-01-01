@@ -1,0 +1,3 @@
+#ifdef ALPHA
+// Count the items
+int  Count(void) { return 1; }

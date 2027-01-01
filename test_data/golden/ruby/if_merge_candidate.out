@@ -1,0 +1,7 @@
+f if a
+f if b
+f if c
+
+if a then f elsif b then f elsif c then f end
+
+f if b if a

@@ -1,0 +1,41 @@
+#if defined(X) || 1
+
+int Enabled;
+
+#endif
+
+/**
+ *
+ * @param c
+ * @param x
+ * @param p
+ * @param s
+ * @param b
+ * @return
+ */
+int f(bool c, int x, int *p, Widget s, bool b) {
+	int w = x;
+	static_assert(1, "x");
+	static_assert(0 || 1);
+	if(c ? 1 : 0) return 1;
+	if(c ? 1 : x) return 2;
+	if(c ? 0x1 : x) return 3;
+	if(c ? 1 : 2) return 4;
+	if(c ? 1 : false) return 5;
+	if(c ? 1U : -1) return 6;
+	if(c ? 0 : p) return 7;
+	if(c ? 1 : s) return 8;
+	if((c ? 0 : p) || 1) return 9;
+	if((c ? 1 : s) || 0) return 10;
+	if(1 || 1 || 1) return 11;
+	if(s || 1) return 12;
+	if(!0) return 13;
+	if(b || 1) return 14;
+	if(c ? 1 : b) return 15;
+	if(Widget w = s; w || 1) return 16;
+	if(int y = x; y || 1) return 17;
+	for(int i = 0; i < x || 1; ++i) g();
+	for(Widget w = s; w || 1;) g();
+	for(Widget w = s; c ? 1 : w;) g();
+	return w;
+}

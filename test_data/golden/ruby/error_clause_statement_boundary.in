@@ -1,0 +1,7 @@
+while c do x +; b end
+y
+if c then x.; b end
+y
+begin; a; @; b; end
+y
+def f; a; @; b; rescue; c; end

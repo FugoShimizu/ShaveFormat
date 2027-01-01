@@ -1,0 +1,13 @@
+/**
+ * a
+ * ```
+ * b
+ */
+/**
+ *
+ * @param x v
+ * @return c
+ */
+int f(int x) {
+	return x;
+}

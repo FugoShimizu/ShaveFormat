@@ -1,0 +1,18 @@
+while 1.. do x; y end
+
+until 1.. do x; y end
+
+if 1.. then x; y end
+
+if 1.. then y end
+z
+
+unless 1... then y end
+z
+
+while 1.. do y end
+z
+
+(x = a..) if z
+
+(p a..) if z

@@ -1,0 +1,35 @@
+for item in *(part for part in items), "tail":
+	use(item)
+
+for item in "head", *items:
+	use(item)
+
+for item in *[items], tail:
+	use(item)
+
+for item in *items,:
+	use(item)
+
+for item in *make(1), tail:
+	use(item)
+
+for item in *items + rest, tail:
+	use(item)
+
+joined = *items, 1
+joined = *(left or right), 1
+joined = *make(1), *{"key": 1}, *-items
+
+def collect():
+	return *items, 1
+
+def produce():
+	yield *items, 1
+
+table[*items, 1] = 2
+
+match *items, 1:
+	case _:
+		use(items)
+
+*items, 1

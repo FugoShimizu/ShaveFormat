@@ -1,0 +1,83 @@
+class Ring {
+	/**
+	 *
+	 * @param root
+	 */
+	void insert(int root) {}
+	///< before
+	/**
+	 *
+	 * @param root
+	 */
+	void append(int root) {}
+	/**
+	 *
+	 * @param root
+	 */
+	void remove(int root) {}
+	/**
+	 *
+	 * @param root
+	 */
+	void search(int root) {}
+	/**< after */
+	/**
+	 *
+	 * @param root
+	 */
+	void update(int root) {}
+	//!< @code
+	//!< ; root
+	//!< @endcode
+	/**
+	 *
+	 * @param root
+	 */
+	void replace(int root) {}
+	//! <pre>
+	//!< inner
+	//!< </pre>
+	void rotate(int root) {}
+	///< @code
+	///< , inner...
+	/**
+	 * Split
+	 * @param root
+	 */
+	void split(int root) {}
+	/**
+	 *
+	 * @param root
+	 */
+	void erase(int root) {}
+	//!< 「Clear」all
+	/**
+	 *
+	 * @param root
+	 */
+	void clear(int root) {}
+	/**
+	 * <pre>
+	 */
+	//!< inner
+	//!< </pre>
+	void shift(int root) {}
+	//! Twist
+	void twist(int root) {} ///< @code
+	/**
+	 * Merge
+	 * Rest
+	 * @param root
+	 */
+	///< inner
+	void merge(int root) {}
+	//! Last
+	void close(int root) {}
+///< @code
+};
+
+class Chain {
+	int size;
+	int next;
+	class Node {};
+};

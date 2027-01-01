@@ -1,0 +1,18 @@
+/**
+ * Adds
+ * @param x First
+ * @return Sum
+ */
+fun f(x: Int): Int {
+	return x
+}
+
+/**
+ * 甲
+ * @param a い；う
+ * @return え
+ * @throws E お；か
+ */
+fun g(a: Int): Int {
+	return a
+}

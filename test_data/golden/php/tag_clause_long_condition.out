@@ -1,0 +1,48 @@
+<?php if($a) { ?>
+b
+<?php
+} elseif(
+	$alpha00 && $alpha01 && $alpha02 && $alpha03 && $alpha04 && $alpha05 && $alpha06 && $alpha07 && $alpha08 && $alpha09 &&
+	$alpha10 && $alpha11 && $alpha12 && $alpha13 && $alpha14 && $alpha15
+) {
+?>
+c
+<?php } else foo($a); ?>
+<?php do { ?>
+b
+<?php
+} while(
+	$alpha00 && $alpha01 && $alpha02 && $alpha03 && $alpha04 && $alpha05 && $alpha06 && $alpha07 && $alpha08 && $alpha09 &&
+	$alpha10 && $alpha11 && $alpha12 && $alpha13 && $alpha14 && $alpha15
+);
+?>
+<?php do { ?>
+b
+<?php } while($a); ?>
+<?php try { ?>
+b
+<?php } finally {} ?>
+<?php if($a): ?>
+b
+<?php
+elseif($b):
+	foo(1);
+?>
+<?php
+else:
+	// k
+	foo();
+?>
+<?php endif; ?>
+<?php
+foo(
+	function() {
+?>
+y
+<?php
+	}
+);
+	?>
+<?php do { ?>
+b
+<?php } while($a);

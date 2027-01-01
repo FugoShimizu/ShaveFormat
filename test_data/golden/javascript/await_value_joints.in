@@ -1,0 +1,8 @@
+async function alpha(){const count=await
+beta();return await
+gamma(count);}
+
+async function beta(){return await
+await
+// text
+count();}

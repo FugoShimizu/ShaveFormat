@@ -1,0 +1,73 @@
+f(
+	T{
+		// 成員の深さ
+		FirstCollectionMemberWithANameLongEnoughForWrapping,
+		SecondCollectionMemberWithANameLongEnoughForWrapping,
+		ThirdCollectionMemberWithANameLongEnoughForWrapping
+	}
+);
+
+const /* c */ int a = 1, b = 2;
+struct S {
+	const /* e */ int x, y;
+};
+
+class A {
+	int a = 1, b = [](){
+		// inside
+		return 2; // tail
+	}();
+};
+
+void f() {
+	const auto V = [ // c
+		&AaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaB,
+		&CcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccD
+	](int x) { g(x); };
+}
+
+namespace a {
+void f() {}
+}; // namespace a
+
+extern "C" {
+int g(void);
+}; // extern "C"
+
+int x;
+// b
+;
+int y;
+
+void f() {
+	g();
+	/// <pre>
+	/// a  =  b
+	///
+	/// c  =  d
+	/// </pre>
+	h();
+}
+
+enum class E { A, // a
+	B, // b
+	C, // c
+};
+
+void Next(void) { return; }
+
+int Sum(){
+const int A=1; // first
+const int B=2; // second
+const int C=3; /* third
+fourth */
+return A+B+C;
+}
+
+void Foo(void)
+{
+	const int A = 1; // a
+	const int B = 2; /* line1
+line2 */
+	return;
+}

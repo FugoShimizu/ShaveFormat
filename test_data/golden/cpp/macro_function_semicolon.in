@@ -1,0 +1,19 @@
+TEST(A, B) {int a=1;return a;};
+TEST(A, C) {f(1);a=2;};
+TEST(A, D) {
+#ifdef X
+if(a) f(1);
+#endif
+};
+TEST(A, E) {Next: goto Next;};
+TEST(A, F) {throw 1;};
+TEST(A, G) {{int a=1;}};
+TEST(A, H) {
+FOREACH(x, y) {f(x);}
+a=2;
+};
+TEST(A, I) {f(1);break;};
+TEST(A, J) {f(1);continue;};
+#define TEST(a,b) void a()
+void f(); TEST(a,b) {f();};
+int after;

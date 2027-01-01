@@ -1,0 +1,20 @@
+static DECLFW(Alpha) {
+	count = 1;
+}
+
+BEGIN_TEST(alpha, beta)
+{
+	if (count)
+		total = 1;
+}
+
+int zeta(){return   0;}
+static DECLFN(zeta, const char *)
+	{
+	char *text;
+	if (count) total   = 1;
+	}
+
+DECLFR(Gamma){return   value[0];}
+main(int  argc, char **argv){Gamma(argc);}
+*epsilon(){return   0;}

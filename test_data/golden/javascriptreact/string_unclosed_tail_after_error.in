@@ -1,0 +1,7 @@
+function f() {
+  return <div>{x y}</div>;
+}
+function g() {
+  y = `c  d;
+    e
+}

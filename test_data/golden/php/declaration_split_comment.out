@@ -1,0 +1,38 @@
+<?php
+/**
+ *
+ */
+function mergeTwo() {
+	static $firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+	static $secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 甲 */ ;
+	return;
+}
+
+/**
+ *
+ */
+function mergeThree() {
+	static $firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"); // 乙
+	static $secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+	// 丙
+	static $thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma") /* 丁 */ ;
+	return;
+}
+
+/**
+ *
+ */
+function splitOne() {
+	static $firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+	static $secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 戊 */ ;
+	static $thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma") /* 己 */ ;
+	return;
+}
+
+/**
+ *
+ */
+function mergeShort() {
+	static $a = 1, $b = 2 /* 庚 */ ;
+	return;
+}

@@ -1,0 +1,46 @@
+/**
+  \ingroup  A
+  \brief    Text.
+  @{
+ */
+int f(int a) {
+	return a;
+}
+
+/**
+ * @warning w
+ * @brief b
+ * @note n
+ */
+int g(int x) {
+	return x;
+}
+
+/** @note 注
+ * @param a 加数
+ * @brief 概要
+ */
+int Add(int a) {
+	return a;
+}
+
+/**
+ * @param a 加数
+ * @brief 概要
+ */
+// 後の注記
+int Next(int a) {
+	return a;
+}
+
+/**
+ * @note 前の注
+ * @brief 前の概要
+ */
+/**
+ * 後の説明
+ * @param a 加数
+ */
+int Last(int a) {
+	return a;
+}

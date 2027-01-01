@@ -1,0 +1,3 @@
+/** @file a.c */
+/** @see g */
+void f(void) {}

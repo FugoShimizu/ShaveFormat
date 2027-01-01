@@ -1,0 +1,14 @@
+let a: aa.
+bbb;
+let b: aa
+.bbb;
+let c: aa . bbb;
+let d: aaaaaa.bbbbbbbbb;
+let e: aaaaaa.
+bbbbbbbbb;
+let f: aaaaaa
+.bbbbbbbbb;
+let g: aaaaaa.bbbbbb.cccccc;
+let h: aaaaaa.bbbbbbbbb<c>;
+let i: aaaaaa. // 型の途中
+bbbbbbbbb;

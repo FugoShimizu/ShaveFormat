@@ -1,0 +1,11 @@
+#include <setjmp.h>
+
+void longjmp(jmp_buf point, int val);
+
+/**
+ * 保存した位置へ戻る
+ * @param point 位置
+ */
+void alpha(jmp_buf point) {
+	longjmp(point, 1);
+}

@@ -1,0 +1,10 @@
+def staticmethod(function: object) -> object:
+	# 関数の返戻
+	return function
+
+class Box:
+	@staticmethod
+	def make(self: "Box", alpha: int) -> None:
+		self.count = alpha
+		# 終了
+		return

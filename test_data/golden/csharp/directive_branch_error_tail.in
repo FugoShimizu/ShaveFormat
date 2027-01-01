@@ -1,0 +1,40 @@
+class Box {
+    object item = Call(this,
+#if ALPHA
+        x => { x.Go(); },
+#endif
+        1
+    );
+}
+
+enum Crate { ALPHA, BETA
+#if DELTA
+}
+#endif
+
+using Alpha
+#if DELTA
+.
+#endif
+Beta;
+
+class Missing : A,
+#if X
+B
+#else
+D
+#endif
+E {}
+
+class Following { int  value; }
+
+class Chain { int Run(int x) {
+if(x>0) Go();
+#if A
+if(x > 1)
+#else
+else if(x > 2)
+#endif
+Halt();
+return x+1;
+} }

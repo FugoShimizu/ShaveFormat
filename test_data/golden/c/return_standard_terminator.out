@@ -1,0 +1,26 @@
+#include <setjmp.h>
+#include <threads.h>
+
+/**
+ * 保存した位置へ戻る
+ * @param point 位置
+ */
+void alpha(jmp_buf point) {
+	longjmp(point, 1);
+}
+
+/**
+ * スレッドを終える
+ */
+void beta() {
+	thrd_exit(0);
+}
+
+/**
+ * 仮引数で標準名を隠す
+ * @param longjmp 呼出先
+ */
+void gamma(void (*longjmp)(int)) {
+	longjmp(1);
+	return;
+}

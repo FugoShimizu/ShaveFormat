@@ -1,0 +1,15 @@
+class Counter {
+	int Total(int[] items, System.Collections.Generic.Dictionary<int, int> map) {
+		int total = 0;
+		foreach (var item in items)
+		{
+			total += map.TryGetValue(item, out var count) ? count : 0;
+		}
+		if (total > 0)
+		{
+			if (map.TryGetValue(total, out var extra))
+				total += extra;
+		}
+		return total;
+	}
+}

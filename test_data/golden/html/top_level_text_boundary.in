@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<script   src="a.js"></script>
+<p  >alpha</p>
+beta <b  >gamma</b> delta
+<meta   name="epsilon">
+zeta

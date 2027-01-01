@@ -1,0 +1,5 @@
+use alpha;
+
+fn alpha() {
+	let s = r"abc
+

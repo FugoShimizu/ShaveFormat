@@ -1,0 +1,2 @@
+a {background:url(alpha) left <?php echo $beta; ?> px no-repeat;}
+b {color:red;}

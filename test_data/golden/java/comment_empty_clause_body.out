@@ -1,0 +1,31 @@
+class Clause {
+	/**
+	 *
+	 * @param x
+	 * @param y
+	 */
+	void f(boolean x, boolean y) {
+		if(x) a();
+		// 甲
+		else;
+		if(x) a();
+		// 乙
+		else;
+		if(x) {
+			a();
+			b();
+		// 丙
+		} else;
+		if(x) a();
+		else /* 丁 */ ;
+		if(x) a();
+		else; // 戊
+		if(x) a();
+		// 己
+		else if(y);
+		// 庚
+		else;
+		b();
+		return;
+	}
+}

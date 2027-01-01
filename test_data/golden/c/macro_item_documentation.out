@@ -1,0 +1,40 @@
+#include "items.h"
+
+EXPORT(alpha)
+static void alpha(FILE *fp) {
+	if(fp) g(fp);
+	return;
+}
+
+/**
+ * 値を示す
+ */
+API
+static int beta(int a) {
+	return g(a);
+}
+
+API
+/**
+ * 値を返す
+ * @param a
+ * @return
+ */
+static int gamma(int a) {
+	return g(a);
+}
+
+int closing;
+
+EXPORT(gamma)
+
+/**
+ * 値を写す
+ * @param a
+ * @return
+ */
+static int delta(int a) {
+	return g(a);
+}
+
+int ending;

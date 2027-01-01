@@ -1,0 +1,100 @@
+class Alpha {
+	public required int Count {get; set;}
+
+	/**
+	 * <summary>値を数える</summary>
+	 * <param name="beta">値</param>
+	 */
+	void Tally(Box beta) {
+		var required = beta.Count;
+		var with = beta with {Count = required};
+		++required;
+		Use(with);
+		return;
+	}
+}
+
+class NativeNames {
+	/**
+	 * <summary></summary>
+	 * <param name="nuint"></param>
+	 * <returns></returns>
+	 */
+	int nint(int nuint) {
+		return nuint + 1;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <returns></returns>
+	 */
+	int Next() {
+		int nuint = 2, count = (int)(nint)(-1);
+		return nint(nuint) + count;
+	}
+}
+
+class Tail {}
+
+class Calls {
+	/**
+	 * <summary></summary>
+	 * <returns></returns>
+	 */
+	int Run() {
+		int partial = async();
+		Use(partial);
+		return nint(partial);
+	}
+}
+
+class Statements {
+	/**
+	 * <summary></summary>
+	 */
+	void Run() {
+		async();
+		async(x);
+		After(1);
+		return;
+	}
+}
+
+class Waits {
+	/**
+	 * <summary></summary>
+	 * <param name="await"></param>
+	 */
+	void Run(int await) {
+		Use(await);
+		Use(1, await);
+		Use(await, 2);
+		Stop();
+		return;
+	}
+}
+
+class GenericCalls {
+	/**
+	 * <summary></summary>
+	 */
+	void Run() {
+		async<int>(b);
+		async<Item, Box<int>>(a, b);
+		Next();
+		return;
+	}
+}
+
+class Comparisons {
+	/**
+	 * <summary></summary>
+	 */
+	void Run() {
+		for(int async = 0; async < n; ++async) Use(async);
+		if(async < b) Check();
+		Use(async < 3);
+		Next();
+		return;
+	}
+}

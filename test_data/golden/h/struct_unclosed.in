@@ -1,0 +1,3 @@
+struct S {
+	ns::T x;
+	int y;

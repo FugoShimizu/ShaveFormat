@@ -1,0 +1,10 @@
+void Wait(int *count) {
+	while(count) {
+		#if TRACE
+		if(limit)
+		#endif
+		{}
+		else
+		{}
+	}
+}

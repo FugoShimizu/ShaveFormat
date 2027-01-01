@@ -1,0 +1,35 @@
+/**
+ *
+ */
+func alpha() {
+	/* gamma
+	 * delta */ let beta = 1
+	epsilon(beta)
+	return
+}
+
+class Zeta {
+	/* theta
+	 * iota */ var eta = 1
+	var kappa = 2
+}
+
+/**
+ *
+ */
+func lambda() {
+	/* nu
+	 * xi */ /* omicron */ mu()
+	pi()
+	return
+}
+
+/**
+ *
+ */
+func rho() {
+	sigma()
+	/* tau
+	 * upsilon */ phi()
+	return
+}

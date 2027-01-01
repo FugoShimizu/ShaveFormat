@@ -1,0 +1,72 @@
+class Box {
+	bool Alpha(object item, int low, int high) {
+		return item is (low..high);
+	}
+
+	bool Beta(object item, int low) {
+		return item is not (low..);
+	}
+
+	bool Gamma(object item, int high) {
+		return item is 0 or (..high);
+	}
+
+	bool Delta(object item, Box box) {
+		return item is (box?.Count);
+	}
+
+	bool Epsilon(object item, Box box) {
+		return item is (box with { Count = 1 });
+	}
+
+	bool Zeta(object item, int count) {
+		return item is (checked(count + 1));
+	}
+
+	bool Eta(object item, int count) {
+		return item is ((int)count) and (-count);
+	}
+
+	bool Theta(object item, int count) {
+		return item is (count + 1);
+	}
+
+	bool Iota(object item) {
+		return item is [(1 | 2), 3] || item is { Count: (1 | 2) };
+	}
+
+	async Task<int> Kappa(object item, object box, int count, bool flag) {
+		return item switch {
+			(box as Box) => 1,
+			(count = 1) => 2,
+			(await box) => 3,
+			([1, 2]) => 4,
+			(flag ? 1 : 2) => 5,
+			(box is int) => 6,
+			(box is 1) => 7,
+			(value => 1) => 8,
+			(from value in box select value) => 9
+		};
+	}
+
+	bool Lambda(object item, object kind) {
+		return item is (kind is int);
+	}
+
+	bool Mu(object item, object kind) {
+		return item is (kind as string);
+	}
+
+	bool Nu(object item, bool flag) {
+		return item is (flag ? 1 : 2);
+	}
+
+	bool Xi(object item, object kind) {
+		return item is not (kind is int);
+	}
+}
+
+class Guards {
+void Test(){switch(x){case (T) when when(b):break;}Next();}
+}
+class AfterGuards{}

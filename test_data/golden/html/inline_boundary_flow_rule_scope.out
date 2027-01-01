@@ -1,0 +1,21 @@
+<style>
+	.x {
+		float: left;
+	}
+</style>
+<div><p>d</p></div>
+<div>
+	<b>a</b>
+	<p>c</p>
+	<i>d</i>
+</div>
+<div>
+	<b>a</b>
+	<p>c</p>
+</div>
+<div>
+	<p>a</p>
+	<p>c</p>
+</div>
+<div><b>a</b><p>c</p><i>d</i></div>
+<div>a<section>b</section>c</div>

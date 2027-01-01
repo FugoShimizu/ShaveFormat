@@ -1,0 +1,22 @@
+/// <summary>取込</summary>
+using Alpha;
+
+/// <summary>点</summary>
+record P(
+	/// <summary>横</summary>
+	int X,
+	int Y
+);
+
+enum E {
+#region a
+	A,
+	/// <summary>右</summary>
+#endregion
+	B
+}
+
+class Box<
+	/** 要素 */
+	T
+> {}

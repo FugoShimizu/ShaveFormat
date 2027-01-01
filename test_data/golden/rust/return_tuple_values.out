@@ -1,0 +1,20 @@
+/**
+ * 組の値を呼び出す
+ * @param code 終了の番号
+ */
+fn alpha(code: i32) {
+	let (stop, other) = (std::process::exit, rest);
+	other(code);
+	stop(code);
+}
+
+/**
+ * 組の別の値を呼び出す
+ * @param code 終了の番号
+ */
+fn beta(code: i32) {
+	let (stop, other) = (std::process::exit, rest);
+	keep(stop);
+	other(code);
+	return;
+}

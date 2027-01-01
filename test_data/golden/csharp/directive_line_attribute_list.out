@@ -1,0 +1,50 @@
+namespace Alpha {
+	#line 11 "a.txt"
+
+	[Beta]
+	#line default
+	[Gamma("x")] public partial class Box {
+		int count;
+	}
+}
+
+[Delta]
+#line default
+class Item {
+	int size;
+}
+
+namespace Epsilon
+#pragma warning disable 1
+{
+	class Zeta {
+		int eta,
+		#pragma warning restore 1
+		theta;
+
+		/**
+		 * <summary></summary>
+		 */
+		void Iota() {
+			int kappa = 1, mu =
+			#if NU
+			2
+			#endif
+			;
+			Xi(kappa, mu);
+			return;
+		}
+	}
+}
+
+class Omicron {
+	/**
+	 * <summary>範囲付の行番号</summary>
+	 */
+	void Pi() {
+		#line (1, 1) - (5, 60) 10 "a.razor"
+		int rho;
+		#line default
+		return;
+	}
+}

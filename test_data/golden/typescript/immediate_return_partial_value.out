@@ -1,0 +1,19 @@
+/**
+ * 分割した値の１つを返す
+ * @return 値
+ */
+function alpha(): number {
+	const {a}: {a: number} = work();
+	// 値の返戻
+	return a;
+}
+
+/**
+ * 呼出の結果を其の儘返す
+ * @return 値
+ */
+function beta(): number {
+	const a: number = rest();
+	// 値の返戻
+	return a;
+}

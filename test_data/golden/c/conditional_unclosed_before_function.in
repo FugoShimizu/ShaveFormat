@@ -1,0 +1,26 @@
+int Open(Model *model, int  count,
+         const char *label)
+{
+#ifndef TRACE
+  {
+    g( count );
+  }
+}
+long Close(Model *model, long  count)
+{
+  return  count;
+}
+static int Pick(int  count)
+{
+  int  size = 1;
+  if (count) size = 2;
+  else
+#ifndef NARROW
+    size = 3;
+#else
+    size = 4;
+#endif
+  g( size );
+  return( size );
+}
+long Last(const Model *model)

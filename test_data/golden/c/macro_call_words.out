@@ -1,0 +1,39 @@
+int gamma = 1;
+
+/**
+ * マクロの呼出
+ * @param count 回数
+ */
+void alpha(int count) {
+	LOG(red blue), beta();
+	switch(count) {
+	case 1:
+		LOG(red blue);
+		break;
+	}
+next:
+	LOG(red blue);
+	return;
+}
+
+/**
+ * マクロの呼出
+ * @param count 回数
+ */
+void delta(int count) {
+	switch(count) {
+	case 1:
+		LOG(red blue);
+	}
+	return;
+}
+
+/**
+ * マクロの呼出
+ * @param count 回数
+ */
+void zeta(int count) {
+next:
+	LOG(red blue);
+	return;
+}

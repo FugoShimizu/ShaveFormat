@@ -1,0 +1,19 @@
+#include "loop.h"
+
+/**
+ * 反復
+ * @param left 開始
+ * @param right 終了
+ */
+void run(int left, int right) {
+	EACH(left;
+	;
+	right);
+	EACH(left;
+	right;
+	;
+	left);
+	EACH(left;
+	;
+	right);
+}

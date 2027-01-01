@@ -1,0 +1,20 @@
+fun alpha() {
+	for(beta in gamma)
+		delta(beta)
+	epsilon()
+	for(beta in gamma) // zeta
+		delta(beta)
+	for((beta, eta) in theta)
+		iota[beta] = eta
+	for(beta in gamma)
+	{
+		delta(beta)
+		epsilon()
+	}
+	for(beta in gamma);
+	epsilon()
+	for(beta in gamma); epsilon()
+	for(beta in gamma)
+	;
+	epsilon()
+}

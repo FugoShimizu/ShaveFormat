@@ -1,0 +1,40 @@
+#ifdef A
+DECLARE(a)
+#else
+DECLARE(b)
+#endif
+;
+int   q;
+
+/**
+ * Runs the task
+ */
+void run() {
+#ifdef A
+	g(1)
+#else
+	h(2)
+#endif
+	;
+	k(1,2);
+	g(1)
+#ifdef B
+	h(2)
+#endif
+	;
+	g(1)
+#ifdef A
+	;
+#else
+	+h(2);
+#endif
+	k(3,4);
+}
+#ifdef true
+#define SHADE true((1))
+#endif
+int shared_value(int i){return true((i))+other((i));}
+#if defined(true)
+#define TINT true((2))
+#endif
+int last_value(int i){return i;}

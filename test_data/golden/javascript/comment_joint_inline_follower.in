@@ -1,0 +1,14 @@
+function alpha() { let // beta
+gamma = 1 /* delta */ }
+
+class Epsilon { static // zeta
+eta = 1 /* theta */ }
+
+async function iota() { await // kappa
+lambda /* mu */ }
+
+function nu() { let // xi
+omicron = 1; /* pi */ rho(omicron) }
+
+{ new // sigma
+Tau(1) /* upsilon */ }

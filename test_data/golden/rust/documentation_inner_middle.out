@@ -1,0 +1,26 @@
+fn f() {
+	g();
+	//! Alpha
+	//! Beta
+	h();
+	return;
+}
+
+fn i() {
+	/*!
+	 * Gamma
+	 */
+	g();
+	//! Delta
+	h();
+	return;
+}
+
+fn j() {
+	g();
+	/*!
+	 * Epsilon
+	 */
+	h();
+	return;
+}

@@ -1,0 +1,2 @@
+v = defined?(if a then b end).nil?
+b = a *2 # c

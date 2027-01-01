@@ -1,0 +1,9 @@
+int Good() {
+	int y = 1 1;
+	return y;
+}
+
+void Broken(void) {
+	if(x) {
+	return;
+}

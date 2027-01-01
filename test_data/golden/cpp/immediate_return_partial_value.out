@@ -1,0 +1,19 @@
+/**
+ * 構造化束縛の１つを返す
+ * @return 値
+ */
+int alpha() {
+	const auto [a, b] = work();
+	// 値の返戻
+	return a;
+}
+
+/**
+ * 呼出の結果を其の儘返す
+ * @return 値
+ */
+int beta() {
+	const int a = rest();
+	// 値の返戻
+	return a;
+}

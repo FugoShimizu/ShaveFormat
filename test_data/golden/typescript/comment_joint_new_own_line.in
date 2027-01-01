@@ -1,0 +1,3 @@
+function f(): T { let c = T, d: p<b> = new
+// e
+a; g(c, d); }

@@ -1,0 +1,78 @@
+#include "alpha.h"
+
+class Box {
+	/**
+	 *
+	 * @param count
+	 */
+	friend void open(int count) {}
+
+	/**
+	 *
+	 */
+	void close() {}
+
+	/* keep */ int (__stdcall *callback)(int){};
+
+	/**
+	 *
+	 * @param count
+	 */
+	template<class T> void put(T count) {}
+};
+
+/**
+ *
+ */
+void alpha() {}
+/**
+ *
+ * @param count
+ * @return
+ */
+int *beta(int count) {}
+/**
+ *
+ * @param box
+ * @return
+ */
+Box &gamma(Box &box) { /* empty */ }
+/**
+ *
+ * @return
+ */
+int (*delta(int))(int) {}
+/**
+ *
+ * @return
+ */
+int (Box::*epsilon(int))(int) {}
+/**
+ *
+ */
+void zeta(Item) {} // end
+
+/**
+ *
+ * @param count
+ */
+template<class T> void eta(T count) {}
+
+/**
+ *
+ * @return
+ */
+auto theta() -> int {}
+/**
+ *
+ * @param count
+ * @return
+ */
+int (iota)(int count) {}
+
+int (*first)(int){};
+int (__stdcall *second)(int){};
+int (Box::*third)(int){};
+int (&fourth)(int){};
+Item UNIQUE(fifth) {};
+Item sixth{};

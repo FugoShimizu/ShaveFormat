@@ -1,0 +1,13 @@
+#
+# @return
+private def g
+	return a
+end
+
+#
+# @return
+private(
+	def h
+		return a
+	end
+)

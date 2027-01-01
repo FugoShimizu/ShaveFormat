@@ -1,0 +1,16 @@
+<p>alpha</p>
+<script>
+<!--
+if (a) { f(); g(); }
+//-->
+</script>
+<script>
+  <!-- hide
+  var count = 1;
+  --> show
+</script>
+<script>/* a
+*/ --> c
+x  = 1</script>
+<script>var u = 1 <!-- import.meta.url
+f();</script>

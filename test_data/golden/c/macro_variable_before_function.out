@@ -1,0 +1,10 @@
+int ALPHA(beta) gamma;
+int delta;
+
+/**
+ *
+ */
+void zeta() {
+	eta(1);
+	return;
+}

@@ -1,0 +1,9 @@
+#define P(x) v##x
+struct D : P(Foo<0xab>) {};
+#define LEFT(x) x##_t
+#define SOME(x, y) x + a##y
+#define OPEN(...) SOME(__VA_ARGS__
+int read = LEFT(__builtin_va_arg(Args, const int)) + P(va_arg(Args, const int *));
+int open = OPEN(b, 0xcd));
+int call = g(= b,
+  c, d);

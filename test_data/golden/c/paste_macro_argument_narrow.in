@@ -1,0 +1,65 @@
+#define S(x) #x
+
+/**
+ * 型の綴りの取得関数
+ * @return 型の綴り
+ */
+const char *Read() {
+	// 型の綴りの返戻
+	return S(va_arg(Args, const int *));
+}
+
+/**
+ * 括弧の内側に空白を持つ型の綴りの取得関数
+ * @return 綴り
+ */
+const char *ReadSpaced() {
+	// 綴りの返戻
+	return S(va_arg( Args, const int * ));
+}
+
+/**
+ * 読めない領域を中に持つ綴りの取得関数
+ * @return 綴り
+ */
+const char *ReadMiddle() {
+	// 綴りの返戻
+	return S(Append( Args, a = , Args ));
+}
+
+/**
+ * 読めない領域を区切の間に持つ綴りの取得関数
+ * @return 綴り
+ */
+const char *ReadGlued() {
+	// 綴りの返戻
+	return S(Append(First, Second, a = , Args));
+}
+
+/**
+ * 読めない領域が開きに接する綴りの取得関数
+ * @return 綴り
+ */
+const char *ReadLeading() {
+	// 綴りの返戻
+	return S(Append( = b, First, Second ));
+}
+
+/**
+ * 括弧の内側に空白を持たない並びの綴りの取得関数
+ * @return 綴り
+ */
+const char *ReadPlain() {
+	// 綴りの返戻
+	return S(Append(First, Second, Third));
+}
+
+/**
+ * 改行で区切った並びの綴りの取得関数
+ * @return 綴り
+ */
+const char *ReadBroken() {
+	// 綴りの返戻
+	return S(Append( = b,
+			First ));
+}

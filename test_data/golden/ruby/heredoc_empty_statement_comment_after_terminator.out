@@ -1,0 +1,20 @@
+#
+# @return
+def f
+	return x(<<~E) # k
+  t
+E
+end
+
+begin
+	w
+rescue
+	x(<<~E) # k
+  t
+E
+end
+
+x(<<~E) # k
+  t
+E
+# own

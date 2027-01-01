@@ -1,0 +1,31 @@
+class A extends (await x) {}
+class B extends (-x) {}
+class C extends (a ? b : c) {}
+class D extends (a + b) {}
+class E extends (x++) {}
+class F extends a.b {}
+class G extends f() {}
+class H extends x {}
+class I extends new B {}
+class J extends new B {}
+class K extends a?.b {}
+class L extends B<number> {}
+class M extends ({}).q {}
+class N extends ({})[a] {}
+class O extends ({})() {}
+class P extends ({})! {}
+class Q extends ({})<A> {}
+class R extends ({}.q) {}
+class S extends {} {}
+class T extends {} implements A {}
+class U extends {a: 1}.q {}
+class V extends [][0] {}
+class W extends new {a: 1} {}
+class X extends new {b: 2} {}
+class Y {}
+
+interface Z {new: 1, new?: 2}
+
+class Awaited extends C<await> {}
+
+finish();

@@ -1,0 +1,30 @@
+class Cask {
+	/**
+	 * Gild
+	 */
+	int gild = 1;
+
+	/**
+	 * wqa
+	 * @param pear
+	 * @return
+	 */
+	int wine(int pear) {
+		return pear;
+	}
+
+	// a {@link b
+	/**
+	 *
+	 * @param pear
+	 * @return
+	 */
+	int mead(int pear) {
+		return pear;
+	}
+
+	/**
+	 * Kiln
+	 */
+	void kiln() {}
+}

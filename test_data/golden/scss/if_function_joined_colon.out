@@ -1,0 +1,5 @@
+.alpha {
+	width: if(sass($beta): 1; else: 2);
+	height: if(sass($beta): #{$gamma}; else: #{$delta});
+	content: if(sass($beta): "gamma"; else: "delta");
+}

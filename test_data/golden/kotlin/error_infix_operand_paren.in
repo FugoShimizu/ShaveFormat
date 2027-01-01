@@ -1,0 +1,5 @@
+fun alpha() {
+	beta ? gamma(1)
+	beta ? . gamma(delta)
+	val  epsilon  = beta zeta (1)
+}

@@ -1,0 +1,7 @@
+7:6: Review: Add an explicit return type to this function
+7:26: Violation: Documentation is missing a description for parameter 'c'
+8:1: Violation: Use Swift block documentation for this documentation
+9:6: Review: Add an explicit return type to this function
+14:4: Violation: Use - Parameter alpha: for this documentation item
+15:4: Violation: Use - Parameter b c: for this documentation item
+16:4: Violation: Use - Parameter 🙋?♂?2: for this documentation item

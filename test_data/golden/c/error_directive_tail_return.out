@@ -1,0 +1,4 @@
+int main() {
+	gamma(#);
+	return 0;
+}

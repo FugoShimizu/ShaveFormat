@@ -1,0 +1,21 @@
+// {@code A.  B.}
+// {@literal A.  B.}
+// (@code A.  B. @endcode)
+// (@dot A.  B. @enddot)
+// (@msc A.  B. @endmsc)
+// (@verbatim A.  B. @endverbatim)
+// (\code A.  B. \endcode)
+// (\dot A.  B. \enddot)
+// (\msc A.  B. \endmsc)
+// (\verbatim A.  B. \endverbatim)
+// (@f$ A.  B. @f$)
+// (@f[ A.  B. @f])
+// (@f{ A.  B. @f})
+// (\f$ A.  B. \f$)
+// (\f[ A.  B. \f])
+// (\f{ A.  B. \f})
+class Routine {
+	// <summary>Run the routine.</summary>
+	void Run() {
+	}
+}

@@ -1,0 +1,8 @@
+package p
+
+var (
+	sampleExportCmd =
+	// Run field not provided; export requires a subcommand
+	&alpha.Command{Short: "export sample data to various formats", Long: "Export all sample data in various formats."}
+	count = 1
+)

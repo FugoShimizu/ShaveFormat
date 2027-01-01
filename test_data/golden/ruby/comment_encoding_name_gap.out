@@ -1,0 +1,4 @@
+# First. vim: set fileencoding=iso-8859-1:
+# Second
+# Third
+p __ENCODING__

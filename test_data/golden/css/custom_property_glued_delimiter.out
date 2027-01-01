@@ -1,0 +1,10 @@
+alpha {
+	--beta: gamma(<=);
+	--delta: gamma(::);
+	--zeta: gamma(:=);
+	--eta: gamma(= =);
+}
+
+alpha {
+	beta: gamma(<=);
+}

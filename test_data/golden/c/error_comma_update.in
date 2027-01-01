@@ -1,0 +1,10 @@
+/**
+ * 計数の更新
+ * @param count 計数
+ * @param total 合計
+ */
+void step(int count, int total) {
+	if(count) FINISH count++, total++;
+	else total++;
+	send(count), total++;
+}

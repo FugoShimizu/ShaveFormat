@@ -1,0 +1,37 @@
+/**
+ *
+ */
+void mergeTwo() {
+	int firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+	int secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 甲 */ ;
+	return;
+}
+
+/**
+ *
+ */
+void mergeThree() {
+	int firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"); // 乙
+	int secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+	// 丙
+	int thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma") /* 丁 */ ;
+	return;
+}
+
+/**
+ *
+ */
+void splitOne() {
+	int firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+	int secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 戊 */ ;
+	int thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma") /* 己 */ ;
+	return;
+}
+
+/**
+ *
+ */
+void mergeShort() {
+	int a = 1, b = 2 /* 庚 */ ;
+	return;
+}

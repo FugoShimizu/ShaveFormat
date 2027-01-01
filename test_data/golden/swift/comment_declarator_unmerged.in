@@ -1,0 +1,19 @@
+func alpha() {
+	var beta = 7 /* a */, gamma = 8
+}
+
+let delta = { var beta = 7 /* b */, gamma = 8 }
+
+lazy var epsilon = 1 /* c */, zeta = 2
+var eta: Int /* d */, theta = 8
+
+struct Iota {
+	lazy var kappa = 1 /* e */, lambda = 2
+}
+
+func mu() {
+	var nu: Int /* f */, xi: Int /* g */, omicron: Int
+	for pi in rho {
+		var sigma = 1 /* h */, tau = 2
+	}
+}

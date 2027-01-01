@@ -1,0 +1,14 @@
+enum {
+	RouteInvalidCoordinate = -1,  ///<無効な座標
+    RouteTrafficPolicyFirst = 60,    ///<経路の方針：混雑を避け，道路の状況が無ければ時間を優先する
+	RouteTimePolicyFirst = 0,		///<経路の方針：時間を優先する
+	SearchAreaPointList = 21,	///<検索の種類：範囲の検索と周辺の検索の一覧
+	SearchManyAreaPointList = 45	///<検索の種類：複数の語での範囲の検索と周辺の検索の一覧
+};
+
+- (BOOL)transitSearch:(NSString*)city startNode:(PlanNode*)start endNode:(PlanNode*)end;
+
+/**
+ *@return 成功すれば YES，其の他は NO
+ */
+- (BOOL)drivingSearch:(NSString*)startCity startNode:(PlanNode*)start endCity:(NSString*)endCity endNode:(PlanNode*)end;

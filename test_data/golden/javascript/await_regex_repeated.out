@@ -1,0 +1,25 @@
+/**
+ *
+ * @return
+ */
+async function alpha() {
+	await /x/ / bravo; // charlie
+	delta(await /=x / / echo / golf / hotel);
+	return;
+}
+
+/**
+ *
+ * @return
+ */
+async function india() {
+	await /x/ / bravo;
+	await /y/ / charlie;
+	await /z/ / delta; // echo
+	return;
+}
+
+x = yield / `/`;
+x = yield / `/`;
+x = yield / `/`;
+finish();

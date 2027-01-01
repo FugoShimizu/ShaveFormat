@@ -1,0 +1,38 @@
+class A {
+	/**
+	 * <summary></summary>
+	 * <param name="x"></param>
+	 */
+	void Branch(bool x) {
+		if(x) a();
+		/* alpha */ else c();
+		if(x) a();
+		/* beta */ else;
+		if(x);
+		/* gamma */ else c();
+		if(x) a();
+		/* delta */ else {
+			c();
+			d();
+		}
+		if(x) {
+			a();
+			b();
+		} /* epsilon */ else c();
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="x"></param>
+	 */
+	void Repeat(bool x) {
+		do a();
+		/* zeta */ while(x);
+		do {
+			a();
+			b();
+		} /* eta */ while(x);
+		return;
+	}
+}

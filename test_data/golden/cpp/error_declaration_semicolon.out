@@ -1,0 +1,37 @@
+int; (*fp)(int count);
+int; (*other)(int count);
+
+int alpha;
+
+class BETA(T) {
+	int count;
+};
+
+long gamma;
+
+namespace alpha {
+	int count;
+
+	class BETA(T) {
+		long value;
+	};
+
+	long other;
+}
+
+int epsilon;
+
+class DELTA(T) {
+	/**
+	 *
+	 * @param count
+	 */
+	void alpha(int count) {
+		count * count;
+		return;
+	}
+};
+
+long zeta;
+T const x, *y ERR;
+int next;

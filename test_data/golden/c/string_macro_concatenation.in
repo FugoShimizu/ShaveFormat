@@ -1,0 +1,36 @@
+void alpha(int a) {
+	beta( "count: "  TOTAL "\n",a );
+	beta("count: " TOTAL ,a);
+	beta(TOTAL  "\n",a);
+}
+
+#define char8_t "b"
+
+const char *gamma="a"  char8_t ;
+
+#define asm "c"
+
+const char *delta="a"  asm ;
+
+#define short(x) "d"
+
+const char *epsilon="a"  short( 1 ) ;
+const char*prefix=LEFT  RIGHT "text";
+const char*suffix="left" NAME( item ) "right";
+const char*message(){
+print(sizeof LEFT "a"-1);
+prefix=LEFT RIGHT "other";
+return LEFT RIGHT "done";
+}
+#ifdef _MSC_VER
+__declspec(align(16))
+#endif
+struct Record{int first;int  second;};
+int  tail;
+void pick(int a){if(a)goto e;g(1,2);e:}
+void chain(){g(((U)(p)->x)[1],(((U)(p)))[1]);((U)(p))++;}
+void drop(int a){if(a){e:}else g(1,2);while(a){d:}g(3,4);if(a){[[maybe_unused]]h:}else g(5,6);while(a){i:[[maybe_unused]]j:}g(7,8);}
+int  following;
+const char*format="a"/*macro*/PRIu64;
+float ratio=1.0f;
+long  after;

@@ -1,0 +1,26 @@
+#define ALPHA
+#define BETA __attribute__((unused))
+#define GAMMA ALPHA BETA
+#define DELTA epsilon
+#define ZETA(x) x
+#if ETA
+#define THETA
+#else
+#define THETA BETA
+#endif
+#define IOTA
+#undef IOTA
+int kappa(int ALPHA, char *BETA, int GAMMA) { return 0; }
+int lambda(int THETA, int a) { return 0; }
+int mu(int DELTA, int ZETA, int IOTA, int NU) { return 0; }
+#define XI OMICRON
+#define OMICRON ALPHA
+int pi(int XI) { return 0; }
+#undef OMICRON
+#define OMICRON rho
+int sigma(int XI) { return 0; }
+#define UPSILON PHI
+#define PHI UPSILON
+#define PSI BETA BETA
+int chi(int UPSILON) { return 0; }
+int omega(int PSI) { return 0; }

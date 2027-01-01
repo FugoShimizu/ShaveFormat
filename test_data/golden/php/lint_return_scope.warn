@@ -1,0 +1,6 @@
+17:2: Violation: Add the required comment before this `return`
+25:2: Review: Inline immediately returned variable $a
+106:20: Violation: Documentation is missing a description for parameter '$a'
+106:25: Violation: Documentation is missing a return-value description
+115:10: Review: Add an explicit return type to this function
+115:18: Review: Add an explicit type to parameter '$count'

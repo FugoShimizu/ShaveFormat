@@ -1,0 +1,11 @@
+/**
+ * 名前を取得する
+ * @return 名前
+ */
+const char *GetName() {
+Name:
+	#define AS_TEXT(x) #x
+	#define NAME AS_TEXT(example)
+	// 名前の返戻
+	return NAME;
+}

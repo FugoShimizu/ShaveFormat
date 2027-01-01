@@ -1,0 +1,4 @@
+int x = :: // 大域の名前
+bbbbbbbbb;
+int y = aaaaaaaa:: // 修飾名
+bbbbbbbbb;

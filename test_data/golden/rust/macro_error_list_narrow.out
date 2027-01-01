@@ -1,0 +1,32 @@
+fn f() {
+	m!(\ aaaaaaaa;
+		bbbbbbbb,
+		cccccccc
+	);
+}
+
+fn g() {
+	m!(
+		aaaaaaaa,
+		bbbbbbbb \);
+}
+
+fn h() {
+	m!(\ a, b; c);
+}
+
+fn i() {
+	m!(
+		aaaa bbbbbbbb(
+			cccc \ dddd,
+			eeee
+		)
+	);
+}
+
+macro_rules! r {
+	() => { \ aaaaaaaa,
+		bbbbbbbb
+	};
+	() => {};
+}

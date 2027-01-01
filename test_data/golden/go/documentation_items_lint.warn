@@ -1,0 +1,8 @@
+3:4: Violation: Start the documentation with Counter
+4:4: Violation: Use prose for this documentation item
+9:4: Violation: Start the documentation with G
+16:4: Violation: Use prose for this documentation item
+17:4: Violation: Use prose for this documentation item
+29:1: Violation: Documentation is missing a summary
+30:24: Violation: Documentation is missing a description for parameter 'count'
+30:35: Violation: Documentation is missing a description for parameter #2

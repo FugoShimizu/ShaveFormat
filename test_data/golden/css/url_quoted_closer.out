@@ -1,0 +1,11 @@
+.a {
+	b: url("c)e") format("i");
+	f: url("g)h") format("j"), url(k\)l) ")";
+}
+
+.g {
+	b: f(1) b;
+	c: translate(1px) rotate(2deg);
+	e: f(1) url(b);
+	f: f(1%) -g(2);
+}

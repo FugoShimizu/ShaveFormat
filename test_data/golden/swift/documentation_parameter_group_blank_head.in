@@ -1,0 +1,14 @@
+/// Adds.
+/// - Parameters:
+///   - a: First.
+/// - Parameters:
+///   - b: Second.
+func append(a: Int, b: Int) {}
+
+/// Adds.
+///
+/// - Parameters:
+///
+///   - a: First.
+/// - Returns: Sum.
+func sum(a: Int, b: Int) -> Int { return a }

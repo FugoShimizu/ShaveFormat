@@ -1,0 +1,9 @@
+int  alpha;
+
+Gamma : public Delta
+{
+  public:
+    virtual int  Eta( void) = 0;
+};
+
+int  theta;

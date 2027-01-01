@@ -1,0 +1,7 @@
+let count = 1
+let referencedOperand = * -m
+let referencedComparison = ->b
+let total  =  count
+alpha(); + .beta
+let missingOperand = beta +/* one
+two */gamma *

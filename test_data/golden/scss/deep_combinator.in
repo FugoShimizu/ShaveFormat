@@ -1,0 +1,6 @@
+.alpha>>>.beta,.gamma >>> .delta{color:red}
+.alpha{>>> .beta{color:red}}
+a{+ > b{color:red}}
+c{height:2px}
+a + > + b{color:red}
+d{width:1px}

@@ -1,0 +1,5 @@
+infix operator <>
+let t1 = #"""
+p "# +/* q
+"""#
+let a2 = y <>/* """ */2

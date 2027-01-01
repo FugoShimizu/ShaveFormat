@@ -1,0 +1,10 @@
+class Alpha {
+	void beta() {
+		int gamma = 1
+		// delta
+		, epsilon = 2;
+		++gamma;
+		++epsilon;
+		zeta(gamma, epsilon);
+	}
+}

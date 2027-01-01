@@ -1,0 +1,29 @@
+int beta(int n)
+{
+#ifdef EPSILON
+}
+#else
+  gamma(n);
+}
+
+#endif
+
+void delta(int *x, int n)
+{
+#ifdef ZETA
+}
+#else
+  if ((x[0] == (short)a && x[1] == (short)b) || (y[0] == (short)a)) {
+    theta(x);
+  }
+  if ((x[0] == (short)a && x[1] == (short)b) || (y[0] == (short)a)) {
+    theta(x);
+  }
+  if ((x[0] == (short)a && x[1] == (short)b) || (y[0] == (short)a)) {
+    theta(x);
+  }
+}
+
+#endif
+
+int  lambda;

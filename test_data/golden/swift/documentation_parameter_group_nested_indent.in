@@ -1,0 +1,37 @@
+struct S {
+    /// Does.
+    /// - parameters:
+    ///     - body: The callback.
+    func f(_ body: I) {
+        g()
+    }
+}
+
+/// 値の選択
+/// - Parameters:
+///   - x: 候補
+///   - y: 既定値
+/// - Returns: 選んだ値
+func pick(x: Int? = nil, y: Int = 0) -> Int {
+	// 選んだ値の返戻
+	return x ?? y
+}
+/// - Parameters:
+///   - a: text
+/// - Example: one
+func f(a:Int){}
+finish()
+/// Sum
+/// - Parameters:
+///     - a: x
+///   - b: y
+func sum(a:Int,b:Int){}
+/// Check
+/// - Parameters:
+///   - a: x
+/// - Example: one
+///   - b: sample
+/// - Parameters:
+///   - c: z
+func check(a:Int,b:Int,c:Int){}
+finish()

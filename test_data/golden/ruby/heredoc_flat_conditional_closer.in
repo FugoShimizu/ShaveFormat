@@ -1,0 +1,8 @@
+f(<<~A); if x; a; b; end
+A
+
+f(<<~A); while x; a; b; end
+A
+
+f(<<~A); case a; in 1; end
+A

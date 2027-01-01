@@ -1,0 +1,8 @@
+void use(void) {
+	khash_t(s2i) *table = make();
+	consume(table);
+}
+
+void plain(void) {
+	consume(0);
+}

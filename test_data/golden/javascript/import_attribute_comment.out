@@ -1,0 +1,9 @@
+import a from "m" with /* c */ {type: "json"};
+import "n" /* d */ with /* e */ /* f */ {type: "json"};
+
+export {b} from "o" with {type: "json"}; // g
+// h
+export * from "p" with {type: "json"};
+export {i} from "q";
+
+with /* j */ (k) l();

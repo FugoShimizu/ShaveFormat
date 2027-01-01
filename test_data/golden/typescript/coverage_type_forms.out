@@ -1,0 +1,83 @@
+#! /usr/bin/env node
+import fs = require("fs");
+import * as path from "path";
+import data from "./data.json" with {type: "json"};
+
+export * as tools from "./tools";
+export type * from "./types";
+export type * as shapes from "./shapes";
+
+interface Callable {(x: number): string, new (x: number): Callable}
+
+type Mapped<T> = {[K in keyof T]?: T[K]};
+type Stripped<T> = {-readonly [K in keyof T]-?: T[K]};
+type Added<T> = {+readonly [K in keyof T]+?: T[K]};
+type Worded<T> = {[type in keyof T]: T[type]};
+type Maybe = ?string;
+type Existential = *;
+type Greeting = `hello ${Name}`;
+type Nested = Outer.Inner;
+type Labelled = [type: string, new?: type.Kappa<type<number>>, ...this: abstract.Lambda[]];
+type Called = (unknown) => asserts;
+type Required = {[K in Keys]-?};
+
+class Counter<T extends object = {}> extends Base {
+	static {
+		Counter.count = 0;
+	}
+
+	/**
+	 * 状態を戻す
+	 * @return 自身
+	 */
+	override reset(): this {
+		return this;
+	}
+}
+
+/**
+ * 文字列か判定する
+ * @param x 値
+ * @return 文字列なら真
+ */
+function isText(x: unknown): x is string {
+	return typeof x === "string";
+}
+
+/**
+ * 構文の形を並べる
+ * @param obj 対象
+ * @param xs 要素
+ */
+function forms(obj: object, xs: number[]): void {
+	({a = 1} = obj);
+	use({xs}, [...xs], new.target, import.meta);
+	with(obj) use(xs);
+	// 終了
+	return;
+}
+
+import {from as zeta} from "eta";
+
+export {type, type as omicron};
+export {if, typeof as kind, null as class} from "eta";
+
+import from = require("theta");
+
+interface Mu extends type<string>, abstract {}
+
+declare function xi(asserts: unknown): asserts asserts;
+
+const nu = never => as;
+
+class Omicron extends Pi<declare> implements as<string> {}
+
+declare function rho(type: unknown, satisfies: as.Sigma): type is satisfies<static>;
+
+tau<public>(<module>upsilon, <let>phi);
+
+type Chi = &Alpha&Beta;
+type Psi = Alpha|Beta;
+type Omega = &(string&{});
+
+chi();

@@ -1,0 +1,8 @@
+x = aaaaaaaa // 条件付の参照
+?.bbbbbbbbb;
+
+y = aaaaaaaa // 記号の途中
+?.bbbbbbbbb;
+
+z = aaaaaaaa // 条件付の添字
+?[bbbbbbbbb];

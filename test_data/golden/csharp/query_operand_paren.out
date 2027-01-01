@@ -1,0 +1,80 @@
+class Box {
+	/**
+	 * <summary>問合せを演算子の被演算子に置く</summary>
+	 * <param name="b">元の並び</param>
+	 * <param name="c">相手の値</param>
+	 * <returns>待機の結果</returns>
+	 */
+	async Task<object> Operand(dynamic b, dynamic c) {
+		Use((from a in b select a) ?? c);
+		Use((from a in b select a) == null);
+		Use((from a in b select a) is null);
+		Use((from a in b select a) is var k && k);
+		Use((from a in b select a) + c);
+		Use((from a in b select a) as Box);
+		Use((from a in b select a) ? b : c);
+		Use((from a in b select a).Count());
+		Use(c + (from a in b select a) + c);
+		Use(c && (from a in b select a));
+		Use(c ?? throw (from a in b select a));
+		Use(c ?? throw b ?? c);
+		Use((object)(from a in b select a));
+		Use(-(from a in b select a));
+		Use((x => from a in b select a) ?? c);
+		Use((c ? b : from a in b select a) ?? c);
+		Use(c + (b * from a in b select a) + c);
+		return await (from a in b select a);
+	}
+
+	/**
+	 * <summary>問合せの節に別の問合せを置く</summary>
+	 * <param name="b">元の並び</param>
+	 * <param name="c">相手の並び</param>
+	 * <returns>問合せの結果</returns>
+	 */
+	object Clause(dynamic b, dynamic c) {
+		Use(from a in b select (from d in c select d) into e select e);
+		Use(from a in b group a by (from d in c select d) into e select e);
+		Use(from a in b join d in c on a equals (from f in c select f) into e select e);
+		Use(from a in b select (a ? c : from d in c select d) into e select e);
+		Use(from a in b join d in c on from f in c select f equals d select a);
+		Use(from a in from d in c select d where from f in c select f select a);
+		Use(from a in b let d = from f in c select f orderby from g in c select g descending select d);
+		return from a in b select from d in c select d;
+	}
+
+	/**
+	 * <summary>問合せを区切だけが続く位置に置く</summary>
+	 * <param name="b">元の並び</param>
+	 * <param name="c">相手の値</param>
+	 * <returns>問合せの結果</returns>
+	 */
+	object Closed(dynamic b, dynamic c) {
+		object x = from a in b select a;
+		x ??= from a in b select a;
+		Use(from a in b select a, c);
+		Use(x: from a in b select a);
+		Use([..from a in b select a]);
+		Use(c ? from a in b select a : c);
+		Use(c ? c : from a in b select a);
+		Use(c ? d => c : c);
+		Use(() => from a in b select a);
+		foreach(var d in from a in b select a) Use(d);
+		return from a in b select a;
+	}
+}
+
+class Queries {
+	/**
+	 * <summary></summary>
+	 */
+	void Run() {
+		Use(from i in xs where i > 1 select i);
+		Use(from i in xs where i > 1 && i < 3 select i);
+		Use(from i in xs where i.A orderby i.B select i);
+		Use(from i in xs let j = i where j select i);
+		Use(from i in xs orderby i.A ascending, i.B descending select i);
+		Done();
+		return;
+	}
+}

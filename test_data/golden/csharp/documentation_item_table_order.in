@@ -1,0 +1,39 @@
+class Box {
+	/**
+	 * <permission cref="Box">権限</permission>
+	 * <exception cref="E">失敗</exception>
+	 * <value>値</value>
+	 * <returns>結果</returns>
+	 * <param name="b">後の値</param>
+	 * <typeparam name="T">型</typeparam>
+	 * <example>例</example>
+	 * <remarks>補足</remarks>
+	 * <param name="a">先の値</param>
+	 * <summary>値を返す</summary>
+	 */
+	T F<T>(T a, T b) {
+		return a;
+	}
+}
+
+class Bare {
+	/**
+	 * <summary>値を返す</summary>
+	 * <returns>結果</returns>
+	 * <param>裸</param>
+	 * <typeparam>型</typeparam>
+	 * <param name="b">後</param>
+	 * <param name="a">先</param>
+	 */
+	T F<T>(T a, T b) {
+		return a;
+	}
+}
+
+class Separators {
+	/// <summary>: 概要</summary>
+	/// <remarks>: 補足</remarks>
+	/// <value>: 値</value>
+	/// <example>: 例</example>
+	int Size { get; }
+}

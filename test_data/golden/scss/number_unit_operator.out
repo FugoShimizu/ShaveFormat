@@ -1,0 +1,55 @@
+$alpha: 2;
+
+.beta {
+	width: 2px + $alpha * 3;
+	height: 2px * $alpha + 3;
+	margin: 2px + -$alpha;
+	padding: 6% gamma(4px);
+}
+
+$beta: (alpha: 2px-$alpha, beta: (3px)-gamma(4px), gamma: 6--3);
+
+.delta {
+	width: - gamma(1px);
+	height: - null;
+	margin: -(-$alpha);
+	padding: (2px- 3px);
+	top: (6 - 3);
+	left: (2px - 3px);
+}
+
+.epsilon {
+	width: 1px / - 6;
+	height: - 6 / 2;
+	margin: 1px / + .5px 2px;
+	top: 1px / -6;
+	left: -6;
+}
+
+.zeta {
+	width: gamma(2px-/* d */alpha);
+	height: gamma(1, 2px_a/* d */3px);
+	padding: (2px- 3px);
+	top: (2px-/* d */3px);
+}
+
+a {
+	margin: 50% auto;
+	padding: 0% 0;
+	background: url(a.png) 50% 50%;
+	content: 1px "a" b "c";
+}
+
+.slash {
+	grid-area: 50%/cover;
+	background: 0%/var(--a);
+	width: 50%/calc(1px);
+}
+
+.values {
+	a: (1% ());
+	b: [1% (2)];
+	c: f(1% (2));
+	d: 1% (2);
+	e: 2;
+}

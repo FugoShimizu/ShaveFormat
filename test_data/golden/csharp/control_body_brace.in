@@ -1,0 +1,42 @@
+class T { void F(int a) { if (a == 1) { int x = 1; } } }
+
+class T { void F(int a) { if (a==1) { void Local(){} } } }
+
+class A {
+	void f(bool a, bool b, bool c) {
+		if (a) if (b) x(); else { if (c) y(); } else z();
+		if (a) { if (b) x(); } else z();
+		if (a) { x(); } else if (b) { y(); } else { z(); }
+		if (a) using (b) while (c) { x(); y(); } else z();
+	}
+}
+
+class A {
+	void f(bool a, bool b) {
+		if(a) if(b) x(); else y();
+		while(a) do x(); while(b);
+		if(a) x(); else do y(); while(b);
+		if(a) { if(b) {} else {} }
+		if(a) if(b) {} else {}
+		if(a) { do {} while(b); }
+		if(a) do {} while(b);
+	}
+}
+
+class C { void F(bool a, bool b) { if(a) { if(b) { int x = Read(); /* first */ int y = Read(); /* second */ Use(x, y); } } } }
+
+class Registry {
+	void Register(string SourceText, int Position, int LanguageMode, System.Collections.Generic.List<int> Handlers) {
+		if(Position < SourceText.Length && SourceText[Position] != '\n' && ShouldBreakAfterExpandedBrace("\n}", SourceText.Substring(Position), LanguageMode)) Handlers.Add(Position);
+	}
+}
+
+class Labels {
+	void Run(bool a, int[] y) {
+		if(a) { b: Call(1,2); }
+		while(a) { c: if(a) goto c; }
+		for(;;) { { d: Call(3,4); } }
+		foreach(int x in y) { e: Call(x,0); }
+		if(a) { Call(5,6); }
+	}
+}

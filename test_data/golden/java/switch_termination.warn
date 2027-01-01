@@ -1,0 +1,6 @@
+29:3: Violation: Remove the unreachable trailing `return`
+60:3: Violation: Add the required comment before this `return`
+80:2: Violation: Documentation is missing a summary
+84:15: Violation: Documentation is missing a description for parameter 's'
+95:2: Violation: Documentation is missing a summary
+99:16: Violation: Documentation is missing a description for parameter 'o'

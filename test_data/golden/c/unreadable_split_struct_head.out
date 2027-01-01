@@ -1,0 +1,54 @@
+/**
+ * Runs the task
+ */
+void run() {
+	#ifdef A
+	struct S
+	#else
+	struct T
+	#endif
+	{
+		int a;
+	};
+	k(1, 2);
+}
+
+/**
+ * Stops the task
+ */
+void stop() {
+	#ifdef B
+	struct U
+	#endif
+	{
+		int b;
+	}
+	;
+	k(3, 4);
+}
+
+/**
+ * Closes the task
+ */
+void close() {
+	struct V
+	#ifdef B
+	{
+		int b;
+	}
+	#else
+	{
+		int c;
+	}
+	#endif
+	;
+	k(5, 6);
+}
+
+int iota()
+#ifdef A
+M()
+#endif
+{
+	return 1;
+}

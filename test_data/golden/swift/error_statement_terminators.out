@@ -1,0 +1,23 @@
+func f() {
+	a()
+	b()
+	let x = 1 2;
+	c()
+	d()
+}
+
+func g() {
+	a()
+	let y = 1 2
+	/* 次の
+値 */ /* 別の値 */ ;
+	b()
+}
+
+func h() {
+	switch = a{case 1:
+		b(1 2)
+		c();case 2:
+		d()
+	}
+}

@@ -1,0 +1,7 @@
+/**
+ *
+ */
+void alpha() {
+	a(); // beta
+	return;
+}

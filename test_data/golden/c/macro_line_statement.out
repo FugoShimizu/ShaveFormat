@@ -1,0 +1,67 @@
+#include "guard.h"
+
+/**
+ * 計測
+ * @param total 合計
+ * @param names 名前
+ */
+void run(int total, char **names) {
+	GUARD
+	// 引数の確認
+	check(total);
+	GUARD // 計測の開始
+	total = count(1);
+	switch(total) {
+	case 1:
+		GUARD
+		*names = 0;
+		break;
+	}
+	Kind value = total, other = 2;
+	use(value, other);
+	// 終了
+	return;
+}
+
+/**
+ * 確認
+ * @param total 合計
+ * @param item 項目
+ */
+void confirm(int total, struct Item *item) {
+	CHECK(total)
+	use(total);
+	CHECK(total) // 値の確認
+	use(total, 1);
+	CHECK(item)
+	// 項目の利用
+	use(item->count);
+	CHECK(total) use(total);
+	CHECK(total)
+	total = 1;
+	// 終了
+	return;
+}
+
+/**
+ * 項目の中の文
+ * @return 文の数
+ */
+int nest() {
+	TEXT(;  b
+	x();)
+	return 1;
+}
+
+/**
+ * 項目で囲む節
+ * @param total 合計
+ */
+void part(int total) {
+	LEAD(total);
+case 1:
+	use(total);
+	TAIL;
+	// 節の終了
+	return;
+}

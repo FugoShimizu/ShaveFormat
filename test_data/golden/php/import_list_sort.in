@@ -1,0 +1,3 @@
+<?php
+use App\{Delta, Charlie};
+use Other\{function quit as stop, const V, T};

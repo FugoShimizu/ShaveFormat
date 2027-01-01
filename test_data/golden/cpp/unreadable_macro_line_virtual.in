@@ -1,0 +1,6 @@
+struct Alpha {
+	BETA
+	virtual void gamma() {
+		delta();
+	}
+};

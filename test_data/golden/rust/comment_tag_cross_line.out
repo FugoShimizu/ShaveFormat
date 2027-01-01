@@ -1,0 +1,12 @@
+/**
+ * m <i
+ * a  b j>k
+ * n
+ */
+fn e() {}
+/**
+ * Doc <i
+ * c  d j>k
+ * next
+ */
+fn f() {}

@@ -1,0 +1,15 @@
+/**
+ * 条件分岐の検査
+ */
+fun inspect(): Unit {
+	if(a) f()
+	if(b) f()
+	if(c) f()
+	if(a) f()
+	else if(b) f()
+	else if(c) f()
+	if(a) if(b) f()
+	if(a) if(b) if(c) f()
+	// 終了
+	return
+}

@@ -1,0 +1,16 @@
+package alpha
+
+// beta は最後の返戻の後の物
+func beta() { gamma(); return /* delta */ }
+
+// epsilon は区切の後の物
+func epsilon() { gamma(); zeta = 1; /* eta */ }
+
+// theta は反復の最後の文の後の物
+func theta() { for { gamma(); break /* iota */ } }
+
+// kappa は枝の最後の文の後の物
+func kappa() { for { switch lambda { case 1: gamma(); continue /* mu */ } } }
+
+// nu はラベルの付いた最後の文の後の物
+func nu() { gamma(); xi: return /* omicron */ }

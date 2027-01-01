@@ -1,0 +1,4 @@
+class A {
+	static a = 1 2; // k
+	b = 1;
+}

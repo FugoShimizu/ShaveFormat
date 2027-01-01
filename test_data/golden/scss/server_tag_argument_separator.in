@@ -1,0 +1,3 @@
+$a:'{% trans 'b;c' %}';
+d{e:'f#{$g}{% if h == 'i;j' %}k{% endif %}'}
+l{m:'{{ 'n}o' }}'}

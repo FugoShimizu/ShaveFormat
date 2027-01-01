@@ -1,0 +1,55 @@
+class T { void f(int a) { if (a == 1) { final int x = 1; } } }
+
+class A {
+	void f(boolean a, boolean b, boolean c) {
+		if (a) if (b) x(); else { if (c) y(); } else z();
+		if (a) { if (b) x(); } else z();
+		if (a) { x(); } else if (b) { y(); } else { z(); }
+	}
+}
+
+class A {
+	void f(boolean a, boolean b) {
+		if(a) if(b) x(); else y();
+		while(a) do x(); while(b);
+		if(a) x(); else do y(); while(b);
+		if(a) { if(b) {} else {} }
+		if(a) if(b) {} else {}
+		if(a) { do {} while(b); }
+		if(a) do {} while(b);
+	}
+}
+
+class C { void f(boolean a, boolean b) { if(a) { if(b) { int x = read(); /* first */ int y = read(); /* second */ use(x, y); } } } }
+
+class Registry {
+	void register(String sourceText, int position, int languageMode, java.util.List<Integer> handlers) {
+		if(position < sourceText.length() && sourceText.charAt(position) != '\n' && shouldBreakAfterExpandedBrace("\n}", sourceText.substring(position), languageMode)) handlers.add(position);
+	}
+}
+
+class A {
+	int f(int n) {
+		int x = 0;
+		int y = switch (n) {
+			case 0 -> x++;
+			default -> 1;
+		};
+		switch (n) {
+			case 0 -> x++;
+			default -> {}
+		}
+		return x + y;
+	}
+}
+
+class Alpha {
+	/**
+	 * 確かめる
+	 * @param beta 条件
+	 */
+	void check(boolean beta) {
+		if(beta) gamma:;
+		return;
+	}
+}

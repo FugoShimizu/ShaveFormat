@@ -1,0 +1,5 @@
+class Annotated(Generic[T, U]):
+	pass
+
+w: Annotated[int, str | None]
+member_item: Receiver[int].Member[str,int]

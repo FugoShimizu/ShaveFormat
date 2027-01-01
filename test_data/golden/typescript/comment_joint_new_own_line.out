@@ -1,0 +1,10 @@
+/**
+ *
+ * @return
+ */
+function f(): T {
+	let c = T;
+	// e
+	const d: p<b> = new a;
+	g(c, d);
+}

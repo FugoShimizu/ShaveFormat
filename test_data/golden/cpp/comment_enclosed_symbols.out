@@ -1,0 +1,28 @@
+int a; // b {//}
+char b; // b (// c)
+long c; // b (c //)
+short d; // (（甲）// 乙)
+float e; // (甲，// 乙)
+double f; // b (//: c)
+bool g; // 「// 乙」
+unsigned h; // (a，b // 甲，d)
+char16_t i; // b (// // c)
+char32_t j; // "（甲）// 乙"
+wchar_t k; // b ( // c
+long long l; // （甲） // 乙
+int m; // b (c) // 「d」(e // f)
+short n; // 甲 // 「乙」
+float o; // （甲） // 「乙」
+bool p; // 「甲，// 乙」
+int q; // b (// c, // d //)
+char r; // 「甲 // b，c」
+long s; // 「甲 //（乙）」丙 // 丁 // 戊
+bool t; // 「甲，// 乙」
+int u; // （甲 // 乙）
+char v; // 甲（// 乙）
+
+struct A {
+	int B; /* 「甲， */ /* 乙」 */ /**< 丙 */
+	char C; /**< 「丙 */ // 丁」
+	short D; // 「甲，// 乙」 //!< 丙
+};

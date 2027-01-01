@@ -1,0 +1,31 @@
+using System.Runtime.ExceptionServices;
+
+class Alpha {
+	/**
+	 * <summary>保存した例外を送出する</summary>
+	 * <param name="error">例外</param>
+	 */
+	void Beta(Exception error) {
+		ExceptionDispatchInfo.Throw(error);
+	}
+
+	/**
+	 * <summary>完全修飾名で送出する</summary>
+	 * <param name="error">例外</param>
+	 */
+	void Gamma(Exception error) {
+		System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw(error);
+	}
+
+	/**
+	 * <summary>送出を捕捉する</summary>
+	 * <param name="error">例外</param>
+	 */
+	void Delta(Exception error) {
+		try {
+			ExceptionDispatchInfo.Throw(error);
+		} catch {
+			Work();
+		}
+	}
+}

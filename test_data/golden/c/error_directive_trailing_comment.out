@@ -1,0 +1,6 @@
+int a = 1;
+
+DECLARE_STACK_OF
+#define mime_debug() /* 解析の記録 */
+/* 状態の型 */ static {}
+int  b=2;

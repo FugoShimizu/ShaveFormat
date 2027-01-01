@@ -1,0 +1,8 @@
+class Aaaaaa : public Bbbbbb {};
+class Aaaaaa : public Bb<Cc, D> {};
+class Aaaaaa : Bbbbb, Ccccc {};
+enum class Aaaaaa : Bbbbbb { C };
+struct Aaaaaa {
+	int bbbbbbbb : Ccccccccc;
+};
+Aaaa::Aaaa() : bbbb(1), cc(2) {}

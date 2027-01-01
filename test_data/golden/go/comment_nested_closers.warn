@@ -1,0 +1,8 @@
+[notice] <stdin>: comment dropped (no mid-line position): 7 bytes
+[notice] <stdin>: comment dropped (no mid-line position): 7 bytes
+[notice] <stdin>: comment dropped (no mid-line position): 7 bytes
+3:1: Violation: Documentation is missing a summary
+10:2: Violation: Add the required comment before this `return`
+13:1: Violation: Documentation is missing a summary
+15:6: Review: Add an explicit type to this declaration
+19:1: Violation: Documentation is missing a summary

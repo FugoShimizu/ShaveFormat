@@ -1,0 +1,15 @@
+<p>a < b and c > d</p>
+<p   >1 < 2, it's ok</p>
+<p   >I <3 you, 5" ok</p>
+<p   >a <- b it's</p>
+<p   >{% if a < b %}it's{% endif %}</p>
+<p   >a<<b   >k</b> 1<2</p>
+<p   >z</p>
+<p>count < 0</p>
+<p>count <	0</p>
+<p>count <
+0</p>
+<p>count < 0 {{ "<alpha>" }}</p>
+<p>< < < </p>
+<p>count<0, count<=1, <%= alpha %>, <<1</p>
+<pre>abc<b>next</b>

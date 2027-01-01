@@ -1,0 +1,8 @@
+export // a
+default class A { b() { c(); } }
+class D {
+	static // e
+	f() { g(); } h() { i(); }
+	get	// j
+	k() { return 1; }
+}

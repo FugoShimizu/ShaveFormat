@@ -1,0 +1,11 @@
+@page :first{margin:1in}
+@page :left,:right{margin:1in}
+@page:blank{margin:1in}
+@page alpha:first,beta{margin:1in}
+@page   :first:left{margin:1in}
+@scope (:has(alpha)) to (:is(beta)){alpha{width:1px;}}
+@supports selector(:first-child){alpha{width:1px;}}
+@container alpha (width>1px){alpha{width:1px;}}
+@layer alpha.beta,gamma{alpha{width:1px;}}
+@SCOPE (:has(alpha)) TO (:is(beta)){alpha{width:1px;}}
+@custom-selector :--alpha alpha:hover,:is(beta)[gamma]:focus,::before;

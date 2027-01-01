@@ -1,0 +1,33 @@
+g(
+	<<~E).each do |q|
+  t
+E
+	y
+end
+
+g(
+	<<~E).each do
+  t
+E
+	y
+end
+
+g(
+	<<~E).each { |q|
+  t
+E
+	y
+}
+
+#
+# @return
+def m
+	return (
+		q = [
+			1,
+			<<~E]) ensure w
+  t
+E
+end
+
+m

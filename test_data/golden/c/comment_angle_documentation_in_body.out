@@ -1,0 +1,13 @@
+void g();
+
+/**
+ *
+ * @param a
+ * @return
+ */
+int f(int a) {
+	// <b
+	// x>y
+	g();
+	return a;
+}

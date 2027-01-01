@@ -1,0 +1,10 @@
+class A {
+	unsafe delegate* unmanaged[
+		Cdecl
+	]<int, void> f;
+
+	unsafe delegate*<
+		int,
+		void
+	> gggggg;
+}

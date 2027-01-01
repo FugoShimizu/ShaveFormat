@@ -1,0 +1,17 @@
+package p
+
+const (
+	/* c */ e = 1
+)
+
+const (
+	f = 1
+)
+
+const (
+	/* d */ g = 2
+)
+
+var (
+	/* i */ h = 1
+)

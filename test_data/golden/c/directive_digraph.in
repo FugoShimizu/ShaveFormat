@@ -1,0 +1,11 @@
+%:  include <stddef.h>
+%:define P(x) a%:%:x
+%:define S(x) %:x
+int a0xab;
+int v = P(0xab)+1;
+const char *s = S(v+1);
+%:if A // c
+int  b;
+%:else
+int  c;
+%:endif

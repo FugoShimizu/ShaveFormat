@@ -1,0 +1,15 @@
+<?php
+if($a):
+function f() {}
+else:
+function g() {}
+endif;
+foreach($a as $b):
+function h() {}
+endforeach;
+switch($a):
+case 1:
+function i() {}
+default:
+function j() {}
+endswitch;

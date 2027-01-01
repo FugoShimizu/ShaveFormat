@@ -1,0 +1,67 @@
+import argparse
+import optparse
+import os.path
+import unittest
+
+from unittest import TestCase
+
+class Alpha(unittest.TestCase):
+	def test_fail(self):
+		self.fail("x")
+
+	def test_skip(self):
+		self.skipTest("x")
+
+	def test_equal(self):
+		self.assertEqual(1, 2)
+		return
+
+	@staticmethod
+	def test_static(self):
+		self.fail("x")
+		return
+
+class Beta(TestCase):
+	def test_fail(self):
+		self.fail("x")
+
+class Gamma(Beta):
+	def test_skip(self):
+		self.skipTest("x")
+
+class Delta:
+	def test_fail(self):
+		self.fail("x")
+		return
+
+def epsilon():
+	parser = argparse.ArgumentParser()
+	parser.error("x")
+
+def zeta(parser: argparse.ArgumentParser):
+	parser.exit(1)
+
+def eta():
+	parser = optparse.OptionParser()
+	parser.error("x")
+
+def theta(parser):
+	parser.error("x")
+	return
+
+def iota():
+	parser = argparse.ArgumentParser()
+	parser = work()
+	parser.error("x")
+	return
+
+def kappa():
+	parser = argparse.ArgumentParser()
+	try:
+		parser.error("x")
+	except SystemExit:
+		print("x")
+	return
+
+def mu():
+	os._exit(1)

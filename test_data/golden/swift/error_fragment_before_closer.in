@@ -1,0 +1,24 @@
+func alpha() {
+if beta {
+if gamma {
+delta()
+@
+}
+}
+}
+struct Box {
+var raw: Int {
+_modify {}
+yield &low
+}
+}
+nextCall()
+var item: Int {
+	_read {
+		yield += 1
+	}
+}
+var empty: Int {
+	_read { yield }
+}
+finish()

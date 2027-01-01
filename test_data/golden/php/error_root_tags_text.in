@@ -1,0 +1,8 @@
+<?php $alpha=1; ?>
+<p>beta</p>
+<?php $gamma=2; ?>
+<b><?=$delta?></b>
+<?php
+
+function epsilon( {
+$zeta=3;

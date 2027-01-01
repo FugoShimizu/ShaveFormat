@@ -1,0 +1,6 @@
+<input <%= y %>>
+<p>a</p>
+<input value='1' <%= y %>>
+<p>b</p>
+<br <%= y %>>
+<p>z</p>

@@ -1,0 +1,10 @@
+.alpha {
+	width: attr(data-a type(<length>), 0px);
+	margin: attr(data-b type(<length>+), 1px);
+	color: attr(data-c type(<color>#), red);
+}
+
+.alpha {
+	width: attr(data-a type(<length> | <percentage>), 0px);
+	color: attr(data-b type(*), red);
+}

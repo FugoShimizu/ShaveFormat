@@ -1,0 +1,21 @@
+'ab'
+
+/**
+ *
+ */
+impl Alpha {
+	const BETA: i32=1;
+	const GAMMA: i32=2;
+	/**
+	 *
+	 */
+	fn delta() {
+		return;
+	}
+	/**
+	 *
+	 */
+	fn epsilon() {
+		return;
+	}
+}

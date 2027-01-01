@@ -1,0 +1,1 @@
+@mixin alpha($beta){.gamma{@content($beta,1px);}.delta{@content ($beta, 2px)}}

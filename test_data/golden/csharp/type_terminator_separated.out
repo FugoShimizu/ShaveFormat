@@ -1,0 +1,13 @@
+namespace Alpha {
+	class Beta {}
+	class Gamma {}
+	class Delta {} // epsilon
+
+	enum Zeta {Eta}
+
+	/* iota */ class Theta {}
+
+	/* mu */ struct Kappa {
+		int lambda;
+	}
+}

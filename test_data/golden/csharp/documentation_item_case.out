@@ -1,0 +1,9 @@
+class T {
+	/**
+	 * <summary>足す</summary>
+	 * <param name="a"></param>
+	 * <param Name="a">右</param>
+	 * <Param name="a">左</Param>
+	 */
+	void F(int a) {}
+}

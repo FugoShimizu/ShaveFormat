@@ -1,0 +1,24 @@
+#include "guard.h"
+
+/**
+ * 計測
+ * @param total 合計
+ * @param names 名前
+ */
+void run(int total, char **names) {
+	GUARD
+	// 引数の確認
+	parse::Check(&total, names);
+	GUARD // 計測の開始
+	total = count(1);
+	switch(total) {
+	case 1:
+		GUARD
+		*names = 0;
+		break;
+	}
+	Kind value = total, other = 2;
+	use(value, other);
+	// 終了
+	return;
+}

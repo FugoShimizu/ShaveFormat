@@ -1,0 +1,33 @@
+/**
+ * Adds
+ * - Parameter x: First
+ * - Returns: Sum
+ */
+func f(x: Int) -> Int {
+	return x
+}
+
+/**
+ * 足す
+ * - Parameter a: 左
+ * - Returns: 和
+ * - Throws: 失敗
+ */
+func g(a: Int) throws -> Int {
+	return a
+}
+
+/**
+ * 足す
+ * - Parameter g: 値
+ */
+func h(_ g: (_ a: Int) -> Void) {}
+
+/**
+ * 足す
+ * - Parameter a: &#59; い
+ * - Returns: 「い」う
+ */
+func k(a: Int) -> Int {
+	return a
+}

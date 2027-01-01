@@ -1,0 +1,12 @@
+/** . */
+void Alpha(){}
+/// ...
+void Beta(){}
+
+class T {
+	/** 。 */
+	void G() {}
+	///
+	void H() {}
+	void I(int a) {}
+}

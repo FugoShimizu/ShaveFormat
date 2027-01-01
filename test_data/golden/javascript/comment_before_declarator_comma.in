@@ -1,0 +1,13 @@
+function alpha() {
+	var beta = 1
+	// gamma
+	, delta = 2;
+	epsilon(beta, delta);
+}
+
+function zeta() {
+	var eta, theta = 3
+	/* iota */
+	, kappa = 4;
+	epsilon(eta, theta, kappa);
+}

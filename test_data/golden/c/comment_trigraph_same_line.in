@@ -1,0 +1,11 @@
+int x = 0;
+int a = 0; // note ??/
+int  hidden = 1 +
+2;
+int b = 1;
+int c = 2;
+struct S {
+	int m;
+} s; // note ??/
+int  tail = 3;
+int d = 4;

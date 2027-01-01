@@ -1,0 +1,7 @@
+fun f() {
+	g(aaaaaaaaaa..bbbbbbbbbb)
+	g(aaaaaaaaaa in bbbbbbbbbb)
+	g(aaaaaaaaaa !in bbbbbbbbbb)
+	g(aaaaaaaaaa !is Bbbbbbbbbb)
+	g(aaaaaaaaaa as? Bbbbbbbbbb)
+}

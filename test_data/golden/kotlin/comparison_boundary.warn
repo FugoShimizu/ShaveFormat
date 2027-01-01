@@ -1,0 +1,3 @@
+12:4: Review: Use the increment or decrement form required for this target
+13:12: Review: Use a strict inequality with an equivalent adjusted boundary
+24:17: Violation: Documentation is missing a return-value description

@@ -1,0 +1,19 @@
+static int  alpha[] = {
+#pragma omp /* 甲 */ parallel /* 乙 */ for // 丙
+    1,
+#define BETA ( /* 丁 */ 2 + 3 ) // 戊
+    4
+};
+
+static long  delta[] = {
+    4,
+#define (a) f(a /* 庚 */, 5)
+    6
+};
+
+#if ALPHA
+#elif
+#pragma omp /* 己 */ parallel
+"gamma"
+
+#endif

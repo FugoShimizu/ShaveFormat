@@ -1,0 +1,23 @@
+class A {
+	/**
+	 *
+	 */
+	void f() {}
+	/**
+	 *
+	 */
+	void h() {}
+	/**
+	 *
+	 */
+	void k() {}
+
+	/**
+	 *
+	 * @param a
+	 * @return
+	 */
+	int g(int a) {
+		return a;
+	}
+}

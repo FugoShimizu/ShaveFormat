@@ -1,0 +1,14 @@
+let a  =  1
+
+let b = Int -> {}
+
+#ifdef A
+
+let c  =  1
+
+#endif
+
+let delta=2
+#endif\
+/* epsilon */ #endif
+let zeta=3

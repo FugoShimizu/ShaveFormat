@@ -1,0 +1,31 @@
+class Box {
+	void Alpha(object item, bool flag) {
+		Use(item is Box<Empty>&flag);
+		Use(item is Box<Empty>^flag);
+		Use(item is Box<Empty, Pack>&flag);
+		Use(item is not Box<Empty>&flag);
+		Use(item is Box<Empty> and[var first, _]);
+		Use(item is Box<Empty> and(1, 2));
+		Use(item is Box<Empty> or>3);
+		Use(item is Box.Empty<Pack> or - 1);
+		Use(item is { Count: Box<Empty> or - 1 });
+		Use((item is Box<Empty>) is >= 3);
+		Use((item is Box<Empty>) is (1, 2));
+		Use(item is Create(var (first, second), (third)));
+		Use(item is Create((third), (fourth), var (first, second)));
+		Use(item is [.. > 1]);
+		Use(low<mid, high>-1);
+		Use(low<mid, high>count);
+		Use(low<mid, high>=(count));
+		Use(low<mid>=(flag||item));
+		Use(item.Low<item.High>=(count));
+		Use(item.Low<item.High>>(count));
+		Use(item.Low<item.High>>>2);
+		Use(out Box<Empty, Pack> pack);
+		Use(Box<Empty, Pack>.Count, Create<Empty, Pack>(1));
+		switch(item) {
+		case Box<Empty> or - 1:
+			break;
+		}
+	}
+}

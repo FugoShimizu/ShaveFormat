@@ -1,0 +1,28 @@
+let z = 0
+
+/// a
+/// - Parameter n: x
+///
+/// tail
+// merged
+func f(_ n: Int) {}
+
+/// d
+/// ## Note
+/// a
+/// - Parameter n: x
+// b
+func g(_ n: Int) {}
+
+/** Foo
+    ## Details
+    text */
+// plain
+func h() {}
+
+struct S {
+    /** Foo
+        ## Details */
+    // plain
+    func m() {}
+}

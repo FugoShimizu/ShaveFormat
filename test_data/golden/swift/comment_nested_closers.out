@@ -1,0 +1,21 @@
+class A {
+	class B {
+		/* e */ var c = /* d */ 1
+	}
+}
+
+class F {
+	var g = 1
+	/* i */ var h = 2
+}
+
+/**
+ * 甲
+ * /*
+ * 乙
+ * */
+ */
+func nested() {
+	c()
+	return
+}

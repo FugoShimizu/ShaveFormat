@@ -1,0 +1,58 @@
+/**
+ * 閉じ忘れの後の枝
+ * @param size 大きさ
+ * @return 大きさ
+ */
+int Half(int size) {
+	store(1);
+	#ifdef WIDE
+	size = load( key( size );
+	#endif
+	#ifdef TRACE
+	store(size);
+	#endif
+	return size;
+}
+
+/**
+ * 実引数の途中の枝
+ * @param size 大きさ
+ * @return 大きさ
+ */
+int Split(int size) {
+	store(
+		1,
+		#ifdef WIDE
+		size
+		#else
+		2
+		#endif
+	);
+	return size;
+}
+
+/**
+ * 仮引数の途中の枝
+ */
+int Merge(
+	int size,
+	#if WIDE
+	int limit
+	#else
+	int count
+	#endif
+);
+
+/**
+ * 代入の無い枝
+ * @param size 大きさ
+ * @return 大きさ
+ */
+int Lost(int size) {
+	store(1);
+	#if 0
+  = load( key( size );
+  store( size );
+#endif
+	return size;
+}

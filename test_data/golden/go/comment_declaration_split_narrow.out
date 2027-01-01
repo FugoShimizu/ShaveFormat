@@ -1,0 +1,90 @@
+package p
+
+// a
+func a() {
+	var /* c */ aaaa = 1
+	var bbbb = 2
+	return
+}
+
+// b
+func b() {
+	var /* c */ aaaa = 1
+	var bbbb = 2
+	return
+}
+
+// c
+func c() {
+	/* c */ aaaa := 1
+	bbbb := 2
+	return
+}
+
+// d
+func d() {
+	var aaaa int = /* c */ 1
+	var bbbb int = 2
+	return
+}
+
+// e
+func e() {
+	var aaaa /* c */ int
+	var bbbb int
+	return
+}
+
+// f
+func f() {
+	var aaaa int
+	var /* c */ bbbb int
+	var dddd int
+	return
+}
+
+// g
+func g() {
+	var aaaa int = 1
+	var /* c */ bbbb int = 2
+	var dddd int = 3
+	return
+}
+
+// h
+func h() {
+	var aaaa int = /* c */ 1
+	var bbbb int = /* d */ 2
+	return
+}
+
+// i
+func i() {
+	var /* c */ aaaa int = /* d */ 1
+	var bbbb int = 2
+	return
+}
+
+// j
+func j() {
+	var aaaa = /* c */ 1
+	var bbbb = 2
+	return
+}
+
+// k
+func k() {
+	var aaaa int = 1
+	var /* c */ bbbb int = 2
+	return
+}
+
+// pair
+func pair() {
+	var left int
+	var right int
+	var low float64
+	var high float64
+	use(left)
+	return
+}

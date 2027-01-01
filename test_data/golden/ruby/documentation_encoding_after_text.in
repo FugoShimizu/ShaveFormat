@@ -1,0 +1,4 @@
+# First. coding: iso-8859-1. Third.
+def alpha
+	beta "é"
+end

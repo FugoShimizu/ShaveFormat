@@ -1,0 +1,42 @@
+do x(); while (a)
+for(;;) { break
+ continue }
+debugger
+class A { x = 1; y = 2
+ z }
+type T = string
+export { A }
+export type { B }
+export default { a: 1 }
+function f(a: string): void
+abstract class C { abstract m(): void
+ n(): void }
+export default function () {}
+declare class D { m(): number, n(): string, }
+
+class EmptyDeclarations { ; a: number; ; }
+
+export declare function alpha(): void;
+export declare function beta(): void
+export declare const count: number;
+export declare const size: number
+export declare let value: number;
+export declare let amount: number
+export declare type Box = number;
+export declare type Pair = number
+export import Y = N.Y;
+export import Z = N.Z
+import X = N.X
+export declare class Empty {}
+export declare namespace Alpha {}
+
+class Box { ; count: number = 1;; /** 本体を保つ */ alpha(): void {}; }
+alpha();;
+(beta)();
+alpha();;
+[beta].map(alpha);
+alpha();;
+`beta`;
+if (ready);
+for (;;);
+tag:;

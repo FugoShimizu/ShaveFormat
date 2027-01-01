@@ -1,0 +1,3 @@
+<% case x %>
+<% foo do b; c end %>A<% b; c %>% q
+<% end %>

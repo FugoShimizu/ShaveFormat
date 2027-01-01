@@ -1,0 +1,4 @@
+int a;
+
+char *s = "abc \
+

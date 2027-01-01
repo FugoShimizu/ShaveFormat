@@ -1,0 +1,40 @@
+/**
+ *
+ * @param count
+ */
+void alpha(int count) {
+	SAYF(a b);
+}
+
+/**
+ * @param count
+ */
+void beta(int count) {
+	SAYF(a b);
+}
+
+/**
+ * Gamma
+ * @param count
+ */
+void gamma(int count) {
+	SAYF(a b);
+}
+
+/**
+ * Delta
+ */
+/**
+ * @param count
+ */
+void delta(int count) {
+	SAYF(a b);
+}
+
+/**
+ * @param count
+ */
+/**
+ * Epsilon \code
+ */
+void epsilon(int count) {}

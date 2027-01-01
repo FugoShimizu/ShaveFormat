@@ -1,0 +1,8 @@
+alpha? Beta
+
+let gamma = 1
+
+func delta() {
+	epsilon?, zeta
+	let eta = 2
+}

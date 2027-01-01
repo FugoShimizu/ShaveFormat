@@ -1,0 +1,8 @@
+postfix operator ^^
+postfix func ^^(x: Int) -> Int { return x * x }
+func f(y: Int) -> Int {
+	let z = y^^
+	g(y^^  (z), y^^ [z])
+	g(y&<<3, y|<z)
+	return z^^
+}

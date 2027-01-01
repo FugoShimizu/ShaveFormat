@@ -1,0 +1,33 @@
+/**
+ *
+ * @param a
+ */
+void f(int a) {
+	while(a) {
+		if(a) g();
+		#if X
+		else if(b)
+		#else
+		else if(c)
+		#endif
+		{
+			g();
+		} else if(d) g();
+		#if X
+		else if(b)
+		#else
+		else if(c)
+		#endif
+		{
+			g();
+		}
+		h();
+	}
+	return;
+}
+
+#ifndef N
+
+int q;
+
+#endif // ndef N

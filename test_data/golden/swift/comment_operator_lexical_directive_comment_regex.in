@@ -1,0 +1,3 @@
+#warning("z") /* a
+ b */ let t = "u +/* v"
+print(t)

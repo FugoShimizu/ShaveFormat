@@ -1,0 +1,141 @@
+struct V {
+	var body: some View {
+		Text("hi")
+		#if os(iOS)
+		.foo()
+		#endif
+		.bar()
+	}
+}
+
+#if os(Linux) || os(Windows)
+#elseif !canImport(FoundationNetworking) && canImport(Foundation)
+#elseif !(os(iOS) || os(macOS)) && (arch(arm64) || arch(x86_64))
+#elseif (FEATURE || OTHER) && !FEATURE
+#else
+#endif
+
+struct MemberDiagnostic {
+	#if NEVER
+
+	#error("disabled target")
+
+	#endif
+}
+
+protocol ProtocolDiagnostic {
+	#if NEVER
+
+	#warning("disabled target")
+
+	#endif
+}
+
+enum EnumDiagnostic {
+	#if NEVER
+
+	#error("disabled target")
+
+	#endif
+}
+
+#if hasFeature(RetroactiveAttribute)
+#elseif hasAttribute(Sendable)
+#elseif compiler(>=5.9)
+#elseif swift(<6)
+#elseif canImport(UIKit, _version: 9127.0.85) || canImport(Foundation, _version: "1.2")
+#elseif canImport(Alpha)
+#endif
+
+struct ConditionalAttribute {
+	#if swift(>=5.8)
+	@_documentation(visibility: private)
+	#endif
+	public static let first = 1
+
+	#if DEBUG
+	@Alpha
+	#elseif os(iOS)
+	@Beta(1)
+	#else
+	@Gamma
+	#endif
+	var count = 1
+}
+
+/**
+ *
+ * - Parameter a:
+ */
+#if DEBUG
+@Alpha
+#endif
+func conditional(a: Int) {
+	#if os(iOS)
+	@Alpha
+	#endif
+	let local = a
+	use(local)
+}
+
+#if _endian(little) || DEBUG && _runtime(_ObjC)
+
+start()
+
+#elseif !_pointerBitWidth(_64)
+
+stop()
+
+#elseif DEBUG
+
+(first, second) = (second, first)
+
+#endif
+
+gamma()
+
+#if ALPHA // One // Two
+
+beta()
+
+#endif // Three // Four
+
+/**
+ *
+ */
+func branches() {
+	#if DEBUG
+	{
+		alpha()
+	}()
+	#else
+	{ beta in
+		gamma(beta)
+	}(1)
+	#endif // done
+	{
+		delta()
+	}()
+	#warning("careful")
+	{
+		epsilon()
+	}()
+	#warning(#"")"#)
+	zeta()
+	#warning("x" /* ) */)
+	eta()
+	return
+}
+
+#if os || arch || swift || compiler || canImport || targetEnvironment
+
+ping()
+
+#endif
+
+let chain = view
+#if ENABLED
+.update()
+#endif
+
+next()

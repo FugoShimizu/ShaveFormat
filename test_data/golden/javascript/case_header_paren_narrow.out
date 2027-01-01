@@ -1,0 +1,15 @@
+/**
+ *
+ * @param x
+ */
+function f(x) {
+	switch(x) {
+	case callSomething(
+		alphaValueLongName,
+		betaValueLongName,
+		gammaValue
+	):
+		g();
+	}
+	return;
+}

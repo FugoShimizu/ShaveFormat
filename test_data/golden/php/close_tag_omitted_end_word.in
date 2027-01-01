@@ -1,0 +1,4 @@
+<?php if($a): ?>
+<p>x</p>
+<?php
+endif;

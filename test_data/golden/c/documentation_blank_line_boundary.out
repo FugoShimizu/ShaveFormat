@@ -1,0 +1,26 @@
+/**
+ * \code
+ * x
+ * \endcode
+ */
+void f() {}
+/*!
+ * \link alpha
+ */
+/**
+ * Beta
+ */
+void Alpha() {}
+/**
+ * Alpha
+ */
+/**
+ * \code alpha
+ * @endcode
+ */
+void Beta() {}
+/**
+ * ===== 節 =====
+ * 直前の説明
+ */
+void Gamma() {}

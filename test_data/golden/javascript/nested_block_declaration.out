@@ -1,0 +1,8 @@
+while(k) {
+	let w;
+	const x = 1;
+}
+
+if(k) {
+	const y = 1;
+}

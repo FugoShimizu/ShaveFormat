@@ -1,0 +1,5 @@
+int f(void) {
+	int  x  =  1 2 /* a */ \
+ 3;
+	return  x;
+}

@@ -1,0 +1,8 @@
+<?php
+/**
+ * {@see foo
+ * bar
+ */
+function f(int $x): int {
+	return $x;
+}

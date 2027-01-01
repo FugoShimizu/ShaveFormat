@@ -1,0 +1,15 @@
+:root {
+	--font: 'arial';
+	--card: #fff;
+	--shadow: 0 0 2px #abc;
+	--list: var(--font, 'a');
+	color: #FFF;
+	font-family: "arial";
+}
+
+.mark {
+	--alpha: > -2;
+	--beta: 1px+;
+	--gamma: c /* k */ (.d);
+	--delta: <length>|<color>;
+}

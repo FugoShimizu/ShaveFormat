@@ -1,0 +1,43 @@
+package p
+
+import "os"
+
+// alpha は代入した関数を呼び出す
+func alpha() {
+	var owner *Owner = work()
+	owner.stop = panic
+	owner.stop("x")
+}
+
+// beta は並べて代入した関数を呼び出す
+func beta() {
+	var owner *Owner = work()
+	owner.count, owner.stop = 1, panic
+	owner.stop("x")
+}
+
+// gamma は代入した後に入れ替えた値の関数を呼び出す
+func gamma() {
+	var owner *Owner = work()
+	owner.stop = panic
+	owner = rest()
+	owner.stop("x")
+}
+
+// delta は条件付で代入した関数を呼び出す
+func delta() {
+	var owner *Owner = work()
+	if ready() {
+		owner.stop = panic
+	}
+	owner.stop("x")
+}
+
+// epsilon は同じ名前のフィールドへ代入した後に標準の関数を呼び出す
+func epsilon() {
+	var owner *Owner = work()
+	owner.Exit = 1
+	os.Exit(1)
+	// 終了
+	return
+}

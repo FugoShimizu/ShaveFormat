@@ -1,0 +1,60 @@
+/**
+ * 宣言の並び
+ */
+void declare() {
+	STORAGE
+	int first;
+	int second, third;
+	STORAGE
+	int fourth, *fifth;
+	EACH(first, 2) {
+		use(second);
+	}
+	int sixth, seventh;
+	use(third, fourth, fifth, sixth, seventh);
+}
+
+#include "items.h"
+
+api fast static int x, y;
+
+register_item(Item)
+int left, right;
+long after;
+
+/**
+ * 値を返す
+ * @param value 値
+ */
+exported
+int read_item(int value);
+int final;
+
+struct Pair {
+	int a;
+};
+
+EXPORT(first)
+int later;
+int kept;
+
+FOO
+
+int spaced;
+int closing;
+
+REGISTER
+
+unsigned count;
+long last;
+
+LABEL
+
+long long distance;
+int end;
+
+install(a)
+uninstall(b)
+license("GPL");
+
+long tail_value;

@@ -1,0 +1,7 @@
+#define S(...) #__VA_ARGS__
+
+const char *a=S({
+#if W1
+  b();
+#endif
+}, S(d), S(1 + 2), e);

@@ -1,0 +1,61 @@
+package p
+
+import ("log"; "testing")
+
+// Box は同じ名前のメソッドを持つ型
+type Box struct {}
+
+// alpha は仮引数の型から解決する
+// @param t 試験
+func alpha(t *testing.T) {
+	t.Fatal("x")
+}
+
+// beta はインターフェースの型から解決する
+// @param t 試験
+func beta(t testing.TB) {
+	t.Skipf("%s", "x")
+}
+
+// gamma は型を共有する仮引数から解決する
+// @param first 試験
+// @param second 試験
+func gamma(first, second *testing.B) {
+	second.FailNow()
+}
+
+// delta は変数の型から解決する
+func delta() {
+	var logger *log.Logger = work()
+	logger.Fatalln("x")
+}
+
+// epsilon は構築した値の型から解決する
+func epsilon() {
+	logger := &log.Logger{}
+	logger.Panic("x")
+}
+
+// zeta は同じ名前の別のメソッドを呼び出す
+// @param t 対象
+func zeta(t *Box) {
+	t.Fatal("x")
+}
+
+// eta は復帰するメソッドを呼び出す
+// @param t 試験
+func eta(t *testing.T) {
+	t.Error("x")
+}
+
+// theta は呼出を遅延する
+// @param t 試験
+func theta(t *testing.T) {
+	defer t.Fatal("x")
+}
+
+// kappa は別の実行単位で呼び出す
+// @param t 試験
+func kappa(t *testing.T) {
+	go t.Fatal("x")
+}

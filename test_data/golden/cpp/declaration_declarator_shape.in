@@ -1,0 +1,25 @@
+void alder() { int (*fp)(foo_t); int (*fq)(foo_t); }
+void birch() { int (*fp)(foo_t), n = 1; }
+void cedar() { int (*row)[3]; int (*fp)(foo_t *a); }
+void elder() { int (*fp)(); int n(5); }
+void hazel() { conv(final * x)(a); }
+void holly() { conv(override * x)(a); }
+void larch() { conv(import * x)(a); }
+void maple() { conv(module * x)(a); }
+void rowan() { int (__stdcall *fp)(foo_t); }
+void aspen() { char (*p)(base + off); }
+void linden() { char (*p)(base | off); }
+void willow() { char (*p)(base == off); }
+void poplar() { char (*p)(base & *off); }
+void walnut() { int (*fp)(foo_t), (*q)(base - off); }
+void spruce() { conv(*p)(base + off); }
+struct oak { int size; };
+template<class T> int fig = 2;
+void mango(int x, bool ok) { x*step(x); x&step(x); ok&&step(x); w*step(x); fig<int>*step(x); fig<int>&step(x); }
+void papaya(int *c, int x) { oak&v(*(oak*)c); oak**u(&c); oak*t(new oak(x)); oak*s(g(new elm(x))), &&r(oak(1)); }
+void quince(int *c, int x) { const oak&v(*(oak*)c); static oak*u(this->a); int*t(new int(x)); oak*local(int); }
+#define oak x
+void nutmeg(int x) { oak*step(x); oak&step(x); }
+#undef oak
+void ginger(int *c) { oak&v(*(oak*)c); oak*u(&v); }
+void lemon(bool ok, int x) { vec<elm>row(ok?x:0,elm()),col(x+1,1),tip(step()); lib::vec<elm,2>a(x+1),b(step()),c(-x),d(ok&&x),e("x"); vec<elm>::item p(x+1),q(ok?1:x); oak*n(new oak(x)),m(x+1); x*step(x+1),w*step(x+1); }

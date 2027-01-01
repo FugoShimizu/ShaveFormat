@@ -1,0 +1,21 @@
+class Alpha {
+	public required int Count { get; set; }
+
+	/**
+	 * <summary>値を数える</summary>
+	 * <param name="beta">値</param>
+	 */
+	void Tally(Box beta) {
+		var required = beta.Count;
+		var with = beta with { Count = required };
+		required++;
+		Use(with);
+	}
+}
+class NativeNames{int nint(int nuint){return nuint+1;}int Next(){int nuint=2;int count=(int)(nint)(-1);return nint(nuint)+count;}}
+class Tail{}
+class Calls{int Run(){int partial=async();Use(partial);return nint(partial);}}
+class Statements{void Run(){async( );async( x );After( 1 );}}
+class Waits{void Run(int await){Use(await);Use(1,await);Use((await),2);Stop();}}
+class GenericCalls{void Run(){async < int > (b);async < Item, Box<int> > (a,b);Next();}}
+class Comparisons{void Run(){for(int async=0;async<n;async++)Use(async);if(async<b)Check();Use(async<3);Next();}}

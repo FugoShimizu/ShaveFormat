@@ -1,0 +1,5 @@
+<% if a %>
+x<% if b %>y<%
+	end
+end
+	%>

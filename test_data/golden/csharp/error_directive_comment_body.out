@@ -1,0 +1,33 @@
+#if ALPHA
+#elif BETA // one
+"first"
+#else // two
+"second"
+#pragma warning restore CS1 // three
+#endif
+
+class Gamma {
+	#if
+	#pragma warning disable CS1 // four
+	   int  delta;
+	#endif
+
+	int zeta;
+}
+
+class Eta {
+	#if
+	#if
+	#include <a.h> // five
+
+	// six
+	int theta;
+
+	#endif // ( eight
+	#endif
+}
+
+#if ALPHA
+1 // seven
+#endif
+Iota {}

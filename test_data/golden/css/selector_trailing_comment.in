@@ -1,0 +1,16 @@
+d {
+	color: blue;
+}
+
+a,
+b, /* Trailing */
+c {
+	color: red;
+}
+
+.rating > input:checked + label:hover, /* one */
+.rating > input:checked ~ label:hover,
+.rating > label:hover ~ input:checked ~ label, /* two */
+.rating > input:checked ~ label:hover ~ label {
+	color: red;
+}

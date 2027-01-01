@@ -1,0 +1,10 @@
+class A<T extends Aaaaaa&Bbbbbb&Cccccc&Dddddd> {
+	Object a = (Aaaaaa&Bbbbbb&Cccccc&Dddddd)b;
+	{
+		try {
+			g();
+		} catch(Aaaaaa|Bbbbbb|Cccccc|Dddddd a) {
+			h();
+		}
+	}
+}

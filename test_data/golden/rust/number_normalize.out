@@ -1,0 +1,31 @@
+/**
+ *
+ */
+fn main() {
+	let hex = 0xFF;
+	let typed = 0xDEAD_BEEFu32;
+	let float = 1.5E3;
+	let suffixed = 1.5f32;
+	let whole = 1.0f32;
+	let grouped = 1_000_i64;
+	let big = 100usize;
+	let bin = 0b1010;
+	return;
+}
+
+/**
+ *
+ */
+#[cfg(any())]
+fn unused(x: Length) -> bool {
+	return x == 0xFgh || x == 1.5E3px;
+}
+
+/**
+ *
+ */
+fn dotted() {
+	let root = 1. .sqrt();
+	let size = 2. .abs();
+	return;
+}

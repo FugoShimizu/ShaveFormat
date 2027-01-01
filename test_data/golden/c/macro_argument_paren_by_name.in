@@ -1,0 +1,11 @@
+#define PASTE(x) a##x
+#define TEXT(x) #x
+#define OPEN (
+#define CLOSE )
+#define RESCAN(x) x
+#define APPLY(m, x) RESCAN(m OPEN x CLOSE)
+#define LATER(m, x) m OPEN x CLOSE
+int  a = APPLY(PASTE,0xab);
+const char  *b = APPLY(TEXT,g+h);
+int  c = RESCAN(LATER(PASTE,0xab));
+int  d = LATER(f,0xab);

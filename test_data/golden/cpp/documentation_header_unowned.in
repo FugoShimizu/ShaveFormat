@@ -1,0 +1,45 @@
+int wine(int pear)
+/** @code wqa */
+{ return pear; }
+
+int mead(int pear
+/** @code wqa */
+) { return pear; }
+
+int ale(int pear
+// @code wqa
+) { return pear; }
+
+/** Urn */
+int kvass(int pear)
+/** @code wqa */
+{ return pear; }
+
+void kiln()
+/** Kiln */
+{}
+
+void forge()
+/** @code wqa */
+{}
+
+int ember(int wine, int pear
+///< wqa
+) { return pear; }
+
+template<class Tin, class Urn
+//!< wqa
+> int holt(int wine) { return wine; }
+
+class Cask {
+	int gild
+	/** Gild */
+	= 1;
+	int brew =
+	/** Brew */
+	1;
+
+	int cooper(int wine)
+	///< wqa
+	{ return wine; }
+};

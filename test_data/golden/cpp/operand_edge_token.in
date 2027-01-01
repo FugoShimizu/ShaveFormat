@@ -1,0 +1,4 @@
+/**
+ * Builds an alpha
+ */
+Alpha::Alpha() : beta(::gamma), ::Delta(1) {}

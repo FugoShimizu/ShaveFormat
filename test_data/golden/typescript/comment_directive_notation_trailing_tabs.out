@@ -1,0 +1,2 @@
+let x = 1;	/// <reference path="a" /> 参照 // 次の文
+let y = 2;	// 参照 // 次の文

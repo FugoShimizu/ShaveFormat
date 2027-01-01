@@ -1,0 +1,25 @@
+class C {
+	// <b
+	// x>y
+	/**
+	 * Doc
+	 * @param a
+	 * @return
+	 */
+	int f(int a) {
+		return a;
+	}
+};
+
+namespace N {
+	// <b
+	// x>y
+	/**
+	 * Doc
+	 * @param a
+	 * @return
+	 */
+	int f(int a) {
+		return a;
+	}
+}

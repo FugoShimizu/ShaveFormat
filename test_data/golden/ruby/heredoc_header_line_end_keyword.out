@@ -1,0 +1,19 @@
+if c(<<~E)
+  t
+E
+end
+
+unless c(<<~E)
+  t
+E
+else w end
+
+case x when c(<<~E)
+  t
+E
+when 2 then y end
+
+while c(<<~E)
+  t
+E
+end

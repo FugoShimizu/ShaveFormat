@@ -1,0 +1,23 @@
+int  alpha; //\
+
+
+}
+
+int  beta; // note\
+
+
+}
+
+int  gamma; /* note */ \
+
+
+}
+
+int  delta;
+MY_STRUCT(Epsilon) {
+  int  b;
+}
+#pragma zeta
+;
+int  eta;
+}

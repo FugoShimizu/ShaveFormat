@@ -1,0 +1,11 @@
+package a
+
+// f
+func f() {
+	a()
+	go func() { // c
+		b()
+	}()
+	defer g() // d
+	return
+}

@@ -1,0 +1,13 @@
+class References {
+	Factory method =
+	ReceiverWithANameLongEnoughForScopeReferences
+	::make;
+
+	Factory constructor =
+	ReceiverWithANameLongEnoughForScopeReferences
+	::new;
+
+	Factory generic =
+	ReceiverWithANameLongEnoughForScopeReferences
+	::<Item> make;
+}

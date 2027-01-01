@@ -1,0 +1,73 @@
+#include <setjmp.h>
+#include <stdlib.h>
+
+struct Alpha {
+	void exit(int code);
+
+	/**
+	 * 前に宣言したメンバーを呼び出す
+	 */
+	void beta() {
+		exit(1);
+		return;
+	}
+
+	/**
+	 * 後に宣言したメンバーを呼び出す
+	 */
+	void gamma() {
+		longjmp(1);
+		return;
+	}
+
+	/**
+	 * 標準の関数を呼び出す
+	 */
+	void delta() {
+		::exit(1);
+	}
+
+	struct Beta {
+		/**
+		 * 外側の型のメンバーを呼び出す
+		 */
+		void gamma() {
+			longjmp(1);
+			return;
+		}
+	};
+
+	void longjmp(int val);
+};
+
+struct Beta {
+	friend void exit(int code);
+
+	/**
+	 * 標準の関数を呼び出す
+	 */
+	void gamma() {
+		exit(1);
+	}
+};
+
+namespace gamma {
+	void exit(int code);
+
+	/**
+	 * 名前空間の関数を呼び出す
+	 */
+	void delta() {
+		exit(1);
+		return;
+	}
+}
+
+extern "C" void exit(int code);
+
+/**
+ * 標準の関数を呼び出す
+ */
+void delta() {
+	exit(1);
+}

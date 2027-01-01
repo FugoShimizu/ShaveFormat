@@ -1,0 +1,32 @@
+void first(int a) {
+  UNUSED( a )
+}
+
+/**
+ * 後の関数
+ */
+void second() {
+  g( 1 );
+}
+
+/**
+ *
+ * @param b
+ */
+void third(int b) {
+  UNUSED( b )
+}
+
+// 値
+int last;
+
+namespace space {
+/**
+ * 値を使わない
+ * @param c 値
+ */
+void inner(int c) {
+  UNUSED( c )
+}
+// 名前空間の終わり
+}

@@ -1,0 +1,20 @@
+5:5: Violation: Function is missing an explicit trailing return
+24:4: Review: Replace this jump with structured control flow
+77:1: Violation: Documentation is missing a summary
+81:5: Review: Add an explicit return type to this function
+81:7: Violation: Documentation is missing a description for parameter 'xs'
+83:15: Review: Replace this jump with structured control flow
+86:2: Violation: Add the required comment before this `return`
+92:5: Review: Add an explicit return type to this function
+93:32: Review: Replace this jump with structured control flow
+98:5: Review: Add an explicit type to this declaration
+100:20: Review: Replace this jump with structured control flow
+102:12: Review: Add an explicit type to this declaration
+109:5: Review: Add an explicit return type to this function
+111:2: Review: Replace this jump with structured control flow
+120:5: Review: Add an explicit return type to this function
+121:8: Review: Replace this jump with structured control flow
+124:3: Review: Replace this jump with structured control flow
+133:5: Review: Add an explicit return type to this function
+136:3: Review: Replace this jump with structured control flow
+138:2: Violation: Add the required comment before this `return`

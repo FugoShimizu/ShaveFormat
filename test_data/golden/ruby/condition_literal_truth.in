@@ -1,0 +1,7 @@
+#
+# @param c
+# @return
+def f(c)
+	c = 3 if 0
+	return 0 ? c : 2
+end

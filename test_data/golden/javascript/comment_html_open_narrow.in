@@ -1,0 +1,9 @@
+function alpha() {
+var p = 1;
+var w = 1;
+var x = a <!--b
+}
+function beta() {
+var value = 1;
+var x = a <!--b
+}

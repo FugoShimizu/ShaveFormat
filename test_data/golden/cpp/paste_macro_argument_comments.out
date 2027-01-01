@@ -1,0 +1,9 @@
+#define JOIN(x) a##x
+#define LAST(x, y, z) x + y + f(#z)
+
+int joined = JOIN(b ? /* joined */ c);
+int last = LAST(@, /* last */ @ c, g+h);
+int width = 0XEF;
+
+int folded = JOIN(b ? // folded
+	c);

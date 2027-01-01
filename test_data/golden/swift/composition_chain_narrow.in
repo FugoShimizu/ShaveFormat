@@ -1,0 +1,1 @@
+typealias Xx = Aaaa & Bbbb & Cccc & Dddddd

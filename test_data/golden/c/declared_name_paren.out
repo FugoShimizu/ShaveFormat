@@ -1,0 +1,154 @@
+#define MAX 10
+
+static const int M = 3;
+
+enum {N = 4};
+
+/**
+ *
+ * @param X
+ * @return
+ */
+int f(int X) {
+	return X % 2;
+}
+
+/**
+ *
+ * @return
+ */
+int g() {
+	return M / 3 + N % 2;
+}
+
+/**
+ *
+ * @return
+ */
+int h() {
+	return (MAX);
+}
+
+/**
+ *
+ * @return
+ */
+int k() {
+	return (MAX) / 2 + N * 2;
+}
+
+typedef int Element;
+
+/**
+ *
+ */
+void Repaired() {
+	Element (*First), Second, (Left), (Right);
+	return;
+}
+
+/**
+ *
+ * @return
+ */
+int Converted() {
+	return (Element)-1;
+}
+
+/**
+ * 使用位置の定義と取消だけで括弧を判断する
+ * @param Name 値
+ * @param Function 呼出先
+ * @return 使用位置で保持した値の和
+ */
+int MacroNamePosition(int Name, int (*Function)(int)) {
+	#undef Name
+	#undef Function
+	const int Before = Name;
+	Function(Name);
+	struct FunctionReceiver {
+		int (*Invoke)(int);
+	};
+	const struct FunctionReceiver Receiver = {Function};
+	Receiver.Invoke(Name);
+	#define Invoke(Value) Value
+	(Receiver.Invoke)(Name);
+	#undef Invoke
+	Receiver.Invoke(Name);
+	#define Name 7
+	const int During = (Name);
+	#undef Name
+	const int After = Name;
+	#if false
+	#define Name 8
+	#endif
+	const int Inactive = Name;
+	#if Name
+	#endif
+	const int Condition = Name;
+	#define Function(Value) Value
+	(Function)(Name);
+	#undef Function
+	Function(Name);
+	// 値の和の返戻
+	return Before + During + After + Inactive + Condition;
+}
+
+/**
+ * 括弧で囲む名前を宣言する
+ * @param Count 数
+ */
+void DeclareName(int Count) {
+	Kind Total, (_);
+	return;
+}
+
+/**
+ * 定義の有無を調べる条件の枝毎に括弧を判断する
+ * @param Level 水準
+ * @param Extra 追加の値
+ * @return 使用位置で保持した値の和
+ */
+int TestedNamePosition(int Level, int Extra) {
+	#ifndef Level
+	int Sum = Level;
+	#else
+	int Sum = (Level) + 1;
+	#undef Level
+	#endif
+	Sum += Level;
+	#if defined(Extra)
+	Sum += (Extra);
+	#endif
+	Sum += (Extra);
+	#ifdef Extra
+	#undef Extra
+	#endif
+	Sum += Extra;
+	// 値の和の返戻
+	return Sum;
+}
+
+/**
+ * 前の腕が別の条件を調べる時に括弧を判断する
+ * @param Width 幅
+ * @param Height 高さ
+ * @return 使用位置で保持した値の和
+ */
+int LaterTestedNamePosition(int Width, int Height) {
+	int Sum = 0;
+	#ifdef FIRST
+	Sum += 1;
+	#elif defined(Width)
+	#undef Width
+	#endif
+	Sum += (Width);
+	#ifdef Height
+	#undef Height
+	#elif defined(SECOND)
+	Sum += 2;
+	#endif
+	Sum += Height;
+	// 値の和の返戻
+	return Sum;
+}

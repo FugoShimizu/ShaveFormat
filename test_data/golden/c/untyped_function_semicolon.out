@@ -1,0 +1,51 @@
+/**
+ *
+ * @return
+ */
+main() {
+	int a = 1;
+	return a;
+}
+
+int b;
+
+#define NIL
+
+#define C(x)
+
+#define RET return
+
+/**
+ *
+ */
+void branches() {
+	NIL
+	if(a) g();
+	NIL
+	do g();
+	while(b);
+	NIL
+	*p = 1;
+	NIL
+	++*p;
+	NIL // 行末の印
+	h();
+	if(a) g();
+	#pragma alpha
+	NIL else k();
+	C(1 /* 甲 */ )
+	C(2 /* 乙 */ )
+	g();
+	z();
+	return;
+}
+
+/**
+ *
+ * @param a
+ * @return
+ */
+int choose(int a) {
+	NIL
+	RET a;
+}

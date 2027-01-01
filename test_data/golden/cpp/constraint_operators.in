@@ -1,0 +1,25 @@
+template<class T> concept Beta = true;
+template<class T> concept Gamma = true;
+template<typename T> requires(sizeof(T)>1)&&(alignof(T)>1) int Light(T t);
+template<typename T> requires (sizeof(T) < 2) || (alignof(T) < 2) int Heavy(T t);
+
+template<class T> bool Alpha() requires(!Beta<T>)&&Gamma<T> { return true; }
+
+template<class T> bool Delta() requires Beta<T>||(sizeof(T)<9) { return false; }
+
+template<class T> requires ((sizeof(T)*8)>4)&&(sizeof(T)<9)
+using Box = T;
+
+template<typename T> concept Job = true;
+template<typename T,typename U> concept Related = true;
+template<Job J> void submit(J &&j){j.run();}
+struct Queue{
+template<Job J> void put(J &&j);
+template<Related<int> J> void get(J &j);
+template<Job J> void ptr(J *j);
+};
+template<std::integral T> void accept(T &&item);
+template<Job J> int result(J&&j);
+template<Job... Js> void pack(Js &&... js);
+template<SIZE N> int scale(int a,int mask){return N*2+(N)-1+(N&mask)+(a<N);}
+void finish();

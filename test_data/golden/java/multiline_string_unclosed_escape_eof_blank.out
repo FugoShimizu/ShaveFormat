@@ -1,0 +1,8 @@
+class Alpha {
+	int beta = 1;
+}
+
+class Gamma {
+	String delta = """
+		epsilon  \"""  // zeta
+

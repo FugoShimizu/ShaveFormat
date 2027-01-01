@@ -1,0 +1,18 @@
+.checkbox input[type=checkbox],
+.checkbox-inline input[type=checkbox],
+.radio input[type=radio],
+/* a */
+.radio-inline input[type=radio] {}
+
+.checkbox input[type=checkbox],
+.checkbox-inline input[type=checkbox],
+/* b */
+.radio input[type=radio],
+.radio-inline input[type=radio] {
+	color: red;
+}
+
+/* c */
+.a, .b {
+	color: red;
+}

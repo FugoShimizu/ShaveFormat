@@ -1,0 +1,3 @@
+12:2: Violation: Remove the unreachable trailing `return`
+18:2: Violation: Remove the unreachable trailing `return`
+25:2: Violation: Remove the unreachable trailing `return`

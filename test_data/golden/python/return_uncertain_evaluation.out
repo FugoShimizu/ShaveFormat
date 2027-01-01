@@ -1,0 +1,16 @@
+def alpha(value):
+	def beta(item: int = 1):
+		return item
+	use(beta(value))
+	return
+
+def gamma(value):
+	def delta(item) -> int:
+		return item
+	use(delta(value))
+	return
+
+def epsilon():
+	import sys
+	def zeta(item: sys.exit() = 1):
+		return item

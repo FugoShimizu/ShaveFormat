@@ -1,0 +1,33 @@
+/**
+ * \brief Adds.
+ * \exception E 先の失敗
+ * \param a First.
+ * \returns Sum.
+ * @exception E Never.
+ */
+int add(int a) { return a; }
+/**
+ * 引数の後の区切子を除く
+ * @throws G , 更に別の失敗
+ * \retval 1 : 失敗
+ * @exception E : 範囲の外
+ * \throw F ; 別の失敗
+ * @param b : 値
+ */
+void clear(int b) { }
+
+/**
+ * 引数の中の区切子を保つ
+ * @param b : 値
+ * @retval ::OK : 成功
+ * @retval <0 失敗。a > b の時。
+ * @throws std::map<int, ::Foo> : 失敗
+ * @note !important
+ * @see ::clear 参照
+ */
+void keep(int b) { }
+/**
+ * @brief !ready の時に呼ぶ
+ * @note-keep ; 後で呼ぶ
+ */
+void ready() {}

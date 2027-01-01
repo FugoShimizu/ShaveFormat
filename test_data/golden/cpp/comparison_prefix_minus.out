@@ -1,0 +1,8 @@
+/**
+ *
+ * @param a
+ * @return
+ */
+bool f(int a) {
+	return a < 0 && b > -c();
+}

@@ -1,0 +1,2 @@
+x = [{ f: function() { a(); b(); } }];
+y = [1, function() { a(); b(); }];

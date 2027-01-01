@@ -1,0 +1,55 @@
+import sys
+
+def alpha():
+	if (x := sys.exit):
+		print("x")
+	x()
+
+def beta():
+	print(x := sys.exit)
+	x()
+
+def gamma(count):
+	if (x := count):
+		print("x")
+	x()
+
+def delta(count):
+	if (x := count()):
+		print("x")
+	x()
+
+def epsilon(count):
+	x = count
+	print(x := sys.exit)
+	x()
+
+def zeta(count):
+	x = sys.exit
+	print(x := count)
+	x()
+
+def eta(count):
+	print(x := sys.exit)
+	x = count
+	x()
+
+def theta(count):
+	x = count
+	print([(x := sys.exit) for _ in count])
+	x()
+
+def iota(count):
+	x = sys.exit
+	print([(x := count) for _ in count])
+	x()
+
+def kappa(count):
+	print([(x := sys.exit) for _ in count])
+	x = count
+	x()
+
+def mu(count):
+	print([(x := count) for _ in count])
+	print(x := count)
+	x()

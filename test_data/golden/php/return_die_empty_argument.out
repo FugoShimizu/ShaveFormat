@@ -1,0 +1,16 @@
+<?php
+/**
+ * 終える
+ * @return int 値
+ */
+function f(): int {
+	die;
+}
+
+/**
+ * 呼ぶ
+ * @return int 値
+ */
+function g(): int {
+	h();
+}

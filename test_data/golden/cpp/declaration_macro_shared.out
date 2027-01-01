@@ -1,0 +1,30 @@
+#define marked int other=1;
+
+marked
+
+int first;
+int second;
+const marked int third, fourth;
+const beta(count) int seventh, eighth;
+static int ninth;
+static int tenth;
+const int eleventh = 1;
+const int twelfth = 2;
+
+/**
+ * 値の宣言関数
+ */
+void declared() {
+	marked
+	int first, second;
+	beta int third;
+	beta int fourth;
+	static int fifth, sixth;
+	return;
+}
+
+typedef int Number;
+
+const Number primary = 3;
+const Number *other ATTR;
+long followingNumber;

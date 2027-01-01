@@ -1,0 +1,26 @@
+a.each do
+  ; # k
+end
+a.each do
+  ; # k
+  y
+end
+a.each do # k
+  ;
+end
+a.each do |x|
+  ; # k
+end
+a.each do; ; # k
+end
+a.each {
+  ; # k
+}
+a.each { # k
+  ;
+}
+a.each { ; # k
+}
+f = -> {
+  ; # k
+}

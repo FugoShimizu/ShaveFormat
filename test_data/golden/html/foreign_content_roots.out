@@ -1,0 +1,20 @@
+<p>d<svg><g></g><g></g><img></svg>e</p>
+<p>d<svg><g></g><g></g><div></div></svg>e</p>
+<svg>
+	<g></g>
+	<foreignObject><div><svg><b>g</b><b>h</b></svg></div></foreignObject>
+	<g></g>
+</svg>
+<svg>
+	<text>
+		a<desc>
+			<div>b</div>
+			<div>c</div>
+		</desc>
+	</text>
+</svg>
+<svg>
+	<g></g>
+	<foreignObject>a <div style="float:left">b</div></foreignObject>
+</svg>x
+<div>next</div>

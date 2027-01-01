@@ -1,0 +1,7 @@
+def aaaaaa(bbbbbb: Cccccccccccc = d):
+	"""
+	a の処理
+	:param bbbbbb:
+	"""
+	e(lambda: Fffffffffffffffff)
+	return

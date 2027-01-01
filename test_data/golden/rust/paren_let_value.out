@@ -1,0 +1,77 @@
+/**
+ * 束縛の値の括弧を読む
+ */
+fn kappa() {
+	if let true = (a || b) {
+		g();
+	}
+	if let true = (a && b) {
+		g();
+	}
+	if let true = (a || b) && c {
+		g();
+	}
+	if c && let true = (a && b) && let 3 = m + 1 {
+		g();
+	}
+	if let x = (a = b) {
+		g();
+	}
+	if let x = (a += b) {
+		g();
+	}
+	while let x = (a..b) {
+		g();
+	}
+	while let x = (a..=b) && c {
+		g();
+	}
+	match m {
+		_ if let true = (a || b) => g(),
+		_ if c && let x = (a..b) => g(),
+		_ if let x = a | b => g(),
+		_ => h()
+	}
+	if let x = a == b {
+		g();
+	}
+	if let x = ..b {
+		g();
+	}
+	if let x = |y| y || b {
+		g();
+	}
+	if let x = b && let z = (|y| y) && c {
+		g();
+	}
+	let true = (a || b) else {
+		return;
+	};
+	let true = (a && b) else {
+		return;
+	};
+	let x = (S{a: 1}) else {
+		return;
+	};
+	let x = a + (S{a: 1}) else {
+		return;
+	};
+	let x = &(n! { a }) else {
+		return;
+	};
+	let x = (|y| S{a: y}) else {
+		return;
+	};
+	let x = a == b else {
+		return;
+	};
+	let x = a..b else {
+		return;
+	};
+	let x = n!(a) else {
+		return;
+	};
+	let true = a || b;
+	let x = S{a: 1};
+	return;
+}

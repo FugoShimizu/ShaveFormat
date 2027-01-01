@@ -1,0 +1,4 @@
+#include "alpha.h"
+
+BETA(gamma)
+int delta;

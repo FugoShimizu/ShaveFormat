@@ -1,0 +1,5 @@
+class Alpha { void Beta() {
+do gamma();
+while(delta) /* epsilon */;
+zeta();
+} }

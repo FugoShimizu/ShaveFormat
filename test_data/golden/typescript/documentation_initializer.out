@@ -1,0 +1,8 @@
+class A {
+	/**
+	 * 準備
+	 */
+	static {
+		load();
+	}
+}

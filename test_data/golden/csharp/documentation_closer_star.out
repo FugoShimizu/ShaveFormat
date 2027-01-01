@@ -1,0 +1,13 @@
+class Alpha {
+	/**
+	 * <summary>Beta</summary>
+	 */
+	int gamma;
+
+	/**
+	 * <summary>Delta</summary>
+	 */
+	void Epsilon() {
+		return;
+	}
+}

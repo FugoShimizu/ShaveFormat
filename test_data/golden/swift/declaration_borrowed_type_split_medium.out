@@ -1,0 +1,36 @@
+/**
+ *
+ */
+func alpha() {
+	var a, b: Int
+	var c: Int
+	print(a, b, c)
+	return
+}
+
+/**
+ *
+ */
+func beta() {
+	var a, b: Int
+	var c: Double
+	var d: Double
+	print(
+		a,
+		b,
+		c,
+		d
+	)
+	return
+}
+
+/**
+ *
+ */
+func gamma() {
+	var a = 1
+	var b: Double
+	var c: Double
+	print(a, b, c)
+	return
+}

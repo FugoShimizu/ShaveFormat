@@ -1,0 +1,6 @@
+<?php
+#[Attribute]
+class Bbbbbb {}
+
+#[Aaaaaaaa(1), Bbbbbbb(2)]
+class C {}

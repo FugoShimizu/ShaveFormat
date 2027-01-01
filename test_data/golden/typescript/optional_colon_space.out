@@ -1,0 +1,15 @@
+/**
+ *
+ * @param bravo
+ * @param charlie
+ */
+function alpha(bravo?: string, charlie?: number) {}
+
+type Delta = {echo?: string, golf?: number};
+
+class Hotel {
+	india?: string;
+
+	static [juliet: string]: number;
+	static readonly [kilo: number]: string;
+}

@@ -1,0 +1,24 @@
+def alpha(text: str, name: str, is_ready: bool) -> None:
+	"""
+	条件付で代入した値の，計算した名前のメソッドを呼び出す
+
+	:param text: 値
+	:param name: メソッドの名前
+	:param is_ready: 代入するか
+	"""
+	if is_ready:
+		text = rest()
+	text = text[name]()
+	return
+
+def beta(text: str, is_ready: bool) -> None:
+	"""
+	条件付で代入した値の，括弧で囲んだメソッドを呼び出す
+
+	:param text: 値
+	:param is_ready: 代入するか
+	"""
+	if is_ready:
+		text = rest()
+	text.strip()
+	return

@@ -1,0 +1,6 @@
+@use "sass:math";
+$alpha:(beta:1,math.$pi:2);
+$alpha:(math.$pi:1,gamma:2);
+$alpha:(beta:1,gamma + delta:2,not zeta:3,1 + 1:4);
+$alpha:(beta:1,gamma math.$pi:2);
+$alpha:(beta:1,gamma and delta:2,not zeta or eta:3,iota or kappa and lambda:4);

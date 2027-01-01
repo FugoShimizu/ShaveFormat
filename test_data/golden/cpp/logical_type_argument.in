@@ -1,0 +1,10 @@
+using T = std::enable_if_t<a && !b, int>;
+template<class U, class = std::enable_if_t<a && !b, int>> void f();
+
+/**
+ * 指示付き初期化子の受渡
+ */
+void calls(){Input(.a=1);a = relu(.input = Z,  .b=2);
+Input(.item[1]=relu(.a=3));
+// 後続
+nextCall( 1 );return;}

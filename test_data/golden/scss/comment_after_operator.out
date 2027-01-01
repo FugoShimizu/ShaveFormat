@@ -1,0 +1,39 @@
+.w {
+	a: foo($a * /* k */ $b);
+	b: foo($a == /* k */ $b);
+	c: foo($a > /* k */ $b);
+	d: foo($a +/* k */$b);
+	e: -/* k */$b;
+}
+
+@alpha a +/* k */#{$b};
+@alpha 1/* k *// 2;
+@alpha a/* k */+ 1;
+@alpha a/* k */-;
+
+.x {
+	--a: b/* k */+1;
+	--b: \61/* k */+1px;
+	c: #{$b} /* k */ + 1px;
+	d: #{$a} /* k */ - c;
+	e: a /* k */ - /* k */ 2;
+	f: a /* k */ - 2;
+	g: -webkit-calc(\61  /* k */ +1px);
+	h: #{$b} /* k */ - 1px;
+	i: #{$a} /* k */ - #{$b};
+	j: 7 /* k */ % 4;
+}
+
+$d: 1;
+
+a {
+	b: \61  /* k */ $d;
+}
+
+a {
+	g: c+ /* d */ e;
+}
+
+b {
+	color: red;
+}

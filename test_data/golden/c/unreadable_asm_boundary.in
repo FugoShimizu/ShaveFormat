@@ -1,0 +1,14 @@
+void beta() {
+	#ifdef ALPHA
+	__asm mov eax, ebx
+	__asm goto ("nop");
+	#endif
+}
+
+int count=1;
+int a;
+// foo
+@@@
+// bar
+int b;
+int c=0;

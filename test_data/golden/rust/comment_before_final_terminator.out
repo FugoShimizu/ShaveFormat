@@ -1,0 +1,12 @@
+/**
+ *
+ */
+fn alpha() {
+	for i in b {
+		g();
+		// beta
+		h(i);
+	}
+	k();
+	return;
+}

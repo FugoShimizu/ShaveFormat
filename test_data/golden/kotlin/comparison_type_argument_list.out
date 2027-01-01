@@ -1,0 +1,40 @@
+/**
+ *
+ */
+fun alpha() {
+	bravo((charlie < delta), echo > (golf || hotel))
+	bravo((charlie < delta.india), hotel, echo > (golf || hotel))
+	bravo(india && (charlie < delta), echo > (golf || hotel))
+	bravo((charlie < delta), echo > golf)
+	bravo(charlie < 1, echo > (golf || hotel))
+	bravo(charlie < delta(), echo > (golf || hotel))
+	bravo(charlie < delta[0], echo > (golf || hotel))
+	bravo(charlie < 1, echo > golf)
+	bravo((charlie < value), echo > golf)
+	bravo(charlie < delta to echo, golf > hotel)
+	bravo((charlie < delta), (echo < foxtrot), golf > hotel)
+	bravo(charlie < delta, echo < 1, golf > hotel)
+	bravo(charlie < delta, (echo > golf).india)
+	bravo((charlie < delta), echo > golf)
+	bravo(charlie < delta, (echo > golf))
+	bravo(charlie < delta, echo < foxtrot, (golf > hotel))
+	val juliet = (charlie < delta) > golf
+	val kilo = charlie < delta() > golf
+	val lima = charlie < delta >= golf
+	val mike = charlie < delta == golf
+	val november = (charlie < delta < echo) > golf
+	val oscar = (charlie < (delta < echo)) > golf
+	val papa = charlie < (delta > echo) > golf
+	val romeo = (charlie < (delta to echo).first) > golf
+	val sierra = (charlie < (-delta).first) > golf
+	val tango = charlie < (delta + echo).first > golf
+	val uniform = charlie < (delta to echo).first() > golf
+	val victor = (charlie < (delta to echo) + 1) > golf
+	bravo(charlie < (delta to echo).first, (echo > golf))
+	val whiskey = (charlie is Delta) < echo
+	val xray = (charlie !is Delta) < echo
+	val yankee = charlie in delta < echo
+	val quebec = charlie < delta
+	golf > hotel
+	return
+}

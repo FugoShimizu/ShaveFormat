@@ -1,0 +1,10 @@
+def f
+  foo .. /x/
+  yield .. /x/
+  alpha../ beta/
+  z = a../y/ + 1
+  return 1
+end
+a .. /
+x/
+b

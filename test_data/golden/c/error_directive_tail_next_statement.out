@@ -1,0 +1,4 @@
+void alpha() {
+	gamma(#, 1);
+	beta(2);
+}

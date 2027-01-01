@@ -1,0 +1,14 @@
+namespace echo {
+	int foxtrot;
+}
+
+void alpha(int a, int b, int c, int d) {
+	gamma((a < b && c > (d)));
+	gamma((a < b), c > ::d);
+	gamma(a<b, c>::d);
+	a = a<b && c>::d;
+	gamma(Pair<b, c>::d);
+	gamma(echo::foxtrot<b, c>::d);
+	gamma(golf::a<b, c>::d);
+	int hotel = golf::hotel<b>::d;
+}

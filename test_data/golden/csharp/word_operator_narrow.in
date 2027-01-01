@@ -1,0 +1,6 @@
+class X {
+	void F() {
+		g(aaaaaaaaaa is Bbbbbbbbbb);
+		g(aaaaaaaaaa..bbbbbbbbbb);
+	}
+}

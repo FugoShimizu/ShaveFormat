@@ -1,0 +1,10 @@
+class A {
+	/**
+	 *
+	 */
+	void f() {
+		a(); // beta
+		b();
+		return;
+	}
+}

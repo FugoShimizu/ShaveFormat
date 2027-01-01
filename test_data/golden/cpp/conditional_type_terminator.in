@@ -1,0 +1,7 @@
+#ifdef ALPHA
+class Beta { int  a; };
+enum  Gamma { DELTA };
+struct  Epsilon;
+ALPHA_ALIGN
+BETA_SECTION_CONSTDATA_L1
+#endif

@@ -1,0 +1,53 @@
+template<class Tin>
+///< wqa
+int holt(int wine) { return wine; }
+
+[[nodiscard]]
+//!< wqa
+int mead(int pear) { return pear; }
+
+int gild;
+static
+///< wqa
+///< urn
+int ember(int wine) { return wine; }
+
+/** Urn */
+template<class Tin>
+/**< wqa */
+int forge(int wine) { return wine; }
+
+int kiln;
+///< Kiln
+template<class Tin>
+///< wqa
+int kvass(int wine) { return wine; }
+
+class Cask {
+	int brew;
+	Cask()
+	///< wqa
+	: brew(1) {}
+};
+
+enum Sail {
+	Jib,
+	Genoa
+	///< genoa
+};
+
+class Mast { ///< oak
+int knot(int wine) { return wine; }
+};
+
+struct Keel { //!< elm
+int  depth;
+};
+
+class Helm { /**< ash */
+void turn();
+};
+
+class Deck { /// Plank
+int plank(int wine) { return wine; }
+};

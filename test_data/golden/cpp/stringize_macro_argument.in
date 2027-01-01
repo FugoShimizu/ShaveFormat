@@ -1,0 +1,76 @@
+#define Ignore(Value) "#Value"
+const char *Ignored = Ignore( 1+2 );
+
+#define Subject(Value) /* #Value */ Value
+const int Expanded = Subject( 1+2 );
+
+#define TEXT(x) #x
+#define FORWARD(x) TEXT(x)
+const char *Before = FORWARD(a+b);
+#undef TEXT
+#define TEXT(x) x
+const int After = FORWARD(1+2);
+
+#include "unread.h"
+
+#define STRING(Value) #Value
+const char *Spacing = STRING(
+ alpha    +beta
+);
+const char *Comment = STRING(alpha/* note */+beta);
+
+/**
+ * 条件の検査
+ * @param a
+ * @param b
+ */
+void Checked(int a, int b) {
+ assert(a    +b);
+ assert(a/* note */+b);
+ return;
+}
+
+#include <cassert>
+
+/**
+ * 標準ヘッダの導入後の条件の検査
+ * @param a
+ * @param b
+ */
+void CheckedAfterInclude(int a, int b) {
+ assert(a    +b);
+ assert(a/* note */+b);
+ return;
+}
+
+#define ONLY_TEXT(Left, Right) #Right
+#define FLIP_TEXT(First, Second) ONLY_TEXT(Second, First)
+#define VAR_TEXT(...) #__VA_ARGS__
+const char *Selected = ONLY_TEXT(a+b, c+d);
+const char *Flipped = FLIP_TEXT(a+b, c+d);
+const char *Variadic = VAR_TEXT(a+b ,c+d);
+const char *Separated = ONLY_TEXT/* call */(a+b, c+d);
+
+#define THIRD_TEXT(First, Second, Third) #Third
+const char *Partitioned = THIRD_TEXT(kind<int,int>(), alpha+beta);
+
+#define PAIR_TEXT(Left, Right) #Left Right
+const char *Nested = PAIR_TEXT(a+b, STRING(c+d));
+
+#define TOKEN_TEXT(Value) #Value
+/**
+ * マクロ実引数
+ */
+void TokenArguments(void) {
+ puts(TOKEN_TEXT(a+b));
+ puts(TOKEN_TEXT(c*d));
+ puts(TOKEN_TEXT/* call */(e*f));
+ return;
+}
+
+const char *Declarations = TOKEN_TEXT(({ int a; int b; }));
+
+const char *Combined = TOKEN_TEXT(({ int a=1,b=2;a; }));
+const char *Annotated = TOKEN_TEXT((
+/** 項目 */
+alpha));

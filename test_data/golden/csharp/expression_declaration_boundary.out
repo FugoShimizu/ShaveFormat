@@ -1,0 +1,27 @@
+unsafe class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="head"></param>
+	 * <param name="flag"></param>
+	 * <returns></returns>
+	 */
+	object Alpha(object item, Node* head, bool flag) {
+		for(Node* next = head; next != null; next = next->Next) Use(next);
+		for(Node<int>* next = head;;) Use(next);
+		for(節<int>* 次 = 頭;;) Use(次);
+		Use(低 < 中, 高 > -1, (低 < 中, 高 >> 左));
+		Use(flag ? ..1 : 1.., flag ? .. : ^2..);
+		Use(item is Create(1));
+		Use(item is Box<int>(head));
+		Use(item is A::B.C<int> && flag);
+		Use(item is List<int>{});
+		Use(item is List<int>(1) beta);
+		Use(item is Pair(List<int> first, 1));
+		Use(item is Pair(A::B.C<int> first, List<List<int>> second));
+		Use(item is Pair(List<int> first, 1));
+		Use(item is Pair(List<Box> first, 1));
+		Use(item is [1, .. Box]);
+		return item;
+	}
+}

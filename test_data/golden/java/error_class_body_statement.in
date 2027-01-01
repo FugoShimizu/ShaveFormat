@@ -1,0 +1,6 @@
+class Box {
+	try { g(); } catch(Exception e) { h(); }
+	int  count;
+}
+
+class Tail { int  count=4; }

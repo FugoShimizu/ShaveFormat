@@ -1,0 +1,23 @@
+.a { background: url(http://x/*y*/z.png); }
+.b { background: URL(http://x/y.png); }
+.c { background: url(a/*b); }
+.d { color: red; }
+@media screen {
+.e { color: red; }
+}
+a { background: url(http://x/y.png); content: "\\"; font: 1px/2 "a/b"; }
+
+@keyframes x { to { --pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp: vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv; } }
+
+.literal {content: "begin\n";}
+
+@import url(alpha\ );
+@namespace alpha URL(beta\	);
+.alpha { background: Url(gamma\  ); mask: image-set(url(delta\ ) 1x); --alpha: url(epsilon\ ); }
+.beta { background: url(#{$path}\ ); }
+.delta { background: url(a{b.png); mask: url(a}b.png); }
+
+@mixin url($alpha,$beta:0) { width: $alpha; }
+.epsilon { @include url($gamma); @include URL($gamma,2px); @include theme.url($gamma); }
+.zeta { @include Url($gamma) { color: red; } }
+.eta { filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src=url(//alpha/beta.png),sizingMethod=scale); mask:delta(gamma=URL(data:image/png;base64,ab//cd)); }

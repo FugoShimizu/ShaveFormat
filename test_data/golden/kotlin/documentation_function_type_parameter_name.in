@@ -1,0 +1,22 @@
+/**
+ * Run the task.
+ * @param open Whether the task is open.
+ * @param limit Maximum count.
+ * @param callback Callback.
+ */
+fun run(callback: ((open: Boolean) -> Unit)?, limit: Int, open: Boolean) {
+	return
+}
+
+fun alpha(/** p */ a: Int): Int { return a }
+
+typealias Handler = (
+	/** 事象 */
+	eventObjectDeliveredToTheRegisteredHandlerOfTheApplicationWindow: Int,
+	/** 結果 */
+	resultObjectReturnedFromTheRegisteredHandlerOfTheApplicationWindow: Int
+) -> Unit
+typealias Short = (
+	/** 事象 */
+	e: Int
+) -> Unit

@@ -1,0 +1,4 @@
+.alpha {
+	b: url(c"d)e");
+	f: g;
+}

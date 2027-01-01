@@ -1,0 +1,11 @@
+package p
+
+var x = g(a, // '{ b
+	d, //go:noinline }' e
+)
+var y = g(a, //go:noinline '{ b
+	d, // }' e
+)
+var z = g(a, // '{ b
+	d, /*line }' e:1 */
+)

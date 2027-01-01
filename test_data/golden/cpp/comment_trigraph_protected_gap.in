@@ -1,0 +1,5 @@
+int a = 0;
+// note ??/
+int hidden = 1 @;
+int b;
+void f(void) {

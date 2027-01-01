@@ -1,0 +1,33 @@
+import builtins
+import functools
+from functools import cached_property
+
+class Cached:
+	@functools.cached_property
+	def size(self: "Cached") -> int:
+		# 値の返戻
+		return 1
+
+	@cached_property
+	def count(self: "Cached") -> int:
+		# 値の返戻
+		return 1
+
+	def reset(self: "Cached") -> None:
+		self.size = 1
+		self.count = 1
+		self.total = 1
+		# 終了
+		return
+
+class Rooted(object):
+	def __init__(self: "Rooted") -> None:
+		self.count = 1
+		# 終了
+		return
+
+class Qualified(builtins.object):
+	def __init__(self: "Qualified") -> None:
+		self.count = 1
+		# 終了
+		return

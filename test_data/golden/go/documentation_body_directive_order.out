@@ -1,0 +1,45 @@
+package p
+
+// a
+//go:noinline
+// b
+func wine() {}
+//go:noinline
+// b
+func mead() {}
+//go:noinline
+//go:nosplit
+// a
+//go:norace
+// b
+func kiln() {}
+
+// Ember は値
+// a
+//go:noinline
+// b
+func (cask Cask) Ember() {}
+
+// gild 説明
+// a
+//go:noinline
+// b
+func gild() {}
+// brew 説明
+// a
+/*line foo.go:1 */
+// b
+func brew() {}
+// holt 説明
+// a
+/*line foo.go:1 */
+// b
+func holt() {}
+// urn 説明
+// a
+//go:noinline
+// b
+func urn() {}
+// tin 説明
+//go:noinline
+func tin() {}

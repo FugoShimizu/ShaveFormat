@@ -1,0 +1,38 @@
+/**
+ *
+ * @param a
+ * @param b
+ */
+void f(int a, int b) {
+	a, b; // k
+	return;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ */
+void g(int a, int b) { // k
+	a, b;
+	return;
+}
+
+/**
+ *
+ * @param a
+ */
+void h(int a) {
+	a; // k
+	return;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+int r(int a, int b) {
+	return a, b; // k
+}

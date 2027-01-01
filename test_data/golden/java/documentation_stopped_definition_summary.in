@@ -1,0 +1,14 @@
+class A {
+	/** @param count Alpha */
+	void alpha(int count) {
+		f(a b);
+	}
+
+	/**
+	 *
+	 * @param count Beta
+	 */
+	void beta(int count) {
+		f(a b);
+	}
+}

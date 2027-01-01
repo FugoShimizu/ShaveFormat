@@ -1,0 +1,1 @@
+void alpha(int count) { if(count) default:; }

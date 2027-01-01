@@ -1,0 +1,2 @@
+fn f(a: u32, x: u8, y: u32) -> bool { (a + x as u32) < y }
+fn g(x: u8, y: u32) -> bool { (x as u32) > y }

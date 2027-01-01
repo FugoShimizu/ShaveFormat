@@ -1,0 +1,80 @@
+package p
+
+import ("log"; "os"; "testing")
+
+// alpha は標準登録に無いパッケージの関数を呼び出す
+// @param t 試験
+func alpha(t *testing.T) {
+	testing.Init()
+	return
+}
+
+// beta は条件で標準登録に無いパッケージの関数を呼び出す
+// @param t 試験
+func beta(t *testing.T) {
+	if testing.Short() {
+		t.Skip("x")
+	}
+	return
+}
+
+// gamma は標準登録に無い記録の関数を呼び出す
+func gamma() {
+	log.Print("x")
+	return
+}
+
+// delta は複数の短縮宣言の後にパッケージの関数を呼び出す
+func delta() {
+	x, err := os.Open("a")
+	x.Close()
+	use(err)
+	return
+}
+
+// epsilon は初期化文の名前のメソッドを条件で呼び出す
+func epsilon() {
+	if x := work(); x.Ready() {
+		use(x)
+	}
+	return
+}
+
+// zeta は初期化文の名前のメソッドを選択の対象で呼び出す
+func zeta() {
+	switch x := work(); x.Kind() {
+	case 1:
+		use(x)
+	}
+	return
+}
+
+// eta は復帰しないメソッドを呼び出す
+// @param t 試験
+func eta(t *testing.T) {
+	t.Fatal("x")
+}
+
+// theta は複数の短縮宣言の後に復帰しないメソッドを呼び出す
+// @param t 試験
+func theta(t *testing.T) {
+	x, err := os.Open("a")
+	use(x, err)
+	t.Fatal("x")
+}
+
+// iota は複数の短縮宣言の後に復帰しない関数を呼び出す
+func iota() {
+	x, err := work()
+	use(x, err)
+	os.Exit(1)
+}
+
+// kappa は初期化文の復帰しない関数を両方の枝で呼び出す
+func kappa() {
+	if x := log.Fatal; ready() {
+		x("x")
+	} else {
+		x("y")
+	}
+}

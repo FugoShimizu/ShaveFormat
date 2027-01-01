@@ -1,0 +1,27 @@
+import kotlin.system.*
+
+/**
+ * 終える
+ */
+fun alpha() {
+	exitProcess(1)
+}
+
+class Beta {
+	/**
+	 * 値を表示する
+	 * @param code 値
+	 */
+	fun exitProcess(code: Int) {
+		println(code)
+		return
+	}
+
+	/**
+	 * 同じ型の関数を呼び出す
+	 */
+	fun gamma() {
+		exitProcess(1)
+		return
+	}
+}

@@ -1,0 +1,20 @@
+$beta: 3;
+$zeta: (delta: #eta-#{$beta}, #abc-#{$beta}: 2);
+
+.alpha {
+	gamma: zeta(#eta-#{$beta});
+	gamma: element(#eta#{$beta}, #abc-#{$beta}-iota);
+	gamma: zeta(#abc#{$beta});
+}
+
+.alpha {
+	gamma: #abc-#{$beta};
+	gamma: #abc#{$beta} #ABC;
+	gamma: #eta-#{$beta} #FFF;
+}
+
+.alpha {
+	gamma:hover #eta-#{$beta} {
+		zeta: eta;
+	}
+}

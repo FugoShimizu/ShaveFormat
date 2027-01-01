@@ -1,0 +1,9 @@
+<?php
+$x = [1, if($a):
+b();
+}
+endif; $v = function() {
+m();
+n();
+};
+];

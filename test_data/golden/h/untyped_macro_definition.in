@@ -1,0 +1,6 @@
+/**
+ * 戻値型を展開で決めるマクロの形の定義
+ */
+BOX_DECLARE(Alpha) {
+	count = Box::Make();
+}

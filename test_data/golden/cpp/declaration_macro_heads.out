@@ -1,0 +1,305 @@
+typedef int Alpha() BETA, Gamma;
+typedef Delta const EPSILON(zeta) *Eta[2][3];
+
+NU void XI omicron(int count);
+
+/**
+ * 件数を渡す
+ * @param count 件数
+ */
+NU void XI pi(int count) {
+	omicron(count);
+	return;
+}
+
+/**
+ * 件数を返す
+ * @param count 件数
+ * @return 件数
+ */
+NU int XI rho(int count) {
+	return count;
+}
+
+#define EMPTY
+
+class Values {
+	EMPTY enum Kind {Left, Right};
+	EMPTY int count;
+};
+
+struct Entry;
+
+/**
+ * 説明
+ */
+EMPTY Entry *read();
+int following;
+
+#define FIXED const
+
+/**
+ *
+ * @param oscar
+ */
+void november(int oscar) {
+	EMPTY int papa;
+	quebec(papa);
+	EMPTY FIXED int romeo = 1; // 前の指定子
+	EMPTY FIXED Entry sierra(papa);
+	EMPTY
+	papa = oscar;
+	return;
+}
+
+#define NIL
+
+#define C(x)
+
+/**
+ *
+ * @param a
+ * @param b
+ */
+void branch(int a, int b) {
+	if(a) g();
+	NIL else h();
+	if(a) {
+		g();
+		k();
+	} C(x) else a = 1;
+	if(a) {
+		if(b) g();
+	} NIL else return;
+	if(a) g();
+	else NIL h();
+	if(b) g();
+	NIL /* note */ C(x) else {
+		k();
+		h();
+	}
+	if(a) g();
+	NIL else if(b) k();
+	do g();
+	NIL while(a);
+	z();
+	return;
+}
+
+/**
+ *
+ */
+void sequence() {
+	if(a) g();
+	NIL NIL C(x) NIL else h();
+	do g();
+	NIL NIL while(a);
+	z();
+	return;
+}
+
+#define CC(x, y)
+
+int value CC(a, b) = 1;
+int after() CC(a, b);
+CC(a, b) int before();
+int next;
+
+/**
+ *
+ */
+void arguments() {
+	CC(a, b);
+	if(a) g();
+	CC(a, b) else h();
+	if(a) C(1 /* c */ + 2) g();
+	while(a) CC(f(a, b), x + y) g();
+	if(b) g();
+	NIL CC(a, b) C(x + y) else h();
+	if(b) g();
+	C(a  +) else h();
+	z();
+	return;
+}
+
+class Member {
+	CC(a, b) int method();
+	int following;
+};
+
+int end;
+
+/**
+ *
+ */
+void loops() {
+	while(true) NIL g();
+	while(true) CC(a, b) {
+		g();
+		h();
+	}
+	z();
+	return;
+}
+
+/**
+ *
+ */
+void branches() {
+	if(a) g();
+	else NIL h();
+	if(a) g();
+	else CC(a, b) h();
+	z();
+	return;
+}
+
+/**
+ *
+ */
+void repeat() {
+	do NIL g();
+	while(a);
+	do CC(a, b) g();
+	while(a);
+	z();
+	return;
+}
+
+/**
+ *
+ */
+void combined() {
+	while(a) NIL /* note */ CC(a, b) g();
+	do C(f(a, b) + 1) NIL g();
+	while(a);
+	if(a) g();
+	C(a + (b * c)) else h();
+	z();
+	return;
+}
+
+/**
+ *
+ */
+void statements() {
+	NIL
+	g();
+	NIL
+	h();
+	NIL
+	a = 1;
+	NIL
+	b = 2;
+	NIL2 g(), h();
+	z();
+	return;
+}
+
+int lead;
+
+NIL enum e {B};
+
+int trail;
+
+static struct s;
+struct t;
+
+int value;
+struct s *ptr;
+int following;
+
+#define R return
+
+/**
+ *
+ * @param x
+ * @return
+ */
+int direct(int x) {
+	R x;
+}
+
+/**
+ *
+ */
+void stop() {
+	R;
+}
+
+/**
+ *
+ * @param x
+ * @param y
+ * @return
+ */
+int selectValue(int x, int y) {
+	R x ? y : 1;
+}
+
+#undef R
+
+int result;
+
+#define QUAL const
+
+/**
+ *
+ */
+void qualified() {
+	NIL QUAL static int k;
+	NIL class Local {};
+	NIL NIL V<int> g;
+	use(k);
+	return;
+}
+
+struct Members {
+	NIL QUAL int y;
+	int z;
+};
+
+int finalValue;
+
+/**
+ *
+ */
+void nestedStatements() {
+	#if TEST
+	NIL
+	g();
+	NIL
+	h();
+	#endif
+	C(f(1, 2))
+	g();
+	NIL
+	/* test */ C(2)
+	h();
+	z();
+	return;
+}
+
+struct Box {
+	Box(int);
+};
+
+/**
+ *
+ */
+void constructed() {
+	NIL Box first(1);
+	NIL const Box second(2);
+	NIL static Box third(3);
+	NIL std::vector<int> fourth(4);
+	NIL auto [left, right] = pair;
+	NIL Box fifth(5), sixth(6);
+	NIL static_assert(sizeof(int) == 4);
+	NIL
+	std::sort(left, right);
+	NIL
+	Remote<int>(7);
+	NIL
+	::use(8);
+	return;
+}

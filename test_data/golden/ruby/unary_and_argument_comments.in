@@ -1,0 +1,4 @@
+v = defined?
+(if a then b end).nil?
+b = a *# c
+ 2

@@ -1,0 +1,14 @@
+.alpha:not (:hover) {
+    color: red;
+}
+.beta:not (:hover), .gamma {
+    color: red;
+}
+@media print {
+    .delta:is (:hover) {
+        color: red;
+    }
+}
+[a=1px\9/* c */]{x:y}
+.one:not (:hover), .two:is (:focus) {x:y}
+.next{z:1}

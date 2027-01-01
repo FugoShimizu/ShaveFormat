@@ -1,0 +1,2 @@
+int a = b and c;
+struct S { int a; }

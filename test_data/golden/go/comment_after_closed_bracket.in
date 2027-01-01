@@ -1,0 +1,5 @@
+package a
+
+func b() {
+	c() /* d */; e(1) /* f */; g(/* h */); i()
+}

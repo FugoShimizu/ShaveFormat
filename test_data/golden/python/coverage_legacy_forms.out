@@ -1,0 +1,3 @@
+print >> sys.stderr
+
+y = [x for x in a, b]

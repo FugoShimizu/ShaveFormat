@@ -1,0 +1,7 @@
+val alpha: Int = when {
+	beta -> gamma
+	(delta || eta) && theta -> 1
+	(iota as Kappa).lambda -> { mu }
+	(nu || xi) && theta -> 2
+	else -> gamma
+}

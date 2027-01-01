@@ -1,0 +1,2 @@
+#! /usr/bin/env -S deno run --allow-read=
+const a = 1;

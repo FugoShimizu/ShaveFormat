@@ -1,0 +1,11 @@
+count = create<Total>;
+total();
+
+const alpha = new Beta<Gamma>;
+const [delta, epsilon] = zeta;
+
+eta = theta<Iota>;
+
+let [kappa] = mu;
+
+nu = xi<Omicron<Pi>|Rho<Sigma>|Tau>(upsilon);

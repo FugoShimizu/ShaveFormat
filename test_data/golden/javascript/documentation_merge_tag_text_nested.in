@@ -1,0 +1,15 @@
+widgets.panel = function() {
+	/*
+	 * @see notes
+	 */
+	function measure(size) {
+		use(size);
+	}
+	panel.prototype = {
+		// Builds the view
+		build: function build(options) {
+			var first = make(options);
+			var second = make(first);
+		}
+	};
+}();

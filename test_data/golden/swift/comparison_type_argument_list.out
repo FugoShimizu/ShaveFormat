@@ -1,0 +1,15 @@
+/**
+ *
+ */
+func alpha() {
+	bravo((charlie < delta), echo > (golf, hotel))
+	bravo((charlie < delta.india), hotel, echo > .zero)
+	bravo((charlie < [delta]), echo > [golf])
+	bravo((charlie < 1), echo > (golf, hotel))
+	bravo(india && (charlie < delta), echo > (golf, hotel))
+	bravo(charlie < delta, echo > golf)
+	bravo(charlie < delta(), echo > (golf, hotel))
+	bravo(charlie < delta[0], echo > (golf, hotel))
+	bravo(charlie < delta, india: echo > (golf, hotel))
+	return
+}

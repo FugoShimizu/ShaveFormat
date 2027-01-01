@@ -1,0 +1,82 @@
+int z;
+
+/**
+ * a
+ * @param n x
+ */
+// merged
+void f(int n) {}
+
+/**
+ * d
+ * ## Note
+ * a
+ * @param n x
+ */
+// b
+void g(int n) {}
+
+/// ### Note
+void h() {}
+
+/// d
+/// ####### a
+// b
+void k() {}
+
+/**
+ * ## Note
+ * a
+ * @brief d
+ * @param n x
+ */
+void m(int n) {}
+
+/**
+ * ## Note ##
+ * @brief d
+ * ### Next
+ * @brief e
+ */
+void p(int n) {}
+
+/** d
+    ##### Note
+ */
+// b
+void q() {}
+
+/**
+    ## Note
+    a
+ */
+// b
+void r() {}
+
+/// - d
+///     ## Note
+// b
+void s() {}
+
+/// d
+///     ## Note
+// b
+void t() {}
+
+/**
+ * d
+ *     ##### Note
+ */
+// b
+void u() {}
+
+/** d
+        ##### Note
+ */
+// b
+void v() {}
+
+	/** d
+	    ##### Note */
+	// b
+	void w() {}

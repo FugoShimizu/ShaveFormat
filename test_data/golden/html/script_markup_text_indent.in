@@ -1,0 +1,16 @@
+<div>
+<script>
+a( );
+</div>
+b( );
+  c( );
+</script>
+<script>
+while(x) {
+a( );
+</div>
+b( );
+  c( );
+}
+</script>
+</div>

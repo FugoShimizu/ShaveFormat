@@ -1,0 +1,19 @@
+/// \code
+/// x
+
+/// \endcode
+void f(void) {}
+
+/*! \link alpha */
+/** Beta */
+void Alpha(void) {}
+
+/** Alpha */
+/// \code alpha
+/// @endcode
+void Beta(void) {}
+
+/// ===== 節 =====
+
+/// 直前の説明
+void Gamma(void) {}

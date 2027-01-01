@@ -1,0 +1,14 @@
+$lll: 1;
+a {
+	b: aaaaaa(1px, 2px 3px /* c */);
+	d: aaaaaa(1px, 2px /* e */ 3px /* f */);
+	g: aaaaaa(2px 3px /* h */, 1px);
+	i: kkkkkkk/* j *// #{$lll};
+}
+$c:3;
+a{g:f(c)/* k */-#{$c};h:1}
+a{g:1/* p */+#{$c};h:2}
+@import url(a.css) supports(selector(a:hover))
+//x
+;
+z{d:1}

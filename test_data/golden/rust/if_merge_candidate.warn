@@ -1,0 +1,5 @@
+5:2: Review: Merge the conditions of these identical branch bodies
+14:2: Review: Merge the conditions of these identical branch bodies
+46:6: Review: Add an explicit type to this declaration
+50:14: Review: Add an explicit return type to this function
+50:15: Review: Add an explicit type to parameter 'a'

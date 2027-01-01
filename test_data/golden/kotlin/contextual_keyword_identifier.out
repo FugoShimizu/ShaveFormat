@@ -1,0 +1,31 @@
+/**
+ *
+ * @param f
+ */
+fun where(f: (Int) -> Boolean) = f(1)
+
+val w = 3
+
+where()
+
+/**
+ *
+ * @param w
+ */
+fun g(w: Int) {
+	g(w)
+	where {
+		it > 0
+	}
+	return
+}
+
+/**
+ *
+ * @param import
+ * @return
+ */
+fun h(import: Int): Int {
+	if(import > 1) return import
+	return import + 1
+}

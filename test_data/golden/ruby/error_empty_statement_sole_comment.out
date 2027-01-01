@@ -1,0 +1,6 @@
+alpha(<<
+E
+F # 説明
+;
+
+defined? x

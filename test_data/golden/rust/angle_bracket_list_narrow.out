@@ -1,0 +1,23 @@
+type Alpha = Box<
+	AlphaAlphaAlpha
+>;
+
+type Beta = Box<
+	AlphaAlpha,
+	BetaBeta
+>;
+
+struct Box<
+	AlphaAlpha,
+	BetaBeta
+> {}
+
+/**
+ * 呼出
+ */
+fn run() {
+	call::<
+		AlphaAlphaAlpha
+	>();
+	return;
+}

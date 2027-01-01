@@ -1,0 +1,27 @@
+infix operator <> : AdditionPrecedence
+prefix operator √
+
+let s = a <> b
+let t = a |> b
+let m = x + -y
+let n = x + ~y
+
+let u = !{
+	true
+}
+
+let v = a ?? ~{
+	1
+}
+
+let w = x + √{
+	y
+}.z
+
+let c = !{
+	d
+}
+
+let left = *flag
+
+finish()

@@ -1,0 +1,14 @@
+int a[] = {
+#if B
+1,
+#else
+2,
+#endif
+};
+int  f (int  a,
+	#if B
+	int b
+	#else
+	int c
+	#endif
+);

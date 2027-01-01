@@ -1,0 +1,16 @@
+int  alpha = @;
+
+#ifndef ALPHA
+ALPHA_ALIGN
+BETA_SECTION_CONSTDATA_L1
+#endif
+
+int  gamma = @;
+
+/**
+ *
+ * @return
+ */
+int delta() {
+	return 1;
+}

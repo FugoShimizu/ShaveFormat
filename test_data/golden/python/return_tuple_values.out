@@ -1,0 +1,40 @@
+import sys
+
+def alpha(code: int) -> None:
+	"""
+	括弧で囲んで並べた値を呼び出す
+
+	:param code: 終了の番号
+	"""
+	stop, other = sys.exit, print
+	stop(code)
+
+def beta(code: int) -> None:
+	"""
+	角括弧で囲んで並べた，別の値を呼び出す
+
+	:param code: 終了の番号
+	"""
+	[stop, other] = [sys.exit, print]
+	other(code)
+	return
+
+def gamma(code: int) -> None:
+	"""
+	入れ子の中の値を呼び出す
+
+	:param code: 終了の番号
+	"""
+	other, (count, stop) = print, (1, sys.exit)
+	stop(code)
+
+def delta(code: int, values: list) -> None:
+	"""
+	残りの値を纏めて受け取った変数のメンバーを呼び出す
+
+	:param code: 終了の番号
+	:param values: 値
+	"""
+	first, *stop = code, sys.exit
+	stop.append(first)
+	return

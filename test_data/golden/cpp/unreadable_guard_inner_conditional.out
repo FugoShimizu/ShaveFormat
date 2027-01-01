@@ -1,0 +1,18 @@
+#ifndef ALPHA_H
+
+BETA_BEGIN
+template <typename Gamma> class Alpha {
+ private:
+  DELTA Alpha(const Gamma* s) : beta(s) {
+#if EPSILON
+    if (x) {
+      return;
+    }
+#endif
+    int  zeta = 0;
+  }
+};
+
+int theta;
+
+#endif

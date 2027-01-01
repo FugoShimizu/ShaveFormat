@@ -1,0 +1,3 @@
+class A {
+	unsafe int B() { return aaaaaaaaaaaaaaa->bbbbbbbbbbbbbbbbbb; }
+}

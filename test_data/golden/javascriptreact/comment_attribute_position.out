@@ -1,0 +1,49 @@
+const a = (
+	<Foo
+		title="aaaaaaaaaaaaaaaa"
+		// own line
+		label="bbbbbbbbbbbbbbbb"
+	/>
+);
+
+const b = (
+	<Foo
+		// before the first
+		title="aaaaaaaaaaaaaaaa" // line end
+		label="bbbbbbbbbbbbbbbb"
+	// after the last
+	/>
+);
+
+const c = (
+	<div
+		title="aaaaaaaaaaaaaaaa"
+		// own line
+		label="bbbbbbbbbbbbbbbb" // line end
+	><Bar /></div>
+);
+
+const d = (
+	<div>
+		<input
+			title="aaaaaaaaaaaaaaaa"
+			// own line
+			value={x} // line end
+		/>
+	</div>
+);
+
+const e = (
+	<Foo
+		{...rest} // line end
+		onClick={
+			() => {
+				// in the body
+				f();
+				g();
+			}
+		}
+		// block
+		label="b"
+	/>
+);

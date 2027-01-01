@@ -1,0 +1,14 @@
+/**
+ *
+ * @param a
+ */
+fun f(a: Int) {
+	if(a > 0) g(1)
+	else g(2) // 偽
+	if(a > 0) g(1)
+	else { // 二文
+		g(2)
+		g(3)
+	}
+	return
+}

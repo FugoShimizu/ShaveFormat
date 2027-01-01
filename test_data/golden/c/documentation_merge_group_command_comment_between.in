@@ -1,0 +1,11 @@
+/**
+ * @addtogroup Alpha
+ * @{
+ */
+
+/* Gamma. */
+
+/**
+ * Beta.
+ */
+void beta(void) {}

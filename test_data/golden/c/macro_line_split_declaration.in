@@ -1,0 +1,97 @@
+END_SCOPE
+static  int
+n = 1;
+
+END_SCOPE
+static int
+total = 2;
+
+END_SCOPE
+unsigned int
+n;
+
+END_SCOPE  // 範囲の終わり
+static int
+n = 3;
+
+END_SCOPE
+static
+int n[2];
+
+END_SCOPE
+static int
+a,  b;
+
+END_SCOPE
+static
+int f(int count) { return count; }
+
+int  twice(int count) { return count*2; }
+
+END_SCOPE
+unsigned  int third(int count) { return count*3; }
+
+END_SCOPE
+static unsigned  int fourth(int count) { return count*4; }
+
+END_SCOPE
+struct Panel  open(int count) { return find(count); }
+
+END_SCOPE
+enum Kind  read(int count) { return find(count); }
+
+END_SCOPE
+unsigned int  limit(int count);
+END_SCOPE
+unsigned  size;
+END_SCOPE
+unsigned long long  total_size;
+END_SCOPE unsigned long  long next_size;
+
+Status
+fifth(int  count) { return count*5; }
+
+#define EXPORT  __declspec(dllexport)
+EXPORT
+unsigned  int sixth(int count) { return count*6; }
+
+END_SCOPE
+
+unsigned  height;
+
+END_SCOPE
+// 範囲の終わり
+
+// 幅
+unsigned  width;
+
+END_SCOPE  
+
+unsigned  int seventh_step(int count) { return count*7; }
+
+END_SCOPE
+unsigned  left, right;
+
+IMPORTED unsigned  first, second;
+
+END_SCOPE
+unsigned  const depth = 1;
+
+#define LOCAL  static
+LOCAL unsigned  low, high;
+
+#define END_GROUP  }
+END_GROUP
+unsigned  start, stop;
+
+void  fill(int count) {
+	END_SCOPE
+	unsigned  row;
+	END_SCOPE
+	unsigned  column;
+	END_GROUP
+	unsigned  first_step;
+	END_GROUP
+	unsigned  last_step;
+	use(row, column, count);
+}

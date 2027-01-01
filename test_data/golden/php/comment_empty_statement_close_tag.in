@@ -1,0 +1,15 @@
+<p>a</p>
+<?php /* b */ ; ?>
+<?php /* c */ ; /* d */ ; ?>
+<?php /* e */ ; // f
+?>
+<?php
+/* g */ ;
+?>
+<?php h(); /* i */ ; ?>
+<?php j(); k(); /* l */ ; ?>
+<?php if(m): /* n */ ; ?>o<?php endif; ?>
+<?php if(p) { /* q */ ; ?>r<?php } ?>
+<?php /* s */ ; t(); ?>
+<?php u() /* v */; ?>
+<?php /* w */ ;

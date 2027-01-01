@@ -1,0 +1,19 @@
+int Sum(int alpha) {
+  int beta=alpha;
+  beta = alpha +* ;
+  return beta+1;
+}
+int Next(int count){return count+1  ;}
+
+int Pick(int count){
+	int  total;
+	BEGIN_PICK(count)
+	case 1:
+		total=1;
+		break;
+	default:
+		total=2;
+	END_PICK
+}
+
+int  last;

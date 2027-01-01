@@ -1,0 +1,19 @@
+def alpha() -> int:
+	"""
+	組の１つを返す
+
+	:return: 値
+	"""
+	a, _ = work()
+	# 値の返戻
+	return a
+
+def beta() -> int:
+	"""
+	呼出の結果を其の儘返す
+
+	:return: 値
+	"""
+	a: int = rest()
+	# 値の返戻
+	return a

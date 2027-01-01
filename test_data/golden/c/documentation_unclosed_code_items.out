@@ -1,0 +1,62 @@
+/**
+ * a
+ * ```
+ * b
+ */
+int f(int x) {
+	return x;
+}
+
+/**
+ * a
+ * @param x v
+ * @return w
+ * ~~~
+ * b
+ */
+int g(int x) {
+	return x;
+}
+
+/**
+ * a
+ * @return w
+ * @param x v
+ * ```
+ * b
+ */
+int h(int x) {
+	return x;
+}
+
+/**
+ * a
+ * @return
+ * @param x v
+ * ```
+ * b
+ */
+int i(int x) {
+	return x;
+}
+
+/**
+ * a
+ * ```
+ * b
+ */
+int j(int x) {
+	return x;
+}
+
+/**
+ * a
+ * ```
+ * b
+ * ```
+ * @param x
+ * @return
+ */
+int k(int x) {
+	return x;
+}

@@ -1,0 +1,32 @@
+use std::io;
+
+/**
+ * a
+ * merged
+ * # Arguments
+ * * `n` - x
+ */
+fn f(n: i32) {}
+/**
+ * d
+ * b
+ * ## Safety
+ * a
+ */
+unsafe fn g(n: i32) {}
+/**
+ * Foo
+ * plain
+ * # Details
+ * text
+ */
+fn h() {}
+
+trait T {
+	/**
+	 * Foo
+	 * # Details
+	 * plain
+	 */
+	fn m() {}
+}

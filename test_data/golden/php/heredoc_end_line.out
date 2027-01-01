@@ -1,0 +1,12 @@
+<?php
+$b = <<<EOS
+c
+{$a}EOS
+$a EOS
+EOS;
+
+$d = <<<EOS
+\tEOS
+$a[0]EOS
+	{$a}{$a} EOS
+EOS;

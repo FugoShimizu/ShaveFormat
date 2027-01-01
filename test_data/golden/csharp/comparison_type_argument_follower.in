@@ -1,0 +1,13 @@
+class Alpha {
+	void Bravo() {
+		charlie = (delta < echo) > golf;
+		charlie = (delta < echo) > (golf + hotel);
+		charlie = (delta < echo) > (golf + hotel) * 2;
+		charlie = (delta < echo) > (golf, hotel);
+		charlie = (delta < echo) > (int)golf;
+		charlie = (delta < echo) > [golf];
+		charlie = (delta < echo) > -golf;
+		charlie = (delta < echo) > *golf;
+		charlie = (delta < echo) > !golf;
+	}
+}

@@ -1,0 +1,8 @@
+/**
+ *
+ * - Returns:
+ */
+func f() -> Int {
+	let a = y + /* use """ here */ 1, t = "p +/* q"
+	return a
+}

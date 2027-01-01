@@ -1,0 +1,9 @@
+<p>alpha</p>
+<?php echo "<i>  q  </i>"; ?>
+<p>beta</p>
+<?php if ($a > 1) echo "<b>  r  </b>"; ?>
+<p>gamma</p>
+<?php $a->b("<i   >  q  </i>")->c("<u   >  k  </u>"); ?>
+<p>epsilon</p>
+<?php $b = 1;
+<p   >delta</p>

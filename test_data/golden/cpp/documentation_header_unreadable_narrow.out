@@ -1,0 +1,57 @@
+/**
+ *
+ * @param pear
+ * @param wine
+ * @return
+ */
+int mead(
+	int pear,
+	// good
+	int wine
+// @code wqa
+) {
+	return pear;
+}
+
+/**
+ * Doc
+ * @param pear
+ * @param wine
+ * @return
+ */
+int kvass(
+	int pear,
+	// @code wqa
+	int wine
+) {
+	return pear;
+}
+
+/**
+ * @code wqa
+ * @endcode
+ * @param pear
+ * @param wine
+ * @return
+ */
+int ale(
+	int pear,
+	int wine
+) {
+	return pear;
+}
+
+/**
+ *
+ * @param wine
+ * @return
+ */
+template<
+	class Tin,
+	// @code wqa
+	class Urn
+> int holt(
+	int wine
+) {
+	return wine;
+}

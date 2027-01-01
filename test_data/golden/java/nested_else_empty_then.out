@@ -1,0 +1,12 @@
+class Box {
+	/**
+	 *
+	 */
+	void alpha() {
+		if(a) {
+			if(b) {} else if(c) x();
+			else y();
+		} else z();
+		return;
+	}
+}

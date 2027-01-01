@@ -1,0 +1,4 @@
+<?php
+if($alpha) if($beta) {
+	echo alpha("alpha beta gamma delta");
+} // gamma // delta

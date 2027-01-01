@@ -1,0 +1,8 @@
+1:1: Violation: Use Swift block documentation for this documentation
+2:8: Violation: Documentation is missing a description for parameter 'count'
+3:4: Parser could not read part of the source; formatting is partial
+[notice] <stdin>:3:4: parser recognition failed; verify the source syntax
+15:4: Violation: Use - Parameter alpha: for this documentation item
+16:6: Violation: Use - Parameter `b:c`: for this documentation item
+17:6: Violation: Use - Returns: for this documentation item
+18:6: Violation: Use - Throws: for this documentation item

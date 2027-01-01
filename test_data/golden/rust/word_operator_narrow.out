@@ -1,0 +1,14 @@
+/**
+ *
+ */
+fn f() {
+	g(
+		aaaaaaaaaa as
+		Bbbbbbbbbb
+	);
+	g(
+		aaaaaaaaaa..=
+		bbbbbbbbbb
+	);
+	return;
+}

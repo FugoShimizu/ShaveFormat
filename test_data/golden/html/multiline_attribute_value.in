@@ -1,0 +1,9 @@
+<div>
+  <p title="line1
+      line2  
+
+  line3">x</p>
+  <textarea>a</textarea>
+  <p title = "{{ "alpha" | append: "<tag>" }}" >{{ count < 2 }}</p>
+  <p data-alpha = '{{ "}}" }}' >{% if count > 1 %}alpha{% endif %}</p>
+</div>

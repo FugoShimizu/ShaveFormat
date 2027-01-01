@@ -1,0 +1,16 @@
+if false then elsif c(<<~E)
+  t
+E
+else z end
+
+case ["t\n"]
+in [<<~E]
+  t
+E
+end
+
+if false then elsif c(<<~E)
+  t
+E
+	y
+end

@@ -1,0 +1,8 @@
+<%-- alpha --%>
+<html>
+<body>
+<div><%= delta %>'s</div>
+<p   >beta</p>
+<div><% gamma %></div>
+</body>
+</html>

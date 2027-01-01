@@ -1,0 +1,15 @@
+@mixin alpha($beta: red, $gamma: 0 0) {
+	@if type-of($beta) == list {
+		$gamma: $beta;
+		$beta: red;
+	}
+}
+
+@mixin delta($beta: null) {
+	@if (str-slice($beta, 0, 2) == ">=") {
+		$gamma: ">";
+		$beta: str-slice($beta, 3);
+	} @else if (str-slice($beta, 0, 2) == "<=") {
+		$gamma: "<";
+	}
+}

@@ -1,0 +1,7 @@
+let a = y +/* it"xs */1
+func g() {
+	let u = y +/* w */2
+}
+func h() {
+	let v = z +/* w */3
+}

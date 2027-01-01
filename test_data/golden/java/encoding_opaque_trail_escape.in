@@ -1,0 +1,5 @@
+class Box {
+	void m() {
+		f("•\", " ), g( alpha  +  beta, ", 0); // ")
+	}
+}

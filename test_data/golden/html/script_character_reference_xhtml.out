@@ -1,0 +1,25 @@
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<title>t</title>
+		<script>
+			if(a &amp;&amp; b) c();
+		</script>
+		<script>
+			d("&nbsp;");
+			e('&quot;');
+		</script>
+		<script>
+			// <![CDATA[
+			if(a && b) f("&amp;");
+		// ]]>
+		</script>
+		<script>
+			a("b&#92;c");
+		</script>
+		<script>
+			x = a & lt;
+			b;
+			d("&#38");
+		</script>
+	</head>
+</html>

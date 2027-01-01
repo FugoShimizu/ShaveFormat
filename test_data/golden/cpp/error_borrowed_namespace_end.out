@@ -1,0 +1,16 @@
+int before;
+
+namespace a {
+    S_,
+    T_,
+    U_> {
+  using V = W;
+  using X = decltype(Y{}.z());
+};
+int   f(A const&) {
+  return 0;
+}
+int   g;
+} // namespace a
+
+int after;

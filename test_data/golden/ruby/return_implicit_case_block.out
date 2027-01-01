@@ -1,0 +1,27 @@
+#
+# @param n
+# @return
+def f(n)
+	return case n when 1
+		if n.zero? then else
+			g do
+				h
+			end
+		end
+	end
+end
+
+#
+# @param n
+# @return
+def k(n)
+	return case n when 1
+		if n.zero? then else
+			begin
+				h
+			ensure
+				j
+			end
+		end
+	end
+end

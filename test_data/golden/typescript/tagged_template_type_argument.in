@@ -1,0 +1,12 @@
+const Box = styled.div<{ alpha?: boolean }>`
+	color: ${alpha};
+`;
+const plain = tag<Alpha>`count ${count}`;
+const nested = tag<Box<Alpha>, Beta>`x`;
+const member = alpha.beta<Alpha>`x`;
+const untyped = tag`x`;
+
+const message=`before${function(){log(1); // first
+return 3;}}after`;
+
+show(message);

@@ -1,0 +1,5 @@
+fun alpha() {
+	beta();; /* gamma */ ; delta(1)
+	epsilon();; /* zeta */ ;
+	eta(2)
+}

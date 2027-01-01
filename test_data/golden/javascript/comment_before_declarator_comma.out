@@ -1,0 +1,19 @@
+/**
+ *
+ */
+function alpha() {
+	// gamma
+	var beta = 1, delta = 2;
+	epsilon(beta, delta);
+	return;
+}
+
+/**
+ *
+ */
+function zeta() {
+	// iota
+	var eta, theta = 3, kappa = 4;
+	epsilon(eta, theta, kappa);
+	return;
+}

@@ -1,0 +1,58 @@
+@charset "iso-8859-1";
+
+a:before {
+	content: "\\";
+}
+
+b:after {
+	content: "/";
+}
+
+c {
+	d: e;
+}
+
+a {
+	content: "it's \"x\"";
+}
+
+.a {
+	content: "a\
+    b";
+	grid-template-areas: "x y" "z w";
+}
+
+.literal {
+	content: "begin\n";
+}
+
+.alpha {
+	width: 1px /* {value} */ ;
+	width: 2px;
+}
+
+.beta {
+	content: "{";
+	content: "alpha";
+}
+
+a {
+	margin: 50% auto;
+	padding: 0% 0;
+	background: url(a.png) 50% 50%;
+	content: 1px "a" b "c";
+}
+
+.slash {
+	grid-area: 50%/cover;
+	background: 0%/var(--a);
+	width: 50%/calc(1px);
+}
+
+.hex {
+	content: "\41
+B";
+	quotes: "\00263A
+" "\9
+C\20 D";
+}

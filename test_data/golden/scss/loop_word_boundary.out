@@ -1,0 +1,47 @@
+@for $alpha from 1 to 3 {
+	beta {
+		gamma: delta;
+	}
+}
+
+@each $alpha in beta, zeta {
+	eta {
+		gamma: delta;
+	}
+}
+
+@for $alpha FROM 1 THROUGH 3 {
+	beta {
+		gamma: delta;
+	}
+}
+
+@for $alpha FROM 1 TO 3 {
+	beta {
+		gamma: delta;
+	}
+}
+
+@each $alpha IN beta, zeta {
+	eta {
+		gamma: delta;
+	}
+}
+
+@for $alpha from 1 toy 3 {
+	beta {
+		gamma: delta;
+	}
+}
+
+@for $alpha from 1 through $beta {
+	gamma {
+		delta: zeta;
+	}
+}
+
+@for $alpha from 1 to ($beta + 1) {
+	gamma {
+		delta: zeta;
+	}
+}

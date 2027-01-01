@@ -1,0 +1,63 @@
+/* * doc-ish */
+.a {
+	color: red;
+} /* # sourceMappingURL=a.css.map */
+
+a {
+	color: red; /* One */ /* Two */
+	margin: 0; /* 「甲 */ /* 乙」 */
+}
+
+/*
+ * a
+ * b
+ */
+a {
+	color: red;
+}
+
+/* 囲み注記と CSS の規則 */
+a {
+	color: red; /* 値（注） */
+/* 規則の終わり */
+}
+
+.a/* d */.b, a /* e */ .b {
+	x: 1;
+}
+
+a {
+	margin: 1px/* c */-2px;
+	width: calc(1px +/* c */2px);
+	padding: 1px/* c */.5px;
+}
+
+b {
+	margin: 0/* c */auto;
+	width: 10/* d */%;
+}
+
+a {
+	width: 10/* a *//* b */%;
+}
+
+a {
+	color: /* c */ #FFF;
+}
+
+a {
+	font: bold/* e */-apple-system;
+	b: a/* c */b;
+	c: red/* c */blue;
+	d: a /* c */ -b;
+	e: bold /* e */ -apple-system;
+	f: g(1px-/* e */b);
+}
+
+b {
+	color: red;
+}
+
+.boundary { /* Read */ /* Return */ }
+.boundary-pair { /* Read */ /* Return */ }
+/* keep */

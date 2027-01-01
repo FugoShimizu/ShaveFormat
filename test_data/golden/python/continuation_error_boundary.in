@@ -1,0 +1,12 @@
+alpha=1
+\ 	
+beta=2
+gamma=3
+alpha=0 # alpha.
+
+def beta():
+    count = (gamma) \ 	
+        << (delta
+        \ 	
+    )
+    return count

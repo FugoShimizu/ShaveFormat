@@ -1,0 +1,6 @@
+using Alpha = Box<Beta /* gamma */ >;
+using Delta = Box< /* epsilon */ Beta>;
+using Zeta = Box< /* eta */ Beta, Beta /* theta */ >;
+
+bool iota = 1 < /* lambda */ 2;
+bool nu = 1 /* xi */ > 2;

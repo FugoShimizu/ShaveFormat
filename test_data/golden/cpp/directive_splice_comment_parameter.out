@@ -1,0 +1,8 @@
+int alpha(
+	int beta,
+	#if GAMMA
+	int delta,
+	#endif
+	// note
+	int epsilon
+);

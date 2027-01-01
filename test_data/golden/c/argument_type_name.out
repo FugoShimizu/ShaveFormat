@@ -1,0 +1,21 @@
+const char *name = va_arg(list, const char *);
+struct Box *box = va_arg(list, struct Box *);
+Count *count = va_arg(list, Count *);
+Count **counts = va_arg(list, Count **, 1);
+unsigned long size = va_arg(list, unsigned long);
+int (*call)(int) = va_arg(list, int (*)(int));
+int kind = va_arg(list, int);
+int product = scale(alpha * beta, alpha * -beta);
+int step = scale(int *beta, 1);
+
+/**
+ * 指示付き初期化子の受渡
+ */
+void calls() {
+	Input(.a = 1);
+	a = relu(.input = Z, .b = 2);
+	Input(.item[1] = relu(.a = 3));
+	// 後続
+	nextCall(1);
+	return;
+}

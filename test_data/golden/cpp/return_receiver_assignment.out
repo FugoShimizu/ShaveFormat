@@ -1,0 +1,28 @@
+/**
+ * 条件付で代入した仮引数の関数を呼び出す
+ * @param box 対象
+ */
+void alpha(Box *box) {
+	if(!box) box = work();
+	box->run();
+	return;
+}
+
+/**
+ * 条件付で代入した変数のメンバーの関数を呼び出す
+ * @param owner 所有者
+ */
+void beta(Owner *owner) {
+	if(!owner) owner = work();
+	owner->box.run();
+	return;
+}
+
+/**
+ * 条件付で代入した関数を呼び出す
+ * @param stop 呼び出す関数
+ */
+void gamma(void (*stop)()) {
+	if(!stop) stop = work();
+	stop();
+}

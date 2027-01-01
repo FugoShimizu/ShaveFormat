@@ -1,0 +1,40 @@
+/// Returns a */ b
+///
+///     x = f(). Y = 2.
+void g() {
+	h();
+	// 終了
+	return;
+}
+
+/**
+ * Adds one.
+ *
+ *     alpha(1);
+ * @param x value
+ * @return sum
+ */
+int alpha(int x) {
+	return x + 1;
+}
+
+/**
+ *     beta(1);
+ *
+ * Adds two.
+ * @param x value
+ * @return sum
+ */
+int beta(int x) {
+	return x + 2;
+}
+
+/**
+ * Adds three.
+ *     gamma(1);
+ * @param x value
+ * @return sum
+ */
+int gamma(int x) {
+	return x + 3;
+}

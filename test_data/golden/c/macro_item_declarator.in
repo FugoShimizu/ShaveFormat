@@ -1,0 +1,18 @@
+typedef struct entry item;
+
+/**
+ * 項目の処理
+ * @param list 項目の並び
+ * @param width 幅
+ * @param height 高さ
+ */
+void visit(struct list *list, int width, int height) {
+	EACH (entry *found, list->entries) { use( found ); }
+	EACH (entry * found, list->entries) { use( found ); }
+	EACH (entry **found, list->entries) { use( found ); }
+	EACH (item * found, list->entries) { use( found ); }
+	EACH (width*2, list->entries) { use( width ); }
+	EACH (width*height, list->entries) { use( width ); }
+	EACH (width*list->count, list->entries) { use( width ); }
+	EACH (list->entries, entry*found) { use( found ); }
+}

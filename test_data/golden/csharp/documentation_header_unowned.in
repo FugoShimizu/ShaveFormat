@@ -1,0 +1,9 @@
+class Cask {
+	int Wine(int pear)
+	/// <summary>a
+	{ return pear; }
+
+	int Mead(int pear
+	// a < b
+	) { return pear; }
+}

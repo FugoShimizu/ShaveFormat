@@ -1,0 +1,4 @@
+func f() { let a = 1; let b = 2 /* c */ }
+func g() { let a = 1; let b = 2, d = 3 /* e */ }
+func h() { let a = 1; let b = /* i */ 2 /* j */ }
+func k() { let a = 1 /* l */; let b = 2 }

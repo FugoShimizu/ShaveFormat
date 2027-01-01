@@ -1,0 +1,39 @@
+/**
+ * alpha
+ */
+void alpha() {
+	if (a) { if (b) x(); }
+#if P
+	w();
+#else
+	else y();
+#endif
+	while (a) if (b) { if (c) x(); }
+#if P
+	else y();
+#endif
+	while (a) if (b) { x(); y(); } else if (c) { if (d) z(); }
+#if P
+	else w();
+#endif
+	if (a) { if (b) x(); }
+#if P
+#if Q
+	else if (c) { if (d) y(); }
+#endif
+#endif
+	else z();
+	if (a) { x(); }
+#if P
+	else y();
+#endif
+	if (a) { while (b) { if (c) x(); } }
+#if P
+	else y();
+#endif
+	if (a) { if (b) { if (c) x(); } }
+#if P
+	else y();
+#endif
+	return;
+}

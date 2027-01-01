@@ -1,0 +1,36 @@
+int  alpha;
+
+#include <a.h>; int  beta;
+
+int  gamma;
+
+#ifdef DELTA; int  epsilon;
+
+int  zeta;
+
+#endif
+
+int  eta;
+
+#ifndef THETA int  iota; // note
+
+int  kappa;
+
+#endif
+
+int  lambda;
+
+#ifdef MU || NU
+int  xi;
+int  omicron;
+#endif
+
+#ifdef PI D/**/E
+int  rho;
+#else /* c */ D
+int  sigma;
+#endif
+#ifdef TAU
+int  upsilon;
+#endif;
+int  phi;

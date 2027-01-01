@@ -1,0 +1,51 @@
+# ブロックの中だけの変数と同じ名前の，標準の終端を呼び出す
+# @param items 対象の並び
+def alpha(items)
+	items.each do |item|
+		exit = item
+		save(exit)
+	end
+	exit
+end
+
+# ブロックの中で代入した，外側の変数を読む
+# @param items 対象の並び
+# @return 最後の対象
+def beta(items)
+	exit = nil
+	items.each do |item|
+		save(item)
+		exit = item
+	end
+	return exit
+end
+
+# 条件付で戻るブロックの後の値を返す
+# @param items 対象の並び
+# @return 見付けた対象
+def gamma(items)
+	items.each do |item|
+		return item if ready?(item)
+	end
+	return nil
+end
+
+#
+# @param a
+# @return
+def first(a)
+	a.each { |b| return b }
+	return nil
+end
+
+#
+# @param a
+# @return
+def last(a)
+	a.each do |b|
+		return b
+	end
+	return false
+end
+
+finish()

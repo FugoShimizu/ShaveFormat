@@ -1,0 +1,135 @@
+/**
+ * 鍵を外す
+ */
+void Run() {
+	g(1);
+	UNLOCK(total)
+}
+
+/**
+ * 鍵を掛けて選ぶ
+ */
+void Choose() {
+	LOCK(total)
+	if(count) g(1);
+}
+
+/**
+ * 鍵を掛けて戻る
+ */
+void Leave() {
+	LOCK(total)
+	return;
+}
+
+/**
+ * 鍵を掛けて分ける
+ */
+void Split() {
+	GUARD
+	switch(count) {
+	case 1:
+		g(1);
+	}
+}
+
+/**
+ * 並びを巡る
+ */
+void Visit() {
+	g(1);
+	EACH(count, &list) {
+		g(count);
+	}
+	LOCK(total)
+	EACH(count, 1) {
+		g(1);
+		if(count) break;
+	}
+	g(2);
+}
+
+/**
+ * 数を巡る
+ */
+void Count() {
+	int size = 2;
+	EACH(size, size * total) {
+		g(size);
+	}
+	EACH(const Kind *kind, size[1]) {
+		g(kind);
+	}
+}
+
+/**
+ * 次の行の宣言と分ける
+ * @param count 数
+ */
+void Part(int count) {
+	GUARD
+	int total = count;
+	GUARD
+	Kind first = count, second;
+	GUARD
+	Kind *third = &first;
+	GUARD
+	static const int fourth = 1;
+	GUARD int fifth = 2;
+}
+
+SIGMA(char);
+SIGMA((size_t));
+TAU(const char)
+TAU(char)
+
+#undef TAU
+
+/**
+ *
+ */
+void MacroCalls() {
+	printk(KERN_ERR PFX "x" SUFFIX, size);
+	printk(KERN_ERR PFX L"wide", size);
+	if(size) emit p->g(1);
+	while(size) emit obj.g(1);
+	EACH(Kind kind, 3) {
+		g(kind);
+	}
+	EACH(Kind kind, other) g(kind);
+	foreach(int x, list) g(x);
+	// 次の処理
+	next();
+}
+
+#define PyObject_HEAD int x;
+
+struct A {
+	PyObject_HEAD
+
+	int y;
+};
+
+int after;
+
+#define IGNORE(x)
+
+/**
+ * 呼出
+ */
+void Ignore() {
+	IGNORE(left;;right);
+	IGNORE(^{ return; });
+	int value;
+	return;
+}
+
+int tail;
+
+TEST(A, B) {
+	EXPECT_EQ(f(), 2);
+};
+
+ALIGN(T, m_) {};
+
+int following;

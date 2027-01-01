@@ -1,0 +1,41 @@
+mod alpha {
+	use std::process::*;
+
+	/**
+	 * 終える
+	 */
+	fn beta() {
+		exit(1);
+	}
+}
+
+mod gamma {
+	use std::{io::Write, process::*};
+
+	/**
+	 * 中断する
+	 */
+	fn delta() {
+		abort();
+	}
+}
+
+mod epsilon {
+	use std::process::*;
+
+	/**
+	 * 値を表示する
+	 */
+	fn abort() {
+		println!("x");
+		return;
+	}
+
+	/**
+	 * 同じモジュールの関数を呼び出す
+	 */
+	fn zeta() {
+		abort();
+		return;
+	}
+}

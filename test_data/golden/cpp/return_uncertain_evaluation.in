@@ -1,0 +1,88 @@
+[[noreturn]] int StopRequired();
+
+/**
+ * クラスの値を生成して末尾へ到達する
+ * @param b 渡す値
+ */
+void alpha(int b) {
+	use(new Alpha(b));
+}
+
+/**
+ * クラスの値の生成の形毎に末尾へ到達する
+ * @param b 渡す値
+ */
+void beta(int b) {
+	value = new Alpha;
+	value = new Alpha[3];
+	value = new Alpha { b };
+	value = new (place) Alpha(b);
+	value = new omega::Alpha<int>(b);
+	(new Alpha)->work();
+}
+
+/**
+ * 型の照会から末尾へ到達する
+ * @param b 照会する値
+ */
+void gamma(int b) {
+	use(typeid(b).name());
+}
+
+/**
+ * 評価の有無が未確定の実引数の終端から，末尾の到達可能性を確定しない
+ */
+void delta() {
+	use(new Alpha(StopRequired()));
+}
+
+/**
+ * 置場を指定した生成の実引数の終端から，末尾の到達可能性を確定しない
+ */
+void epsilon() {
+	use(new (place) int(StopRequired()));
+}
+
+/**
+ * 型の照会の中の終端から，末尾の到達可能性を確定しない
+ */
+void zeta() {
+	use(typeid(StopRequired()).name());
+}
+
+/**
+ * 組込型の生成の実引数で終える
+ */
+void eta() {
+	use(new int(StopRequired()));
+}
+
+/**
+ * 配列の要素数の評価で終える
+ */
+void theta() {
+	use(new Alpha[StopRequired()]);
+}
+
+#include "alpha.h"
+
+/**
+ * マクロかを確定出来ない呼出の実引数の，繰返の変数のメンバーの呼出から末尾へ到達する
+ */
+void iota() {
+	for(auto item : items) use(item.value());
+}
+
+/**
+ * 繰返の条件で導入した変数のメンバーの呼出から末尾へ到達する
+ */
+void kappa() {
+	while(auto item = next()) use(item->value());
+}
+
+/**
+ * マクロかを確定出来ない呼出の実引数の終端から，末尾の到達可能性を確定しない
+ */
+void lambda() {
+	for(auto item : items) use(item, StopRequired());
+}

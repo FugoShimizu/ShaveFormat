@@ -1,0 +1,16 @@
+<svg><style><!-- a{color:red} --> b{color:red}</style></svg>
+<svg>
+	<style>
+<!-- a -->
+b { color: red }
+</style>
+</svg>
+<math><style>b{color:red}<!-- c d --></style></math>
+<svg>
+	<style>
+		/* <![CDATA[ */ a {
+			b: c;
+		} /* ]]> */
+	</style>
+</svg>
+<p>y</p>

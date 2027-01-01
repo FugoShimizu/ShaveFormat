@@ -1,0 +1,36 @@
+std::vector<std::vector<int>> alpha;
+std::vector<std::vector<std::vector<int>>> beta;
+
+/**
+ *
+ */
+void gamma() {
+	auto count = std::make_shared<std::vector<int>>();
+	std::unique_ptr<std::vector<int>> value;
+	using Type = std::pair<int, std::pair<int, int>>;
+	delta<Box<int>>(1);
+	return;
+}
+
+/**
+ * 型引数を持つ呼出を呼出の実引数に置く
+ * @param value 値
+ */
+template<class T> void epsilon(T value) {
+	std::get<0>(std::forward<T>(value));
+	T::template get<0>(wrap<T>(value));
+	// 終了
+	return;
+}
+
+/**
+ * 入れ子の型の変数を宣言する
+ */
+void zeta() {
+	std::vector<std::vector<std::vector<Box>>> first;
+	std::map<Box, std::vector<std::pair<Box, int>>> second(1);
+	std::vector<std::vector<int>> third = combine(first, "alpha beta gamma delta epsilon zeta");
+	std::vector<std::vector<int>> fourth = combine(first, "eta theta iota kappa lambda");
+	// 終了
+	return;
+}

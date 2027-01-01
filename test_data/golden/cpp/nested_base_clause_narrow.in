@@ -1,0 +1,13 @@
+class Aaaa {
+public:
+	struct Bbbbbbbbbb : public Cccccccccc {
+		int D;
+	};
+	class Eeeeee : private Ffffffff, public Gggg {
+		int H;
+	};
+	class Ii : private Jj, public Kkkkkk {
+	protected:
+		int L;
+	};
+};

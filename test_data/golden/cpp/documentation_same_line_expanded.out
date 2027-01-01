@@ -1,0 +1,7 @@
+/**
+ * abc
+ * @return
+ */
+int alpha() {
+	return 1;
+}

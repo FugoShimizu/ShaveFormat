@@ -1,0 +1,8 @@
+items { |beta| { gamma: beta(1) } }
+delta {{ beta: gamma(1, 2, 3) }}
+deltas {{ beta: gamma(1, 2, 3) }}
+epsilon {{ beta: gamma(1, 2, 3) }}
+zeta = -> {-> {1}}
+eta = { mu: -> {{ nu: [ 1 ] }} }
+iota = { }
+kappa = -> { }

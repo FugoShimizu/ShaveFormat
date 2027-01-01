@@ -1,0 +1,33 @@
+const alpha = 1;
+
+# gamma delta epsilon
+
+const count = 2;
+
+beta() {}
+
+const total = 3;
+
+}
+
+const delta = 4;
+
+using as any;
+
+import type from, { a } from "b";
+
+type Broken = {
+	[k in B],
+};
+
+export default class {} .b;
+
+const next = 5;
+
+type Invalid = [const: B];
+
+finish();
+
+type Wrong = keyof.B;
+
+finish();

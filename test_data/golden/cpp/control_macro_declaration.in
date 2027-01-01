@@ -1,0 +1,4 @@
+int alpha(int count) {
+  for(BETA int  gamma = 0; gamma < 2; ++gamma) delta( gamma );
+  return count;
+}

@@ -1,0 +1,16 @@
+class A {
+	static {
+		a();
+	}
+
+	/**
+	 *
+	 * @return
+	 */
+	static get b(): C {
+		return d;
+	}
+}
+
+type D = {readonly [E in F]: G};
+type H = {+readonly [E in F]: G};

@@ -1,0 +1,15 @@
+// 自身の型を仮引数に持つメンバ
+class R {
+public:
+
+	/**
+	 * コピー生成関数
+	 * @param Other コピー元
+	 */
+	R(R &Other) : Value(Other.Value) {}
+	R &operator=(R &&Other) noexcept = default; // 移動代入演算子
+
+private:
+
+	int Value; // 値
+};

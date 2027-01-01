@@ -1,0 +1,39 @@
+#include <array>
+#include <string>
+int main() {
+	std::array c{1, 2};
+	std::array d{3, 4, 5};
+	std::string s = "a";
+	std::string u;
+	std::string v;
+	std::array<int, 2> e{1, 2};
+	std::array<int, 2> f{3, 4};
+	return c.size() + d.size() + s.size() + u.size() + v.size() + e.size() + f.size();
+}
+
+void f() {
+	auto const x = 1;
+	auto const x2 = 1.5;
+	[[nodiscard]] int const y = 2;
+	decltype(auto) z = x;
+	decltype(auto) w = y;
+}
+
+struct Node { int x; };
+template<class T> struct Box { T x; };
+void g(Node p) {
+	Node a = p; Node b = p;
+	struct Node c = p; struct Node d = p;
+	Outside *e = h(); Outside *i = h();
+	const Outside &j = *e; const Outside &k = *i;
+	Box l = h(); Box m = h();
+	Outside n = h(); Outside o = h();
+	use(a, b, c, d, e, i, j, k, l, m, n, o);
+}
+
+template<template<class> class R> void TemplateParam() { R a = 1; R b = 2; const R c = 3; const R d = 4; use(a, b, c, d); }
+template<class R> void TypeParam() { R a = 1; R b = 2; use(a, b); }
+namespace reopened {
+	struct Inner { int x; };
+	void Outside(Node p, Inner q) { Node a = p; Node b = p; ::Node c = p; ::Node d = p; Inner e = q; Inner f = q; use(a, b, c, d, e, f); }
+}

@@ -1,0 +1,3 @@
+class B { public
+// c
+: B(int a) { b(); } };

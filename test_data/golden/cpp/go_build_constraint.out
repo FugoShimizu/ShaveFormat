@@ -1,0 +1,29 @@
+//go:build linux
+#include <cstdio>
+
+int marker;
+
+/**
+ * //go:build Description
+ * @param x
+ * @return
+ */
+int f(int x) {
+	return x;
+}
+
+int other;
+
+/**
+ * Description
+ * @param x
+ * @return
+ */
+int g(int x) {
+	return x;
+}
+
+int first;
+int second;
+//go:build
+int third;

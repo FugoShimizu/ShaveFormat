@@ -1,0 +1,12 @@
+infix operator <>
+let t0 = #"""
+p "# +/* q
+"""#
+f1(y +/* """ */1, "c +/* d")
+let a2 = y <>/* #" */2
+let json = #"""
+{"color": "#fff", "b": 1}
+"""#
+func f() {
+  print(json)
+}

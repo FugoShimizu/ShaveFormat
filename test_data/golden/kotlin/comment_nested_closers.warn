@@ -1,0 +1,8 @@
+[notice] <stdin>: comment dropped (no mid-line position): 7 bytes
+[notice] <stdin>: comment dropped (no mid-line position): 7 bytes
+3:15: Review: Add an explicit type to this declaration
+7:1: Violation: Documentation is missing a summary
+10:5: Review: Add an explicit return type to this function
+15:6: Review: Add an explicit type to this declaration
+16:2: Violation: Add the required comment before this `return`
+25:5: Review: Add an explicit return type to this function

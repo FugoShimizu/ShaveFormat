@@ -1,0 +1,4 @@
+// alpha beta
+func alpha() {
+	return 1
+}(func gamma

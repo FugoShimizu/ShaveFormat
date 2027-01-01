@@ -1,0 +1,6 @@
+<?php
+function alpha($count) {
+	++ +$count;
+	beta($count,,);
+	gamma( $count );
+}

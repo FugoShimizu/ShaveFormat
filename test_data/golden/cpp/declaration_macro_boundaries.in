@@ -1,0 +1,21 @@
+class beta(1) alpha(second) Forwarded;
+int beta first(1),second(2);
+int beta third( 1,2 );
+int marked beta,fourth;
+static marked() int  empty(int  count);
+static marked(1) int  filled(int  count);
+int marked() listed(int  count,int size);
+static marked() int  nested(int  outer(marked() int  inner(int  count)),int  size);
+
+/**
+ * 値の宣言関数
+ */
+void declared(){
+	int beta fifth(1);
+	int sixth(2);
+	return;
+}
+
+struct Sealed{
+	int sealed(mark) stored{1};
+};

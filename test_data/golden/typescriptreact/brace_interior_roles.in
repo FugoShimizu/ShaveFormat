@@ -1,0 +1,2 @@
+type Alpha = { beta: { gamma: number } };
+const delta = <p style={ { margin: 1 } } { ...epsilon }>{/* a */}{ zeta/* b */ }{ () => {return { eta: 1 };} }</p>;

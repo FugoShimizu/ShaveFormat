@@ -1,0 +1,8 @@
+#define ALPHA(x) f(x /* 甲 */)
+#define BETA(x) f(/* 乙 */ x)
+#define GAMMA(x) f( /* 丙 */ x)
+#define DELTA() f(/* 丁 */)
+#define EPSILON(x) do { /* 戊 */ f(x); } while(0)
+#define ZETA(x) g(x, /* 己 */ /* 庚 */ x /* 辛 */)
+#define ETA 1/* 壬 */+2
+#pragma pack(push /* 癸 */, 1)

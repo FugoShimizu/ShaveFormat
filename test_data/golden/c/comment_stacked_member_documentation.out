@@ -1,0 +1,191 @@
+/**
+ * Merge
+ */
+void Merge() {
+	int b, d; // B x // n // D x // n
+	use(b, d);
+	return;
+}
+
+/**
+ * Reverse
+ */
+void Reverse() {
+	int b, d; // B x // n // D x // n
+	use(b, d);
+	return;
+}
+
+/**
+ * Both
+ */
+void Both() {
+	int b, d; // B x // n // D x // n
+	use(b, d);
+	return;
+}
+
+/**
+ * Lines
+ */
+void Lines() {
+	int b, d; // B x // n // D x // n
+	use(b, d);
+	return;
+}
+
+/**
+ * Statement
+ */
+void Statement() {
+	int d = 0;
+	d = 1; // E x // n
+	use(d);
+	return;
+}
+
+/**
+ * Local
+ */
+void Local() {
+	struct Pair {
+		int a; ///< A x
+		int c; /**< C x */
+	} p;
+	use(p);
+	return;
+}
+
+/**
+ * Own
+ */
+void Own() {
+	int b = 0;
+	// own x
+	// n
+	use(b);
+	return;
+}
+
+/**
+ * Empty
+ * lonely x
+ * n
+ */
+void Empty() {}
+/**
+ * Inline
+ */
+void Inline() { /* in empty x */ /* n */ }
+
+/**
+ * Merged
+ */
+void Merged() {
+	// own x
+	// n
+	int b, d;
+	use(b, d);
+	return;
+}
+
+/**
+ * Continued
+ */
+void Continued() {
+	int a; // first line // <b>bold</b> second
+	use(a);
+	return;
+}
+
+/**
+ * Compared
+ */
+void Compared() {
+	int a; // x // < 5 means low
+	use(a);
+	return;
+}
+
+void Proto( /**< empty word */ /**< next word */ );
+void Param(int a /**< first word */ /**< next word */ , int b /*!< bb word */ /*!< nn word */ );
+
+enum Level {Low, High}; // a // < b
+enum Order {First, Next}; // First // Next
+enum Flag {On, Off}; // First // Next
+// c
+enum Mark {Left, Right}; // a
+
+/**
+ * Called
+ */
+void Called() {
+	use(1); // First // Next
+	use(2); // First // Next
+	return;
+}
+
+enum Tail {Left, Right}; // a //!< b
+enum Head {Left, Right}; // a
+
+struct Point {
+	int x; //!< a
+	int y; /**< b */
+	float z;
+	char w;
+};
+
+enum Body {Left, Right}; /* a */ /**< b */
+enum Blank {Left, Right}; /**< aa */
+enum Lead {Left, Right}; // First
+enum Twin {Left, Right}; // 1. First
+
+struct Stack {
+	int a; //!< First //! Next
+	int b; //!< Next
+	int c; ///< Next
+	int d; //!< 1. First
+	int e; //!< First
+	int f; ///< ///<
+	int g; // 甲 //
+	int h; // 甲 // 乙
+	int i; // a! // b
+	int j; // foo
+	int k; // 甲 // 乙
+	int l; ///< foo
+	int m; // a! // // b
+};
+
+struct Space {
+	int a; // 甲 // 乙
+	int b; // 甲 /// b;
+	int c; // 甲 // b, c
+	int d; // 甲 // 乙 //! 丙
+	int e; // 甲
+	int f; // 甲；
+};
+
+struct Gap {
+	int a; // 甲 // 乙
+	int b; // 甲 // 丙
+	int c; // a // b
+	int d; // 甲 // 1. 乙 // 丙
+	int e; // 甲 // 乙
+	int f; //!< a //!< 2. b
+	int g; //!< a //!< //!< foo
+	int h; // a //!<
+	int i; // a! // ///<
+	int j; //!< a! //!< //!<
+	int k; //!< a! //!< //!< b
+};
+
+enum Closed {Left, Right}; /* 甲 */ /**< 乙 */
+enum Follow {Left, Right}; // 甲 // // 乙
+enum Quote {Left, Right}; // First //!< 「Next」b
+
+struct Quoted {
+	int a; //!< 「First」b
+	int b; ///< 甲 ///< （乙）
+	int c; /**< “Next” */
+	int d; //!< (甲) 乙
+};

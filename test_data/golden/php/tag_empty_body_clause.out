@@ -1,0 +1,31 @@
+<?php if($a) ?>
+<?php else f(); ?>
+<p>a</p>
+<?php if($a) ?>
+<?php elseif($b) ?>
+<?php else f(); ?>
+<p>b</p>
+<?php if($a) ?>
+<?php else; ?>
+<p>c</p>
+<?php if($a) for(;;) ?>
+<?php else f(); ?>
+<p>d</p>
+<?php if($a) while($b) ?>
+<?php else f(); ?>
+<p>e</p>
+<?php do ?>
+<?php while($a); ?>
+<p>f</p>
+<?php if($a) ?><?php else f(); ?>
+<p>g</p>
+<?php if($a) // 甲 ?>
+<?php else f(); ?>
+<p>h</p>
+<?php if($a); // 乙 ?>
+<p>i</p>
+<?php if($a) ?>
+<?php
+else f();
+
+g();

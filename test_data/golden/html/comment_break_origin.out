@@ -1,0 +1,26 @@
+<div>
+	<span><script>
+		f();
+	</script><!--[if lt IE 9]>
+x
+    <![endif]--><link
+		rel="icon"
+		type="image/png"
+		sizes="32x32"
+		href="https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.png"
+	></span>
+</div>
+<div>
+	<span><!--[if lt IE 9]>
+x
+<![endif]--><script>
+		g();
+	</script></span>
+</div>
+<div>
+	<span><!--[if lt IE 9]>
+x
+    <![endif]--><script>
+		h();
+	</script></span>
+</div>

@@ -1,0 +1,16 @@
+package a
+
+func f() {
+	a := 1
+	b := 2
+/* c */ }
+
+func g() {
+	var a int
+	var b int
+/* d */ }
+
+func h() {
+	var a = 1
+	var b = /* i */ 2
+/* j */ }

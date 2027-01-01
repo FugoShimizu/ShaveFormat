@@ -1,0 +1,46 @@
+#include <cstdlib>
+#include <exception>
+
+/**
+ * 関数の中の導入で標準の関数を呼び出す
+ */
+void alpha() {
+	using namespace std;
+	terminate();
+}
+
+using namespace std;
+
+/**
+ * 標準の関数を呼び出す
+ */
+void beta() {
+	terminate();
+}
+
+/**
+ * 標準の型のメンバーを呼び出す
+ * @param e 例外
+ */
+void gamma(const nested_exception &e) {
+	e.rethrow_nested();
+}
+
+struct Delta {
+	void terminate();
+	void zeta();
+
+	/**
+	 * 同じ型のメンバーを呼び出す
+	 */
+	void epsilon() {
+		terminate();
+	}
+};
+
+/**
+ * 型の外の定義から同じ型のメンバーを呼び出す
+ */
+void Delta::zeta() {
+	terminate();
+}

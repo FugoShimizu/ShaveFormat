@@ -1,0 +1,4 @@
+<?php $alpha = 1; ?>
+<p>beta</p>
+<?php// gamma
+$delta=1;

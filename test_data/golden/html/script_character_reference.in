@@ -1,0 +1,8 @@
+<svg><script>if (a &amp;&amp; b &#60; c) { // e &gt; f
+d(&#34;&nbsp;x&#34;, "&lt;b&gt;") }
+</script><style>a &gt; b{content:&quot;x&#38;&quot;}</style></svg>
+<math><style>c &gt; d{color:red}</style></math>
+<script>if(a && b) c('&amp;')</script>
+<svg><style>a &gt b{c:d}</style></svg>
+<svg><style>b{t:&quot&quot}</style></svg>
+<div>next</div>

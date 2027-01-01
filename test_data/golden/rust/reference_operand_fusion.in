@@ -1,0 +1,13 @@
+/**
+ * 確認
+ * @param x 値
+ * @param y 値
+ */
+fn alpha(x: u32, y: u32) {
+	beta(& &y);
+	beta(& &mut y);
+	beta(x & &y);
+	let gamma: & &u32 = & &x;
+	beta(gamma);
+	return;
+}

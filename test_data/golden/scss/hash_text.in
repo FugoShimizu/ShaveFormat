@@ -1,0 +1,6 @@
+$beta:3;
+.alpha{gamma:#FFF-6;gamma:#fff- $beta;gamma:#eta;gamma:zeta(#fff-6,#abc,#eta);gamma:#fff -6;gamma:#12a}
+$x:1;a{b:#fff-/*x*/$x}
+z{d:#abc}
+$x:1;a{b:#fff- $x;c:#eta/*x*/;}
+z{d:#abc}

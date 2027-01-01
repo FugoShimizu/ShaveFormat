@@ -1,0 +1,6 @@
+1:1: Violation: Documentation is missing a summary
+2:11: Violation: Documentation is missing a description for parameter 'count'
+3:9: Parser could not read part of the source; formatting is partial
+[notice] <stdin>:3:9: parser recognition failed; verify the source syntax
+6:1: Violation: Documentation is missing a summary
+8:10: Violation: Documentation is missing a description for parameter 'count'

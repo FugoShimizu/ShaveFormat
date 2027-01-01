@@ -1,0 +1,10 @@
+def check(expected):
+	if len(collect([name], prefix + first_operand_of_text + second_operand + f"{getter}({target}, 0);" + "xxxxxxxxxxxxxxxxx")) != 1:
+		found.append(name)
+	if len(collect([name], prefix + first_operand_of_text + second_operand + f"{getter}({target}, 0);" + "xxxxxxxxxxxxxxxxxx")) != 1:
+		found.append(name)
+	if len(collect([name], prefix + first_operand_of_text + second_operand + f"{getter}({target}, 0);" + "xxxxxxxxxxxxxxxxxxxx")) != 1:
+		found.append(name)
+	if len(collect([name], prefix + first_operand_of_text + second_operand + f"{getter}({target}, 0);" + "xxxxxxxxxxxxxxxxxxxxx")) != 1:
+		found.append(name)
+	return found

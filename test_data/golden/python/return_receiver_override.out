@@ -1,0 +1,13 @@
+import unittest
+
+class Alpha(unittest.TestCase):
+	def fail(self, text):
+		print(text)
+		return
+
+	def test_fail(self):
+		self.fail("x")
+		return
+
+	def test_skip(self):
+		self.skipTest("x")

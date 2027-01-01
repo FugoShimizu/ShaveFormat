@@ -1,0 +1,79 @@
+class Box {
+	bool Alpha(int count) {
+		return count  is 1 or 2 || Beta(count);
+	}
+
+	bool Beta(object item) {
+		return item is not null && Alpha(0);
+	}
+
+	bool Gamma(int count, object item) {
+		return (count is 1 or 2) || (item is not null && Beta(item));
+	}
+
+	bool Delta(int count) {
+		return  count is (1 + 2) * 3;
+	}
+
+	bool IsClosed(object connection, bool stopped, bool disconnected) {
+		return stopped || connection is null || (connection is not null && disconnected);
+	}
+
+	bool Epsilon(object a, bool b, bool c) {
+		return (a is null || b) && c;
+	}
+	bool Zeta(object a, bool b, bool c) {
+		return c && !(a is not null || b);
+	}
+	bool Eta(object a, bool b) {
+		return (a is null) || b;
+	}
+	bool Theta(bool x, object e, bool b) {
+		return x  &&  e is null || b;
+	}
+	bool Iota(bool a, object e, bool b) {
+		return a  ||  e  is null && b;
+	}
+	void Kappa(bool x, object e, bool b, int c) {
+		Use(x  &&  e is null || b, c  +  1);
+	}
+	bool Lambda(bool x, object e, bool b, bool c) {
+		return (x  &&  e is null || b)  &&  c;
+	}
+	bool Mu(bool x, object e, bool b) {
+		return !(x  &&  e is null || b);
+	}
+	bool Nu(bool y, bool x, object e, bool b) {
+		return y  ||  x  &&  e is null || b;
+	}
+	bool Xi(bool x, object e, bool b) {
+		return x  ==  e is null || b;
+	}
+
+	void Omicron(object e, bool b, List<object> list) {
+		if (e is null || b) {
+			int  x=1;
+			Use( x );
+		}
+		else {
+			Use(  2 );
+		}
+		while(e  is not null && b) { Use( 3 ); }
+		foreach (var v in list.Where(z => z is null ?? b)) { Use( v ); }
+		Use(e  is null == b);
+		Use(e  is 1 | 2);
+		Use(e  is null & b);
+		Use((e is null) == b);
+	}
+
+	void Pi(object e, bool b, bool x) {
+		Use(e  is A || b is C or D);
+		Use(e  is A or B && c is D or E);
+		Use((e  is A || b is C or D)  &&  x);
+		Use(e  is [1, 2] && b);
+		Use(e  is { Count: 1 or 2 } && b);
+		Use(e  is A.B ? b : x);
+		Use(e  is A.Create(1)  &&  b);
+		Use(e switch { A when  e is null && b => 1, B or C => e  is null || b, _ => 0 });
+	}
+}

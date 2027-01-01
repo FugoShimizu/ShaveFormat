@@ -1,0 +1,28 @@
+package p
+
+// a
+/*line a.go:1 位置 */
+/*line 次の文 */
+func a() {}
+// h
+//go:noinline
+func h(x int) {}
+// 説明
+//go:generate echo a
+//go:generate b
+func i() {}
+
+// j
+func j() {
+	g() // a.go:1 cc // dd
+	g() /*line a.go:1 cc */ /*line dd */
+	// x.go:2
+	// more
+	// text
+	g()
+	/*line x.go:2
+	 * more
+	 * text */
+	g()
+	return
+}

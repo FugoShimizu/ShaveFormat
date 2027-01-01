@@ -1,0 +1,11 @@
+count++ alpha;
+
+export * from "first" /* same */ with {type:"json"};
+const  between=0;
+export * from "second" /* first
+ * second */ with { type: "json" };
+const  after=1;
+
+export * from "beta" /*
+*/ with {};
+const  last=2;

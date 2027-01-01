@@ -1,0 +1,27 @@
+class A {
+	/** 静的 */
+	static {
+		load();
+	}
+
+	// 通常
+	static {
+		next();
+	}
+
+	/** 実体 */
+	{
+		int a = 1;
+		int b = 2;
+		init(a, b);
+	}
+
+	// 通常の実体
+	{
+		reset();
+	}
+
+	{
+		clear();
+	}
+}

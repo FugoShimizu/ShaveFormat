@@ -1,0 +1,12 @@
+<% if a then b %>x<% end %>
+<% while a do b %>x<% end %>
+<% case a when b then c %>x<% end %>
+<% begin a; rescue then b %>x<% end %>
+<% if a then b else c %>x<% end %>
+<% a.each do |b| c %>x<% end %>
+<% for a in b do c %>x<% end %>
+<% case a; in b then c %>x<% end %>
+<% if a %>x<% elsif b then c %>y<% else d %>z<% end %>
+<% if a then x else b; c end %>
+<% case a; in 1 then end %>
+<% case b; in 2 if c then end %>

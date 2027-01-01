@@ -1,0 +1,83 @@
+#ifdef BIG
+#define N 8 << 1
+#define STR(x) #x
+#else
+#define N 8
+#define STR(x) "small"
+#endif
+const char *s=STR(1+2);
+/**
+ * 値を求める
+ * @param c 個数
+ * @return 値
+ */
+int Count(int c){return ((c-1)/N)+1;}
+#if true
+#define RAW(x) #x
+#endif
+const char *t=RAW((1));
+#if WIDE
+#define M 8<<1
+#else
+#define M 8
+#endif
+/**
+ * 値を詰める
+ * @param c 個数
+ * @return 値
+ */
+int Pack(int c){return ((c-1)/M)+1;}
+extern int K;
+#if WIDE
+#define K 8-1
+#endif
+/**
+ * 値を返す
+ * @param c 個数
+ * @return 値
+ */
+int Turn(int c){return -(K)*c;}
+#if !defined(Q)
+#define Q a + b
+#endif
+#ifdef DEEP
+#ifndef Q
+int left;
+#else
+#undef Q
+#endif
+#else
+/**
+ * 条件の否定と取消を重ねる
+ * @param a 左
+ * @param b 右
+ * @return 合計
+ */
+int Fold(int a,int b){return (Q)*2;}
+#endif
+#ifndef S
+#define S 16
+#endif
+/**
+ * 値を割る
+ * @param c 個数
+ * @return 値
+ */
+int Split(int c){return ((c-1)/S)+1;}
+#undef T
+#ifndef T
+#define T 16
+#endif
+/**
+ * 値を分ける
+ * @param c 個数
+ * @return 値
+ */
+int Cut(int c){return ((c-1)/T)+1;}
+#if defined(MODE) && __has_include(<limit.h>)
+#endif
+int defined(int),limit(int),mode=defined((1))+limit((2));
+#include "limit.h"
+#if (S <= 120)
+int tail;
+#endif

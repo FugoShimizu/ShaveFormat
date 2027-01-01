@@ -1,0 +1,11 @@
+/**
+ *
+ */
+fn f() {
+	let g = |alpha_value_long_name: i32,
+		beta_value_long_name: i32
+	| alpha_value_long_name +
+	beta_value_long_name;
+	g(1, 2);
+	return;
+}

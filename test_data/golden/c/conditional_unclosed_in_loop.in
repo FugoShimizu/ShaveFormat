@@ -1,0 +1,14 @@
+void Turn(int  *count)
+{
+  do
+  {
+#if TRACE
+    if (limit)
+#endif
+    {
+    }
+    else
+    {
+    }
+  } while((count != 0) && (limit != 1));
+}

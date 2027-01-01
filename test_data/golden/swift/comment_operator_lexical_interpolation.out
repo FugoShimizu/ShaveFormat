@@ -1,0 +1,2 @@
+let a = y + /* it"xs */ 1
+let t = "a \(b + /* c */ 1) d"

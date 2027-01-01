@@ -1,0 +1,10 @@
+5:7: Violation: Documentation is missing a description for parameter #1
+5:15: Violation: Documentation is missing a description for parameter 'c'
+18:7: Violation: Documentation is missing a description for parameter #1
+18:21: Violation: Documentation is missing a description for parameter 'd'
+18:29: Violation: Documentation is missing a description for parameter 'e'
+18:32: Violation: Documentation is missing a description for parameter 'f'
+18:38: Violation: Documentation is missing a description for parameter 'h'
+18:42: Violation: Documentation is missing a description for parameter 'i'
+32:7: Violation: Documentation is missing a description for parameter #1
+32:15: Violation: Documentation is missing a description for parameter 'b'

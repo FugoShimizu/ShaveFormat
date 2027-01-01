@@ -1,0 +1,14 @@
+.alpha {
+	--beta: -->;
+	color: red;
+}
+
+.alpha {
+	--beta: <!-- gamma;
+	color: red;
+}
+
+.alpha {
+	color: red;
+	--beta: -->;
+}

@@ -1,0 +1,10 @@
+class Alpha {
+	/**
+	 *
+	 */
+	void beta() {
+		if(gamma);
+		for(int delta : epsilon);
+		return;
+	}
+}

@@ -1,0 +1,29 @@
+/**
+ * Adds
+ * - Parameter a: First
+ * - Parameter b: Second
+ * - Parameter c:
+ */
+func add(a: Int, b: Int, c: Int) {}
+/// a */ b
+func zeta() {}
+
+/**
+ * Summary
+ * - Parameters:
+ * - alpha: Value
+ * - `b c`: Value
+ * - 🙋‍♂️2: Value
+ */
+typealias Handler = (Int, Int, Int) -> Void
+
+/**
+ * 差を返す
+ * - Parameter a: 引かれる数
+ * - Parameter b: 引く数
+ * - Returns: 差
+ * - Note: 符号付
+ */
+func subtract(a: Int, b: Int) -> Int {
+	return a - b
+}

@@ -1,0 +1,53 @@
+class C {
+	/**
+	 * <summary></summary>
+	 */
+	void F() {}
+	/**
+	 * <summary></summary>
+	 */
+	void H() {}
+	/**
+	 * <summary></summary>
+	 */
+	void J() {}
+	/**
+	 * <summary></summary>
+	 */
+	void K() {}
+}
+
+class D {
+	/**
+	 * <summary></summary>
+	 * <summary>
+	 * </summary>
+	 */
+	void H() {}
+	/**
+	 * <summary>a
+	 * </summary>
+	 * <summary>
+	 * </summary>
+	 */
+	void P() {}
+	/**
+	 * <summary></summary>
+	 * <example>
+	 * <code>
+	 * <summary>
+	 * </summary>
+	 * </code>
+	 * </example>
+	 */
+	void Q() {}
+	/**
+	 * <summary>
+	 * <![CDATA[
+	 * <summary>
+	 * </summary>
+	 * ]]>
+	 * </summary>
+	 */
+	void R() {}
+}

@@ -1,0 +1,2 @@
+auto x = aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbb().ccccccccccccccccccccccccccc(e) /* alpha */ .dddddddddddddddddddddddddddddddddddddddd();
+auto y = aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa->bbbbbbbbbbbbbbbbbbbbbbbbbbbbb()->ccccccccccccccccccccccccccc(e) /* beta */ ->dddddddddddddddddddddddddddddddddddddddd();

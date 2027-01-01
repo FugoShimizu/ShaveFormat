@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="windows-1252">
+		<title>a</title>
+		<script>
+			// §; x
+			a();
+		</script>
+	</head>
+	<body></body>
+</html>

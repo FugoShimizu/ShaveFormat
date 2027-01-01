@@ -1,0 +1,15 @@
+/**
+ * 説明
+ * @param y 値
+ * @example
+ * ?.foo
+ * !x
+ * a(); b(); // 甲。乙
+ */
+function h(y) {}
+/**
+ * 説明
+ * @example ？x。
+ * ？y。
+ */
+function k() {}

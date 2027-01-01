@@ -1,0 +1,12 @@
+var a = 1 /* c */, b = 2
+var d: Int = 3 /* e */, f: Int = 4
+
+struct S {
+	var g = 5 /* h */, i = 6
+}
+
+func j() {
+	var k = 7 /* l */, m = 8
+	var n = 9 /* r */, s = 1
+	print(k, m, n, s)
+}

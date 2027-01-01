@@ -1,0 +1,3 @@
+<?php $alpha=1; ?>
+<p>beta</p>
+<?phpnew Gamma();

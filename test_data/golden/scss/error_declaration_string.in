@@ -1,0 +1,27 @@
+a{b c:"x"}
+k{l:1}
+a{b c:url('x')}
+k{l:1}
+@media x{a{b c:"x"}}
+a{b c:"x";d:1}
+m{b c:"x";d:";";e:2
+}
+m{b c:url('x');d:1;e:2
+}
+a{q o:'{{' '}}'}k{l:'{{'}m{l:'}}'}
+n {
+	b: "#{f("x)}";
+	c:d;
+	e:f;
+}
+g{h:"i"}
+o{
+p:"#{q
+}
+r{s:t;u:v}
+w {
+	x y:('')
+}z}
+
+@media x{a{b c:'{{'}}d{e:f}
+a{b{c d:'{{'}}e{f:g}

@@ -1,0 +1,108 @@
+@import "alpha.css" supports(--alpha: #fff);
+@import url("beta") (min-width: 400px) and (max-width: 700px), (gamma: 16 / 9);
+
+@container style(--alpha: #fff) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style(--alpha: 'b') and style(--gamma: url('c')) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style((--alpha: #fff) or (--gamma: 'b')) {
+	.beta {
+		color: red;
+	}
+}
+
+@container (--alpha: #fff) {
+	.beta {
+		color: red;
+	}
+}
+
+@supports (--alpha: #fff) and (color: #FFF) {
+	.beta {
+		color: red;
+	}
+}
+
+.beta {
+	width: if(style(--alpha: #fff): "b"; else: "c");
+}
+
+@container style(color: red) {
+	.alpha {
+		color: blue;
+	}
+}
+
+@container beta style(--gamma: 1px) and (width > 1px) {
+	.alpha {
+		color: blue;
+	}
+}
+
+@container style(--alpha: #a) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style(--alpha: .b) and style(--gamma: (.b)) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style((--alpha: ::b) or (--gamma: ~x)) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style(--alpha: !x .b(c):d, (.b, [~x])) {
+	.beta {
+		color: red;
+	}
+}
+
+@container (--alpha: #a) {
+	.beta {
+		color: red;
+	}
+}
+
+@supports (--alpha: .b) and (--gamma: (#a)) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style(--alpha: >/* c */=) {
+	.beta {
+		color: red;
+	}
+}
+
+@supports (--alpha: :/* c */:is(.b, .d)) {
+	.beta {
+		color: red;
+	}
+}
+
+@supports not(alpha: beta) {
+	.beta {
+		color: red;
+	}
+}
+
+@container beta not(width > 1px) {
+	.alpha {
+		color: blue;
+	}
+}

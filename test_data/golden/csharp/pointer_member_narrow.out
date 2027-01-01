@@ -1,0 +1,10 @@
+class A {
+	/**
+	 * <summary></summary>
+	 * <returns></returns>
+	 */
+	unsafe int B() {
+		return aaaaaaaaaaaaaaa
+		->bbbbbbbbbbbbbbbbbb;
+	}
+}

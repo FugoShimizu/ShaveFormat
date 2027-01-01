@@ -1,0 +1,3 @@
+@alpha { // beta
+x: 1; }
+.gamma { y: 2; }

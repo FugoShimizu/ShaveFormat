@@ -1,0 +1,45 @@
+fun alpha() {
+	; // beta
+	a()
+}
+
+class Gamma {
+	; // delta
+	val a = 1
+}
+
+object Epsilon { ; }
+val zeta = { a -> ; b(a) }
+
+fun eta() {
+	if(a) {
+		// theta
+		;
+		b()
+		c()
+	}
+}
+
+class Iota {
+	init {
+		; // kappa
+		a()
+	}
+	constructor(x: Int) : this() {
+		; // lambda
+		a()
+	}
+}
+
+fun mu() {
+	try {
+		; // nu
+		a()
+	} catch(e: E) {
+		; // xi
+		b()
+	} finally {
+		; // pi
+		c()
+	}
+}

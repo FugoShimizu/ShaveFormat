@@ -1,0 +1,16 @@
+<!--
+var count = 1 <!-- it's `one
+var total = count
+--> alpha
++ 2
+call(count, <!-- beta // : theta
+total)
+if(count<!--total
+) call(count)
+function Sum(a) { <!-- gamma
+return a }
+call("<!-- a", '--> b', `<!-- c --> d`, /<!--/)
+while(count-->0) call(count)
+<!-- delta
+function Get() { return 1 }
+　-->

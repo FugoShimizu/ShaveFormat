@@ -1,0 +1,16 @@
+class X {
+	/**
+	 * <summary></summary>
+	 */
+	void F() {
+		g(
+			aaaaaaaaaa is
+			Bbbbbbbbbb
+		);
+		g(
+			aaaaaaaaaa..
+			bbbbbbbbbb
+		);
+		return;
+	}
+}

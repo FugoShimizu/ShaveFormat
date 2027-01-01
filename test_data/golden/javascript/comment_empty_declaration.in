@@ -1,0 +1,11 @@
+class Alpha { beta = 1; /* gamma */ ; }
+class Delta { epsilon = 1; ; /* zeta */ ; }
+class Alpha { beta = 1; /* gamma
+delta */ ; }
+class Epsilon { zeta = 1; ; /* eta
+theta */  /* iota */ ; }
+class Kappa { lambda() {} ; /* mu
+nu */ ; }
+class Xi { omicron
+/* pi
+rho */ ; sigma }

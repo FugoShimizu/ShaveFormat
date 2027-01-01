@@ -1,0 +1,42 @@
+<?php
+echo "alpha {$beta} omega {$gamma} zeta theta";
+echo "alpha beta {$o->f()} omega gamma";
+
+echo "alpha beta {$o
+	->f()} omega epsilon";
+
+echo "alpha beta {$o
+	->f($gamma, $delta)} omega zeta";
+
+echo "alpha {$o->f()} beta {$p->g(
+	$gamma,
+	$delta,
+	$theta,
+	$kappa
+)
+} eta";
+
+echo "alpha {$o->f(
+	$gamma,
+	$delta,
+	$theta,
+	$kappa,
+	$iota
+)
+} beta {$p->g()} eta";
+
+echo f(
+	"alpha beta {$o->f()} omega gamma",
+	$b
+);
+
+echo <<<TEXT
+alpha {$beta} omega {$gamma} zeta theta iota
+alpha {$o->f()} beta {$p->g(
+	$gamma,
+	$delta,
+	$theta,
+	$kappa
+)
+} theta
+TEXT;

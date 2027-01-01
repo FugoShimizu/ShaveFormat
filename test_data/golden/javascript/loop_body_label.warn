@@ -1,0 +1,10 @@
+23:3: Review: Replace this jump with structured control flow
+25:2: Violation: Add the required comment before this `return`
+35:2: Violation: Add the required comment before this `return`
+45:15: Review: Replace this jump with structured control flow
+48:2: Violation: Add the required comment before this `return`
+56:14: Review: Replace this jump with structured control flow
+61:1: Violation: Documentation is missing a summary
+66:10: Violation: Documentation is missing a return-value description
+66:15: Violation: Documentation is missing a description for parameter 'undefined'
+71:15: Review: Replace this jump with structured control flow

@@ -1,0 +1,27 @@
+#define ALPHA_UNUSED __attribute__((unused))
+#define ALPHA_CALL __stdcall
+
+#define ALPHA_ATTR(x) __attribute__((x))
+
+typedef int box;
+
+int alpha(int a, void *b BETA(x), int c) { return 1; }
+
+int gamma(T a BETA(x), T *b BETA(x, y)) { return 1; }
+
+int delta(int a[2] BETA(x)) { return 1; }
+
+int epsilon(void *a ALPHA_UNUSED) { return 1; }
+
+int zeta(T a ALPHA_UNUSED, int ALPHA_UNUSED b) { return 1; }
+
+int eta(void *a ALPHA_ATTR(int)) { return 1; }
+
+int theta(int GAMMA a(int), int GAMMA b(T *)) { return 1; }
+
+int iota(int GAMMA a(box)) { return 1; }
+
+int kappa(int ALPHA_CALL a(x)) { return 1; }
+#define JOIN(x,y) x##y
+#define FIRST(x,y) x
+void use(int a){p(JOIN(a, ));p(JOIN(,a));p(FIRST(1,));finish();}

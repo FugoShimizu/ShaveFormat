@@ -1,0 +1,29 @@
+@mixin k($n) {
+	@-o-keyframes #{$n} {
+		@content;
+	}
+	@keyframes #{$n} {
+		@content;
+	}
+}
+
+@keyframes a {
+	50% {
+		b: c;
+	}
+}
+
+@keyframes alpha {
+	$count: 2;
+	@each $v in from, to {
+		#{$v} {
+			opacity: 1;
+		}
+	}
+}
+
+@include k(alpha) {
+	from, 50%, to {
+		opacity: 1;
+	}
+}

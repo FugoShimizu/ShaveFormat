@@ -1,0 +1,28 @@
+@use "x" /* C */ as y;
+
+@forward "z" /* D */ show a;
+
+@use "tokens" as ns with ($gap: 2px);
+@use "local" as *;
+@use "tones" AS tone WITH ($gap: 2px);
+@use "sass:math" as *;
+@use "sass:map" as m;
+
+@forward "palette" as palette-* hide $tone, paint;
+@forward "sizes" show $gap;
+@forward "sizes" AS size-* HIDE $tone, paint;
+@forward "tones" SHOW $gap;
+@forward "settings" as cfg-* with ($gap: 3px !default);
+@forward "src/list" as list-*;
+@forward "src/theme" show color, font;
+
+@include ns.member(2px);
+@include ns.member;
+@include ns.member;
+
+$from-module: ns.$gap;
+$from-function: ns.fn(2px);
+
+.configuration {
+	width: ns.fn($gap: 2px);
+}

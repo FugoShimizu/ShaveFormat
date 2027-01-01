@@ -1,0 +1,12 @@
+class Box {
+// alpha
+// beta
+public func alpha(count:Int) ->Int? {
+var beta:Int = 0 ;
+// 値
+var gamma:Box = Box()
+var delta:Box?
+beta = count
+return beta ;// 戻値
+}
+}

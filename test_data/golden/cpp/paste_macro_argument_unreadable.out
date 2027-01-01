@@ -1,0 +1,13 @@
+#define P(x) a##x
+#define N(x) (x)
+#define SELF(x) x
+#define EMPTY()
+
+int wrapped = SELF(P SELF((0xab))) + SELF(N SELF((0XCD)));
+int blank = SELF(P EMPTY()(0xab)) + SELF(N EMPTY()(0XCD));
+int last = 0XEF;
+
+#define TEXT(x) #x
+
+static TEXT(b }) int tagged;
+int next = 0XCF;

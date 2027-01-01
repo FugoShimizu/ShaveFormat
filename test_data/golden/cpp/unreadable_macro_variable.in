@@ -1,0 +1,10 @@
+int ALPHA(beta) gamma DELTA;
+int  epsilon;
+
+void zeta(void) {
+  eta( 1 );
+}
+
+struct Theta {
+	Iota ALPHA(beta) kappa { 1 };
+};

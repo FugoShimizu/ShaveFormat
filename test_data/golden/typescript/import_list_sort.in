@@ -1,0 +1,31 @@
+import { omega as alpha, Box, count } from "./alpha";
+import { type Gamma, beta } from "./box";
+import {
+	zed,	// note
+	ant		// note
+} from "m";
+import {
+	yak,	// note
+	cat,		// note
+	bee			// note
+} from "n";
+import { ba, b as c } from "alias-order";
+import { b as c, ba } from "reverse-alias-order";
+import { type A, b } from "type-order";
+import { b, a, b } from "duplicate";
+import { c as b, a, b } from "duplicate-alias";
+import { a as y, a as x } from "alpha";
+import { type B, b } from "beta";
+import { b as y, B, b as x } from "gamma";
+import { Äb, äa } from "alpha";
+import { ä, Ä } from "beta";
+import { Σb, σa } from "gamma";
+import { type GammaNumberWithLongName, alphaNumberWithLongName, type BetaNumberWithLongName, deltaNumberWithLongName } from "./box";
+
+export
+function f(x: number): number {
+	return x;
+}
+const a = 1;
+export
+{ a };

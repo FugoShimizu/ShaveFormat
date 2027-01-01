@@ -1,0 +1,5 @@
+Box &alpha() {
+void *count;
+__try { return beta(); }
+__except ((count = gamma()), 1) { return delta(count); }
+}

@@ -1,0 +1,5 @@
+#ifndef ALPHA BETA
+#define GAMMA R"(a
+  b)"
+int  delta;
+#endif

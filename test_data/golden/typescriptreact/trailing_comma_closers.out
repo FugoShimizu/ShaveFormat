@@ -1,0 +1,2 @@
+const alpha = <T,>(x: T) => x;
+const beta = <T, U>(x: T, y: U) => [x, y];

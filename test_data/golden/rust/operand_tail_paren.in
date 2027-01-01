@@ -1,0 +1,17 @@
+/**
+ * 後続を取り込む式を被演算子の右端に置く
+ * # Arguments
+ * * `a` - 先の条件
+ * * `b` - 次の条件
+ * * `c` - 脱出の値
+ * # Returns
+ * 評価の結果
+ */
+fn f(a: bool, b: bool, c: bool) -> bool {
+	g(a || (b && return c) || c);
+	g(a || (b && !return c) || c);
+	g((b && return c) || a);
+	g(a || (b && return c));
+	g(a || (b && c) || c);
+	return a;
+}

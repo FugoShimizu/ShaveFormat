@@ -1,0 +1,7 @@
+#include #  alpha
+
+int beta;
+
+gamma ## delta
+
+int epsilon;

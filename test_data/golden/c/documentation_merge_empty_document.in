@@ -1,0 +1,11 @@
+/// a
+/** */
+int f(int x) {
+	return x;
+}
+
+/*! a */
+/*! ? */
+int g(int x) {
+	return x;
+}

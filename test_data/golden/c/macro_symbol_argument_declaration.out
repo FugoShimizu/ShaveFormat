@@ -1,0 +1,15 @@
+#include "symbols.h"
+
+struct ALIGNED(+, 8) pair {
+	int x;
+};
+
+/**
+ * 記号だけの実引数を持つマクロを見出に置く
+ * @param a 値
+ * @return 次の値
+ */
+int next(int a) CHECKED(*, a) {
+	// 次の値の返戻
+	return COMBINE(+, a, 1);
+}

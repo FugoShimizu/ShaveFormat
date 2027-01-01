@@ -1,0 +1,7 @@
+13:2: Review: Use an explicit type instead of auto
+16:3: Review: Use prefix increment or decrement when the old value is unused
+18:4: Review: Use prefix increment or decrement when the old value is unused
+26:2: Violation: Add the required comment before this `return`
+34:7: Review: Use prefix increment or decrement when the old value is unused
+36:8: Review: Use prefix increment or decrement when the old value is unused
+38:8: Review: Use prefix increment or decrement when the old value is unused

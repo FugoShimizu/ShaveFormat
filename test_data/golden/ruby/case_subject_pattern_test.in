@@ -1,0 +1,14 @@
+case (a in b and c)
+when true then z
+end
+for item in (count in Integer) do puts item end
+for item in values 1 do puts item end
+count = *(/x/)
+first, second = 1, *(/y/)
+lines = *<<TEXT
+alpha
+TEXT
+puts lines
+def self; 1; end
+def super; 2; end
+p 3

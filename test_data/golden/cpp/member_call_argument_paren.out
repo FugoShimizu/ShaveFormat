@@ -1,0 +1,28 @@
+struct Engine {
+	void Export(int value);
+};
+
+/**
+ *
+ * @param engine
+ * @param count
+ */
+void Before(Engine *engine, int *count) {
+	engine->Export(*count);
+	return;
+}
+
+#include "unread.h"
+
+/**
+ *
+ * @param engine
+ * @param graph
+ * @param count
+ */
+void After(Engine *engine, Graph &graph, int *count) {
+	engine->Export((*count));
+	graph.Write((*count), 1);
+	Export((*count));
+	return;
+}

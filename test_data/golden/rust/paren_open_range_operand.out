@@ -1,0 +1,16 @@
+/**
+ *
+ */
+fn alpha() {
+	let r = 0..*count as isize;
+	let s = 0..-count as isize;
+	let t = 0..*count + 1;
+	let u = ..*count as isize;
+	let v = 0..=*count as isize;
+	let w = *count as isize;
+	let x = 0..!count as isize;
+	let y = 0..!count + 1;
+	let z = ..!count as u8;
+	g(r, s, t, u, v, w, x, y, z);
+	return;
+}

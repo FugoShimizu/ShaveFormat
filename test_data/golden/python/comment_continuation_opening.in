@@ -1,0 +1,13 @@
+alpha[
+	1  # own a
+] = alpha_beta_gamma + delta_epsilon
+eta = (  # own b
+	beta_gammas + delta_epsilon)
+theta = (  # own c
+	beta_gamma,  # own d
+	delta_epsilon_zeta  # own e
+)
+iota = (  # own f
+	beta + gamma)
+kappa = alpha[(  # own g
+	beta, gamma)]

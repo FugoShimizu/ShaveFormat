@@ -1,0 +1,19 @@
+let t0 = "x +// y"
+
+/**
+ *
+ */
+func g1() {
+	let a1 = y - /* it'x */ 1, b2 = y, a3 = y - /* it"xs */ 3
+	return
+}
+
+/**
+ *
+ */
+func g4() {
+	let t4 = "a \(b + /* c */ 1) d"
+	return
+}
+
+let a5 = y * /* a/b */ 5

@@ -1,0 +1,12 @@
+sealed class Update {
+	object Never : Update()
+}
+
+/**
+ * Apply the update
+ * @param update Update
+ */
+fun apply(update: Update = Update.Never) {
+	print(update)
+	return
+}

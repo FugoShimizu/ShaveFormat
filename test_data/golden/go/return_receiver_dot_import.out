@@ -1,0 +1,16 @@
+package p
+
+import . "testing"
+
+// alpha は範囲へ導入した型から解決する
+// @param t 試験
+func alpha(t *T) {
+	t.Fatal("x")
+}
+
+// beta は同じ名前の別のメソッドを呼び出す
+// @param t 対象
+func beta(t *Box) {
+	t.Fatal("x")
+	return
+}

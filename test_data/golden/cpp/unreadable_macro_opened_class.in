@@ -1,0 +1,29 @@
+int  alpha;
+
+BETA_CLASS(
+  Gamma
+  , Delta
+)
+  int  epsilon;
+  Zeta<Eta>  theta;
+public:
+  int  Iota() const { return epsilon; }
+};
+
+int  kappa;
+
+BETA_PLAIN(Lambda)
+  int  mu;
+};
+
+int  nu;
+
+int  Omicron(int pi) {
+	RHO(pi)
+	case 'a':
+		Sigma( );
+		break;
+	}
+}
+
+int  tau;

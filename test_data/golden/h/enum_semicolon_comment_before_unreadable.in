@@ -1,0 +1,5 @@
+enum {
+    A =	1,	/* c */
+};
+BETA(gamma)
+int  delta;

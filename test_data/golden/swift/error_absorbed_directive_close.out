@@ -1,0 +1,23 @@
+class A {
+	#if A
+
+	g( 1 )
+
+	#endif
+
+	/**
+	 *
+	 */
+	func q() {}
+
+	#if B
+
+	g( 2 )
+
+	#endif
+}
+
+#if A)
+#endif
+
+finish()

@@ -1,0 +1,23 @@
+x = 1
+if c
+  ; # k
+  y
+end
+if c
+  # m
+  ; # k
+  y
+end
+if c then # k
+  y
+end
+while c; # k
+  y
+end
+while c
+  ; # k
+  y
+end
+until c do # k
+  y
+end

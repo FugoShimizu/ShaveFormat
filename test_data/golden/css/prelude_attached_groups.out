@@ -1,0 +1,9 @@
+.alpha {
+	@apply bg-black/[0.5] bg-(--beta)/50 bg-(--beta)/(--gamma) bg-[#fff]/[0.5] text-sm/[1.5] px-1! hover:py-2! m-[1px]! !important
+}
+
+@delta a(b)/c d;
+
+.beta {
+	@apply aaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbb cccccccccccccccccccccccccccc w-[calc(1px+2px)] shadow-(--gamma) grid-cols-[1fr,auto] dddddddddd;
+}

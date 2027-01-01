@@ -1,0 +1,59 @@
+package p
+
+import "os"
+
+// alpha は並べた初期値の中で，宣言する名前と同じ組込の関数を読む
+func alpha() {
+	x, panic := 1, panic
+	panic(x)
+}
+
+// beta は単独の宣言で，同じ名前の組込の関数の別名を作る
+func beta() {
+	panic := panic
+	panic(1)
+}
+
+// gamma は変数の宣言で，同じ名前の組込の関数の別名を作る
+func gamma() {
+	var panic = panic
+	panic(1)
+}
+
+// delta は条件の初期化文で，外側の復帰しない別名を同じ名前へ渡す
+// @param code 終了コード
+func delta(code int) {
+	stop := os.Exit
+	if x, stop := code, stop; x > 0 {
+		stop(x)
+	} else {
+		stop(1)
+	}
+}
+
+// epsilon は条件の初期化文で，外側の復帰する別名を同じ名前へ渡す
+// @param code 終了コード
+func epsilon(code int) {
+	panic := use
+	if x, panic := code, panic; x > 0 {
+		panic(x)
+	} else {
+		panic(1)
+	}
+	return
+}
+
+// zeta は２つの別名の値を入替えて，復帰しない関数を呼び出す
+func zeta() {
+	stop, other := os.Exit, use
+	stop, other = other, stop
+	other(1)
+}
+
+// eta は２つの別名の値を入替えて，復帰する関数を呼び出す
+func eta() {
+	stop, other := os.Exit, use
+	stop, other = other, stop
+	stop(1)
+	return
+}

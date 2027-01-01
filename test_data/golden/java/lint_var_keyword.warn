@@ -1,0 +1,5 @@
+6:3: Review: Use an explicit type instead of var
+14:34: Review: Add an explicit type to parameter 'gamma'
+14:41: Review: Add an explicit type to parameter 'delta'
+22:3: Review: Use an explicit type instead of var
+23:3: Review: Use an explicit type instead of var

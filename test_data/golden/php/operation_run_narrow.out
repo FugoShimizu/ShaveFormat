@@ -1,0 +1,20 @@
+<?php
+class A {
+	public Aaaaaa|
+	Bbbbbb|Cccccc|
+	Dddddd $a;
+
+	public Aaaaaa&
+	Bbbbbb&Cccccc&
+	Dddddd $b;
+
+	public (Aaa&Bbb)|
+	Cccccc|Dddddd $c;
+}
+
+try {
+	f();
+} catch(
+	Aaaaaa|Bbbbbb|
+	Cccccc|Dddddd $e
+) {}

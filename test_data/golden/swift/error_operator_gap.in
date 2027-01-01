@@ -1,0 +1,38 @@
+beta gamma /* 次の値 */	;
+
+func alpha() {
+	count ++alpha
+	count !alpha
+}
+
+alpha(
+	count ? beta
+	/* 次の
+実引数 */ /* 回数 */,
+	2
+)
+
+count = alpha beta /* 次の
+値 */ + count
+count = alpha beta/* 次の
+値 */ /* 回数 */ ? 1 : 2
+
+guard alpha beta /* 次の
+値 */ else {
+	fatalError()
+}
+
+count = alpha beta
+ /* 次の
+値 */ /* 回数 */ + count
+
+alpha(beta gamma) /* 次の
+値 */ delta(1)
+count = alpha beta
+  /* 次の
+値 */ /* 回数 */+ count
+alpha(beta gamma /* 次の
+値 */ /* 次の
+値 */)
+let item = x +b
+finish( )

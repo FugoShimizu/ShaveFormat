@@ -1,0 +1,12 @@
+func alpha() { beta()
+/* gamma */ }
+func delta() { beta(); gamma()
+/* epsilon */ }
+func zeta() -> Int { return 1
+/* eta */ }
+func theta() { if iota { beta()
+/* kappa */ } }
+func lambda() { switch iota { case 1: beta()
+/* mu */ } }
+func nu() { let xi = { beta()
+/* omicron */ } }

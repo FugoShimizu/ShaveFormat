@@ -1,0 +1,67 @@
+struct Alpha {
+	#ifdef X
+
+	/**
+	 *
+	 */
+	Alpha() {
+		x = 1;
+		return;
+	}
+
+	#else
+
+	/**
+	 *
+	 */
+	Alpha() {
+		x = 2;
+		return;
+	}
+
+	#endif
+
+	int b = 1;
+};
+
+struct Beta {
+	#if X
+
+	#if Y
+
+	/**
+	 *
+	 */
+	Beta() {
+		x = 1;
+		return;
+	}
+
+	#elif Z
+
+	/**
+	 *
+	 */
+	Beta() {
+		x = 2;
+		return;
+	}
+
+	#endif
+
+	#endif
+};
+
+template<class T> struct Gamma {
+	#ifdef X
+
+	/**
+	 *
+	 */
+	Gamma() {
+		x = 1;
+		return;
+	}
+
+	#endif
+};

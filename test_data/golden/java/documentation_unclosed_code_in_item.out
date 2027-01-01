@@ -1,0 +1,15 @@
+class A {
+	/**
+	 * @deprecated d
+	 * ```
+	 * b
+	 */
+	/**
+	 * c
+	 * @param x v
+	 * @return
+	 */
+	int f(int x) {
+		return x;
+	}
+}

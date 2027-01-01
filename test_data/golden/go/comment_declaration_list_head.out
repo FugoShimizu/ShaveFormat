@@ -1,0 +1,29 @@
+package p
+
+// f は変数を使う
+func f() {
+	var /* c */ aaaa, bbbb int
+	g(aaaa, bbbb)
+	return
+}
+
+// h は変数を使う
+func h() {
+	var /* c */ aaaa, bbbb int
+	g(aaaa, bbbb)
+	return
+}
+
+// i は変数を使う
+func i() {
+	var /* c */ aaaa, bbbb = 1, 2
+	g(aaaa, bbbb)
+	return
+}
+
+// j は変数を使う
+func j() {
+	var aaaa, bbbb int = /* c */ 1, 2
+	g(aaaa, bbbb)
+	return
+}

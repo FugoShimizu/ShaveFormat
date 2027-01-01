@@ -1,0 +1,9 @@
+/** {@inheritDoc} */
+function f(
+  a: number,
+  // 甲 (乙
+  o: {
+    /** 丙) 丁 */
+    x: number
+  },
+): void {}

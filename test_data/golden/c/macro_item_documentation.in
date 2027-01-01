@@ -1,0 +1,15 @@
+#include "items.h"
+EXPORT(alpha)
+static void alpha(FILE *fp){if(fp) g(fp);}
+/** 値を示す */
+API
+static int  beta(int a){return g(a);}
+API
+/** 値を返す */
+static int  gamma(int a){return g(a);}
+int  closing;
+EXPORT(gamma)
+
+// 値を写す
+static int  delta(int a){return g(a);}
+int  ending;

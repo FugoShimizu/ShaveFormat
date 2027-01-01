@@ -1,0 +1,22 @@
+ALPHA
+
+enum BetaSource { ONE,TWO };
+
+class Gamma {
+public:
+
+	int one;
+};
+
+DELTA
+using namespace  beta;
+
+int two;
+
+class Epsilon {
+	ALPHA
+	enum ZetaSource { ONE,TWO };
+
+	int three;
+	int four;
+};

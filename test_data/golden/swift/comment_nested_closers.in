@@ -1,0 +1,9 @@
+class A { class B { var c = 1 /* e */ } /* d */ }
+class F { var g = 1, h = 2 /* i */ }
+/**
+ * 甲
+ * /*
+ * 乙
+ */
+ */
+func nested() { c() }

@@ -1,0 +1,6 @@
+package p
+
+var alpha=1
+func beta() {
+	gamma()
+	// delta

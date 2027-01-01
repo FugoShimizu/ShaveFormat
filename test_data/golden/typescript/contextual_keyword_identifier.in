@@ -1,0 +1,93 @@
+var await=x=>x;console.log(await(1));
+var yield=x=>x;console.log(yield(1));
+
+const stopped = () => { return
+(1 + 0); };
+const generated = function*() { yield
+(2 + 0); };
+
+abstract
+class Box {
+	/**
+	 * 値の取得
+	 * @return 値
+	 */
+	alpha
+	(): number { return 1; }
+	/**
+	 * 値の取得
+	 * @return 値
+	 */
+	async
+	(): number { return 2; }
+}
+using=alpha;
+using(alpha);
+using[0]=1;
+alpha=using as number;
+beta(using satisfies number,using as unknown as number);
+function gamma() {
+await;
+delta();
+}
+function zeta() {
+await;
+let
+eta;
+}
+interface
+type
+{}
+interface
+Theta
+{}
+interface;
+interface=1;
+if(interface)interface
+interface.iota()
+declare function kappa(lambda: string): asserts
+lambda
+interface Mu { nu(xi: string): asserts
+xi: string }
+interface // pi
+Theta
+{}
+declare function rho(sigma: string): asserts;
+interface /* phi */ Upsilon {}
+interface
+type X=(infer)=>A;
+let y:(keyof)=>A;
+type Z=(is,readonly,unique)=>A;
+f<(infer)=>A,(A)>(a);
+finish();
+flag=(infer||strict)&&!strict;
+ratio=(unique.length/alpha)*100;
+label=(is(1,2)?"a":"b");
+list=(unique<number>([1,1]));
+check((keyof),(is as Kind).size);
+type Plain=(is);
+type Several=(is|Kind)[];
+type Guard=(is:unknown)=>is is Kind;
+type Mapped=(is:Kind,infer?:Kind)=>void;
+finish();
+for(using satisfies=alpha();;){check(satisfies);}
+finish();
+for(using handle:Resource=open();;){check(handle);}
+for(using of=open(),next:Resource=open();;){check(of,next);}
+for(const of of list){check(of);}
+if(flag){using last:Resource=open()}
+using first:Resource=open()
+check(first);
+type Query=(typeof type)[];
+finish();
+for(using of
+list){check(1);}
+finish();
+interface Upper extends infer.Base{}
+interface Lower extends keyof.Base{}
+type Checking=(keyof:unknown)=>keyof is Kind;
+type Loosened={[K in Kind]
++?:alpha};
+type Tightened={[K in Kind]
+-?:alpha};
+finish();

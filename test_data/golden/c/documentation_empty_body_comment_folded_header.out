@@ -1,0 +1,6 @@
+/**
+ * 甲
+ * @param a
+ * @param b
+ */
+void f(int a, int b) {}

@@ -1,0 +1,8 @@
+const  ALPHA: i32=1;
+
+fn beta() {
+	let  gamma=1;
+
+fn delta() {
+	let  epsilon=2;
+}

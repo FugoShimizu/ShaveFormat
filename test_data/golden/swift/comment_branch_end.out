@@ -1,0 +1,42 @@
+#if A
+
+/* c */ b()
+
+#endif
+
+n()
+
+#if D
+
+/* f */ e()
+
+#endif
+
+o()
+
+#if G
+/* h */ #endif
+
+p()
+
+#if I
+
+j()
+
+#elseif K
+/* l */ #else
+/* m */ #endif
+
+#if FIRST
+
+a()
+
+#endif
+
+#if SECOND
+
+b()
+
+#endif
+
+finish()

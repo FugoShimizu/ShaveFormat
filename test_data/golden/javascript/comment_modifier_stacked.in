@@ -1,0 +1,5 @@
+class Alpha {
+	static // gamma
+	delta = 2 /* echo
+	 * foxtrot */
+}

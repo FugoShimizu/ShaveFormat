@@ -1,0 +1,2 @@
+m!(alpha,beta,gamma,delta);
+try!(alpha());

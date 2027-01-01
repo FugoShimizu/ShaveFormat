@@ -1,0 +1,5 @@
+void f(E e) {
+	E *q = &e;
+	q++;
+	for (E *p = q; p; p++) {}
+}

@@ -1,0 +1,16 @@
+typedef struct {
+	int count;
+} Item;
+
+#ifdef USE_BETA
+typedef struct BoxTag
+#elif USE_GAMMA
+typedef struct GammaTag
+#else
+typedef struct
+#endif
+{
+  int count;
+} Box;
+
+int delta();

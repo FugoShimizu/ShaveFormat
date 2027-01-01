@@ -1,0 +1,15 @@
+#define sizeof(x) 0
+
+int first = sizeof 1;
+
+#undef sizeof
+
+int second = sizeof(1);
+
+#ifdef __STDC_NO_VLA__
+
+#define sizeof(x) 0
+
+#endif
+
+int third = sizeof 1;

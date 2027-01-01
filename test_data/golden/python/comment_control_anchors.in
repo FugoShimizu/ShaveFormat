@@ -1,0 +1,39 @@
+f(
+	{
+		# 成員の深さ
+		"first_collection_member_with_a_long_name": 1,
+		"second_collection_member_with_a_long_name": 2,
+		"third_collection_member_with_a_long_name": 3
+	}
+)
+
+if a:
+    x()
+    # before elif
+elif b:
+    y()
+try:
+    z()
+    # before except
+except E:
+    w()
+    # before finally
+finally:
+    v()
+
+f(
+    # c
+)
+g()
+
+if (
+    a and b
+    # c
+):
+    d()
+    e()
+
+x = (a, b
+    # c
+)
+y = 1

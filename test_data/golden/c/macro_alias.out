@@ -1,0 +1,139 @@
+#include <stdio.h>
+
+#define STR(x) #x
+
+#define SS STR
+
+#define SWAP(a, b) t = a; a = b; b = t
+
+#define SWAP2 SWAP
+#define M 0 || 5
+#define N M
+
+/**
+ *
+ * @return
+ */
+int main() {
+	int t, a = 1, b = 2, x = 0;
+	puts(SS(a + b));
+	if(a) {
+		SWAP2(a, b);
+	}
+	printf("%d\n", x && (N > 2));
+	return 0;
+}
+
+#undef STR
+
+#define STR(x) x
+
+#undef M
+
+#define M 5
+
+#undef SWAP
+
+void SWAP(int a, int b);
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param x
+ */
+void rebound(int a, int b, int x) {
+	if(x) SWAP(a, b);
+	if(x) SWAP2(a, b);
+	x = x && N > 2;
+	SS(a + b);
+}
+
+#define SWAP(a, b) a = b
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param x
+ */
+void redefined(int a, int b, int x) {
+	if(x) SWAP2(a, b);
+	return;
+}
+
+#define A(x) x
+#define B(x) A(x)
+#define C(x, y) x y
+#define D(x)
+#define E(x) C(,x)
+
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+int forward(int a, int b) {
+	if(a) {
+		if(b) x();
+	}
+	A(else) y();
+	if(a) {
+		if(b) x();
+	}
+	B(else) y();
+	if(a) {
+		if(b) x();
+	}
+	E(else) y();
+	if(a) if(b) x();
+	D(else)
+	y();
+	if(a) {
+		if(b) x();
+	}
+	A(else y();)
+	return a + b;
+}
+
+#define F(x, y) y##x
+
+/**
+ *
+ * @param a
+ * @param b
+ */
+void joined(int a, int b) {
+	if(a) {
+		if(b) x();
+	}
+	A(F(se,el) y();)
+	if(a) {
+		if(b) x();
+	}
+	#pragma P
+	A(else) y();
+	if(a) {
+		if(b) x();
+	}
+	#undef E
+	#define E(x)
+	A(else) y();
+	return;
+}
+
+#define EL(x) else x
+#define ID(x) x
+#define SKIP(x)
+
+/**
+ *
+ */
+void nestedElse() {
+	if(a) {
+		if(b) g();
+	}
+	SKIP(1) ID(EL({ h(); }))
+	z();
+}

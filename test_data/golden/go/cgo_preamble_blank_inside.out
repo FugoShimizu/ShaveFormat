@@ -1,0 +1,8 @@
+package p
+
+// #include <stdio.h>
+// static void f(void) {}
+import "C"
+
+// g
+func g() {}

@@ -1,0 +1,14 @@
+/**
+ * a の生成
+ * @param c 値
+ * @param e 値
+ * @return 値
+ */
+auto aaaa(Bb c, Dd e) -> Ffffffffff { return ggg(c, e); }
+
+/**
+ * b の生成
+ * @param c 値
+ * @return 値
+ */
+int hhhh(Bb c) { return aaaaaaaaaaaaaaa->bbbbbbbbbbbbbbbbbb; }

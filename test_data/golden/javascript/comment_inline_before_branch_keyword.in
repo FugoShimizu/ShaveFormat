@@ -1,0 +1,2 @@
+if(x) a(); /* alpha */ else if(y) b(); /* beta */ else c();
+do d(); /* zeta */ while(x);

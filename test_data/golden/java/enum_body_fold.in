@@ -1,0 +1,61 @@
+enum Color { RED, GREEN }
+
+enum Level { LOW(1), HIGH(2) }
+
+enum Mode { ON, OFF; void f() {} }
+
+enum Op { PLUS(1) { void g() {} }, MINUS(2); void g() {} }
+
+enum Store { EMPTY; int size = 0; }
+
+enum NoEntries { ; void f() {} }
+
+enum OneEntry { Alpha; void f() {} }
+
+enum Empty { ; }
+
+enum Bare {}
+
+enum FieldOnly { ; int count = 1; }
+
+enum Pair { ALPHA, BETA, ; void f() {} }
+
+enum Trail { ALPHA, BETA, ; }
+
+enum Inline { ALPHA, /* note */ ; }
+
+enum Ended { ALPHA, // note
+; }
+
+enum Noted { ALPHA, /* note */ ; void f() {} }
+
+enum Marked { ALPHA, // note
+; void f() {} }
+
+enum E { A(1), B(2); private final int v; private int w; E(int v) { this.v = v; } int get() { return v; } }
+enum F { A, B; }
+enum G { A; }
+enum H { ; int x; }
+enum I {
+	A;
+	int x;
+	int y;
+}
+enum J { A { int f() { return 1; } }, B; abstract int f(); }
+enum K {
+	A,
+	B,
+	;
+	int x;
+}
+enum N { , ; int y; }
+enum O { A, ; }
+enum P { A; /* c */ int x; }
+
+enum E7 { ; }
+
+; ;
+enum EmptyDeclarations { ; ; int x; ; }
+
+enum Flags{sealed,record,permits,yield,var,when,non}
+enum Last{END}

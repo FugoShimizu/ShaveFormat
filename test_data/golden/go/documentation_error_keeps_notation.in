@@ -1,0 +1,14 @@
+package a
+
+/* f alpha. Beta */
+func f(count int) {
+	g   b
+}
+
+// h gamma
+func h(count int) {
+	g   b
+}
+
+/* delta */
+foo   bar baz

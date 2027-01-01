@@ -1,0 +1,6 @@
+int ALPHA(beta) gamma;
+int  delta;
+
+void zeta(void) {
+  eta( 1 );
+}

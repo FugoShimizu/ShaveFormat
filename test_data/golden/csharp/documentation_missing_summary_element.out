@@ -1,0 +1,23 @@
+class T {
+	/**
+	 * <summary>merged</summary>
+	 * <param name="n">x</param>
+	 */
+	void F(int n) {}
+	/**
+	 * <summary></summary>
+	 * <summary/>
+	 */
+	void G() {}
+	/**
+	 * <summary>tail</summary>
+	 * <summary/>
+	 */
+	void H() {}
+	/**
+	 * <summary>a
+	 * tail</summary>
+	 * <summary>b</summary>
+	 */
+	void K() {}
+}

@@ -1,0 +1,3 @@
+$alpha:"title";
+[#{$alpha}]{color:red}
+a[data-#{$alpha}="x"],b[#{$alpha}-beta]{color:red}

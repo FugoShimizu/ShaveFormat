@@ -1,0 +1,13 @@
+<pre>a
+bc</pre>
+<textarea>x
+y</textarea>
+<!-- c
+d -->
+<p   >{% if a
+  and b %}c{% endif %}</p>
+<span style="white-space: pre-wrap">u
+v</span>
+{{ "<alpha
+beta>" }}
+<span>alpha</span>

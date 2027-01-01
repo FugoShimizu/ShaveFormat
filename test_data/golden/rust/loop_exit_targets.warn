@@ -1,0 +1,5 @@
+7:10: Review: Add an explicit type to this declaration
+16:2: Violation: Add the required comment before this `return`
+26:3: Review: Replace this jump with structured control flow
+28:2: Violation: Add the required comment before this `return`
+34:4: Review: Add an explicit return type to this function

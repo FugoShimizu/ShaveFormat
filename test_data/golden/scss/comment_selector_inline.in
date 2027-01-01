@@ -1,0 +1,12 @@
+.a/* c */.b,.a/* d */ .b,.a /* e */.b,.a/* f *//* g */.b{x:y}
+a/* c */>/* d */b,a /* e */+b,a ~/* f */b{x:y}
+a/* c */,/* d */b{x:y}
+a/* c */:hover,#a/* f */[x],*/* d */.b{x:y}
+[x/* c */=/* d */"v"],[/* e */x],[x/* f */]{x:y}
+:not(/* c */.a/* d */.b/* e */){x:y}
+:nth-child(2n+1  /* c */  of  /* d */  .a){x:y}
+.a/* c
+d */.b{x:y}
+:not(.sigmasigmasigmasigmasigmasigmasigmasigma .tautautautautautautautautautautautautau/* h */.upsilonupsilonupsilonupsilonupsilonupsilon/* i */){x:y}
+:not(.sigmasigmasigmasigmasigmasigmasigmasigma > /* j */&.upsilonupsilonupsilonupsilonupsilonupsilonupsilonupsilonupsilonupsilon:hover/* k */){x:y}
+a /* m */*,[x] /* n */a,a /* o */::before{x:y}

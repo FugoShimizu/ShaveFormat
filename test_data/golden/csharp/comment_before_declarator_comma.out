@@ -1,0 +1,15 @@
+class Alpha {
+	int gamma = 1;
+	// delta
+	int epsilon = 2;
+
+	/**
+	 * <summary></summary>
+	 */
+	void Zeta() {
+		// theta
+		int eta = 1, iota = 2;
+		Kappa(eta, iota);
+		return;
+	}
+}

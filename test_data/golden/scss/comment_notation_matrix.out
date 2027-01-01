@@ -1,0 +1,45 @@
+.a {
+	color: red;
+}
+
+/*! own sentence a */
+/*! own sentence b */
+.b {
+	color: red;
+}
+
+/*! own newline a
+ * own newline b */
+.c {
+	color: red;
+}
+
+/*! own both a
+ * own both b
+ * own both c */
+.d {
+	color: red;
+} /*! trail sentence a */ /*! trail sentence b */
+
+.e {
+	color: red;
+} /*! trail newline a */ /*! trail newline b */
+
+.f {
+	color: red;
+} /*! trail both a */ /*! trail both b */ /*! trail both c */
+
+.g {
+	margin: 1px /*! in sentence a */ /*! in sentence b */ 2px;
+}
+
+.h {
+	margin: 1px /*! in newline a
+	 * in newline b */ 2px;
+}
+
+.i {
+	margin: 1px /*! in both a
+	 * in both b
+	 * in both c */ 2px;
+}

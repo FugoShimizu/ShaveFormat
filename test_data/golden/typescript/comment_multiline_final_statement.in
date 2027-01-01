@@ -1,0 +1,14 @@
+function alpha(): void { beta() /* gamma
+ * delta */ }
+
+class Epsilon { zeta: number = 1 /* eta
+ * theta */ }
+
+while(alpha) { beta(); break /* iota
+ * kappa */ }
+
+while(alpha) {
+	beta();
+	break /* lambda
+	 * mu */;
+}

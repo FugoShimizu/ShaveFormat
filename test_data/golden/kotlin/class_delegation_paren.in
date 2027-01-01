@@ -1,0 +1,10 @@
+class Alpha(beta: Crate) : Box by (beta + load { 1 }) {
+val size by (lazy { 1 })
+}
+class Gamma(beta: Crate) : Box by (load { 1 })
+class Delta(beta: Crate) : Box by (load { 1 }).item {
+val size = 1
+}
+class Epsilon(beta: Crate) : Box by (beta + delta) {
+val size = 1
+}

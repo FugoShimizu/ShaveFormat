@@ -1,0 +1,16 @@
+if a { f() }
+if b { f() }
+if c { f() }
+
+if a { f() } else if b { f() } else if c { f() }
+
+if a { if b { f() } }
+if a { if b { if c { f() } } }
+
+if a {}
+if b {}
+if c {}
+
+if a {} else if b {} else if c {}
+if a { f() } else { if case .some(let x) = value { g(x) } }
+finish()

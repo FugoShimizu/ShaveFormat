@@ -1,0 +1,117 @@
+import java.util.function.Function;
+
+class K {
+	void h() {
+	g(a / (b * c));
+	g(a * (b % c));
+	g(a * (b + c));
+	g(a & (b + c));
+	g(a | (b + c));
+	g(a ^ (b + c));
+	g(a & (b * c));
+	g(a & (b | c));
+	g(a | (b & c));
+	g(a << (b + c));
+	g(a << (b >> c));
+	g((a + b) & c);
+	g(a && (b || c));
+	g(a || (b && c));
+	g((a - b).m());
+	}
+}
+
+class A {
+	int f(int a, int b, int c, int[] p) {
+		int x = ((a + b)) * c;
+		int y = (p[b + c]) * a;
+		return ((a > b)) ? ((x)) : y;
+	}
+}
+
+@Deprecated()
+public class OptionalParen {
+	enum Kind { X(), Y, Z() { } }
+
+	public static void main(String[] Args) {
+		final Function<Integer, Integer> F = (x) -> x + 1;
+		final Function<Integer, Integer> G = (Integer x) -> x;
+		final java.util.function.BinaryOperator<Integer> H = (x, y) -> x + y;
+		System.out.println(F.apply(1) + G.apply(2) + H.apply(3, 4) + Kind.X.ordinal());
+	}
+}
+
+class C {
+	void f() {
+		x = (a.b).c + (g()).h + (a[0]).b + (this).x + (new A()).b + ("abc").length() + ((a.b)).c + (a.b).m() + (A.class).getName() + (this.a).b;
+	}
+}
+
+class A {
+	void f(Object x) {
+		synchronized (x) { g(); }
+		synchronized ((x)) { g(); }
+	}
+}
+
+class Reader {
+	static java.util.function.IntSupplier[] Values = { null, (() -> 1), (() -> 2) };
+	/**
+	 * 読込
+	 * @param source 読込元
+	 */
+	<T extends Closeable & Readable> void read(T source) {
+		try {
+			source.close();
+		} catch(IOException | RuntimeException e) {
+			log(e);
+		}
+		// 終了
+		return;
+	}
+}
+
+class A {
+	int f(int a, int b) {
+		return - -a + + +b - - -b;
+	}
+}
+
+class A {
+	void g(Object p) {
+		x = ((IntSupplier) () -> 1) == p;
+	}
+}
+
+class B {
+	int f() { return (new int[3])[0] + (new int[] { 1, 2 })[1]; }
+}
+
+class Outer extends Base{class Inner{Runnable task=Outer.super::bar;}
+void update(Outer o){(f)=1;(o.f)+=2;((a[0]))=1;(f)++;}}
+
+class Branch {
+	int f(boolean a, int b, int c) {
+		b = a ? (b = 1) : c;
+		return a ? b : (c = 1);
+	}
+}
+
+class Updates {
+	void f(int a, int b, int c) {
+		g((a)-- - c * b);
+		g((a)++ + c % b);
+	}
+}
+
+class Casts {
+	void f(int a, Object b) {
+		g((int)(a), (int)(-a), (int)(a + 1));
+		g((String)(b), (Integer)(-a), (String)(b.toString()));
+	}
+}
+
+class Terms {
+	int a = x * ((b.c) + 1);
+	int d = x - ((b.c) - (e));
+	int f = (b.c) - d;
+}

@@ -1,0 +1,136 @@
+/**
+ *
+ */
+fun h() {
+	g(a / (b * c))
+	g(a * (b % c))
+	g(a * (b + c))
+	g(a && (b || c))
+	g(a || b && c)
+	g(1 to (2 to 3))
+	g(1 to 2 to 3)
+	g(x shl (y or z))
+	g(a + (b to c))
+	g(y - -1)
+	g(y - -x)
+	g(null!!)
+	return
+}
+
+/**
+ *
+ */
+fun i() {
+	g((a ?: b<C>()) + 1)
+	g((a + b.c<D>()) * d)
+	g(a - (b - c<D>(1)))
+	g(-(a - b?.c<D>()))
+	g((a + b<C>(1).d) * d)
+	g((a as? C ?: b<C>()) + 1)
+	g(a to b<C>() to c)
+	g(a + b<C>() + c)
+	g(a + b<C>())
+	g((a < b), @C c > d)
+	g((a < @C(1) b), c > d)
+	g(a < b, @C(1) c)
+	g(out(a))
+	g((a < suspend(b)), c > d)
+	g((a < b), out(c) > d)
+	g((a < (out(-b) + 2) * 3), c > d)
+	g(a < (out(-b)), c > d)
+	g((a < b), suspend(!b) && c, d > e)
+	g(a < context(b, 1), (c > d))
+	if(!(a in b<C>())) c()
+	return
+}
+
+/**
+ *
+ */
+fun j() {
+	val e = a as B.C<D>
+	return
+}
+
+/**
+ *
+ */
+fun k() {
+	val e = a is B.C<D>
+	return
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param c
+ * @param p
+ * @return
+ */
+fun f(a: Int, b: Int, c: Int, p: IntArray): Int {
+	val x = (a + b) * c
+	val y = p[b + c] * a
+	return x + y
+}
+
+val alpha = if(flag) count + 1
+else 0
+
+val a = !(!b)
+
+/**
+ *
+ * @param n
+ * @param x
+ */
+fun AnnotatedVals(n: Int, x: Any) {
+	var m = 0
+	@S(1) (n + 1)
+	@S(1) (x as String)
+	@S(1) h()
+	@S(1) (n * 2) + 1
+	@S(1) (@T(2) n + 1)
+	@S(1) (n + 1)
+	@S(1) @T(2)
+	n * 2 + 1
+	@S(1)
+	(@T(2) n) + 1
+	@S(1) @T(2) n + 1
+	@S(1) h()
+	@S(1)
+	m = 1
+	@S(1)
+	l@ n + 1
+	@S(1) l@ (n + 1)
+	@S(1) /* a
+	 * b */ n + 1
+	l@ @S(1) n + 1
+	@S(1) n + 1
+	val v = @S(1) n + 1
+	@S(1) (fun() {})
+	l@ fun() {}
+	@S(1)
+	l@ (n * 2) + 1
+	return
+}
+
+/**
+ *
+ * @param a
+ * @param n
+ */
+fun EmptyAnnotationArgs(a: Boolean, n: Int) {
+	val v = @A() !a
+	val w = @A() (n + 1) * 2
+	@A @B() (n + 1)
+	h(@A() (n + 1))
+	h(@A n)
+	for(@A() (b, c) in x) h()
+	@[A B(1) C D] (n + 1)
+	@[A a.B] val d = n
+	@A (val e, val f) = x
+	@A (var g, val i) = x
+	g = 1
+	return
+}

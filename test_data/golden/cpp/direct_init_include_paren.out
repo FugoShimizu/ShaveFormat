@@ -1,0 +1,10 @@
+#include <vector>
+
+/**
+ *
+ * @param a
+ */
+A::A(int a) : b(a ? 1 : c ? 2 : 3) {
+	alpha d(e.begin() + g * h);
+	return;
+}

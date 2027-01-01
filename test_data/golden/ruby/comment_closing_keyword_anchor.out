@@ -1,0 +1,9 @@
+class Box
+	alpha
+# beta
+end
+
+module Alpha
+	beta
+# gamma
+end

@@ -1,0 +1,19 @@
+int Read(int value);
+
+/**
+ *
+ * @return
+ */
+int Before() {
+	return Read(1);
+}
+
+import <alpha>;
+
+/**
+ *
+ * @return
+ */
+int After() {
+	return Read((2));
+}

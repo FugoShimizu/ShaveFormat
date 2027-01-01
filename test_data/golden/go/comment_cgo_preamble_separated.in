@@ -1,0 +1,13 @@
+package p
+
+// #include <a.h>
+
+// not preamble
+import "C"
+
+import (
+	// one
+	"fmt"
+	// two
+	"os"
+)

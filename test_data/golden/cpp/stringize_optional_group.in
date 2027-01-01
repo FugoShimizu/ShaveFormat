@@ -1,0 +1,6 @@
+#define GROUP(...) #__VA_OPT__(__VA_ARGS__)
+#define HEAD(x, ...) #__VA_OPT__(args: x)
+#define REST(x, ...) f(x, #__VA_OPT__(__VA_ARGS__))
+const char  *a = GROUP(g+h,-1, 0xab);
+const char  *b = HEAD(g+h,i+j);
+const char  *c = REST(g+h,i+j, 0xab);

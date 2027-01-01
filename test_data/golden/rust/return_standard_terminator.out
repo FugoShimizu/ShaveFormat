@@ -1,0 +1,22 @@
+/**
+ * 値を送出する
+ */
+fn alpha() {
+	std::panic::panic_any(1);
+}
+
+/**
+ * 捕捉した値を送出し直す
+ * @param value 値
+ */
+fn beta(value: Payload) {
+	std::panic::resume_unwind(value);
+}
+
+/**
+ * 割当の失敗で終える
+ * @param layout 配置
+ */
+fn gamma(layout: Layout) {
+	std::alloc::handle_alloc_error(layout);
+}

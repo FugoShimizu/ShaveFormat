@@ -1,0 +1,21 @@
+if false
+elsif c(<<~E) then
+  t
+E
+  ;
+else
+  z
+end
+
+case ["t\n"]
+in [<<~E] then
+  t
+E
+  ;
+end
+
+if false
+elsif c(<<~E)
+  t
+E
+then y end

@@ -1,0 +1,37 @@
+<p>a</p>
+<?php
+// b
+?>
+<p>c</p>
+<?php
+// d
+// e
+?>
+<p>f</p>
+<?php
+// g
+?>
+<p>h</p>
+<div>
+	<?php
+// i
+?>
+</div>
+<?php // j ?>
+<p>k</p>
+<?php // l
+?>
+<?php ?>
+<?php
+?>
+<?php // m // n ?>
+<?php if($o): ?>
+p
+<?php
+	// q
+	?>
+r
+<?php endif; ?>
+s<?php
+// t
+?>u

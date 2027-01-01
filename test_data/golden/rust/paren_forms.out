@@ -1,0 +1,151 @@
+/**
+ *
+ */
+fn h() {
+	g(a / (b * c));
+	g(a * (b % c));
+	g(a * (b + c));
+	g(a & b + c);
+	g(a | b + c);
+	g(a ^ b + c);
+	g(a & b * c);
+	g(a & (b | c));
+	g(a | b & c);
+	g(a << b + c);
+	g(a << (b >> c));
+	g(a + b & c);
+	g(a & (b < c));
+	g(a | (b == c));
+	g(a < b + c);
+	g(a + (b < c));
+	g((a < b) < c);
+	g(a < (b < c));
+	g(a & (b == c));
+	g(a & b < c);
+	g(a && (b || c));
+	g(a || b && c);
+	return;
+}
+
+/**
+ *
+ */
+fn f(a: i32, b: i32, c: i32, p: &[i32]) -> i32 {
+	let x = (a + b) * c;
+	let y = p[(b + c) as usize] * a;
+	return x + y;
+}
+
+/**
+ *
+ */
+fn h() -> i32 {
+	return 5;
+}
+
+/**
+ *
+ */
+fn f(x: i32) -> i32 {
+	return {
+		x
+	} & 1;
+}
+
+/**
+ *
+ */
+fn g() -> i32 {
+	let v = unsafe {
+		h()
+	} + 1;
+	return loop {
+		break 3
+	} + v;
+}
+
+/**
+ *
+ */
+fn main() {
+	println!("{} {}", f(3), g());
+	return;
+}
+
+/**
+ *
+ */
+fn f(a: i32, bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb: i32, cccccccccccccccccccccccccccccccc: i32) -> i32 {
+	return if a == 0 {
+		1
+	} else if bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb == cccccccccccccccccccccccccccccccc &&
+	aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb, cccccccccccccccccccccccccccccccc) {
+		2
+	} else if a == 3 {
+		3
+	} else {
+		4
+	};
+}
+
+/**
+ *
+ */
+fn check() {
+	while let Some(x) | Other(x) = q {}
+	if let Some(x) | Other(x) = q {}
+	for A(x) | B(x) in q {}
+	match v {
+		Some(x) => g(x),
+		(a, b) => g(b),
+		&x => g(x),
+		d @ '0'..='9' => g(d),
+		[m, n] => g(m),
+		&(mut x) => g(x),
+		&(1..=2) => h(),
+		n @ (1 | 2) => g(n),
+		(z,) => g(z)
+	}
+	h();
+	return;
+}
+
+/**
+ *
+ */
+fn bind(q: &i32, r: &[i32]) {
+	let &c = q;
+	let &(mut e) = q;
+	match r {
+		[(1..), ..] => g(1),
+		[n @ (2..), 3] => g(n),
+		[1..=2, 4] => g(2),
+		_ => {}
+	}
+	e += 1;
+	g(c);
+	return;
+}
+
+/**
+ *
+ */
+fn higher<F: Fn() -> (dyn B + C)>(f: Box<dyn Fn() -> (dyn B + C)>, g: fn() -> (dyn B + C), h: &dyn Fn(&(dyn B + C)) -> i32) {
+	f();
+	return;
+}
+
+/**
+ *
+ */
+fn part(r: &[i32]) -> i32 {
+	return match r {
+		[ref a @ (1..), _] => *a,
+		[mut a @ (1..), 4] => a,
+		[(a @ 2..), 5] => a,
+		[(ref a @ 3..), 6] => *a,
+		[a @ (4..), 7] => a,
+		[a @ 1..=2, _] => a,
+		_ => 0
+	};
+}

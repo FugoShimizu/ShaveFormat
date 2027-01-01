@@ -1,0 +1,15 @@
+/**
+ *
+ */
+void use() {
+	khash_t(s2i) *table = make();
+	consume(table);
+}
+
+/**
+ *
+ */
+void plain() {
+	consume(0);
+	return;
+}

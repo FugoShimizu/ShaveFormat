@@ -1,0 +1,19 @@
+/**
+ * 値を返す
+ * @return 値
+ */
+int Get(){ [[maybe_unused]] Done: return 1; }
+[/*open*/[nodiscard]/*close*/] int probe(void);
+[
+[nodiscard] ] int next(void);
+long  following(void);
+int a [[maybe_unused]] [3];
+typedef int Row [[maybe_unused]] [4];
+int f(int a) [[x]] [[y]];
+long  tail;
+__declspec(align(16)) struct Aligned {int value;};
+typedef __attribute__((aligned(4))) int Word;
+typedef __attribute__((packed)) struct {int value;} Packed;
+long  after;
+int item [[x]][[x]] [[x]];
+long  end;

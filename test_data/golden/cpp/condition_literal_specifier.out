@@ -1,0 +1,25 @@
+struct Value {
+	explicit(true) Value(int);
+	explicit(false) Value(long);
+};
+
+void Run() noexcept(true);
+void Stop() noexcept(false);
+
+/**
+ *
+ * @param x
+ * @param c
+ * @param n
+ * @return
+ */
+int k(int x, bool c, int n) {
+	[[assume(true)]];
+	[[gnu::assume(1)]];
+	if(noexcept(1)) return 1;
+	while(x, 1) Run();
+	if(c ? 1 : n + 1) return 2;
+	if(c ? 1 : n * 2) return 3;
+	if(c ? 1 : n == 2) return 4;
+	return 0;
+}

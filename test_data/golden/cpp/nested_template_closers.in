@@ -1,0 +1,9 @@
+Box::Wrap<Box::Wrap<Pair<Type> > >::Type count=beta(gamma());
+
+/**
+ *
+ */
+void f() {
+	ns::A<B<C<D>>>::T g = 5;
+	return;
+}

@@ -1,0 +1,27 @@
+package alpha
+
+type Beta (/* one
+two */ int)
+
+var zeta = []int{1, /* one
+two */}
+
+// gamma
+func gamma(delta (/* one
+two */ int), epsilon chan (/* three
+four */ int), /* five
+six */) (int, int) {
+	eta := theta("iota", /* three
+four */)
+	kappa := delta + (/* five
+six */ eta)
+	theta(/* seven
+eight */)
+	if delta > 0 {
+		return (/* seven
+eight */ kappa), zeta[0]
+	}
+	return (/* nine */ /* ten
+eleven */ kappa), (/* twelve
+thirteen */ delta)
+}

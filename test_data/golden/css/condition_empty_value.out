@@ -1,0 +1,43 @@
+@import "alpha.css" supports(--alpha:);
+
+@container style(--alpha:) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style(--alpha: ) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style(--alpha: /* gamma */ ) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style(--alpha: /* gamma */ /* delta */ ) {
+	.beta {
+		color: red;
+	}
+}
+
+@container style(--alpha: {b:c}) {
+	.beta {
+		color: red;
+	}
+}
+
+@container (--alpha:) {
+	.beta {
+		color: red;
+	}
+}
+
+@supports (--alpha:) {
+	.beta {
+		color: red;
+	}
+}

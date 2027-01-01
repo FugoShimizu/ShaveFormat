@@ -1,0 +1,6 @@
+.alpha {
+	beta: {"b": "c"};
+	--gamma: 1;
+}
+
+.delta{color:red}

@@ -1,0 +1,16 @@
+/**
+ *
+ */
+function alpha() {
+	a(); // beta
+	return;
+}
+
+/**
+ *
+ */
+function gamma() {
+	if(b) c(); // delta
+	d();
+	return;
+}

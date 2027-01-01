@@ -1,0 +1,28 @@
+<?php
+$alpha = (print $beta and $gamma);
+$alpha = (print $beta) and $gamma;
+$alpha = (include $beta and $gamma);
+$alpha = (include $beta) and $gamma;
+$alpha = (fn() => $beta) OR $gamma;
+$alpha = ($beta ?? throw $gamma) xor $delta;
+foo($beta + (!$gamma = 1) and $delta);
+function items($alpha, $beta) {
+$value = (yield $alpha and $beta);
+$value = (yield $alpha) and $beta;
+$value = (yield $alpha => $beta or $alpha);
+$value = (yield from $alpha xor $beta);
+$value = [yield $alpha => $beta];
+$value = yield ($alpha AND $beta);
+}
+require(__DIR__ . "/a.php");
+after();
+/**
+ * @param array{
+ * a:int
+ * } $x
+ */
+function shaped($x){}
+after();
+/** @throws Closure()  :  void */
+function callback(){}
+after();

@@ -1,0 +1,20 @@
+function F() {
+var limit = 10; // the max
+var count = total <!--limit
+f(count);
+}
+function G() {
+let p = 1; // q
+let r = a <!--b, c
+g(r);
+}
+x = a <!--b /* k */
+h( );
+a  <!--b; //
+h( );
+k<!-- c +
+a // m
+h( );
+k<!-- c +
+a <!-- b // m
+h( );

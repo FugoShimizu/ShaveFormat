@@ -1,0 +1,6 @@
+function alpha() { beta();
+/* gamma
+delta */ }
+function zeta() { return;
+/* gamma
+delta */ }

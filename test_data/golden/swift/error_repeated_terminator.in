@@ -1,0 +1,24 @@
+func alpha() {
+	beta();;
+	gamma() ;;
+}
+
+let delta=1;;
+let epsilon=2
+
+func zeta() {
+	if eta {} ;;
+}
+
+if theta {} ;;
+
+func iota() {
+beta()
+beta() ; // gamma
+@
+}
+
+func kappa() {
+beta() ;  ;
+@
+}

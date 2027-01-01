@@ -1,0 +1,102 @@
+/**
+ * 内側
+ */
+mod m {}
+/**
+ * 内側の囲み
+ */
+mod n {}
+/**
+ * 外
+ */
+/**
+ * 内
+ */
+mod both {}
+
+mod populated {
+	/*!
+	 * モジュールの説明
+	 */
+	/**
+	 * 項目の説明
+	 */
+	fn f() {}
+}
+
+fn inner(x: i32) -> i32 {
+	/*!
+	 * 値を返す
+	 * # Arguments
+	 * * `x` - 値
+	 */
+	return x;
+}
+
+/**
+ * 空の本体
+ */
+fn empty() {}
+
+/**
+ *
+ */
+fn trailing(x: i32) -> i32 {
+	inner(x);
+	return x;
+}
+
+fn trailing_text(x: i32) -> i32 {
+	inner(x); //! 行末
+	return x;
+}
+
+/**
+ *
+ */
+fn inline_empty(x: i32) -> i32 {
+	inner(x);
+	inner(x);
+	return x;
+}
+
+fn inline_text(x: i32) -> i32 {
+	inner( /*! 文中 */ x);
+	return x;
+}
+
+enum Stacked {First, Second} // a //! b
+enum Marked {First, Second} // a! //! 1. b
+enum Framed {First, Second} /* a */ /*!
+ * 一つ
+ * 二つ
+ */
+
+/**
+ *
+ */
+fn joined(x: i32) {
+	inner(x, x); // a //! 甲
+	return;
+}
+
+enum Paired {First, Second} /*! a */ /*!
+ * 一つ
+ * 二つ
+ */
+
+/// 頭
+/**
+ * 概要
+ */
+fn headed() {} // 通常
+/**
+ * 概要
+ * 通常
+ */
+fn plain() {}
+
+fn stacked(x: i32) {
+	inner(x); //! b
+	return;
+}

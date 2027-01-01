@@ -1,0 +1,27 @@
+class Alpha(beta: Crate) : Box by beta + delta {
+	companion object {
+		val Size = 1
+	}
+}
+
+class Gamma(beta: Crate) : Box by -beta {
+	val size = 1
+}
+
+class Epsilon(beta: Crate) : Box by beta merge delta {
+	val size = 1
+}
+
+class Eta : Box by delta<Crate>() {
+	val size = 1
+}
+
+val Item = object : Box by beta + delta {
+	val size = 1
+}
+
+class Zeta {
+	val size by lazy {
+		1
+	}
+}

@@ -1,0 +1,72 @@
+struct A {
+	unsigned size_t: 1;
+	unsigned b: 2;
+};
+
+#define NIL
+
+#define EACH(i) for(;i;)
+#define IFF(c) if(c)
+
+/**
+ *
+ */
+void visit() {
+	if(a) {
+		EACH(b) {
+			g();
+			k();
+		}
+	} else h();
+	if(a) {
+		EACH(b) {
+			if(c) g();
+			k();
+		}
+	} else NIL h();
+	EACH(b) IFF(c) {
+		g();
+		k();
+	} NIL else h();
+	IFF(c) {
+		g();
+		k();
+	} NIL else h();
+	IFF(a) while(b) {
+		if(c) g();
+		else k();
+	} NIL else h();
+	z();
+}
+
+int values[] = {
+	a + b
+	#if TEST
+	,
+	2
+	#endif
+	,
+	(c)
+};
+
+int calls[] = {
+	#if TEST
+	g
+	#else
+	1,
+	#endif
+	(2)
+};
+
+/**
+ *
+ */
+void arguments() {
+	g(
+		#if TEST // 始め
+		#else // 途中
+		#endif // 終わり
+	);
+	z();
+	return;
+}

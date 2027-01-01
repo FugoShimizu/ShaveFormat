@@ -1,0 +1,39 @@
+(z; p do; a; b; end; 1..; y)
+def f = 1..; y
+def self.g = a ? 1 : 2..; y
+v = 1.. # alpha
+2
+w = 1... # beta
+
+-2.abs
+(1.. # gamma
+2).each(&z)
+p <<E, 3
+a #{(1.. # delta
+2).sum} b
+c
+E
+r = (1..
+=begin
+epsilon
+=end
+2)
+case n
+when 1..
+  5
+  puts :in
+else
+  puts :out
+end
+for i in 1..
+  3
+  puts i
+  break if i > 6
+end
+if (n == 2)..
+  (n == 4)
+  puts n
+end
+s = 1.. # zeta
+__END__
+1..

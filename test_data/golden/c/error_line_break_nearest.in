@@ -1,0 +1,43 @@
+#define NAME(...) #__VA_ARGS__
+#define P(...) a##__VA_ARGS__
+int after = g(= b(c, d) +
+	e, f);
+int before = g(a +
+	b(c, d) @ e, f);
+int indexed = g(a +
+	b[c, d] = = e, f);
+int inner = g(= b(= c +
+	d) +
+	e, f);
+int mixed = g(= (a] b) +
+	c, f);
+int nested = a +
+	g(= b);
+int listed = f(
+	b(c, d),
+	g(a, = e),
+	h(i, j)
+);
+int split = g(= b, c +
+	d);
+void expand() {
+	total = 1 +
+		check(({ open(); open(); }), NAME(key,
+			const int *));
+}
+void unterminated() {
+	P(n,
+({e=,*; (q)
+}));
+}
+void commented() {
+	P(n,
+({e=,*
+// 要素の前
+;(q)
+})*);
+}
+void folded() {
+	NAME({ int a = , b = c +
+		d; });
+}

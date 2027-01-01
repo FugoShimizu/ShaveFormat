@@ -1,0 +1,60 @@
+.alpha {
+	width: #{0 1px 2px};
+	height: #{$alpha 1px};
+	margin: #{alpha, beta gamma};
+	padding: #{#{$alpha} 1px};
+}
+
+.alpha-#{0 1px} {
+	alpha-#{beta gamma}: #{"delta" f(1px 2px)};
+	width: (1px * #{$beta});
+	--alpha: {
+		beta: gamma;
+	};
+	height: 1px;
+}
+
+@media #{alpha beta} and (width: #{$alpha $beta}) {
+	.alpha {
+		width: 1px;
+	}
+}
+
+$alpha: (beta: (1px * 2 3px), gamma delta: 4px);
+
+@function alpha($beta) {
+	@return 1px * $beta;
+}
+
+.beta {
+	content: "a #{1px "b"} c";
+	quotes: "#{"#{$alpha}"} d";
+	width: f($alpha) - 1px;
+	height: 12px/#{$beta};
+	margin: #{$alpha}/#{$beta};
+	padding: #{$alpha}-1;
+	left: -(1px);
+	top: $alpha % 2;
+}
+
+@media #{$alpha} {
+	.beta {
+		width: 1px;
+	}
+}
+
+$beta: (alpha /* gamma */ : 1, delta: 2);
+
+.gamma {
+	content: "#{gamma(\}, "delta")}";
+	quotes: "#{gamma(\"delta\")}";
+}
+
+.delta {
+	content: gamma "#{beta";
+	height: 1px;
+}
+
+.zeta {
+	width: 1px;
+}

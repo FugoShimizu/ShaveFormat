@@ -1,0 +1,13 @@
+a = not(x)
+b = not (x)
+not(y)
+not (y)
+not((c; d))
+
+x = not (a and b)
+y = not(a and b)
+z = not((a if b)).nil?
+t = not((c; d))
+w = not(unless a then b end).nil?
+v = not(((for i in a do b end))).nil?
+u = not(def c; end).nil?

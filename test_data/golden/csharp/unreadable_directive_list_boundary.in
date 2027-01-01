@@ -1,0 +1,31 @@
+class Box {
+	void Load(int alpha, Crate beta, Crate gamma
+#if LARGE
+, Crate delta
+#endif
+) { }
+	void Save(int alpha
+#if LARGE
+, int beta
+#else
+, long beta
+#endif
+) { }
+	int[] Sizes = {
+		1, 2
+#if LARGE
+, 3
+#endif
+	};
+	int[] Counts = new int[] { 1
+#if LARGE
+, 3
+#endif
+};
+}
+enum Kind {
+	Alpha, Beta
+#if LARGE
+, Gamma
+#endif
+}

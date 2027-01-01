@@ -1,0 +1,9 @@
+type Aaaaaa = { [bbbbbbbb: Cccccccccccc]: Dddd };
+/**
+ * a の判定
+ * @param bbbb
+ */
+function aaaaaa(bbbb): asserts bbbb is Cc {
+	d(bbbb);
+	return;
+}

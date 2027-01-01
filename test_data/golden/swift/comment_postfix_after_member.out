@@ -1,0 +1,3 @@
+let lambda = alpha[0] /* d
+ * e */ .beta!
+let mu = alpha(1) /* f */ .beta!

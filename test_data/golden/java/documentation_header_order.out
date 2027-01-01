@@ -1,0 +1,147 @@
+class C {
+	/**
+	 * 和
+	 * @param a
+	 * @return
+	 */
+	// 前
+	// a */ b
+	// 後
+	int f(int a) {
+		return a;
+	}
+
+	// 前
+	// a */ b
+	/**
+	 *
+	 * @param a
+	 * @return
+	 */
+	int g(int a) {
+		return a;
+	}
+}
+
+class Between {
+	/**
+	 * First
+	 */
+	// Middle
+	/**
+	 * Last
+	 * @param x
+	 * @return
+	 */
+	int f(int x) {
+		return x;
+	}
+}
+
+class HeaderBetween {
+	// middle
+	/**
+	 * First
+	 * Second
+	 * @param x
+	 * @return
+	 */
+	@Deprecated public int alpha(int x) {
+		return x;
+	}
+}
+
+class PlainBeforeHeader {
+	// 注記
+	/**
+	 * 説明
+	 * @param x
+	 * @return
+	 */
+	@Deprecated public int alpha(int x) {
+		return x;
+	}
+}
+
+class MixedForms {
+	/**
+	 * 説明
+	 */
+	/// 概要
+	/// @param x
+	/// @return
+	@Deprecated int first(int x) {
+		return x;
+	}
+
+	/**
+	 * 説明
+	 */
+	/// 概要
+	/// 注記
+	/// 補足
+	/// @param x
+	/// @return
+	@Deprecated int second(int x) {
+		return x;
+	}
+
+	/**
+	 * 説明
+	 */
+	/// 概要
+	/// a */ b
+	/// @param x
+	/// @return
+	int third(int x) {
+		return x;
+	}
+
+	/**
+	 * 説明
+	 */
+	// 注記
+	/// 概要
+	/// 補足
+	/// @param x
+	/// @return
+	int fourth(int x) {
+		return x;
+	}
+
+	/// 概要
+	/**
+	 * 説明
+	 * 詳細
+	 * @param x
+	 * @return
+	 */
+	@Deprecated int fifth(int x) {
+		return x;
+	}
+}
+
+class HeaderTarget {
+	// 節
+	// a */ b
+	/**
+	 * 説明
+	 * @param x
+	 * @return
+	 */
+	@Deprecated public int alpha(int x) {
+		return x;
+	}
+}
+
+interface BeforeEnd {
+	// 前
+	void alpha();
+	/**
+	 * 説明
+	 */
+	void beta(); // 後
+	int gamma();
+	// 次
+	int delta();
+}

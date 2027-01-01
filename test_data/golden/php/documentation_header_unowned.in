@@ -1,0 +1,14 @@
+<?php
+function wine($pear)
+/** a {@link b */
+{ return $pear; }
+
+function mead($pear
+/** a {@link b */
+) { return $pear; }
+
+class Cask {
+	public $gild
+	/** Gild */
+	= 1;
+}

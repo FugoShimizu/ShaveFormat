@@ -1,0 +1,4 @@
+void f() {
+	for(int aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa = 0; /* c */; ++aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa) g();
+	for(int i = 0; /* d */; ++i) g();
+}

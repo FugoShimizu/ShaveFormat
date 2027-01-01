@@ -1,0 +1,2 @@
+  });
+  {% for alpha in beta %}gamma['{{delta}}'] = '{{epsilon}}';

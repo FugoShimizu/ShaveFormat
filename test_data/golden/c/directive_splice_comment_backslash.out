@@ -1,0 +1,6 @@
+int alpha;
+
+#define BETA \ \
+
+// note
+int gamma;

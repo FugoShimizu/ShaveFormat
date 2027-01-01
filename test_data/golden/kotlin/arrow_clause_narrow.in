@@ -1,0 +1,29 @@
+/**
+ * a の生成
+ * @param bb 値
+ * @param dd 値
+ * @return 値
+ */
+fun aaaa(bb: Cc, dd: Ee): Ffffffffff { return ggg(bb, dd) }
+
+/**
+ * b の生成
+ * @param bb 値
+ * @param dd 値
+ * @return 値
+ */
+fun hhhh(bb: Cccccccc, dd: Eeeeeeee): Ff { return ggg(bb, dd) }
+
+val aaaa: (Bb, Cc) -> Ddddddddddddddddd = eee
+
+/**
+ * c の処理
+ * @param x 値
+ */
+fun iiii(x: Jj) {
+	when(x) {
+		aaaa, bbbb -> cccccccccccccccccc()
+		aaaaaaaaaaaaaaaa, bbbbbbbbbbbbbbb -> c()
+	}
+	return
+}

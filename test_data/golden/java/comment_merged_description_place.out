@@ -1,0 +1,30 @@
+class A {
+	/**
+	 * a
+	 * merged
+	 * @param n x
+	 */
+	void f(int n) {}
+}
+
+class B {
+	/**
+	 * 通常
+	 */
+	void f() {}
+}
+
+class D {
+	/// d
+	/// b
+	/// ## Note
+	/// a
+	void f() {}
+	/**
+	 * d
+	 * ## Note
+	 * a
+	 * b
+	 */
+	void g() {}
+}

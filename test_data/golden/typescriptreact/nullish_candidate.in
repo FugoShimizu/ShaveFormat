@@ -1,0 +1,8 @@
+x === null || x === \u0075ndefined;
+x == \u{75}ndefined || x == null;
+x !== null && x !== un\u0064efined;
+undefine\u0064 !== x && null !== x;
+\u0075ndefined == x || null == x;
+null != x && \u{75}ndefined != x;
+x === null || x === \u0075ndefinedExtra;
+x === \u0075ndefined || x === \u{75}ndefined;

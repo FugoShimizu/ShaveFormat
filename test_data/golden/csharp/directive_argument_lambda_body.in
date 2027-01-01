@@ -1,0 +1,10 @@
+class C {
+    void F() {
+        G(this,
+#line 30 "a.razor"
+            x => { y(); }
+
+#line default
+        );
+    }
+}

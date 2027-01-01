@@ -1,0 +1,5 @@
+foo(
+	// @ts-expect-error
+	"s"
+);
+foo("real bug");

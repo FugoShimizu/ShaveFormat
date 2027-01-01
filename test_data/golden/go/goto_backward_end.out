@@ -1,0 +1,77 @@
+package p
+
+// Rejoin は前の終了へ戻る
+func Rejoin(count int) {
+	if count > 0 {
+		goto Later
+	}
+Done:
+	// 終了
+	return
+Later:
+	goto Done
+}
+
+// Select は件数を返す処理へ戻る
+func Select(count int) int {
+	if count > 0 {
+		goto Later
+	}
+Done:
+	// 件数の返戻
+	return count
+Later:
+	goto Done
+}
+
+// Repeat はループの中から前の文へ戻る
+func Repeat(count int) {
+Again:
+	Observe(count)
+	for {
+		if count > 0 {
+			goto Again
+		}
+		Observe(count)
+	}
+}
+
+// Choose は全ての枝から前の文へ戻る
+func Choose(count int) {
+Again:
+	Observe(count)
+	switch count {
+	case 1:
+		goto Again
+	default:
+		Observe(count)
+		goto Again
+	}
+}
+
+// Leave はループの後のラベルへ出る
+func Leave(count int) {
+	for {
+		if count > 0 {
+			goto Later
+		}
+		Observe(count)
+	}
+Later:
+	Observe(count)
+	return
+}
+
+// Trail は到達しない終了を残す
+func Trail(count int) {
+	if count > 0 {
+		goto Later
+	}
+Done:
+	// 終了
+	return
+Later:
+	goto Done
+	// 終了
+	return
+}

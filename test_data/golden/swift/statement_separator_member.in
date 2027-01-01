@@ -1,0 +1,143 @@
+a { b() }
+
+
+;
+.d()
+f { b(); .e }
+
+func g() {
+  a()
+  ;
+  .d()
+  a(); // t
+  .e = 1
+  switch k {
+  case 1:
+    a(); .d()
+  default:
+    c()
+  }
+  c(); b()
+  /^a\/\d+$/.f(); /x/.f()
+  let h = [ #/a/#,##/b/#/## ]
+  k = k
+  / 2
+}
+
+while a { b() }
+.d()
+
+func l() {
+  if a { b() }
+  .d()
+  do { b() }
+  .d()
+  repeat { b() } while a; .d()
+}
+
+struct S { var a = 1 }
+.d()
+var p: Int { 1 }
+.d()
+var q = 1 { didSet { b() } }
+.d()
+var r = { 1 }
+;
+.d()
+
+func m() {
+  func n() { b() }
+  .d()
+  let s = if a { 1 } else { 2 }
+  ;
+  .d()
+}
+
+func o() throws -> Int {
+  k = switch a { case 1: 1 default: 2 }
+  .d()
+  let u = try if a { 1 } else { 2 }
+  .d()
+  return if a { 1 } else { 2 }
+  .d()
+}
+
+func boundaries() {
+  defer { clean() }; .next()
+  let source = if ready { a } else { b }
+  .next()
+  let result = switch key { default: item }
+  .next()
+  var count = 1
+  run(f(x:y:))
+  run("a \(b.map(#/c/#)) d")
+  run((-b)?, b?!, b!!, b??)
+  run(a??(b))
+  b??
+  next()
+  (1) { b }
+  ([a]) { b }
+  ({ print(1) })
+  final..<alpha
+  weak ..< limit
+  override..<alpha
+  run(-#line, ~#file)
+  if case ((x?)) = left { use(x) }
+  if a && await alpha { beta() }
+  try aa() { k() }
+  finish()
+}
+outer: while ready { step() }
+finish()
+
+func packs<each T>(_ items: repeat each T) {
+  return; repeat each items
+  finish()
+}
+func useBindings() {
+  let first = 0
+  var second = 1
+  var changed = 2
+  update(&changed)
+  run((any Sendable)?.none)
+  f(q < (true), (true) > (1))
+  let value = -(f)() { g() }
+  if (...limit) == bounds { use(value) }
+  finish()
+}
+finish()
+
+/**
+ * 修飾語と同じ綴りの値だけの文を後の宣言と分ける
+ * - Parameter lazy: 前の値
+ * - Parameter open: 後の値
+ */
+func separate(lazy: Int, open: Int) {
+  lazy; let size = 1
+  (open);
+  class First {}
+  open; typealias Second = Int
+  lazy.next; let next = 2
+  `lazy`; let last = 3
+  lazy; use(size + next + last)
+}
+finish()
+
+/**
+ * 修飾語と同じ綴りの呼出だけの文を後の宣言と分ける
+ * - Parameter unowned: 前の処理
+ * - Parameter safe: 渡す値
+ */
+func release(unowned: (Int) -> Void, safe: Int) {
+  unowned(safe); let size = 1
+  unowned(size); let next = 2
+  _local; let last = 3
+  unowned(size + next + last)
+}
+finish()
+open;
+import Foundation
+finish()
+(final)
+class Alpha{}
+finish()

@@ -1,0 +1,21 @@
+<!--
+
+alpha --> beta{
+	color: red;
+}
+
+gamma {
+	color: red;
+}
+
+<!--
+
+delta epsilon --> zeta{
+	color: red;
+}
+
+@eta <!-- theta;
+
+iota {
+	color: red;
+}

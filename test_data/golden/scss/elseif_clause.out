@@ -1,0 +1,66 @@
+@mixin alpha($beta) {
+	@if $beta == 1 {
+		color: red;
+	} @elseif $beta == 2 {
+		color: blue;
+	} @else {
+		color: green;
+	}
+}
+
+@mixin gamma($delta) {
+	@if $delta == 1 {
+		color: red;
+	} @else if $delta == 2 {
+		color: blue;
+	} @else if $delta == 3 {
+		color: green;
+	}
+}
+
+@mixin epsilon($zeta) {
+	@if $zeta == 1 {
+		color: red;
+	} @else {
+		@if $zeta == 2 {
+			color: blue;
+		}
+		color: green;
+	}
+}
+
+@mixin eta($theta) {
+	@if $theta == 1 {
+		color: red;
+	} @else if /* x */ $theta == 2 {
+		color: blue;
+	}
+}
+
+@mixin iota($kappa) {
+	@if $kappa == 1 {
+		color: red;
+	} @else if /* y */ $kappa == 2 {
+		color: blue;
+	}
+}
+
+@mixin lambda($mu) {
+	@if $mu == 1 {
+		color: red;
+	} @else if /* z */ $mu == 2 {
+		color: blue;
+	}
+}
+
+@mixin nu($xi) {
+	@if $xi == 1 {
+		color: red;
+	} @else if /* u */ $xi == 2 {
+		color: blue;
+	}
+}
+
+@function omicron($pi) {
+	@return /* v */ 1;
+}

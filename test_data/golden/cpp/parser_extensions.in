@@ -1,0 +1,55 @@
+struct Alpha {
+	friend bool operator>= <>(Alpha, Alpha);
+	friend bool operator== <int>(Alpha, Alpha);
+};
+void beta(int  count...);
+void gamma(Alpha *alpha) { delete [] (alpha); alpha -> operator  double(); (*alpha).operator Box *(); }
+template<class T, template<class> class V = T :: template X> struct Delta;
+int epsilon __attribute__((aligned(4)))  = 1;
+void zeta() { if(int n={1}) k(); while(int (*fp)(foo_t *a)={h}) k(); }
+template<class R,class A>void theta(R (Alpha::*)(A));
+struct Iota{int (Alpha::*kappa)(int);int  Alpha::*lambda;};
+void mu(va_list  list) { p->*( m+1 ); n(va_arg(list,int)); connect(a,SIGNAL(beta(int))); }
+
+#define alpha(beta, gamma...) beta
+#define delta(gamma...) gamma
+void nu(){for(;int count={1};) break;}
+int  next=0xad;
+template<class Z>void unpack(Z z){auto [x,...y]=z;}
+int  finalValue=0xee;
+#if (A) and (B) or not (C)
+int B<C>::*direct;
+#endif
+int (A<B<C>>::*pointer)(int);
+void take(int A::*,R (A<B<C>>::*)(int),int ::A::*);
+const char *raw=R"0123456789abcdef(a)" ))0123456789abcdef";
+int *address=bitand  value;
+struct Host{~Host();};
+struct Peer{friend Host::~Host(void);};
+int apply(){int import=0;import+=1;return import;}
+int  later=1;
+using  Deep=int A<B<C>>::*;
+void reach(int A<B<C>, 2>::*,const int A<(1>2)>::*);
+int  last=2;
+struct Origin{};
+struct Derived:public
+#ifdef FEATURE
+virtual
+#endif
+Origin{};
+auto run=[](int count)__attribute__((always_inline)) mutable noexcept{};
+int after=4;
+static class Meter{int a;};
+extern "C" struct Handle;
+extern "C" enum Mode{Low,High};
+extern "C" namespace unit{int a;}
+extern "C" typedef int Size;
+extern "C" using Width=int;
+typedef struct Frame{int a;};
+int  tail=3;
+typedef const struct Fixed{int a;};
+typedef __attribute__((packed)) struct Packed{int a;};
+typedef struct Record{int a;} const;
+typedef volatile enum Status{Ready};
+typedef __declspec(align(8)) struct Aligned{int a;};
+int follow;

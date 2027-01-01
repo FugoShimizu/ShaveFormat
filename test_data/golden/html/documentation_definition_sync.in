@@ -1,0 +1,20 @@
+<script>
+/**
+ * Summary
+ * @param a Value
+ */
+function defaultClass(a = class A {}) {}
+</script>
+<script>
+function /** Header */ headerDoc(){return 1;}
+</script>
+
+<script>
+/** A */
+/** ========== X ========== */
+/** B
+ * @param b B value
+ * @param a A value
+ */
+function sectionDocs(a,b){return a+b;}
+</script>

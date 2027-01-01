@@ -1,0 +1,17 @@
+<?php
+$first = "alpha {$beta->gamma($delta) /* c */ } omega";
+
+$second = "alpha {$beta
+	->gamma($delta) /* c */ } epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon phi chi psi omega";
+
+$third =
+"alpha {$beta /* c */ } epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon phi chi psi omega epsilon zeta";
+
+$fourth = "alpha {$beta
+	/* c */ ->gamma($delta)} epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon phi chi psi omega";
+
+echo "epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon phi chi psi epsilon zeta eta thet {$beta
+	/* c */ ->gamma($delta)} omega";
+
+$fifth =
+"alpha {$beta /* c */ /* d */ } epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon phi chi psi omega epsilon zeta";

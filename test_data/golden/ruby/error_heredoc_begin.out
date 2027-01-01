@@ -1,0 +1,59 @@
+<<E then
+E
+
+z
+
+p <<A, 1.. # c
+  o
+A
+(2)
+
+p(3)
+
+x = <<A \
+  o
+A
++  "b"
+
+p(4)
+
+p(<<A \
+  o
+A
++  "b")
+
+p(5)
+
+x = <<A \
+  o
+A
+ \
++  "b"
+
+p(6)
+
+p(<<A + ("b") \
+  o
+A
+*  2)
+
+p <<A
+  o
+A
+
+p(7)
+
+p(<<A == begin end \
+  o
+A
+||  1)
+
+p(8)
+
+1..<<A..<<B
+first
+A
+second
+B
+
+p(9)

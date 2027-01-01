@@ -1,0 +1,20 @@
+/**
+ * マクロでない名前の呼出へ，記号だけの実引数を渡す
+ * @param a 左の値
+ * @param b 右の値
+ * @return 呼出の値
+ */
+int combined(int a, int b) {
+	// 呼出の値の返戻
+	return combine( a,==,b );
+}
+
+/**
+ * 後の関数を整える
+ * @param a 値
+ * @return 次の値
+ */
+int next(int a) {
+	// 次の値の返戻
+	return a+1;
+}

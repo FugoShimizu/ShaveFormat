@@ -1,0 +1,9 @@
+<?php
+if($a) {
+	foreach($jtems as $w):
+?>
+x
+<?php
+	endforeach;
+}
+	?>

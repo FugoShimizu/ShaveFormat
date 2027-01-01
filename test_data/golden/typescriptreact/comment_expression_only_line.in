@@ -1,0 +1,10 @@
+const A = () => (
+	<div>
+		{
+			// note
+		}
+		<span>x</span>
+	</div>
+);
+
+const B = <a>{/* */}</a>;

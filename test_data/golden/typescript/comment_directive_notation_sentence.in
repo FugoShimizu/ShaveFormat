@@ -1,0 +1,6 @@
+// Note. @ts-ignore here.
+const a: number = "s";
+/* first. @ts-expect-error second. */
+const b: number = 1;
+const c: number = 1; // Note. @ts-ignore here.
+const d: number = "s";

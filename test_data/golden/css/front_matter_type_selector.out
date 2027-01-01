@@ -1,0 +1,10 @@
+---
+title:   alpha
+---
+beta {
+	color: red;
+}
+
+gamma {
+	margin: 0;
+}

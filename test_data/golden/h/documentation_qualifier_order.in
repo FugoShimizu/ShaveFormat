@@ -1,0 +1,2 @@
+/// Doc a.
+extern uint32_t const os_tickfreq;

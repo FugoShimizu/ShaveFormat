@@ -1,0 +1,57 @@
+class Alpha {
+	int Load(int low) { return  low; }
+	bool Check(object item, int high) {
+		return item is not null
+	}
+	bool Save(object item) { return  Close( item ); }
+}
+
+class Beta {
+	int Load(int low) { return  low; }
+	bool Check(object item, int high) {
+		return item is Box or Empty
+	}
+	bool Save(object item) { return  Close( item ); }
+}
+
+class Gamma {
+	int Load(int low) { return  low; }
+	bool Check(object item, int high) {
+		return item is not Box
+	}
+	bool Save(object item) { return  Close( item ); }
+}
+
+class Delta {
+	int Load(int low) { return  low; }
+	bool Check(object item, int high) {
+		return item is 0 or (..high)
+	}
+	bool Save(object item) { return  Close( item ); }
+}
+
+class Epsilon {
+	int Load(int low) { return  low; }
+	bool Check(object item, int high) {
+		return item is not 1 + Limit
+	}
+	bool Save(object item) { return  Close( item ); }
+}
+
+class Zeta {
+	int Load(int low) { return  low; }
+	bool Check(object item, int high) {
+		return item is 0 or 1..Limit
+	}
+	bool Save(object item) { return  Close( item ); }
+}
+
+class Eta {
+	int Load(int low) { return  low; }
+	bool Check(object item, int high) {
+		return item is Box?
+	}
+	bool Save(object item) { return  Close( item ); }
+}
+
+class S { class T { a b c d } int g; int h; }

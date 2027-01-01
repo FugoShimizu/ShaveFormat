@@ -1,0 +1,57 @@
+class Box {
+	/**
+	 * <summary>腕の追加の条件の括弧を読む</summary>
+	 * <param name="a">照合する値</param>
+	 * <param name="b">先の条件</param>
+	 * <param name="c">次の条件</param>
+	 * <returns>腕の値</returns>
+	 */
+	int Alpha(object a, dynamic b, dynamic c) {
+		return a switch {
+			1 when (b ? c : b) => 1,
+			2 when (b = c) => 2,
+			3 when (b ?? c) => 3,
+			4 when (b || c) => 4,
+			5 when ((b ? c : b) || c) => 5,
+			6 when (b ?? from d in c select d) => 6,
+			_ => 0
+		};
+	}
+
+	/**
+	 * <summary>ラベルの追加の条件の括弧を読む</summary>
+	 * <param name="a">照合する値</param>
+	 * <param name="b">先の条件</param>
+	 * <param name="c">次の条件</param>
+	 * <returns>ラベルの番号</returns>
+	 */
+	int Beta(object a, dynamic b, dynamic c) {
+		switch(a) {
+		case 1 when (b ? c : b):
+			return 1;
+		case 2 when (b = c):
+			return 2;
+		case 3 when (b || c):
+			return 3;
+		}
+		return 0;
+	}
+
+	/**
+	 * <summary>型だけのパターンの後の条件を読む</summary>
+	 * <param name="a">照合する値</param>
+	 * <param name="b">追加の条件</param>
+	 * <returns>型の番号</returns>
+	 */
+	int Gamma(object a, bool b) {
+		switch(a) {
+		case int when(b):
+			return 1;
+		case string[] when b:
+			return 2;
+		case (int,string) when b:
+			return 3;
+		}
+		return a switch { long when(b)=>4, (int,int) when b=>5, _=>0 };
+	}
+}

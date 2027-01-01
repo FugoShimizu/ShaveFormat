@@ -1,0 +1,50 @@
+struct Alpha {
+	int a;
+	int b
+	// beta
+	;
+};
+
+namespace gamma {
+	class Delta {
+		int c;
+	}
+	// epsilon
+	;
+}
+
+#if ZETA
+int d;
+int e
+// eta
+;
+#endif
+
+auto h = [](int i) -> int {
+	j();
+	return i
+	// theta
+	;
+};
+
+int k(int l) {
+	return l;
+}
+
+int l = m
+// iota
+++;
+
+int n(int o) {
+	o
+	// kappa
+	++;
+	return o
+	// lambda
+	--;
+}
+
+template<typename T> requires (sizeof(T) > 1 && alignof(T) > 1 && Copyable<T> && Movable<T> && Swappable<T> && Comparable<T, T>) && // mu
+Printable<T> int p(T value);
+
+int q;

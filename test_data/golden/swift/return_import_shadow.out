@@ -1,0 +1,10 @@
+import func other.fatalError
+import class SomeModule.SomeClass
+
+/**
+ * 取込んだ呼出から戻る
+ */
+func ImportedFatalError() {
+	fatalError()
+	return
+}

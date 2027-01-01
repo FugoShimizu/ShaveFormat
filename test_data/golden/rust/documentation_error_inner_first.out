@@ -1,0 +1,10 @@
+fn f(count: i32) {
+	//! Alpha
+	a b;
+}
+
+fn g(count: i32) {
+	f(count);
+	//! Beta
+	a b;
+}

@@ -1,0 +1,27 @@
+/**
+ * d
+ * ## Note
+ * a
+ * @param n x
+ */
+// b
+fun f(n: Int) {}
+
+/** d
+        ## Note */
+// b
+fun g() {}
+
+/**
+ * d
+ *     ## Note
+ */
+// b
+fun h() {}
+
+class K {
+    /** d
+        ## Note */
+    // c
+    fun m() {}
+}

@@ -1,0 +1,38 @@
+Foo +a
+Foo +a, 3
+Foo +2
+A::Foo +\
+b
+c = Foo +a
+Foo + a
+Foo+a
+Foo +
+a
+A[b] +c
+"alpha" [1]
+@alpha [2]
+foo [3]
+after=3
+@alpha ::Beta
+@a \
+::PI
+last=4
+foo=[1]
+foo [0]
+endValue=5
+def names = Set.new %w[a b]
+result=(not (@m)::Beta)
+finalValue=6
+def fail_now = raise ::ArgumentError
+def call_it(x) = o.foo x,
+  1
+def log = puts "x"
+def named = foo a: 1
+def check = foo? a
+def recover = foo a rescue b
+def visit = foo a do
+ x
+end
+answer=@a ::B ::C
+known=(defined? (@m)::Zed)
+finish

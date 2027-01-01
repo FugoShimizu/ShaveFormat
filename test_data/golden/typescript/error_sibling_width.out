@@ -1,0 +1,8 @@
+const nested = call(
+	alphaValue, beta \ gamma,
+	inner(
+		deltaValue,
+		omegaValue,
+		sigmaValue
+	)
+);

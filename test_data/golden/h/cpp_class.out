@@ -1,0 +1,77 @@
+#pragma once
+
+class Point {
+public:
+
+	int x;
+	int y;
+// class close
+};
+
+class Line {
+	Point a;
+	Point b;
+};
+
+const char *alpha0 = R"(A
+"
+B)";
+
+const char *alpha1 = R"(A"B)";
+
+const char *alpha2 = R"tag(A
+"
+B)tag";
+
+const char *alpha3 = R"tag(A"B)tag";
+
+const char8_t *alpha4 = u8R"(A
+"
+B)";
+
+const char8_t *alpha5 = u8R"(A"B)";
+
+const char8_t *alpha6 = u8R"tag(A
+"
+B)tag";
+
+const char8_t *alpha7 = u8R"tag(A"B)tag";
+
+const char16_t *alpha8 = uR"(A
+"
+B)";
+
+const char16_t *alpha9 = uR"(A"B)";
+
+const char16_t *alpha10 = uR"tag(A
+"
+B)tag";
+
+const char16_t *alpha11 = uR"tag(A"B)tag";
+
+const char32_t *alpha12 = UR"(A
+"
+B)";
+
+const char32_t *alpha13 = UR"(A"B)";
+
+const char32_t *alpha14 = UR"tag(A
+"
+B)tag";
+
+const char32_t *alpha15 = UR"tag(A"B)tag";
+
+const wchar_t *alpha16 = LR"(A
+"
+B)";
+
+const wchar_t *alpha17 = LR"(A"B)";
+
+const wchar_t *alpha18 = LR"tag(A
+"
+B)tag";
+
+const wchar_t *alpha19 = LR"tag(A"B)tag";
+int length(const Line &l);
+
+# // Shared C++ // xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx

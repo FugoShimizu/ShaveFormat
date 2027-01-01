@@ -1,0 +1,16 @@
+/
+
+let alpha = 1
+
+/**
+ *
+ */
+func beta() {
+	gamma()
+	let delta = 2
+	return
+}
+
+let epsilon = 3
+
++

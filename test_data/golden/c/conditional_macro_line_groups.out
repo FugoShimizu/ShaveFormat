@@ -1,0 +1,15 @@
+#ifndef ALPHA
+ALPHA_ALIGN
+BETA_SECTION_CONSTDATA_L1
+
+#define COUNT 193
+
+#endif
+
+#if COUNT <= 120
+
+BETA_SECTION_CONSTDATA_L1
+
+#endif // gamma
+
+const int delta[] = {1};

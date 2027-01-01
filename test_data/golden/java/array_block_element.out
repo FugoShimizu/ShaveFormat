@@ -1,0 +1,7 @@
+class A {
+	B[] bs = {
+		new B() {
+			int a;
+		}
+	};
+}

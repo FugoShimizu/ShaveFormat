@@ -1,0 +1,30 @@
+#ifdef STYLE_CLASS
+
+FixStyle(wall/gran, FixWall)
+FixStyle((wall) / region, 0xffUL)
+
+#endif
+
+namespace styles {
+	Register(first-second, third)
+	Register(group/item.name)
+}
+
+class Holder {
+	Observe(count*size)
+
+public:
+
+	int total;
+};
+
+Register(first - second, third);
+
+Instantiate(
+	group/item,
+	Values(1,2),
+	[](const Info &info) {
+		int total = 1, other = 2; // note
+		return info.name;
+	}
+)

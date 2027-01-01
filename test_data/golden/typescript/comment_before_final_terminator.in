@@ -1,0 +1,17 @@
+class Alpha {
+	constructor() {
+		super()
+		// beta
+		;
+	}
+
+	gamma(): number {
+		return 1
+		// delta
+		;
+	}
+
+	epsilon(): number {
+		return 2;
+	}
+}

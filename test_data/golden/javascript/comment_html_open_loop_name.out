@@ -1,0 +1,3 @@
+for(name of await) f(name);
+
+x = a; // b

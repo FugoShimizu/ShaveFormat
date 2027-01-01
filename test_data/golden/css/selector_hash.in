@@ -1,0 +1,7 @@
+div#main, li#item.active, a #b { color: red; }
+.x { fill: url(#grad1); mask: url(#fade); background: #abcdef url(#fade); }
+b{x: 5 % 3}
+
+a:not(#cafe) { color: #cafe; }
+.x { @extend #cafe; }
+.gamma{background:url(#{$alpha});}

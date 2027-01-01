@@ -1,0 +1,11 @@
+int Read(int value);
+
+int Before() {
+	return Read((1));
+}
+
+import alpha;
+
+int After() {
+	return Read((2));
+}

@@ -1,0 +1,4 @@
+a{content:'{% trans 'b;c' %}';d:e}
+f{content:'{{ 'g}h' }}' '{% i 'j:k;l:m' %}';n:o}
+p{q:'{% r(';') %}' '{{ 's' + 't;u' }}'}
+@media v{w{content:"<%= x("y;z") %>"}}

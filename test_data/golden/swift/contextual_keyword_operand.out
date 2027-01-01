@@ -1,0 +1,292 @@
+let r = try await foo.bar.baz(from: x)
+let u = unsafe buffer[i]
+let v = try unsafe f()
+let w = await unsafe g()
+let s = (unsafe h()) ?? 0
+let c = copy u
+let x = unsafe (a, b)
+let y = unsafe [a]
+let z = unsafe a
+let n = unsafe(a)
+let m = unsafe[a]
+let k = x.unsafe(a)
+
+for e in unsafe items {
+	print(e)
+}
+
+/**
+ *
+ * - Parameter x:
+ * - Parameter a:
+ */
+func send(x: sending Data, a: isolated MyActor) {}
+
+let grid: [4 of Int] = [0, 0, 0, 0]
+let joined = try await unsafe f(a, b)
+
+/**
+ *
+ */
+func fixedArrays() {
+	let small: [4 of Int] = [0, 0, 0, 0], other: [4 of Int] = [1, 1, 1, 1]
+	print(small, other)
+	return
+}
+
+let alpha: () -> sending Box = make()
+let count: nonisolated(nonsending) () async -> Void = make()
+let next: Int -> Int = step
+
+/**
+ *
+ */
+func names() {
+	let first = unsafe.count, last = unsafe .count + 1
+	unsafe.load()
+	copy.count = 1
+	copy.load()
+	consume.load()
+	each.load(unsafe..<high, copy + 1, each!)
+	print(each == high, unsafe != low, copy / 2)
+	high = .await(1)
+	high = .try(count) + 1
+	high = .repeat(1)
+	print(.await, .try(1), !await ready())
+	yield += 1
+	yield.load()
+	yield[0] = 1
+	yield(count)
+	nonisolated = yield % 2
+	nonisolated.load()
+	final..<high
+	prefix(1)
+	weak = nil
+	nonisolated var total = 1
+	nonisolated final class Box {} // count
+	return
+}
+
+struct Pair {
+	lazy var low = 1
+	nonisolated package(set) var high = 2
+
+	var values: (Int, Int) {
+		_read {
+			yield (alpha, beta)
+		}
+	}
+
+	var area: Int {
+		nonmutating get {
+			return low
+		}
+		mutating set(total) { // count
+			low = total
+			return
+		}
+	}
+}
+
+final()
+prefix(1, 2)
+optional.load()
+macro()
+
+final class Container {}
+
+class Meter {
+	/**
+	 *
+	 */
+	class func reset() {}
+}
+
+let any = 1
+let some = 2
+let table = [any: some]
+
+struct Box {
+	var low: Int
+
+	var high: Int {
+		/**
+		 * 初期化
+		 */
+		init(initial) {
+			low = initial
+			return
+		}
+		get {
+			low
+		}
+	}
+
+	var raw: Int {
+		/**
+		 * 読取
+		 */
+		_read {
+			yield low
+		}
+	}
+}
+
+struct Total {
+	var low = 1
+
+	var whole: Int {
+		get {
+			low
+		}
+		_modify {
+			yield &low
+		}
+	}
+}
+
+let total = Total()
+let answer = -await(item)
+
+yield(item)
+yield[index]
+
+yield.value
+
+finish()
+
+let () = ()
+
+load(await: 1, self: 2)
+finish()
+
+lazy
+
+#/x/#
+
+finish()
+
+var a: Int {
+	get {
+		return beta
+	}
+	_modify {
+		yield &beta
+	}
+}
+
+finish()
+
+lazy;
+
+#if A
+#endif
+
+finish()
+
+do {
+	yield
+	-beta
+	yield
+	&beta
+	yield
+	beta
+	yield
+	[beta]
+	finish()
+}
+
+finish()
+
+var selected: Int {
+	_read {
+		yield .count
+	}
+}
+
+finish()
+
+var nested: Int {
+	_read {
+		/**
+		 *
+		 */
+		func inner() {
+			yield(1)
+			return
+		}
+		yield selected
+	}
+}
+
+finish()
+
+var opened: Int {
+	_read {
+		yield selected
+	}
+}
+
+finish()
+
+var noted: Int {
+	_read { // 値の読取
+		yield selected
+	}
+}
+
+finish()
+
+var passed: Int {
+	_read
+}
+
+finish()
+
+/**
+ *
+ */
+__consuming func close() {}
+
+/**
+ *
+ * - Parameter alpha:
+ * - Parameter beta:
+ */
+func swap(_ alpha: __owned Box, _ beta: __shared Box) {
+	use(alpha, beta)
+	return
+}
+
+finish()
+
+/**
+ *
+ */
+func load() async throws {
+	for try await item in items {
+		use(item)
+	}
+	for await item in items {
+		use(item)
+	}
+	return
+}
+
+finish()
+
+let hashes = ##/a/#b/##
+
+finish()
+
+let depth = unsafe *size
+
+print(unsafe ^^size)
+finish()
+
+let flags = (false: 1, b: 2)
+let branches = (if: 1, else: 2)
+
+f(nil: 1, yield: 2)
+f(yield: (yield: 1, nil: 2))
+finish()

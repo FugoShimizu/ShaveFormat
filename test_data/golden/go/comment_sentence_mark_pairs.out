@@ -1,0 +1,32 @@
+package p
+
+// f は対応の無い括弧と整えない空白を渡す
+func f() {
+	// 甲
+	// ……
+	// 次
+	g()
+	// 甲・
+	// Next
+	g()
+	// It is 5" long
+	// Next
+	// More
+	g()
+	// Read a)
+	// Next
+	g()
+	// Read [a)
+	// Next
+	// More
+	g()
+	// 甲① ("：
+	// 甲
+	// 次
+	g()
+	// 甲	！
+	g()
+	// 甲 ！
+	g()
+	return
+}

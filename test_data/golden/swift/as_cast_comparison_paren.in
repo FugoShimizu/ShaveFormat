@@ -1,0 +1,5 @@
+func alpha(_ value: Any, _ other: Any) -> Bool { return (value as! Int) >= (other as! Int) }
+let first=value as?/*c*/Int
+let second=value as!/*d*/Int
+let kind=(Int)
+.Type.self

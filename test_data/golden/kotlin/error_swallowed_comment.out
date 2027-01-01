@@ -1,0 +1,17 @@
+val alpha = beta?
+// gamma
+.delta  ?: epsilon
+
+val zeta = 1
+
+fun eta() {
+	theta?
+/* iota */
+.kappa  ?: lambda
+	mu(1)
+}
+
+fun nu() {
+	xi? . // omicron
+	pi(1)
+}

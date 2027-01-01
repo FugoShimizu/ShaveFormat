@@ -1,0 +1,5 @@
+<?php
+echo bin2hex(file_get_contents(__FILE__, false, null, __COMPILER_HALT_OFFSET__));
+if (false) { $o->__halt_compiler (); $o->/* a */__halt_compiler (); $o?->/**/__halt_compiler (); $__halt_compiler (); \a\__halt_compiler (); }
+__halt_compiler() // c
+;data // d

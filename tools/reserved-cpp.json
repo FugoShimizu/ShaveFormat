@@ -1,0 +1,7 @@
+{
+	"reserved": {
+		"global": [{"type": "STRING", "value": "namespace"}],
+		"attribute": [],
+		"statement": [{"type": "STRING", "value": "else"}, {"type": "STRING", "value": "namespace"}]
+	}
+}

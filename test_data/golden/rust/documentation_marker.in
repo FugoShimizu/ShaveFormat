@@ -1,0 +1,33 @@
+//! モジュールの説明．親に属する文書．
+
+/// 関数の説明．次の項目に属する文書．
+pub fn receive() {}
+
+//// 通常の説明．文書には変えない．
+///! 本文先頭の感嘆符．後続へ追加しない．
+pub fn marked() {}
+
+/// 出力先のパス。
+/// ２行目、です。
+fn f() {}
+
+// 普通の注記、です。
+fn g() {}
+
+struct Box;
+
+impl Box {
+	/** First. */
+	// Middle.
+	/** Last. */
+	fn f(x: i32) -> i32 { x }
+}
+
+const SIZE: Size = Size {
+	/// 幅
+	width: 1,
+	/// 高さ
+	height_long_name_to_expand_the_line: 2000000000,
+	depth_long_name_to_expand_the_line: 3000000,
+	other_long_name_to_expand_the_line: 4000000,
+};

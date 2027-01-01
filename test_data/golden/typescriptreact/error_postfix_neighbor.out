@@ -1,0 +1,19 @@
+count++ alpha;
+
+const alpha = <p  b=>c</p>;
+const beta = 2;
+
+export * from "first" /* same */ with {type: "json"};
+
+const between = 0;
+
+export * from "second" /* first
+ * second */ with { type: "json" };
+
+const after = 1;
+
+export {alpha} from "beta"
+
+with {};
+
+const last = 2;

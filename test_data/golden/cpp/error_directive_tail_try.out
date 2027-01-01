@@ -1,0 +1,8 @@
+void alpha() {
+	try # {
+		beta();
+	} catch(...) {
+		gamma();
+	}
+	delta();
+}

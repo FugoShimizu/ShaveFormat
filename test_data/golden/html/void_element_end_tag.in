@@ -1,0 +1,14 @@
+<html><head>
+<link rel="a" href="b"></link>
+<script src="c"></script>
+<script src="d"></script>
+</head><body>
+<div><input></input>text</div>
+<div><p>a</p><p>b</p><input></input>text</div>
+<div><p>a</p><p>b</p><input>text</input></div>
+<div>
+<img src="a"></img>
+<p>c</p>
+</div>
+<ul><li><p>a</p><p>b</p><br></br><li>c</ul>
+</body></html>

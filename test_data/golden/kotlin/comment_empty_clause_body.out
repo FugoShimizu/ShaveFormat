@@ -1,0 +1,33 @@
+/**
+ *
+ * @param x
+ * @param y
+ */
+fun f(x: Boolean, y: Boolean) {
+	if(x) a()
+	// 甲
+	else;
+	if(x) a()
+	// 乙
+	else;
+	if(x) {
+		a()
+		b()
+	// 丙
+	} else;
+	if(x) a()
+	else /* 丁 */ ;
+	if(x) a()
+	else; // 戊
+	b()
+	return
+}
+
+/**
+ *
+ */
+fun g() {
+	try {} catch(e: T) { /* x */ } finally { /* y */ }
+	next()
+	return
+}

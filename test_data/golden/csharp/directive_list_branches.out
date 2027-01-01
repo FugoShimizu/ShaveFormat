@@ -1,0 +1,410 @@
+enum Kind {
+	Alpha,
+	#if A
+	Beta,
+	#endif
+	#if B
+	Gamma,
+	Delta,
+	#else
+	Zeta,
+	#endif
+	Omega
+}
+
+[
+	Mark(
+		3,
+		#if A
+		depth: 4,
+		#endif
+		#if B
+		Size=5,
+		#endif
+		Name=6
+	)
+] class Box {
+	int Sum = Add(
+		alpha: 1,
+		#if A
+		beta: 2,
+		#endif
+		#if B
+		gamma: 3,
+		#endif
+		delta: 4
+	);
+
+	int Size = kind switch {
+		Kind.Alpha => 1,
+		#if A
+		Kind.Beta => 2,
+		#endif
+		#if B
+		Kind.Gamma => 3,
+		Kind.Delta => 4,
+		#else
+		Kind.Zeta => 5,
+		#endif
+		_ => 0
+	};
+}
+
+[
+	Mark(
+		3
+		#if A
+		,
+		4
+		#endif
+	)
+] class Crate {
+	int Sum = Add(
+		1
+		#if A
+		,
+		2,
+		3
+		#else
+		,
+		4
+		#endif
+	);
+}
+
+class Sample {
+	/**
+	 * <summary></summary>
+	 * <typeparam name="T">First</typeparam>
+	 * <typeparam name="U">Extra</typeparam>
+	 * <typeparam name="V">Alternative</typeparam>
+	 * <returns></returns>
+	 */
+	int Choose<
+		T
+		#if EXTRA
+		,
+		U
+		#else
+		,
+		V
+		#endif
+	>() {
+		return 1;
+	}
+
+	Pair<
+		int
+		#if EXTRA
+		,
+		long
+		#endif
+	> pair;
+
+	int next;
+}
+
+class Container {
+	class Inner<T>
+	#if X
+	where T: class
+	#endif
+	{
+		int y = 1;
+	}
+
+	class Derived<T>
+	#if X
+	: IB
+	#else
+	: IC
+	#endif
+	{}
+
+	/**
+	 * <summary></summary>
+	 * <param name="b"></param>
+	 * <param name="a"></param>
+	 */
+	void F(
+		int b
+		#if X
+		,
+		int a
+		#endif
+	) {
+		G();
+		return;
+	}
+
+	int next = 2;
+}
+
+class Following {
+	int value = 3;
+}
+
+class Options {
+	int value = F(
+		1
+		#if A
+		#if B
+		,
+		2
+		#endif
+		#elif C
+		,
+		3
+		#endif
+		,
+		4
+	);
+
+	/**
+	 * <summary></summary>
+	 * <returns></returns>
+	 */
+	int Get() =>
+	#if A
+	1;
+	#else
+	2;
+	#endif
+
+	/**
+	 * <summary></summary>
+	 */
+	void Pick() {
+		switch(value) {
+			#if A
+		case 1:
+			break;
+			#endif
+		default:
+			break;
+		}
+		return;
+	}
+
+	int next = 5;
+}
+
+class End {
+	int value = 6;
+}
+
+class Labels {
+	/**
+	 * <summary></summary>
+	 * <param name="first"></param>
+	 * <param name="rest"></param>
+	 */
+	public Labels(
+		[X] int first = 1
+		#if EXTRA
+		,
+		params int[] rest
+		#endif
+	) : base(first) {}
+
+	/**
+	 * <summary></summary>
+	 * <param name="key"></param>
+	 * <returns></returns>
+	 */
+	int Read(int key) {
+		switch(key) {
+			#if FIRST
+		case 1:
+			#else
+		case 2:
+			#endif
+			return 10;
+			#if LAST
+		default:
+			#else
+		case 3:
+			#endif
+			return 20;
+		case 4:
+			#if !LAST
+		default:
+			#endif
+			return 30;
+		}
+	}
+
+	int next = 7;
+}
+
+class FollowingLabels {
+	int value = 8;
+}
+
+enum Code {
+	A
+	#if X
+	,
+	B
+	#if Y
+	,
+	C
+	#endif
+	#else
+	,
+	D
+	#endif
+	,
+	E
+}
+
+[
+	Mark(
+		1
+		#if X
+		,
+		2
+		#endif
+		,
+		3
+	)
+] class Data {
+	int result = F(
+		1
+		#if X
+		,
+		2
+		#endif
+		#if Y
+		,
+		3
+		#endif
+		,
+		4
+	);
+
+	int value = x switch {
+		1 => 2
+		#if X
+		,
+		3 => 4
+		#endif
+		,
+		_ => 5
+	};
+
+	int[] first = {
+		1
+		#if X
+		,
+		2
+		#endif
+		,
+		3
+	};
+
+	int[] second = [
+		1
+		#if X
+		,
+		2
+		#endif
+		,
+		3
+	];
+
+	int next = 6;
+}
+
+class Tail {
+	int last = 7;
+}
+
+#if FLAG
+class First {
+#else
+class Second {
+#endif
+	int i;
+}
+
+class Outer {
+	#if FLAG
+	struct Left {
+	#elif OTHER
+	struct Middle {
+	#else
+	struct Right {
+	#endif
+		int member;
+	}
+
+	int next;
+}
+
+class Derived :
+#if FLAG
+LeftBase
+#else
+RightBase
+#endif
+{}
+
+class Limited<T> where T /* bound */ :
+#if FLAG
+Alpha
+#else
+Beta
+#endif
+{}
+
+class More<T> where T /* bound */ : Alpha
+#if FLAG
+,
+Beta
+#endif
+{}
+
+// after
+class FollowingBranches {
+	int b;
+}
+
+class Chain {
+	int value = source
+	#if FAST
+	.Read(1);
+	#else
+	.Read(2);
+	#endif
+
+	public int Value {
+		#if FAST
+		get
+		#else
+		internal get
+		#endif
+		{
+			return value;
+		}
+		set {
+			Save(value);
+			return;
+		}
+	}
+
+	int next;
+}
+
+class Continuation {
+	object item = source.Read()
+	#if FIRST
+	.Next(1);
+	#elif SECOND
+	/* keep */ ;
+	#else
+	;
+	#endif
+
+	int following;
+}

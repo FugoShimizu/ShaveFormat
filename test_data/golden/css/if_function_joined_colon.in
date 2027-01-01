@@ -1,0 +1,2 @@
+.alpha{width:if(style(--beta:1):1px;else:2px);color:if(media(width:1px) and (not style(--beta:gamma)):red;ELSE:blue);margin:if(supports(display:grid):if(style(--beta:1):zeta(1);else:calc(1px/2));else:-1px)}
+.alpha{width:if(media(min-width:700px) and supports(display:grid):var(--alpha-beta-gamma-delta-one);else :var(--alpha-beta-gamma-delta-two);)}

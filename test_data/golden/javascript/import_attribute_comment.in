@@ -1,0 +1,13 @@
+import a from "m"
+with /* c */ { type: "json" };
+import "n"
+/* d */ with /* e */ /* f */ {type:"json"};
+export { b } from "o"
+with // g
+{ type: "json" };
+export * from "p"
+with
+/* h */
+{ type: "json" };
+export { i } from "q"
+with /* j */(k) l();

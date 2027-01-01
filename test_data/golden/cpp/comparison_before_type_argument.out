@@ -1,0 +1,65 @@
+/**
+ *
+ */
+void alpha() {
+	bravo(charlie < delta, echo<golf>(hotel));
+	bravo(charlie < delta, static_cast<golf>(hotel), std::get<0>(india));
+	bravo(india->charlie < delta, echo<golf>(hotel), golf::charlie < delta, echo<golf>::hotel);
+	bravo(india.charlie < delta, echo<golf>(hotel), india[0].charlie < delta, echo<golf>(hotel));
+	bravo(india().charlie < delta, echo<golf>(hotel), (*india).charlie < delta, echo<golf>(hotel));
+	bravo(india() < delta, echo<golf>(hotel), india[0] < delta, echo<golf>(hotel));
+	bravo(india + charlie < delta, echo<golf>(hotel));
+	bravo(india->charlie < delta, golf::charlie < delta, echo<golf>(hotel));
+	bravo(india && india->charlie < delta && golf::charlie < delta, india->charlie < delta, echo<golf>(hotel));
+	bravo(charlie < delta, india < golf, echo<hotel>());
+	bravo(charlie < delta + 1, india, echo<golf>{hotel});
+	bravo(charlie<int, echo < golf>(hotel));
+	bravo(india->template charlie<delta, echo < golf>(hotel));
+	bravo(charlie<delta, (echo < golf)>(hotel));
+	india = charlie<delta, echo < golf>(hotel);
+	india = charlie < delta, static_cast<golf>(hotel);
+	int juliet[]{charlie < delta, echo<golf>(hotel)};
+	return;
+}
+
+/**
+ *
+ */
+void lima() {
+	india = charlie < delta, juliet = golf > (hotel, echo);
+	india = charlie < delta, juliet = golf > (hotel, echo);
+	india = charlie < delta, juliet += golf > (hotel, echo);
+	india = (charlie < delta), echo<golf>(hotel);
+	india = charlie < delta, echo<int>(hotel);
+	india = charlie < delta, static_cast<golf>(hotel);
+	bool mike = charlie < delta, november = echo<golf>(hotel);
+	return;
+}
+
+/**
+ *
+ * @param charlie
+ */
+template<int Echo> void kilo(int charlie) {
+	bravo(charlie < delta, echo<golf>{});
+	bravo(charlie < delta, india < golf, echo<hotel>());
+	bravo(charlie < delta, Echo < 4 > ::hotel);
+	bravo(india<delta, Echo < 4>(hotel));
+	return;
+}
+
+struct Golf;
+
+template<class Oscar> int papa(Oscar quebec);
+
+/**
+ *
+ */
+void romeo() {
+	bravo(charlie<Golf, echo < golf>(hotel));
+	bravo(papa<delta, echo < golf>(hotel));
+	india = charlie < delta, papa<golf>(hotel);
+	bool sierra = india->charlie < delta, tango = golf::charlie < delta, uniform = static_cast<golf>(hotel);
+	int victor[]{india->golf::charlie < delta, india->charlie < delta, echo<golf>(hotel)};
+	return;
+}

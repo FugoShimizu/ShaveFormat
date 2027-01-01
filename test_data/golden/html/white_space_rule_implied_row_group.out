@@ -1,0 +1,17 @@
+<style>
+	tbody {
+		white-space: pre;
+	}
+</style>
+<table>
+	<thead>
+		<tr>
+			<td>
+				<b>a</b>
+				<i>b</i>
+			</td>
+		</tr>
+	</thead>
+	<tr><td><b>c</b>
+<i>d</i></td></tr>
+</table>

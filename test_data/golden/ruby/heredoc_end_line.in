@@ -1,0 +1,62 @@
+def f(a)
+  b = <<~EOS
+	c
+	#{a}EOS
+EOS
+  d = <<EOS
+c\
+EOS
+\tEOS
+#\
+EOS
+EOS
+  e = <<'EOS'
+EOS 
+EOSEOS
+EOS
+  g = <<-EOS
+	c
+	EOS	x
+	EOS
+  return [b, d, e, g]
+end
+
+p <<A,\
+  o
+A
+  2
+p(<<~A, <<~B,\
+	o
+A
+	q
+B
+  2)
+p <<A if \
+  o
+A
+true
+if c
+  p <<A..
+  o
+A
+end
+j = <<EOS
+k\
+l #{<<EOT}\
+m
+EOT
+EOS
+n
+EOS
+o = <<-EOS
+	#{<<~EOT}#{<<-'EOU'} \
+	p
+EOT
+	q
+	EOU
+	EOS
+	r
+EOS
+h = <<~EOS
+	i
+EOS

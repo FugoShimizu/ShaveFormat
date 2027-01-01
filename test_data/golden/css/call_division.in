@@ -1,0 +1,1 @@
+.alpha{width:calc(var(--beta)/var(--gamma));background:url(a.png) var(--delta)/cover}

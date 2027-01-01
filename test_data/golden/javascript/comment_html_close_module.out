@@ -1,0 +1,11 @@
+export const k = 1;
+
+var a = (b
+--> c
+);
+
+f(d /*
+*/ --> e
+);
+
+g(1);

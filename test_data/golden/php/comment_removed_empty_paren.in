@@ -1,0 +1,14 @@
+<?php
+a();
+new B(// c
+);
+b(new B( /* e */ ), new B /* f */ ());
+b(new class( /* g */ ) {});
+b(#[B( /* h */ )] fn() => 1);
+b(die( /* i */ ));
+die(
+// j
+);
+exit( /* k */ );
+exit(// d
+);

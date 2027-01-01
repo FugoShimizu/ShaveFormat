@@ -1,0 +1,160 @@
+.alpha {
+	color: red;
+	.beta(gamma);
+	width: 1%;
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	color: red;
+	.beta(gamma);
+	width: 1px;
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	color: red;
+	.beta(gamma);
+	width: auto;
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	color: red;
+	.beta(  gamma  )
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	color: red;
+	.beta(  gamma  );
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	color: red;
+	.beta(  );
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	color: red;
+	.beta();
+	width: 1px;
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	color: red;
+	.beta(1px);
+	width: 1px;
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	color: red;
+	.beta;
+	width: 1px;
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	li {
+		color: red;
+		.beta(gamma);
+		width: 100%;
+	}
+	ul {
+		margin: 0;
+	}
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	li {
+		color: red;
+		.beta(gamma);
+		width: 100px;
+	}
+	ul {
+		margin: 0;
+	}
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	li {
+		color: red;
+		.beta();
+		width: 100%;
+	}
+	ul {
+		margin: 0;
+	}
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	li {
+		color: red;
+		.beta(  gamma  );
+	}
+	ul {
+		margin: 0;
+	}
+}
+
+.delta {
+	color: red;
+}
+
+.alpha {
+	li {
+		color: red;
+		.beta(1px,2px);
+		color: red;
+	}
+	ul {
+		margin: 0;
+	}
+}
+
+.delta {
+	color: red;
+}

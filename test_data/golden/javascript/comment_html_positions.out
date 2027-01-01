@@ -1,0 +1,28 @@
+var count = 1; // it's `one
+// alpha
+var total = count + 2;
+
+call(count, total); // beta // theta
+
+if(count) call(count); // total
+
+/**
+ *
+ * @param a
+ * @return
+ */
+function Sum(a) { // gamma
+	return a;
+}
+
+call("<!-- a", "--> b", `<!-- c --> d`, /<!--/);
+
+while(count-- > 0) call(count);
+
+/**
+ * delta
+ * @return
+ */
+function Get() {
+	return 1;
+}

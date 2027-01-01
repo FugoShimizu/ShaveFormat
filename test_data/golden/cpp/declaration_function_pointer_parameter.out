@@ -1,0 +1,25 @@
+typedef int alpha_t;
+
+void (Alpha::*beta)() = 0;
+gamma_t delta(gamma_t (*callback)());
+std::string epsilon(std::string (*callback)() = 0, gamma_t *zeta);
+gamma_t eta(gamma_t (*callback)(), int theta);
+void iota(gamma_t *(*callback)(), void (Alpha::*sent)());
+alpha_t kappa(alpha_t (*callback)(), alpha_t *lambda);
+Box mu(alpha_t(*nu)(3));
+alpha_t xi((alpha_t(*omicron)()));
+int (*pi)(rho_t (*sigma)()) = 0;
+int (*tau)(rho_t);
+rho_t zeta(rho_t (&eta)());
+rho_t theta(rho_t (*iota[2])());
+alpha_t (*upsilon)(alpha_t (*phi)());
+alpha_t chi(alpha_t (__stdcall *psi)());
+
+/**
+ *
+ */
+void omega() {
+	rho_t *beta(rho_t (Alpha::*gamma)());
+	alpha_t *delta(alpha_t (*epsilon)());
+	return;
+}

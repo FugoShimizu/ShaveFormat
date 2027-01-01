@@ -1,0 +1,31 @@
+/**
+ * 送出する処理
+ */
+class Stopper {
+	/**
+	 * 送出する
+	 */
+	fail(): never {
+		throw new Error("a");
+	}
+}
+
+/**
+ * 条件付で代入した対象の，戻らないメソッドを呼び出す
+ * @param isReady 代入するか
+ */
+function alpha(isReady: boolean): void {
+	let owner = new Stopper;
+	if(isReady) owner = new Stopper;
+	owner.fail();
+}
+
+/**
+ * 条件付で代入した対象の，契約の無い名前のメソッドを呼び出す
+ * @param isReady 代入するか
+ */
+function beta(isReady: boolean): void {
+	let owner = new Stopper;
+	if(isReady) owner = new Stopper;
+	owner.run();
+}

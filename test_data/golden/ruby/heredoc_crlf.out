@@ -1,0 +1,17 @@
+alpha = [<<~A, <<~B]
+	beta
+A
+	gamma
+B
+
+beta = [<<~A, "gamma
+	delta
+A
+epsilon"]
+
+gamma = <<~A
+	#{<<~B}
+		beta
+	B
+	delta
+A

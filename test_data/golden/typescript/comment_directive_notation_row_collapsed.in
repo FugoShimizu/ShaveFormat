@@ -1,0 +1,8 @@
+declare function y(n: number): void;
+declare function z(): void;
+declare const x: boolean;
+if (x) {
+	// @ts-ignore
+	y("s");
+} else z();
+y("real bug");

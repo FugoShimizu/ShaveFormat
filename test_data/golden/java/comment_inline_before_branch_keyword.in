@@ -1,0 +1,14 @@
+class A {
+	void branch(boolean x) {
+		if(x) a(); /* alpha */ else c();
+		if(x) a(); /* beta */ else;
+		if(x) ; /* gamma */ else c();
+		if(x) { a(); } /* delta */ else { c(); d(); }
+		if(x) { a(); b(); } /* epsilon */ else c();
+	}
+
+	void repeat(boolean x) {
+		do a(); /* zeta */ while(x);
+		do { a(); b(); } /* eta */ while(x);
+	}
+}

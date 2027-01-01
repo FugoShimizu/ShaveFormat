@@ -1,0 +1,22 @@
+struct Alpha{
+#ifdef X
+Alpha(){x=1;};
+#else
+Alpha(){x=2;};
+#endif
+int b=1;
+};
+struct Beta{
+#if X
+#if Y
+Beta(){x=1;};
+#elif Z
+Beta(){x=2;};
+#endif
+#endif
+};
+template<class T> struct Gamma{
+#ifdef X
+Gamma(){x=1;};
+#endif
+};

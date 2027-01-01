@@ -1,0 +1,4 @@
+<a title='<%= 'a>b'   + n %>'>k</a>
+<a title='<%-- it's   ok --%>'>k</a>
+<a title="u <%= f("x",  "y") %> v">k</a>
+<p>z</p>

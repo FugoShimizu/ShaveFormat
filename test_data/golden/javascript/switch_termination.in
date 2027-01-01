@@ -1,0 +1,13 @@
+/**
+ * 全分岐から終了する
+ * @param code 分岐値
+ */
+function all(code){switch(code){case 0:return;default:return;}}
+
+/**
+ * 全分岐終端後の返戻を検査する
+ * @param code 分岐値
+ */
+function allTail(code){switch(code){case 0:return;default:return;}
+// 終了
+return;}

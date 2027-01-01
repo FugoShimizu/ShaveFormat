@@ -1,0 +1,2 @@
+val aa: Int = bbbbbbbb ?: ccccccccc
+val bb: Int = cccc ?: dddd ?: eeee ?: ffffff

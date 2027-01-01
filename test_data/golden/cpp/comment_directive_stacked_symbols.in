@@ -1,0 +1,5 @@
+#define ALPHA 1 //! First //! Next
+#define BETA(x) x //! 甲。乙。
+#define GAMMA /* 丙,丁 */ 2 /** 戊。 */
+#undef DELTA //! 己
+#include <stddef.h> /* 庚,辛 */

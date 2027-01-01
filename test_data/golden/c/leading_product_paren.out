@@ -1,0 +1,78 @@
+/**
+ *
+ */
+void alder() {
+	(b * c) = 1;
+	return;
+}
+
+/**
+ *
+ */
+void birch() {
+	(b & c) = 1;
+	return;
+}
+
+/**
+ *
+ */
+void cedar() {
+	(b * *c) = 1;
+	return;
+}
+
+/**
+ *
+ */
+void elder() {
+	(b * c);
+	return;
+}
+
+/**
+ *
+ */
+void hazel() {
+	(b * c), d = 1;
+	return;
+}
+
+/**
+ *
+ */
+void holly() {
+	for((b * c) = 1;;) {}
+}
+
+/**
+ *
+ */
+void larch() {
+	b * c += 1;
+	return;
+}
+
+/**
+ *
+ */
+void maple() {
+	b * c * d, e = 1;
+	return;
+}
+
+/**
+ *
+ */
+void rowan() {
+	b * 3 = 1;
+	return;
+}
+
+/**
+ *
+ */
+void aspen() {
+	if(b * c) {}
+	return;
+}

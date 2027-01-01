@@ -1,0 +1,27 @@
+import _thread
+import os
+import sys
+
+from typing import assert_never
+
+def alpha(path, values):
+	os.execv(path, values)
+
+def beta(value):
+	assert_never(value)
+
+def gamma():
+	_thread.exit()
+
+def delta():
+	try:
+		_thread.exit()
+	except SystemExit:
+		print("x")
+	return
+
+def epsilon() -> None:
+	"""
+	括弧で囲んだ標準の終端を呼び出す
+	"""
+	sys.exit(1)

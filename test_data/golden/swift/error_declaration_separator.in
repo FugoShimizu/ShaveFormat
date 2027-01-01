@@ -1,0 +1,9 @@
+func alpha() { beta(; } ; gamma( 1 )
+
+func delta() { epsilon(; } 
+  ;
+zeta( 2 )
+
+func eta() {
+func theta() { iota(; } ; kappa( 3 )
+}

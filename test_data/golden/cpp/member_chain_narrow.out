@@ -1,0 +1,65 @@
+int x = FirstNamespaceWithANameLongEnoughToRequireWrapping
+::SecondNamespaceWithANameLongEnoughToRequireWrapping::value;
+
+using T = FirstNamespaceWithANameLongEnoughToRequireWrapping
+::SecondNamespaceWithANameLongEnoughToRequireWrapping::Type;
+
+auto call = FirstNamespaceWithANameLongEnoughToRequireWrapping
+::SecondNamespaceWithANameLongEnoughToRequireWrapping::make();
+
+int FirstNamespaceWithANameLongEnoughToRequireWrapping
+::SecondNamespaceWithANameLongEnoughToRequireWrapping::*member;
+
+auto z = FirstNamespaceWithANameLongEnoughToRequireWrapping
+::SecondNamespaceWithANameLongEnoughToRequireWrapping
+::template make<int>();
+
+/**
+ * 何もしない
+ */
+void FirstNamespaceWithANameLongEnoughToRequireWrapping
+::SecondNamespaceWithANameLongEnoughToRequireWrapping::run() {}
+
+int a = ::FirstNamespaceWithANameLongEnoughToRequireWrapping
+::SecondNamespaceWithANameLongEnoughToRequireWrapping::value;
+
+auto address =
+&FirstNamespaceWithANameLongEnoughToRequireWrapping
+::SecondNamespaceWithANameLongEnoughToRequireWrapping::value;
+
+void consume(
+	FirstNamespaceWithANameLongEnoughToRequireWrapping
+	::SecondNamespaceWithANameLongEnoughToRequireWrapping::Type x
+); // 修飾した型を取る
+
+const Store::Pair<FirstArgumentType, SecondArgumentType> exact =
+BuildPairForArguments();
+
+const Catalog
+::Pair<FirstArgumentType, SecondArgumentType> split =
+BuildPairForArguments();
+
+/**
+ * 絶対修飾の呼出を使う
+ */
+void absolute_calls() {
+	if(ready) ::notify();
+	for(int i = 0; i < n; ++i) ::notify();
+	return;
+}
+
+FirstNamespaceWithANameLongEnoughToRequireWrapping::
+Other::Type leading = make();
+
+struct Shelf {
+	FirstNamespaceWithANameLongEnoughToRequireWrapping::
+	Other::Type leading;
+};
+
+/**
+ * 棚を作る
+ */
+FirstNamespaceWithANameLongEnoughToRequireWrapping::
+Other::Shelf::Shelf() {}
+
+int closing;

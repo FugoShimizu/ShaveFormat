@@ -1,0 +1,44 @@
+const child = <div>{(e: number) => {
+  const c: number = 1; // child
+  f(c);
+}}</div>;
+
+const attribute = <input onBlur={(e: number) => {
+  const c: number = 1; // attribute
+  f(c);
+}} />;
+
+const nested = (
+  <div>
+    {x && ((e: number) => {
+      const c: number = 1; // nested
+      f(c);
+    })}
+  </div>
+);
+
+const header = <div>{(e: number) => {
+  if (x) { // header
+    f(c);
+    g(c);
+  }
+}}</div>;
+
+const member = <div>{class {
+  x: number = 1; // member
+  y: number = 2;
+}}</div>;
+
+const call = <div>{ffffffffffffffffffffffffffffff(
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, // argument
+  bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb,
+  cccccccccccccccccccccccccccccccc
+)}</div>;
+
+const joined = <div>{f(a, // joined
+  b)}</div>;
+
+f((e: number) => {
+  const c: number = 1; // outside
+  g(c);
+});

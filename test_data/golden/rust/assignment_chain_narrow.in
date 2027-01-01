@@ -1,0 +1,4 @@
+fn f() {
+	aaaa = bbbb = cccc = dddd = eeee;
+	aa += bb = cccccc = dddddd;
+}

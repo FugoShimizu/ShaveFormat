@@ -1,0 +1,15 @@
+function block() {
+	/** 外 */
+	{
+		class Box {}
+		use(Box);
+	}
+}
+/** @returns　い */
+function value(){return 1;}
+after();
+/** @param x : abc */
+a();
+after();
+if(a) function local(){}
+after();

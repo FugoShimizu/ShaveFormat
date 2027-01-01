@@ -1,0 +1,27 @@
+<body>
+	<p>alpha</p>
+	<pre>
+			<img
+				src="https://example.com/assets/images/beta/beta-large-illustration.png"
+				alt="gamma gamma gamma gamma gamma gamma gamma gamma gamma"
+			>
+  <b><script>
+	delta();
+</script></b>
+  	 	<b><script>
+			nu();
+		</script></b>
+epsilon
+		zeta<img
+			src="https://example.com/assets/images/beta/beta-large-illustration.png"
+			alt="gamma gamma gamma gamma gamma gamma gamma gamma gamma"
+		>
+</pre>
+	<p>
+		eta
+		<span>theta {% if iota
+			kappa %} lambda</span><script>
+			mu();
+		</script>
+	</p>
+</body>

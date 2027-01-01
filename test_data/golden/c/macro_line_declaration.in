@@ -1,0 +1,16 @@
+END_SCOPE
+Kind value;
+
+END_SCOPE
+Kind n = 5;
+
+END_SCOPE
+Kind *next;
+
+int  twice(int count) { return count*2; }
+
+END_SCOPE /* 範囲の
+終わり */ unsigned  length;
+
+END_SCOPE /* 範囲の
+終わり */ int total;

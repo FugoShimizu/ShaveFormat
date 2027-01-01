@@ -1,0 +1,10 @@
+/**
+ *
+ */
+func f() {
+	if a {
+		g( /* x */ 1)
+		while b { /* c */ }
+	}
+	return
+}

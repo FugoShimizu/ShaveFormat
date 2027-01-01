@@ -1,0 +1,29 @@
+/**
+ *
+ */
+function F() {
+	var limit = 10, count = total <!--limit // the max
+	f(count);
+	return;
+}
+
+/**
+ *
+ */
+function G() {
+	const p = 1; // q
+	let r = a <!--b, c
+	g(r);
+	return;
+}
+
+x = a <!--b // k
+h();
+a <!--b;
+h();
+k <!-- c +
+a; // m
+h();
+k <!-- c +
+a <!-- b // m
+h();

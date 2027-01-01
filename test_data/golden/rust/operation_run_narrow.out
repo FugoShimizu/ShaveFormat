@@ -1,0 +1,9 @@
+trait A:
+Aaaaaa + Bbbbbb +
+Cccccc + Dddddd {}
+
+struct B<
+	T:
+	Aaa + Bbb + Ccc +
+	Ddd
+>(T);

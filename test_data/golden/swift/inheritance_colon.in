@@ -1,0 +1,24 @@
+protocol Root{}
+protocol Derived:Root{}
+protocol ObjectOnly:AnyObject,Derived{}
+protocol Box{associatedtype Item:Equatable}
+class Base{}
+class Child:Base,ObjectOnly{}
+struct Value:Derived{}
+enum Choice:Int,Root{case first=1}
+extension Value:Equatable{}
+/// a と b を比較し，一致する場合に真を返す．
+func same<T:Equatable>(_ a:T,_ b:T)->Bool{return a==b}
+/// a と b を比較し，一致する場合に真を返す．
+func matches<T>(_ a:T,_ b:T)->Bool where T:Equatable{return a==b}
+protocol Cell{associatedtype Item:Root & ~Copyable}
+func take<T:Root & ~Copyable,U>(_ a:T,_ b:U)where U:Root & (~Copyable){}
+typealias Held=Root & ~Copyable & Derived
+let held:(any Root & ~Copyable)?=nil
+let value=(any Sendable)?.none
+let values=[(any P)?.none]
+let member=(any P)!.name
+let nested=(any P)??.none
+
+protocol Combined{associatedtype T:A,B,C
+associatedtype U:A,B = D where U.X == E}

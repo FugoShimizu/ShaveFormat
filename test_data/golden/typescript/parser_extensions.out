@@ -1,0 +1,106 @@
+g(a && (b || c! > d));
+g(a ?? (b || c!.d));
+g((a || b as T) && c);
+g((a || b satisfies T) && c);
+g(await (a as T));
+g((await f<T>(a)).b);
+g(<T>a < b);
+g(<T>(a < b));
+g(-f<T>(a));
+g(-f<T>(a) * b);
+g(a + f<T>`b`);
+g(f`\unicode \x`);
+
+type A = import("a").B[];
+type B = readonly import("a").C["d"][];
+type C = keyof import("a").D<E>;
+type D = import("a")<E>;
+
+interface N {a?: B, in2?: C, in?: D}
+interface O {get in2(): B, set e(f: B)}
+
+@(a ?? b)
+class L {
+	static accessor c = 1;
+}
+
+abstract class M extends L {
+	protected abstract override readonly d: C;
+}
+
+let p = a;
+
+in2 = b;
+c = a in b;
+
+type E = [...import("a").B];
+type F = import("a").B<T>;
+
+interface P<in T, out U, in out V> {}
+
+class Q<in out> {}
+
+interface R {a: string, <T>(x: T): T, b(): B, (x: number): void}
+
+d = new a < b || c > d;
+
+if(a) {
+M:
+	b;
+} else c();
+
+e = () => {
+M:
+	a;
+};
+
+do {
+M:
+	b;
+} while(c);
+
+e = {M: a};
+
+type G = out.B;
+
+interface S<in T, out out> {}
+
+f<out.B>(a);
+h = b as T;
+c;
+
+@a.b<T>(1) class DecoratedGeneric {}
+@(a[0]) class DecoratedIndex {}
+@(a?.b) class DecoratedOptional {}
+@(a!) class DecoratedAssertion {}
+@(a?.()) class DecoratedOptionalCall {}
+
+class DecoratedParams {
+	/**
+	 *
+	 * @param p1
+	 * @param p2
+	 */
+	constructor(@a p1: A, @(a[0]) p2: A) {}
+}
+
+class DecoratedNames {
+	#n;
+
+	/**
+	 *
+	 */
+	@a.#n
+	m1() {}
+
+	/**
+	 *
+	 */
+	@a.#n
+	m2() {}
+}
+
+m = a ? .5 : b;
+n = j<K>?.(l);
+
+export default abstract class {}

@@ -1,0 +1,12 @@
+<?php if($alpha) { ?>
+<p>beta</p>
+<?php
+	$gamma = 1;
+	) ?>
+<p>delta</p>
+<?php
+	$epsilon = 2;
+	$zeta = 3;
+	?>
+<p>eta</p>
+<?php } ?>

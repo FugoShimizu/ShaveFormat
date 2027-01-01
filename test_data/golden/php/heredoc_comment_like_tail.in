@@ -1,0 +1,14 @@
+<?php
+$alpha = <<<EOT
+beta
+# gamma
+EOT;
+$count = <<<EOT
+server { name {$beta}; }
+// gamma
+/* total */
+EOT;
+send(<<<"EOT"
+    {$beta->gamma}
+    #
+    EOT);

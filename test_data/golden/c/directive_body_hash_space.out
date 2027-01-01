@@ -1,0 +1,20 @@
+#define ALPHA(x) # x
+#define BETA(x) # x
+#define GAMMA(x) # x
+#define DELTA(x) # x + 1
+#define EPSILON(x) # x + 1
+#define ZETA(xyz) # xyz;
+#define ETA(x) # /* KC */ x + 1
+#define THETA(x) # x // KC
+#define IOTA(x) # x // KC
+#define KAPPA(x) # x
+#define LAMBDA(x) # x + 1
+#define MU(x) 1 + # x
+#define NU(x) f(# x, # x)
+#define XI(a, b) # a ## b
+#define OMICRON(a, b) a ## b
+#define PI(a, b) a## b
+#define RHO(x) %: x + 1
+#define SIGMA(x) # x
+
+#pragma # x + 1

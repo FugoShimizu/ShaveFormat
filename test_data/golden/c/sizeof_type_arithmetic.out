@@ -1,0 +1,6 @@
+int last = sizeof(int) - 1;
+int next = sizeof(struct Box) + 1;
+int step = sizeof(char *) - 1;
+int rest = sizeof(int) - last;
+int cast = sizeof((int)-1);
+int align = _Alignof(int) - 1;

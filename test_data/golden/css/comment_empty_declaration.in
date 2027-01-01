@@ -1,0 +1,2 @@
+.alpha { color: red; /* beta */ ; }
+.gamma { color: red; /* delta */ ; top: 0; }

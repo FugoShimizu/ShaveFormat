@@ -1,0 +1,14 @@
+void alder() { (b * c) = 1; }
+void birch() { (b & c) = 1; }
+void cedar() { (b * *c) = 1; }
+void elder() { (b * c); }
+void hazel() { (b * c), d = 1; }
+void holly() { for((b * c) = 1;;) {} }
+void larch() { (b * c) += 1; }
+void maple() { (b * c * d), e = 1; }
+void rowan() { (b * 3) = 1; }
+void aspen() { if((b * c)) {} }
+void linden() { (b && c) = 1; }
+void willow() { if((b * c) = 1) {} }
+void poplar() { while((b * c) = d) e(); }
+void walnut() { if((b * c); d) {} }

@@ -1,0 +1,9 @@
+package a
+
+// f
+func f() {
+	a = ++b
+	c = &&d
+	e = -(-g)
+	return
+}

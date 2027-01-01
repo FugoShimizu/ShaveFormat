@@ -1,0 +1,19 @@
+#define marked int other=1;
+
+marked int first,second;
+const marked int third,fourth;
+const beta(count) int seventh,eighth;
+static int ninth,tenth;
+const int eleventh=1,twelfth=2;
+
+/**
+ * 値の宣言関数
+ */
+void declared(){
+	marked int first,second;
+	beta int third;
+	beta int fourth;
+	static int fifth;
+	static int sixth;
+	return;
+}

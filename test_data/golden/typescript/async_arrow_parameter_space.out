@@ -1,0 +1,18 @@
+const f = async (a, b) => a + b;
+const g = async <T>(x: T) => x;
+
+/**
+ *
+ * @param undefined
+ * @return
+ */
+function bind(undefined) {
+	return undefined;
+}
+
+undefined:
+while(active) break undefined;
+
+const identity = undefined => undefined;
+
+finish();

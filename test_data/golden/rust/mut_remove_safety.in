@@ -1,0 +1,178 @@
+/// 可変性判定
+fn main() {
+	let mut tuple_value: i32 = 0;
+	(tuple_value,) = (1,);
+	let mut borrowed: i32 = 0;
+	let ref mut borrowed_ref: i32 = borrowed;
+	*borrowed_ref = 1;
+	let mut matched: i32 = 0;
+	match matched {
+		ref mut matched_ref => *matched_ref = 1
+	}
+	let mut conditional: i32 = 0;
+	if let ref mut conditional_ref = conditional {
+		*conditional_ref = 1;
+	}
+	let mut index: usize = 0;
+	let mut values: [i32; 1] = [0];
+	values[index] = 1;
+	let _ = index;
+	let mut outer: i32 = 0;
+	match outer {
+		_ => {
+			let mut inner: i32 = 0;
+			let ref mut inner_ref: i32 = inner;
+			*inner_ref = 1;
+		}
+	}
+	let _ = outer;
+	let mut shared_tuple: (i32,) = (1,);
+	let ref whole @(mut part,): (i32,) = shared_tuple;
+	part += 1;
+	let _ = (whole, part);
+	let mut raw_value: i32 = 0;
+	r#raw_value = 1;
+	let mut r#reverse: i32 = 0;
+	reverse = 1;
+	let seed: i32 = 1;
+	let mut captured @ _: i32 = seed;
+	let _ = captured;
+	let mut removable: i32 = 0;
+	let _ = removable;
+}
+
+macro_rules! change {
+	($value:ident) => {
+		$value = 1
+	};
+}
+
+/// マクロ判定
+#[rewrite]
+fn attributed() {
+	let mut attribute_value: i32 = 0;
+	let _ = attribute_value;
+}
+
+/// マクロ判定
+fn main() {
+	let mut macro_value: i32 = 0;
+	change!(macro_value);
+	let mut nested_value: i32 = 0;
+	{
+		change!(nested_value);
+	}
+	let mut stringified: &str = stringify!(abc);
+	let _ = stringified;
+	let mut untouched: i32 = 0;
+	let _ = untouched;
+}
+
+/// 識別子判定
+fn main() {
+	let mut K: i32 = 0;
+	K = 1;
+	let mut untouched: i32 = 0;
+	let _ = untouched;
+}
+
+fn make() -> impl FnMut() { let mut n = 0; move || { n += 1; println!("{}", n); } }
+fn main() { let mut f = make(); f(); (f)(); let mut v = Vec::new(); v.extend::<[i32;1]>([1]); println!("{:?}", v); }
+
+fn tuple_bindings() { let (mut x, mut y) = (1, 2); x = 3; let _ = (x, y); }
+fn tuple_writes() { let (mut x, mut y) = (1, 2); x = 3; y = 4; let _ = (x, y); }
+
+fn captured_tuple() { let (mut whole @ (mut x, mut y), mut z) = ((1, 2), 3); x = 4; let _ = (whole, x, y, z); }
+
+fn borrowed_tuple() { let ref whole @ (mut part,) = (1,); let _ = (whole, part); }
+
+fn f() -> i32 {
+	let mut r#x = 1;
+	x = 2;
+	let mut y = 3;
+	x + r#y
+}
+
+#[allow::rewrite]
+fn attribute_allow_relative()->i32{let mut x:i32=1;x}
+
+#[allow::tools::rewrite]
+fn attribute_allow_nested()->i32{let mut x:i32=1;x}
+
+#[::allow::rewrite]
+fn attribute_allow_absolute()->i32{let mut x:i32=1;x}
+
+#[cold::rewrite]
+fn attribute_cold_relative()->i32{let mut x:i32=1;x}
+
+#[cold::tools::rewrite]
+fn attribute_cold_nested()->i32{let mut x:i32=1;x}
+
+#[::cold::rewrite]
+fn attribute_cold_absolute()->i32{let mut x:i32=1;x}
+
+#[deny::rewrite]
+fn attribute_deny_relative()->i32{let mut x:i32=1;x}
+
+#[deny::tools::rewrite]
+fn attribute_deny_nested()->i32{let mut x:i32=1;x}
+
+#[::deny::rewrite]
+fn attribute_deny_absolute()->i32{let mut x:i32=1;x}
+
+#[deprecated::rewrite]
+fn attribute_deprecated_relative()->i32{let mut x:i32=1;x}
+
+#[deprecated::tools::rewrite]
+fn attribute_deprecated_nested()->i32{let mut x:i32=1;x}
+
+#[::deprecated::rewrite]
+fn attribute_deprecated_absolute()->i32{let mut x:i32=1;x}
+
+#[doc::rewrite]
+fn attribute_doc_relative()->i32{let mut x:i32=1;x}
+
+#[doc::tools::rewrite]
+fn attribute_doc_nested()->i32{let mut x:i32=1;x}
+
+#[::doc::rewrite]
+fn attribute_doc_absolute()->i32{let mut x:i32=1;x}
+
+#[forbid::rewrite]
+fn attribute_forbid_relative()->i32{let mut x:i32=1;x}
+
+#[forbid::tools::rewrite]
+fn attribute_forbid_nested()->i32{let mut x:i32=1;x}
+
+#[::forbid::rewrite]
+fn attribute_forbid_absolute()->i32{let mut x:i32=1;x}
+
+#[inline::rewrite]
+fn attribute_inline_relative()->i32{let mut x:i32=1;x}
+
+#[inline::tools::rewrite]
+fn attribute_inline_nested()->i32{let mut x:i32=1;x}
+
+#[::inline::rewrite]
+fn attribute_inline_absolute()->i32{let mut x:i32=1;x}
+
+#[must_use::rewrite]
+fn attribute_must_use_relative()->i32{let mut x:i32=1;x}
+
+#[must_use::tools::rewrite]
+fn attribute_must_use_nested()->i32{let mut x:i32=1;x}
+
+#[::must_use::rewrite]
+fn attribute_must_use_absolute()->i32{let mut x:i32=1;x}
+
+#[warn::rewrite]
+fn attribute_warn_relative()->i32{let mut x:i32=1;x}
+
+#[warn::tools::rewrite]
+fn attribute_warn_nested()->i32{let mut x:i32=1;x}
+
+#[::warn::rewrite]
+fn attribute_warn_absolute()->i32{let mut x:i32=1;x}
+
+#[allow(unused)]
+fn attribute_standard()->i32{let mut x:i32=1;x}

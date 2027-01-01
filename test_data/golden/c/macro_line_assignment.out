@@ -1,0 +1,46 @@
+#include "trace.h"
+
+/**
+ * 更新
+ * @param total 合計
+ * @param values 値
+ */
+void run(int total, int *values) {
+	if(total) {
+		LOG("begin")
+		*values = 1;
+	}
+	LOG("update") // 値の更新
+	*values += total;
+	GUARD
+	(*values)++;
+	TRACE("end", total)
+	// 値の確認
+	*(values + 1) = check(total);
+	total = scale(2) * total;
+	// 終了
+	return;
+}
+
+/**
+ * 計算
+ * @param count 計数
+ */
+void compute(int count) {
+	size_type /* 値の
+	 * 型 */ total = 1;
+	count = total;
+	return;
+}
+
+/**
+ * 設定
+ * @param count 計数
+ */
+void reset(int count) {
+	GUARD /* 区間の
+	 * 始まり */ {
+		count = 0;
+	}
+	stop();
+}

@@ -1,0 +1,8 @@
+class-
+
+/**
+ *
+ * @return
+ */
+int alpha() {}
+beta gamma();

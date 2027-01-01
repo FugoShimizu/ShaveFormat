@@ -1,0 +1,6 @@
+typedef struct Alpha
+{
+    int  count;
+    BETA GAMMA
+} Alpha_t;
+int  delta;

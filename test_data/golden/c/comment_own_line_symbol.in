@@ -1,0 +1,11 @@
+/** Doc. */
+void f(void) {
+	/* Is it? // Second */
+	g();
+	// 甲。 // 乙
+	g();
+	// a! // ! b
+	g();
+	g(); // Is it? // Second
+	return;
+}

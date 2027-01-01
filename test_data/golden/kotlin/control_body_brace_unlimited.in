@@ -1,0 +1,4 @@
+fun f(a: Boolean, b: Boolean): Int {
+	if(a) return if(b) 1 else 2
+	return 0
+}

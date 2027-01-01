@@ -1,0 +1,48 @@
+package main
+
+// mergeTwo
+func mergeTwo() {
+	var firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha")
+	var /* 甲 */ secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta")
+	return
+}
+
+// mergeThree
+func mergeThree() {
+	var firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha") // 乙
+	var secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta")
+	// 丙
+	var /* 丁 */ thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma")
+	return
+}
+
+// splitOne
+func splitOne() {
+	var firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha")
+	var /* 戊 */ secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta")
+	return
+}
+
+// mergeShort
+func mergeShort() {
+	var a, /* 己 */ b = 1, 2
+	return
+}
+
+// defineTwo
+func defineTwo() {
+	firstAccumulatedMeasurement := computeAccumulatedMeasurement("alpha")
+	/* 庚 */ secondAccumulatedMeasurement := computeAccumulatedMeasurement("beta")
+	return
+}
+
+const (
+	f = 1
+)
+
+const (
+	g = 2
+// 辛
+)
+
+var tail int

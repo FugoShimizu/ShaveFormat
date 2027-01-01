@@ -1,0 +1,15 @@
+#include "alpha.h"
+
+int alpha(const char *a BETA, void *b BETA) { if(count) return 0; return 1; }
+
+int gamma(const struct delta *a BETA, int b BETA, void *c) { if(count) return 0; return 1; }
+
+int epsilon(char *BETA a, char *BETA b) { if(count) return 0; return 1; }
+
+int zeta(BETA item a, ETA item b, int c) { if(count) return 0; return 1; }
+
+int theta(int BETA a, item b BETA) { if(count) return 0; return 1; }
+
+int iota(int a[2] BETA, int *b BETA) { if(count) return 0; return 1; }
+
+int kappa(int BETA, void *a BETA) { if(count) return 0; return 1; }

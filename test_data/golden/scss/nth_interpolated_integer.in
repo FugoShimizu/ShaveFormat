@@ -1,0 +1,19 @@
+$beta:3;
+alpha:nth-child(2n + #{$beta}1){gamma:delta}
+alpha:nth-child(2n - 1#{$beta}){gamma:delta}
+alpha:nth-child(1#{$beta}n + 1){gamma:delta}
+alpha:nth-child(2n + #{$beta} of .beta){gamma:delta}
+alpha:nth-child(2n+#{$beta}1 of .beta,.zeta){gamma:delta}
+/* eta */
+alpha:nth-child(2n+#{$beta}){gamma:delta}
+alpha:nth-child(-n + #{$beta}){gamma:delta}
+alpha:nth-child( N - #{$beta} OF .beta){gamma:delta}
+alpha:nth-child(2n + 2#{$beta} of .gamma){gamma:delta}
+alpha:nth-child(-n - 2#{$beta} of .gamma){gamma:delta}
+alpha:nth-child(2n +1){beta:gamma}
+alpha:nth-child(2n -#{$beta}){beta:gamma}
+alpha:nth-child(2n+ #{$beta}){beta:gamma}
+alpha:nth-child(2n- 1){beta:gamma}
+:nth-child(2#{$beta} of .b){x:y}
+:nth-last-child(3#{$beta} of .b){x:y}
+.z{x:y}

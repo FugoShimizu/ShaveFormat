@@ -1,0 +1,16 @@
+<% if x %>
+  <%=
+	render "shared/mailer/item_row", title: item[:title], image_url: item[:image_uri], url: item[:public_id], meta: item[:price]
+	%>
+  <%= render "shared/mailer/item_row", title: item[:title] %>
+<% end %>
+<% items.each do |item| %>
+  <%=
+	render "shared/mailer/item_row", title: item[:title], image_url: item[:image_uri], url: item[:public_id], meta: item[:price]
+	%>
+  <%= render "shared/mailer/item_row", title: item[:title] %>
+<% end %>
+<p><%
+x =
+alpha_bravo_charlie_delta_echo_foxtrot_golf_hotel_india_juliett_kilo_lima_mike_november_oscar_papa_quebec_romeo_sierra_x || __END__
+%></p>

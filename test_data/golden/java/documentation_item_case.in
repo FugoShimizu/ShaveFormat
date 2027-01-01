@@ -1,0 +1,10 @@
+class A {
+	/**
+	 * 足す
+	 * @Param a 左
+	 * @Return 和
+	 */
+	int f(int a) {
+		return a;
+	}
+}

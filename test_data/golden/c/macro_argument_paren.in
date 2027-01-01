@@ -1,0 +1,38 @@
+#define DIV(e) 100/e
+#define twice(x) x * 2
+#define t2 twice
+#define TWICE(x) x * 2
+#define SQ(x) x * x
+int f(int a, int b, int c) {
+	g(DIV((a * b) + c));
+	g(DIV(c + (a * b)));
+	g(t2((1 + 2)));
+	g(lower((a * b) + c));
+	return 0;
+}
+int main(void) {
+	return TWICE((1 + 2)) + SQ((3 - 1));
+}
+#define ID(x) x
+#define HALF(x) ID(x | 1)
+#define HIDE(x) (x)
+#define LIST(...) __VA_ARGS__
+#define TO_INT(x) (int)-(x)
+#define WEAK 2 | 5
+#define TIGHT 0x2|5
+int weak(int a) {
+	g(1 ^ (ID(2 | 5) & 3));
+	g(1 ^ (ID(2|5) & 3));
+	g(1 ^ (ID(-2) & 3));
+	g((ID(2 * 5) * 2) + 1);
+	g((ID(2 + 5) * 2) + 1);
+	g(1 + (ID(2 + 5) * 2));
+	g(1 + (HIDE(ID(2 | 5)) * 2));
+	g(1 ^ (HALF(2) & 3));
+	g(1 + (TO_INT(2) * 3));
+	g(1 ^ (WEAK & 3));
+	g(1 ^ (TIGHT & 3));
+	g((WEAK | 3) | 1);
+	g((LIST(1, 2)));
+	return (LIST(a, 2));
+}

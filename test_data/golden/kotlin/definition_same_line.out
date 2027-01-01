@@ -1,0 +1,35 @@
+@file:JvmName("Chi")
+
+package Iota
+
+import kappa.Lambda
+import mu.*
+import nu.Xi as Omicron
+
+interface Pi
+
+/**
+ *
+ */
+fun alpha() {}
+
+/* a */ val beta = 1
+
+class Gamma {}
+
+/**
+ *
+ */
+fun delta() = 1
+
+object Epsilon {}
+
+val eta = 2
+
+interface Zeta {}
+class Theta
+
+typealias Rho = Sigma
+typealias Tau = Upsilon
+
+class Phi

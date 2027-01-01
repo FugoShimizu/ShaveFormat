@@ -1,0 +1,35 @@
+/**
+ * text
+ */
+func alpha() {}
+
+/**
+ * text
+ */
+func beta() {
+	return
+}
+
+struct Box {
+	/// First
+	// Middle
+	/**
+	 * Last
+	 * - Parameter x:
+	 * - Returns:
+	 */
+	func f(x: Int) -> Int {
+		return x
+	}
+}
+
+class Opened {
+	/**
+	 * 開きの行
+	 * - Parameter a:
+	 * - Returns:
+	 */
+	func read(_ a: Int) -> Int {
+		return a
+	}
+}

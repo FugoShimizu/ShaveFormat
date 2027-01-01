@@ -1,0 +1,24 @@
+<%@ page import="a,b" %>
+<%-- it's   "<b>" --%>
+<%
+  String s = "<i   >  q</i>";
+  if (a < b && c > d) {
+%>
+<!DOCTYPE html>
+<div   ><% if (x) { %><p   >a</p><% } %></div>
+<div>
+  <%= a %>
+  <%= b %>
+  <p   >k</p>
+</div>
+<p   >x<%= a %>y <%= b %>  <b   >k</b><%= c %></p>
+<p   ><%= a %></p>
+<ul><li   ><%= a %></li><li   ><%= b %></li></ul>
+<pre   >
+  <%= a %>
+    <b   ><% b %></b></pre>
+<textarea   > <%= a %>
+ </textarea>
+<br><%= n %><br>
+<p   >a <% b</p>
+<p   >c <% d</p>

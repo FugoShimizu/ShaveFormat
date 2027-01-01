@@ -1,0 +1,10 @@
+$alpha: 5;
+
+.beta {
+	width: 1px % -1px;
+	height: 1px % +1px;
+	margin: $alpha % -1;
+	padding: 5px % -3px * 2;
+	top: (5) % -3;
+	left: 10% - 1%;
+}

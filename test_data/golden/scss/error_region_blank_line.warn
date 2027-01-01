@@ -1,0 +1,2 @@
+1:17: Parser could not read part of the source; formatting is partial
+[notice] <stdin>:1:17: parser recognition failed; verify the source syntax

@@ -1,0 +1,24 @@
+/**
+ *
+ */
+func alpha() {
+	var a: Int
+	var b: Int
+	print(a)
+	return
+}
+
+/**
+ *
+ */
+func beta() {
+	var a: Int
+	var b: Int
+	var c: Int
+	print(
+		a,
+		b,
+		c
+	)
+	return
+}

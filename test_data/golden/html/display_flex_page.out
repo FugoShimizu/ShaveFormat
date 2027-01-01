@@ -1,0 +1,20 @@
+<html>
+	<head>
+		<style>
+			#a {
+				display: flex;
+			}
+
+			.b {
+				white-space: nowrap;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="a">
+			<p class="b">c</p>
+			<p>d</p><p>e</p>
+		</div>
+		<div> <p>f</p> </div>
+	</body>
+</html>

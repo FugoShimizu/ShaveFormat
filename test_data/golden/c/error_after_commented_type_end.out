@@ -1,0 +1,10 @@
+#ifndef ALPHA
+
+struct beta {
+	int gamma;
+} /* delta */ ;
+
+EPSILON(beta)
+int zeta;
+}
+#endif

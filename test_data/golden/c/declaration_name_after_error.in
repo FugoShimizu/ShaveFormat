@@ -1,0 +1,30 @@
+Prefix
+LongTypeName *Alpha;
+LongTypeName *Beta;
+int  Gamma;
+
+void plain() {
+	int value;
+	int helper(int count)
+	value;
+}
+
+void pointer() {
+	int value;
+	int *helper(int count)
+	value;
+}
+
+void called() {
+	void value(int count);
+	int *helper(int count)
+	value(1);
+}
+
+void inline_plain() { int value; int helper(int count)
+value; }
+
+void unknown() {
+	int *helper(int count)
+	marker;
+}

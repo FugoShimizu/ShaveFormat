@@ -1,0 +1,21 @@
+<?php if($a): ?>
+<p><?php foo("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "cccccccccccccccccccccccccc"); ?></p>
+<?php else: ?>
+<p><?php
+// alpha
+foo("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "cccccccccccccccccccccccccc"); ?></p>
+<?php endif; ?>
+<?php foreach($a as $b) { ?>
+<p><?php foo("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "cccccccccccccccccccccccccc"); ?></p>
+<p><?php echo $b; ?></p>
+<?php } ?>
+<?php for($i = 0; $i < 3; ++$i): ?>
+<p><?php foo("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "cccccccccccccccccccccccccc"); ?></p>
+<p><?php foo(); bar(); ?></p>
+<p><?php echo $a; ?></p>
+<?php endfor; ?>
+<?php declare(ticks=1): ?>
+<p><?php foo("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "cccccccccccccccccccccccccc"); ?></p>
+<p><?php foo(); bar(); ?></p>
+<p><?php echo $a; ?></p>
+<?php enddeclare; ?>

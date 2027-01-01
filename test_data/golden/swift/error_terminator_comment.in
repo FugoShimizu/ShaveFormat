@@ -1,0 +1,3 @@
+func alpha() { beta( 1 ); /* gamma */; }
+
+class Delta { var epsilon = 1; /* zeta */; var eta = 2 }

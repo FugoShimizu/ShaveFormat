@@ -1,0 +1,14 @@
+x = 1
+=begin
+説明. coding: latin-1
+=end
+def f(a)
+  a
+end
+=begin
+説明
+coding: latin-1
+=end
+def g(a)
+  a
+end

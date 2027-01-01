@@ -1,0 +1,26 @@
+let v = [
+	"alphaKeyLongName":
+	betaValueLongName,
+	"k": v
+]
+
+var u: [
+	alphaKeyTypeLongName:
+	betaValueTypeLongName
+] = [:]
+
+let k = ["a": 1]
+
+let t = (
+	alphaKeyLongName:
+	betaValueLongName,
+	k: v
+)
+
+enum E {
+	case alpha(
+		alphaKeyLongName:
+		BetaTypeLongName,
+		k: Int
+	)
+}

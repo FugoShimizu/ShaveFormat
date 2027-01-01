@@ -1,0 +1,13 @@
+class A { class B { val c = 1 /* e */ } /* d */ }
+fun f() {
+	g(/* h */ 1).i /* j */ ; k()
+	l(/* m */ 1) /* n */ ; o()
+	val p = q(1 /* r */, 2)
+	/* s */ }
+/**
+ * 甲
+ * /*
+ * 乙
+ */
+ */
+fun nested() { c() }

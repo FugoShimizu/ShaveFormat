@@ -1,0 +1,14 @@
+class A {
+	/**
+	 *
+	 */
+	void f() {
+		a();
+	// c
+	b:
+		while(true) {
+			d();
+			continue b;
+		}
+	}
+}

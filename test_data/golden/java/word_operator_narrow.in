@@ -1,0 +1,11 @@
+class X {
+	void f() {
+		g(aaaaaaaaaa instanceof Bbbbbbbbbb);
+		g(aaaaaaaaaa instanceof Bbbbbbbbbb b);
+	}
+}
+class Y {
+	void f() {
+		for(final int alphabet : gammadelta) g();
+	}
+}

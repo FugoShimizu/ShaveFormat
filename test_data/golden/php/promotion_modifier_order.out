@@ -1,0 +1,12 @@
+<?php
+class Box {
+	/**
+	 * 箱を作る
+	 * @param Kind $kind 種類
+	 * @param int $count 個数
+	 * @param int $size 寸法
+	 */
+	public function __construct(readonly private Kind $kind, readonly int $count, readonly public int $size = 1) {
+		return;
+	}
+}

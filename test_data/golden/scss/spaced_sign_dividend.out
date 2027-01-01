@@ -1,0 +1,7 @@
+.alpha {
+	beta: - 2px/.5;
+	gamma: - 2px/2;
+	delta: zeta(- 6px/2px);
+	eta: -2px;
+	theta: -6px * 2;
+}

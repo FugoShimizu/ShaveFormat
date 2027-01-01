@@ -1,0 +1,140 @@
+<?php while($alpha) { ?>p<?php if($beta): ?>
+q
+<?php
+endif;
+}
+?>
+r
+<?php
+alpha();
+
+while($beta) {
+?>
+p<?php while($gamma) { ?>q<?php if($delta): ?>
+s
+<?php
+	endif;
+	}
+}
+	?>
+r
+<?php while($alpha) { ?>p<?php if($beta): ?>q<?php
+ENDIF;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php for(; $beta;): ?>
+q
+<?php
+endfor;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php for(; $beta;): ?>q<?php
+endfor;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php foreach($beta as $gamma): ?>
+q
+<?php
+endforeach;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php foreach($beta as $gamma): ?>q<?php
+endforeach;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php while($beta): ?>
+q
+<?php
+endwhile;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php while($beta): ?>q<?php
+endwhile;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php declare(ticks=1): ?>
+q
+<?php
+enddeclare;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php declare(ticks=1): ?>q<?php
+enddeclare;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php
+	switch($beta):
+	case 1:
+	?>
+q
+<?php
+	endswitch;
+}
+	?>
+r
+<?php while($alpha) { ?>p<?php if($beta): ?>
+q<?= $zeta; ?>
+<?php elseif($gamma): ?>
+s
+<?php
+else:
+	delta();
+	epsilon();
+endif;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php if($beta): ?>q<?php
+else:
+	delta();
+	epsilon();
+endif;
+}
+?>
+r
+<?php
+alpha();
+
+foreach($beta as $gamma):
+?>
+p<?php for(; $delta;): ?>q<?php if($epsilon): ?>
+s
+<?php
+	endif;
+	endfor;
+endforeach;
+	?>
+r
+<?php while($alpha) { ?>p<?php if($beta): ?>
+q<?= $zeta; ?>
+<?php
+elseif(
+	$alpha00 && $alpha01 && $alpha02 && $alpha03 && $alpha04 && $alpha05 && $alpha006 && $alpha007 && $alpha008 && $alpha009
+):
+?>
+s
+<?php
+endif;
+}
+?>
+r
+<?php while($alpha) { ?>p<?php
+	while(
+		$alpha00 && $alpha01 && $alpha02 && $alpha03 && $alpha004 && $alpha005 && $alpha006 && $alpha007 && $alpha008 && $alpha009
+	):
+	?>
+q
+<?php
+	endwhile;
+}
+	?>
+r

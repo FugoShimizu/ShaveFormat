@@ -1,0 +1,19 @@
+class Box {
+	void alpha(int count) {
+		count ++alpha;
+	}
+}
+
+class Range {
+	int size;
+
+	alpha(count size)   /* 次の値 */;
+}
+
+class Limit {
+	int size;
+
+	void alpha() {
+		size = 1 /* 上限 */);
+	}
+}

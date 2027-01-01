@@ -1,0 +1,23 @@
+class Alpha {}
+
+/* beta */ /* gamma
+ */ delta();
+
+export default function() {}
+
+/* beta */ /* gamma
+ */ ++epsilon;
+
+debugger /* beta */ /* gamma
+ */ ;
+
+delta();
+
+declare module "zeta" /* beta
+ */ ;
+
+delta();
+
+export declare module "zeta" /* beta */ ;
+
+delta();

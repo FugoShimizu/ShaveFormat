@@ -1,0 +1,24 @@
+package a
+
+// f
+func f() {
+	switch a {
+	case 1: b(); c()
+	case: d()
+	case 3: e(); g()
+	}
+
+	select {
+	case <-a: b(); c()
+	case: d()
+	case <-e: e(); g()
+	}
+	return
+}
+
+// h
+func h() {switch := a{case 1:b();return;case 2:c()
+b();
+case 3:b()
+}
+}

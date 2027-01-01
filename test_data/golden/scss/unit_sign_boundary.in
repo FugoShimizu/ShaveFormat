@@ -1,0 +1,5 @@
+$beta:1;
+.alpha{width:1e3-$beta;height:50%-$beta;top:6-.5;left:5px-.5px;right:5px-$beta}
+@if $beta!=3{.alpha{width:calc(var(--beta)*-1);height:calc(2*-$beta)}}
+a{b:-/*x*/2px/.5}
+z{d:1}

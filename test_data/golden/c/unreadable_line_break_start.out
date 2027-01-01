@@ -1,0 +1,29 @@
+void fitted() {
+	M("a", h != 1, k != 2, return;);
+}
+
+void nearest() {
+	M("a", h, k, return;);
+}
+
+void expanded() {
+	M("a", h != 1, k != 2, return;);
+}
+
+void adjacent() {
+	M("a", h, return;);
+}
+
+void widened() {
+	M("wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+		h != 1,
+		return;);
+}
+
+void operand() {
+	total = first + second[0] - M("a", h, return;);
+}
+
+int before;
+d declared(int)*, sized[2], valued = 4;
+int after;

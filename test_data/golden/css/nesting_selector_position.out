@@ -1,0 +1,13 @@
+@import url(alpha.css) supports(selector(a&));
+
+@scope (a&, b& c) to (a/* beta */&, a /* gamma */ &) {
+	b {
+		c: d;
+	}
+}
+
+.delta {
+	a&, && {
+		b: c;
+	}
+}

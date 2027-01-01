@@ -1,0 +1,55 @@
+func alpha(item: Box, items: [Box]) async throws {
+	if await item.isReady { item.load() }
+	if try item.check() { item.load() } else { item.stop() }
+	if try await item.check(), await item.isReady { item.load() }
+	if await item.count > 1 { item.load() } else if try item.check() { item.stop() }
+	if let entry = try await item.first { entry.load() }
+	while await item.isReady { item.load() }
+	while item.isReady, try await item.check() { item.load() }
+	switch await item.count { default: item.load() }
+	for entry in try await item.list { entry.load() }
+	if await items.contains { $0.isReady } { item.load() }
+	if try items.contains { $0.isReady } { item.load() } else { item.stop() }
+	if await items.count { $0.isReady } > 1 { item.load() }
+	if await item.isReady { item.load() }
+	[item].forEach { $0.stop() }
+	if item.isReady&&await item.count > 1 { item.load() }
+	if item.first! && try! item.check() { item.load() }
+	if try copy item { item.load() }
+	for entry in try consume items { entry.load() }
+	if try items { $0.isReady } { item.load() }
+	if consume await item { item.load() }
+}
+
+func match(s: String) async -> Int {
+	let a = await /x  y/.match(in: s)
+	let b = await
+	g()
+	return await
+	h(a, b)
+}
+func headers(){
+for x in xs where true {}
+{beta()}
+if alpha {}
+{beta()}
+if let a = true {}
+{beta()}
+for p in try [a].f() {}
+let x=A<B?> as T
+finish()
+}
+func operands(){
+if a == b! {}
+{beta()}
+while a && self {}
+{beta()}
+for x in xs where a < b.0 {}
+{beta()}
+if let c = a ?? d.b {}
+{beta()}
+if a == self { c() }
+{beta()}
+if a == self { c() }
+finish()
+}

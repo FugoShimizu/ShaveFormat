@@ -1,0 +1,6 @@
+a \ b
+@b = Math
+@b \
+  ::PI
+x && a ::B
+finish( 1 )

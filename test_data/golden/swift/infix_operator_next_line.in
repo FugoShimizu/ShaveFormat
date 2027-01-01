@@ -1,0 +1,47 @@
+area = width
+	* height
+rest = area
+	% width
+span = low
+	... high
+span = low ...
+	high
+tail = low...
+half = low
+	..< high
+same = first
+	=== second
+kind = item
+	is Int
+size = width
+	// scale
+	* 2
+size = width
+	/* scale */ * 2
+total
+	*= 2
+total
+	+= 1
+notify()
+||flag
+notify()
+&flag
+notify()
+^flag
+notify()
+!^/flag
+let first = 1
+	, second = 2
+enum Kind {
+	case one
+	, two
+	// Keep the third
+	, three
+}
+let
+	(left, right) = pair
+for
+	(key, item) in list { use(key, item) }
+struct Box<T> where T: Equatable
+	, T: Hashable { let item: T }
+notify(first)

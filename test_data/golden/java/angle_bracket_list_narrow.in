@@ -1,0 +1,5 @@
+class Box<AlphaAlpha, BetaBeta> {
+Foo<AlphaAlphaAlpha> Alpha;
+Foo<AlphaAlpha, BetaBeta> Beta;
+Foo Call = Obj.<AlphaAlphaAlpha>Make();
+}

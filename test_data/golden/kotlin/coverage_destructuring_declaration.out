@@ -1,0 +1,37 @@
+/**
+ * 名前で分解する
+ * @param pair 対
+ */
+fun split(pair: Pair<Int, Int>) {
+	(val first, val second) = pair
+	println(first, second)
+	return
+}
+
+val first = { (a, b): Pair<Int, Int> ->
+	a
+}
+
+val second = { (_, b): Pair<Int, Int> ->
+	b
+}
+
+val last = 1
+
+/**
+ * 分岐とループの本体に宣言だけを置く
+ * @param pair 対
+ * @param isReady 本体へ入る条件
+ */
+fun choose(pair: Pair<Int, Int>, isReady: Boolean) {
+	if(isReady) {
+		(val third) = pair
+	} else {
+		object Local {}
+	}
+	while(isReady) {
+		typealias Alias = Int
+	}
+	if(isReady) println(pair)
+	return
+}

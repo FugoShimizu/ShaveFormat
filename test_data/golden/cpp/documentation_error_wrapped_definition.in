@@ -1,0 +1,52 @@
+/**
+ * 説明
+ * @return 戻値
+ * @param b 後
+ * @param a 先
+ */
+template<class T> int alpha(int a, int b) {
+	return a + ;
+}
+
+/**
+ * 説明
+ * @return 戻値
+ * @param b 後
+ * @param a 先
+ */
+int beta(int a, int b) {
+	return a + ;
+}
+
+/**
+ * 説明
+ * \exception E 失敗
+ * \returns 戻値
+ * \param a 先
+ */
+template<class T> int gamma(int a) {
+	return a + ;
+}
+
+/**
+ * 説明
+ * \exception E 失敗
+ * \returns 戻値
+ * \param a 先
+ */
+int delta(int a) {
+	return a + ;
+}
+
+ALPHA_NAMESPACE_BEGIN
+// plain one
+/*! \class alpha::Stream
+    See TEST(Reader, CustomStringStream) in readertest.cpp for example.
+*/
+// plain two
+template<typename Stream>
+struct StreamTraits {
+};
+template<typename Stream>
+inline void PutReserve(Stream& stream, size_t count) {
+}

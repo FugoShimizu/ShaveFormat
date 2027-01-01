@@ -1,0 +1,21 @@
+.a >>> .b {
+	c: d;
+}
+
+.e {
+	f: g;
+}
+
+.woocommerce-page .site-content .entry-content .woocommerce-cart-form .shop_table .cart_item .product-quantity .quantity
+.input-text-field {
+	x: y;
+}
+
+#alpha-container #beta-container #gamma-container #delta-container #epsilon-container #zeta-container table tbody tr td article
+section {
+	x: y;
+}
+
+.g .h {
+	x: y;
+}

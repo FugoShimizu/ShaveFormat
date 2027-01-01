@@ -1,0 +1,8 @@
+void f() {
+	alpha a(b * (c(1)));
+	beta d(b & (c(1, 2)));
+	std::string e(b * (size()), 'a');
+	gamma g((b) * (*c));
+	delta h((i * j), (k));
+	epsilon l(m & (*n), (o));
+}

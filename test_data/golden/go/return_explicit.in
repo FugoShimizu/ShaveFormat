@@ -1,0 +1,124 @@
+package p
+
+import (
+	"log"
+	"os"
+	"runtime"
+)
+
+func f() {
+	a()
+}
+
+func g() int {
+	return 1
+}
+
+func h() {
+	for {
+	}
+}
+
+func k() {
+	panic("x")
+}
+
+func (r *R) m() {
+	if r.ok {
+		return
+	}
+	b()
+}
+
+func shadow(panic func()) { panic() }
+func unshadowed() { panic("stop") }
+
+// requiredEntry
+func requiredEntry() {
+	if panic(1); true {
+		g()
+	}
+}
+
+// selectReturn
+func selectReturn(c chan int) {
+	select {
+	case <-c:
+		return
+	}
+}
+
+// selectBreak
+func selectBreak(c chan int) {
+	select {
+	case <-c:
+		break
+	}
+}
+
+// selectEmpty
+func selectEmpty() {
+	select {}
+}
+
+// 普通の呼出は複数の短縮宣言の後でも復帰し得る
+func ordinaryAfterPair() {
+	a, b := 3, 4
+	use(a, b)
+}
+
+// alpha_0 は標準の非復帰の呼出を確かめる
+func alpha_0() {
+	os.Exit(0)
+}
+
+// alpha_1 は標準の非復帰の呼出を確かめる
+func alpha_1() {
+	log.Fatal("alpha")
+}
+
+// alpha_2 は標準の非復帰の呼出を確かめる
+func alpha_2() {
+	log.Fatalf("%s", "alpha")
+}
+
+// alpha_3 は標準の非復帰の呼出を確かめる
+func alpha_3() {
+	log.Fatalln("alpha")
+}
+
+// alpha_4 は標準の非復帰の呼出を確かめる
+func alpha_4() {
+	log.Panic("alpha")
+}
+
+// alpha_5 は標準の非復帰の呼出を確かめる
+func alpha_5() {
+	log.Panicf("%s", "alpha")
+}
+
+// alpha_6 は標準の非復帰の呼出を確かめる
+func alpha_6() {
+	log.Panicln("alpha")
+}
+
+// alpha_7 は標準の非復帰の呼出を確かめる
+func alpha_7() {
+	runtime.Goexit()
+}
+
+// alpha_shadow は仮引数でパッケージ名を隠す
+// @param os 呼出先
+func alpha_shadow(os Box) {
+	os.Exit(0)
+}
+
+// alpha_defer は遅延した呼出は現在の文列を終えない
+func alpha_defer() {
+	defer os.Exit(0)
+}
+
+// alpha_go は別の実行単位の呼出は現在の文列を終えない
+func alpha_go() {
+	go os.Exit(0)
+}

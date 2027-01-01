@@ -1,0 +1,23 @@
+int f(int a) {
+	int b = ;
+	bool d = ;
+	g(a, 1);
+	return b;
+}
+
+const char *alpha = "beta"
+const char *gamma  = "delta";
+
+int epsilon;
+
+const char *zeta  = "eta"
+int  theta;
+
+int iota;
+
+#define int(x) x
+
+const char *kappa  = "lambda"
+int  mu;
+
+int nu;

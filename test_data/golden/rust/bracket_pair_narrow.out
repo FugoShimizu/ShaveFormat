@@ -1,0 +1,20 @@
+type A = for<
+	'aaaaaa,
+	'bbbbbb
+> fn(
+	&'aaaaaa T,
+	&'bbbbbb T
+);
+
+type B = for<> fn(
+	&'aaaaaa T
+);
+
+/**
+ *
+ */
+fn f() ->
+impl A + use<
+	'aaaaaa,
+	Tttttt
+> {}

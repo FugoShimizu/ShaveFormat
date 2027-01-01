@@ -1,0 +1,22 @@
+/**
+ * a の生成
+ * - Parameter bb: 値
+ * - Parameter dd: 値
+ * - Returns: 値
+ */
+func aaaa(bb: Cc, dd: Ee) -> Ffffffffff { ggg(bb, dd) }
+
+/**
+ * b の生成
+ * - Parameter bb: 値
+ * - Parameter dd: 値
+ * - Returns: 値
+ */
+func hhhh(bb: Cccccccc, dd: Eeeeeeee) -> Ff { ggg(bb, dd) }
+
+/**
+ * c の生成
+ * - Parameter bb: 値
+ * - Returns: 値
+ */
+func iiii(bb: Cc) throws -> Ffffffffff { ggg(bb) }

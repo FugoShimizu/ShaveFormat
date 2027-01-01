@@ -1,0 +1,16 @@
+/**
+ *
+ * @param x
+ * @return
+ */
+int &f(int &x) {
+	return x;
+}
+
+/**
+ *
+ * @return
+ */
+int g() [[deprecated]] {
+	return 1;
+}

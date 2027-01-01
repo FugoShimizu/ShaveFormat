@@ -1,0 +1,19 @@
+# // x \\
+
+#define ALPHA 1 // a \\
+
+#define BETA 2 // b ??/\
+
+#define GAMMA 3 // c ??/ \
+
+#define DELTA 4 //d ??\
+/
+#define EPSILON 5 ///< e \\
+
+#undef ZETA // f ??/\
+
+#if ALPHA // g \\
+
+int v = BETA;
+#endif // h \\
+

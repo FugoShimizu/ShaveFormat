@@ -1,0 +1,9 @@
+func alpha() { let beta = 1 /* gamma
+delta */ ; epsilon(beta) }
+class Zeta { var eta = 1 /* theta
+iota */ ; var kappa = 2 }
+func lambda() { mu() /* nu
+xi */ /* omicron */ ; pi() }
+func rho() { sigma()
+/* tau
+upsilon */ ; phi() }

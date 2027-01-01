@@ -1,0 +1,8 @@
+/**
+ * 真偽値を切替える
+ */
+void Switch() {
+	_Bool b = false;
+	b = 1;
+	return;
+}

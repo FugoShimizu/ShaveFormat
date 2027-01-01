@@ -1,0 +1,40 @@
+/// Alpha
+/// Beta
+/// @param count
+void alpha(int count) {
+	SAYF(a b);
+}
+
+//! Gamma
+void beta(int count) {
+	SAYF(a b);
+}
+
+/*!
+ * Delta
+ */
+void gamma(int count) {
+	SAYF(a b);
+}
+
+/// @param count
+void delta(int count) {
+	SAYF(a b);
+}
+
+/**
+ * Epsilon \
+ */
+void epsilon(int count) {
+	SAYF(a b);
+}
+
+void function_name(
+	/// Eta
+	int first_parameter_name_long,
+	int second_parameter_name_long,
+	int third_parameter_name_long,
+	int fourth_parameter_name_long
+) {
+	SAYF(a b);
+}

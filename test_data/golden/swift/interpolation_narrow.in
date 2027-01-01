@@ -1,0 +1,34 @@
+"p\(aaaaaaaaa + bbbbbbbbb + ccccccccc + ddddddddd)q"
+#"p\#(aaaaaaaaa + bbbbbbbbb + ccccccccc + ddddddddd)q"#
+"""
+p\(aaaaaaaaa + bbbbbbbbb + ccccccccc + ddddddddd)q
+"""
+#"""
+p\#(aaaaaaaaa + bbbbbbbbb + ccccccccc + ddddddddd)q
+"""#
+"p\({ foo(); bar(); return 1; }())q"
+func delta() -> String {
+    let epsilon = """
+    alpha \(aaaaaaaaa + bbbbbbbbb + ccccccccc) beta
+    """
+    let zeta = #"""
+      gamma \#(items.map { item in item.name; return item }), eta
+      """#
+    let theta = """
+		iota \(items.map { item in kappa(item) }) \("""
+		  lambda \(items.map { item in item.mu })
+		  """)
+		"""
+    return epsilon + zeta + theta
+}
+func mu() -> String {
+    let omicron = """
+    pi \(rho /* sigma
+    tau */) upsilon \( phi )
+    """
+    let chi = #keyPath(alphabetagamma.deltaepsilonzetaetatheta)
+    let psi = -.alphabetagammadeltaepsilonzeta
+    return omicron
+}
+"\(n,f:"x", g :2)"
+#"\#(n,f:"x")"#

@@ -1,0 +1,27 @@
+await /x/ / b; // k
+
+let r = await /x//c // k
++ 1;
+
+f(1, 2);
+
+const s = await
+f(1);
+
+const v = await /x/g;
+
+if(a) {
+	await // one
+	g();
+}
+
+const t = await
+h(), u = 1;
+
+await (a);
+
+await
+++a;
+
+const x = await /x/
+y;

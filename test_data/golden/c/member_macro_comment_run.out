@@ -1,0 +1,18 @@
+struct K {
+	MM(aa)
+
+	#ifdef A
+
+	MM(bb)
+
+	// alpha
+	// beta
+	// gamma
+	#else
+
+	MM(cc)
+
+	#endif
+
+	MM(dd)
+};

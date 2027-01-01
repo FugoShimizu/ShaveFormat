@@ -1,0 +1,2 @@
+export default function(alpha) { return alpha }
+(beta).gamma()

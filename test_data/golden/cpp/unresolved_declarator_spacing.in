@@ -1,0 +1,19 @@
+Unknown (*alpha)(void);
+Unknown beta(void);
+using Box = int;
+Box (*gamma)(void);
+void delta() { Unknown (*epsilon)(void); }
+Alpha zeta(Beta (*eta)(void));
+Alpha theta(Beta (&iota)(void));
+Alpha kappa(Beta (*lambda[2])(void));
+Alpha mu(Beta (*nu)(Beta (*xi)(void)));
+Alpha omicron(Beta<int> (*pi)(void));
+Alpha rho(Beta (*sigma)(void), ...);
+class Tau {
+	Tau(void);
+	~Tau(void);
+	explicit operator bool(void) const;
+	operator Upsilon *(void);
+};
+static Unknown (*reader)(void);
+int  subsequent=0xab;

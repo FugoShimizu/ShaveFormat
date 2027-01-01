@@ -1,0 +1,9 @@
+/// # Examples
+fn alpha() {}
+/// # Examples
+/// ```
+/// alpha();
+/// ```
+fn beta() {}
+/// ## Examples
+fn gamma() {}

@@ -1,0 +1,52 @@
+/**
+ * a の生成
+ * @return
+ */
+fun aaaaaa(): Bbbbbbbbbb {
+	return ccccc
+}
+
+/**
+ * b の生成
+ * @return
+ */
+fun aaaa(): Map<Bb, Cc> {
+	return ccccc
+}
+
+/**
+ * c の生成
+ * @return
+ */
+fun aaaa(): Bbbbbbbb = ccc
+class Aaaaaa : Bbbbbbbbbb
+class Eeeeee : Fffff(), Ggg {}
+class Aaaa(val bbbbbb: Cccccccccc = d)
+object Aaaaaa : Bbbbbbbbbb
+val aaaa = object : Bbbbbbbbbb() {}
+class Dddddd {
+	val aaaaaa: Bbbb
+	get(): Cccccccccccc {
+		return eeeee
+	}
+	val ffffff: Bbbb
+	get() : Cccc = eeeee
+	/**
+	 * e の生成
+	 */
+	constructor() : this(bbbbbb)
+}
+/**
+ * d の処理
+ */
+fun hhhhhh() {
+	try {
+		g()
+	} catch(eeeeee: Ffffffffffffff) {
+		g()
+	}
+	return
+}
+fun ffffffffff(xxxxxxxxxxxxxxxx: Int) {}
+val zzzzzzzzzzzzzzzz: Int = 1
+fun <TTTTTTTTTTTTTTTT: Any> g() {}

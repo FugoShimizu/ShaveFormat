@@ -1,0 +1,22 @@
+class A {
+	void mergeTwo() {
+		int firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+		int secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+	/* 甲 */ }
+
+	void mergeThree() {
+		int firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"); // 乙
+		int secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+		// 丙
+		int thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma");
+	/* 丁 */ }
+
+	void splitOne() {
+		int firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"), secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 戊 */, thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma");
+	/* 己 */ }
+
+	void mergeShort() {
+		int a = 1;
+		int b = 2;
+	/* 庚 */ }
+}

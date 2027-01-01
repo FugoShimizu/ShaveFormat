@@ -1,0 +1,8 @@
+26:2: Violation: Remove the unreachable trailing `return`
+40:2: Violation: Add the required comment before this `return`
+56:2: Violation: Add the required comment before this `return`
+109:2: Violation: Add the required comment before this `return`
+135:3: Violation: Remove the unreachable trailing `return`
+135:3: Violation: Add the required comment before this `return`
+138:3: Violation: Remove the unreachable trailing `return`
+138:3: Violation: Add the required comment before this `return`

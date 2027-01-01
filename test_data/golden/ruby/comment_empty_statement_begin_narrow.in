@@ -1,0 +1,16 @@
+begin
+  ; # k
+end
+
+begin
+  # own
+  ; # k
+end
+
+begin # k
+end
+
+begin
+  ; # k1
+  ; # k2
+end

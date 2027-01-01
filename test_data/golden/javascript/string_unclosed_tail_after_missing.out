@@ -1,0 +1,8 @@
+function f() {
+	x = (1;
+}
+
+function g() {
+  y = `c  d;
+    e
+}

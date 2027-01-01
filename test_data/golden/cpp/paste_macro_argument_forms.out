@@ -1,0 +1,40 @@
+#define P(x) a##x
+#define S(x) #x
+#define TEXT(x, y) #x y
+#define LEFT(x) x##_t
+#define FORWARD(x) LEFT(x)
+#define MANY(...) x##__VA_ARGS__
+#define SOME(x, y) x + a##y
+#define SPREAD(...) SOME(__VA_ARGS__)
+#define TAIL(x, ...) x + SOME(__VA_ARGS__)
+#define HEAD(x, ...) SOME(x, ## __VA_ARGS__)
+#define THIRD(x, y, z) x + y + a##z
+#define LAST(x, ...) THIRD(__VA_ARGS__, x)
+#define SECOND(x, y) x #y
+#define SECONDS(...) SECOND(__VA_ARGS__)
+#define COMMA(x, y, ...) SOME(x __VA_OPT__(,) y)
+
+int literal = P(1_km) + P(0x1f_km) + P(g("abc"_s, 'a'_c));
+int mixed = TEXT(a, 1_km);
+const char *lambda = S([]()->void{if(a){b();}});
+int spread = SPREAD(b, 0xcd) + TAIL(0XAB, b, 0xcd) + HEAD(0XAB, 0xcd);
+int last = LAST(0xab, b, c);
+int comma = COMMA(b, 0xcd, c);
+const char *second = SECONDS("", 0xcd+1);
+const char *nested = S(SOME(P( 0xab ) , 1)+f( 0xcd ));
+int LEFT(void);
+int FORWARD(void);
+int MANY(void);
+
+/**
+ * 波括弧を持つ実引数と，ディレクティブの行の後の括弧
+ */
+void Run() {
+	P({ if(a) { b(); } });
+	S({ if(a) { b(); } });
+	if(a) b();
+	#define NAME P
+	(0XAB + a) * b;
+	// 終了
+	return;
+}

@@ -1,0 +1,27 @@
+class T {
+	/// <summary>a</summary>
+	/// <param name="n">x</param>
+	// merged
+	void F(int n) {}
+}
+
+class Others {
+	/// <summary>先</summary>
+	/// <returns>値</returns>
+	[First]
+	/// <summary>後</summary>
+	int Split() { return 1; }
+	/// <summary>先</summary>
+	// 注記
+	[First]
+	/// <summary>中</summary>
+	[Second]
+	// 補足
+	/// <summary>後</summary>
+	int Many() { return 2; }
+	[First]
+	/// <summary>先</summary>
+	[Second]
+	/// <summary>後</summary>
+	int Headers() { return 3; }
+}

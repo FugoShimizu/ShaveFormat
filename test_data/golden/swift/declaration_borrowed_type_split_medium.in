@@ -1,0 +1,14 @@
+func alpha() {
+	var a, b, c: Int
+	print(a, b, c)
+}
+
+func beta() {
+	var a, b: Int, c, d: Double
+	print(a, b, c, d)
+}
+
+func gamma() {
+	var a = 1, b, c: Double
+	print(a, b, c)
+}

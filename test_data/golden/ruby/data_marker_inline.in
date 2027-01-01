@@ -1,0 +1,13 @@
+puts __END__
+puts __END__, 2
+puts   __END__+1
+puts __END__ => 1
+puts *__END__
+puts **__END__
+puts 1..__END__
+foo.
+  __END__
+puts [__END__,__END__]
+a = 1; __END__
+__END__
+raw  __END__

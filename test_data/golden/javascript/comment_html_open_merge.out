@@ -1,0 +1,19 @@
+/**
+ *
+ * @return
+ */
+function init() {
+	var count = total <!-- limit
+	var name = "x";
+	return name;
+}
+
+/**
+ *
+ */
+function F() {
+	var a = 1, b = c <!--d
+	// note
+	var e = 2, f = 3;
+	return;
+}

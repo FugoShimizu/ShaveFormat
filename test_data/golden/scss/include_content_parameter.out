@@ -1,0 +1,28 @@
+@mixin alpha {
+	@content
+}
+
+@include alpha using($gamma: 1px, $delta: 2px) {
+	.beta {
+		width: $gamma;
+		height: $delta;
+	}
+}
+
+@include alpha using($gamma...) {
+	.beta {
+		width: length($gamma);
+	}
+}
+
+@include alpha using() {
+	.beta {
+		color: red;
+	}
+}
+
+@include alpha USING($gamma: 1px) {
+	.beta {
+		width: $gamma;
+	}
+}

@@ -1,0 +1,9 @@
+class A {
+	void F() where {
+		int  x=1;
+	}
+
+	void G() {
+		int  y=2;
+	}
+}

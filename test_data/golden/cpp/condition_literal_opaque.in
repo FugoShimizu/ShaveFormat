@@ -1,0 +1,98 @@
+struct Widget {};
+
+bool operator||(Widget, int);
+int w;
+
+using T = int;
+
+/**
+ *
+ * @param v
+ * @return
+ */
+template<class T> bool f3(T v) {
+	return v || 1;
+}
+
+struct S {
+	union {
+		Widget w;
+	};
+
+	/**
+	 *
+	 * @return
+	 */
+	bool f() {
+		return w || 1;
+	}
+};
+
+namespace N {
+	Widget w;
+}
+
+namespace N {
+	/**
+	 *
+	 * @return
+	 */
+	bool f4() {
+		return w || 1;
+	}
+}
+
+struct A {
+	struct B;
+	static Widget w;
+};
+
+struct A::B {
+	/**
+	 *
+	 * @return
+	 */
+	bool f() {
+		return w || 1;
+	}
+};
+
+#define LOCAL(n) Widget n
+
+/**
+ *
+ * @return
+ */
+bool f5() {
+	LOCAL(w);
+	return w || 1;
+}
+
+template<int w> int g1();
+
+using F = bool(Widget w);
+
+/**
+ *
+ * @return
+ */
+bool g2() {
+	return w || 1;
+}
+
+/**
+ *
+ * @return
+ */
+bool g3() {
+	int w = 0;
+	return ::w || 1;
+}
+
+/**
+ *
+ * @return
+ */
+template<int K> bool g4() {
+	return K || 1;
+}

@@ -1,0 +1,23 @@
+#define ONE 1
+#define TWO 2
+
+#define P(x) a##x
+#define N(x) (x)
+#define CAT(a, b) a##b
+#define JOIN(a, b) CAT(a, b)
+#define RUN_1(x) a##x
+#define RUN_2(x) (x)
+#define GO(kind, x) DO_##kind##_END(x)
+#define DO_q_END(x) #x
+#define DO_r_END(x) (x)
+#define SELF(x) x
+#define EMPTY()
+#define SPACED(x) SELF(P EMPTY()(x))
+#define PLAIN(x) SELF(N EMPTY()(x))
+
+int built = CAT(RUN_, 1)(0xab) + CAT(RUN_, 2)(0XCD);
+int joined = JOIN(RUN_, ONE)(0xab) + JOIN(RUN_, TWO)(0XCD);
+const char *text = GO(q, a+b);
+int value = GO(r, a + b);
+int spaced = SPACED(0xab) + PLAIN(0XCD);
+int last = 0XEF;

@@ -1,0 +1,7 @@
+<script>
+	let v = 1; // e
+	let w = 2;
+
+	++v;
+	++w;
+</script>

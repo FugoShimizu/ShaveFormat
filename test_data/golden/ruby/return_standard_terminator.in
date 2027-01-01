@@ -1,0 +1,34 @@
+# 終える
+def alpha
+	Process.exit(1)
+end
+
+# 置き換える
+def beta
+	Process.exec("a")
+end
+
+# 置き換える
+def gamma
+	Kernel.exec("a")
+end
+
+# 同名の別のメソッドを呼び出す
+# @param process 対象
+# @return 値
+def delta(process)
+	process.exit(1)
+end
+
+# 標準のメソッドを定義し直す
+# @param text 説明
+# @return 値
+def Process.abort(text)
+	return text
+end
+
+# 定義し直したメソッドを呼び出す
+# @return 値
+def epsilon
+	Process.abort("a")
+end

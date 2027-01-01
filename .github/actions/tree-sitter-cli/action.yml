@@ -1,0 +1,39 @@
+name: Install tree-sitter CLI
+description: 版と検証値を固定した tree-sitter の CLI を GitHub Release から取得して PATH へ置く
+
+# npm の tree-sitter-cli は導入時のスクリプトが取得した実行ファイルを照合しない為，Release の配布物を SHA-256 で照合して使う
+# 検証値は GitHub Release の v0.27.3 の各配布物の値（版を上げる時は全ての値を差し替える）
+runs:
+  using: composite
+  steps:
+    - name: Download and verify
+      shell: bash
+      run: |
+        case "$RUNNER_OS-$RUNNER_ARCH" in
+          Linux-X64) asset=tree-sitter-linux-x64; sum=7e2749220beb2aa6cfdde777b71539bd6dfbbcaf6ad5ecf5c2fe19eeeabb2c6e ;;
+          Linux-ARM64) asset=tree-sitter-linux-arm64; sum=e6f441fac912f570d5acb20102207d72ed7dd45ce4f14db6396e1a72efbbb1e5 ;;
+          macOS-X64) asset=tree-sitter-macos-x64; sum=453ba0fee336703215130066b346b12912b15146bedb9fe16d72dbc02b2bdc10 ;;
+          macOS-ARM64) asset=tree-sitter-macos-arm64; sum=81bf1414c73c7256cf30bf4c82a9f962b1aee49fa610ff540c5459d02fffba28 ;;
+          Windows-X64) asset=tree-sitter-windows-x64; sum=a4f2bfb505eb1eb0bbf77fcc18201208f29eda3302c33d0177e19e990e2efbf6 ;;
+          *) echo "::error::no pinned tree-sitter CLI for $RUNNER_OS-$RUNNER_ARCH"; exit 1 ;;
+        esac
+        dir="$RUNNER_TEMP/tree-sitter-cli";
+        mkdir -p "$dir";
+        url="https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/$asset.gz";
+        # GitHub の配布が一時的に返す 5xx に耐える為，指数の間隔で 10 分迄再試行する
+        curl_args=(-fsSL --proto "=https" --tlsv1.2 --retry 8 --retry-max-time 600);
+        curl_args+=(--connect-timeout 30 --max-time 300 --max-filesize 52428800);
+        curl "${curl_args[@]}" -o "$dir/cli.gz" "$url";
+        # Windows の経路の `\` で GNU の sha256sum が値の頭に `\` を付ける為，標準入力から求める
+        if command -v sha256sum > /dev/null; then
+          actual=$(sha256sum < "$dir/cli.gz");
+        else
+          actual=$(shasum -a 256 < "$dir/cli.gz");
+        fi
+        # 照合に失敗すれば展開も実行もせずに止める
+        [ "${actual%% *}" = "$sum" ] || { echo "::error::checksum mismatch for $asset.gz"; exit 1; }
+        exe=tree-sitter;
+        if [ "$RUNNER_OS" = Windows ]; then exe=tree-sitter.exe; fi
+        gunzip -c "$dir/cli.gz" > "$dir/$exe";
+        chmod +x "$dir/$exe";
+        echo "$dir" >> "$GITHUB_PATH";

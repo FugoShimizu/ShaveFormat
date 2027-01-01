@@ -1,0 +1,25 @@
+typedef int  Alpha(void) BETA , Gamma;
+typedef Delta const EPSILON(zeta) * Eta[2][3];
+
+THETA(iota) void  kappa(void) {
+  lambda( 1 );
+}
+
+NU void XI omicron(int count);
+
+/**
+ * 件数を渡す
+ * @param count 件数
+ */
+NU void XI pi(int  count) { omicron( count ); }
+
+/**
+ * 件数を返す
+ * @param count 件数
+ * @return 件数
+ */
+NU int XI rho(int  count) { return count; }
+struct Sigma{NU Word  tau,*upsilon;NU Word phi[4];NU Word  chi:3;NU int psi;};
+union Omega{NU Word  one;int two;};
+NU Word  rows[4];
+int  last=1;

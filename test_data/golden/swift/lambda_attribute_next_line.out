@@ -1,0 +1,31 @@
+let first = { @Alpha
+	(count: Int) in
+	count
+}
+
+let second = { @Alpha @Beta
+	(count: Int, total: Int) in
+	count + total
+}
+
+let third = { @Alpha (count: Int) -> Int in
+	count
+}
+
+let fourth = { @Alpha count in
+	count
+}
+
+let fifth = { @Alpha(1) (count: Int) in
+	count
+}
+
+let sixth = { @Alpha
+	(count: Int) in
+	print(count)
+}
+
+let seventh = { @Alpha
+	(row: Row) in
+	row[0]
+}

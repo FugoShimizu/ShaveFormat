@@ -1,0 +1,12 @@
+declare function take(value: number): void;
+declare const text: string;
+// @ts-expect-error
+take(text);
+/* @ts-ignore */
+take(text);
+//	@ts-ignore	reason
+take(text);
+take(1); // @ts-expect-error
+take(text);
+// @ts-ignorefoo
+take(text);

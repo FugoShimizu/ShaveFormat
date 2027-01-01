@@ -1,0 +1,10 @@
+let hex = 0xFF
+let hexFloat = 0x1P4
+let exp = 1E5
+let signedHex: Double = -0xA.FP+2
+let upperExponent: Double = 0x1.AP-2
+let binary: Int = 0b1010
+let octal: Int = 0o17
+let grouped: Int = 0b1_0
+let padded: Int = 0b0101
+let octalPad: Int = 0o017

@@ -1,0 +1,160 @@
+f(
+	[
+		// 成員の深さ
+		FirstCollectionMemberWithANameLongEnoughForWrapping,
+		SecondCollectionMemberWithANameLongEnoughForWrapping,
+		ThirdCollectionMemberWithANameLongEnoughForWrapping
+	]
+);
+
+class C {
+	void F() {
+		List</* c */int> a = null;
+		List</* d */int> b = null;
+		System.Console.WriteLine(a == b);
+	}
+}
+
+int A = 1, B = 2 /* top */;
+class K {
+	int S = 1, T = 2 /* c1 */;
+	void M() {
+		int P = 1 /* c2 */;
+		int R = 2;
+		int Q = 3 // c3
+		;
+		int U = 4;
+	}
+}
+
+int C, D = 2; /* note3 */
+int E = 1, G = 2; // note4
+
+class C {
+	void F(int a) {
+		if(a > 0) { G(); G(); } else if(
+			// 別の枝の説明
+			a < -1) { K(); K(); }
+	}
+}
+
+class A {
+	void F() {
+		G((x) => { // 本体
+			H();
+			I();
+		});
+	}
+}
+
+class A {
+	// 独立
+	void F(int a /* 文中 */, int b) { // 行末
+		var x = new[] { 1, /* 文中 */ 2 };
+		F(a, /* c */ b);
+		// 塊の末尾
+	}
+}
+
+class A {
+	void F(int a) {
+		try { // t
+			G();
+		} finally { // f
+			H();
+		}
+		if (a > 0) { // 真
+			G();
+		} else { // 偽
+			H();
+		}
+	}
+}
+
+class BoundaryProbe {
+	/** <summary>Keep boundaries</summary> */
+	void EmptyBoundary() { /* Read. Return. */ }
+	
+	/** <summary>Keep boundaries</summary> */
+	void EmptyBoundaryPair() { /* Read */ /* Return */ }
+}
+
+class Box { void Alpha() { try { foreach(Box beta in gamma) { try { Beta(this.Gamma, delegate { value = true; if(count < 1) { count = 1; } else { count++; }
+// alpha
+}); } catch {} } } catch {} } }
+
+class Values {
+	int[] Items = {
+		/// <summary>先の値</summary>
+		1,
+		/// <summary>後の値</summary>
+		2,
+	};
+	Box Created = Make(
+		/// <summary>実引数</summary>
+		1
+	);
+	int Sum = 1 +
+		/// <summary>被演算子</summary>
+		2;
+	[Mark(
+		/// <summary>属性の値</summary>
+		1
+	)]
+	int Marked;
+	int Head =
+		/// <summary>宣言の説明</summary>
+		3;
+}
+
+class Members {
+	Box Created = new Box {
+		/// <summary>幅</summary>
+		Width = 1,
+		/// <summary>高さ</summary>
+		HeightLongNameToExpandTheLine = 2000000000,
+		DepthLongNameToExpandTheLine = 3000000,
+		OtherLongNameToExpandTheLine = 4000000
+	};
+	Box Copied = Source with {
+		/// <summary>幅</summary>
+		Width = 1,
+		HeightLongNameToExpandTheLine = 2000000000,
+		DepthLongNameToExpandTheLine = 3000000,
+		OtherLongNameToExpandTheLine = 4000000
+	};
+	Table Indexed = new Table {
+		/// <summary>先頭</summary>
+		["first long name to expand the line"] = 1000000000,
+		["second long name to expand the line"] = 2000000000,
+		["third long name to expand the line"] = 3000000
+	};
+	int[] Assigned = {
+		/// <summary>先頭</summary>
+		FirstLongNameToExpandTheLine = 1000000000,
+		SecondLongNameToExpandTheLine = 2000000000,
+		ThirdLongNameToExpandTheLine = 300000000
+	};
+	/// <summary>処理</summary>
+	[Mark(
+		/// <summary>属性の値</summary>
+		1
+	)]
+	void Run() {}
+}
+
+class Defaults {
+	int this[int index = 1 +
+		/// <summary>後の被演算子</summary>
+		2] => index;
+}
+
+record Derived(int Total) : Base(
+	/// <summary>実引数</summary>
+	Total);
+
+class Heads {
+	int LongHead =
+		/// <summary>長い値</summary>
+		FirstAdditionalOperandName + SecondAdditionalOperandName + ThirdAdditionalOperandName + FourthAdditionalOperandName;
+}

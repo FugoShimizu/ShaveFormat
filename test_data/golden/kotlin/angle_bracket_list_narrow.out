@@ -1,0 +1,17 @@
+val Alpha: Box<
+	AlphaAlphaAlpha
+> = Value
+
+val Beta: Box<
+	AlphaAlpha,
+	BetaBeta
+> = Value
+
+val Call = Make<
+	AlphaAlphaAlpha
+>()
+
+class Box<
+	AlphaAlpha,
+	BetaBeta
+>

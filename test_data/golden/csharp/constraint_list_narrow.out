@@ -1,0 +1,9 @@
+var Value = new {
+	AlphaName = AlphaValue,
+	AlphaAlphaAlphaAlphaAlpha =
+	BetaBetaBetaBetaBetaBetaBeta,
+	Gamma = 1
+};
+
+class Box<TItem> where TItem: IComparable<TItem>,
+new() {}

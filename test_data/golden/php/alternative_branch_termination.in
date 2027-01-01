@@ -1,0 +1,50 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * 両方の枝で値を返す
+ * @param $count 件数
+ * @return int 区分
+ */
+function both(int $count): int { if ($count):
+// 有の返戻
+return 1; else:
+// 無の返戻
+return 2; endif; }
+
+/**
+ * 全ての枝で終える
+ * @param $count 件数
+ */
+function all(int $count): void { if ($count > 1):
+// 多数の終了
+return; elseif ($count): exit(1); else:
+// 無の終了
+return; endif; }
+
+/**
+ * 全ての枝で終えた後の返戻を検査する
+ * @param $count 件数
+ */
+function allTail(int $count): void { if ($count):
+// 有の終了
+return; else:
+// 無の終了
+return; endif;
+// 終了
+return; }
+
+/**
+ * 終えない枝から末尾へ進む
+ * @param $count 件数
+ */
+function part(int $count): void { if ($count):
+// 有の終了
+return; else: alpha(); endif; }
+
+/**
+ * 枝の後で値を返す
+ * @param $count 件数
+ * @return int 区分
+ */
+function after(int $count): int { if ($count): alpha(); endif; return 1; }

@@ -1,0 +1,18 @@
+package p
+
+type A struct {
+	*D
+}
+
+type B struct {
+	*D `json:"d"`
+	*q.E
+	*F[T]
+	*q.G[T, U]
+	*H // h
+	x *D
+}
+
+type C interface {
+	*D
+}

@@ -1,0 +1,3 @@
+<style>p[title="\"] b[title=\""]{white-space:pre}</style>
+<div> <p>a</p>
+  <b>b</b></div>

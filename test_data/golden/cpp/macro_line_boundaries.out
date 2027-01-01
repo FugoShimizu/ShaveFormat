@@ -1,0 +1,45 @@
+class Widget : public Base {
+	ALPHA
+	int total;
+};
+
+class Actor : public Base {
+	BETA() int count;
+};
+
+DELTA(Panel)
+
+struct Same {
+	int count;
+};
+
+DELTA(Held)
+
+static int count = 1;
+
+EXPORT
+int first(int value);
+
+EXPORT int second(int value);
+
+END_SCOPE
+void third(Value *value);
+
+END_SCOPE
+static int n = 1;
+
+END_SCOPE static int m = 1;
+
+class A : public B {
+	/**
+	 *
+	 * @param a
+	 */
+	Q_OBJECT
+	void first(int a) {
+		g(a);
+		return;
+	}
+};
+
+int after;

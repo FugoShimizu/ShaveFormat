@@ -1,0 +1,11 @@
+<table class="table table-striped table-bordered"><tr class="table-primary"><td  class="text-center align-middle">The first cell of the first row</td></tr></table>
+<main class="container-fluid"><section class="row justify-content-center"><article class="col-12 col-md-8"><p  >The server cannot process the request due to an error</p></article></section></main>
+<select class="form-select form-select-lg" name="country"> <option value="jp"   selected>The country in which the customer currently lives</option> </select>
+<svg viewBox="0 0 16 16"><g fill="none" stroke="currentColor"><path d="M1 1h14v14H1z M3 3h10v10H3z M5 5h6v6H5z M7 7h2v2H7z M1 8h14 M8 1v14"/></g></svg>
+<a  href="https://example.com/alpha/beta" class="d-inline-block"> <img src="https://example.com/images/gamma/delta.png" alt="The picture of delta"> </a>
+<p>The server cannot process the request due to a client error. Please check <a href="/request">the request</a> and try again.</p>
+<p>
+  The first line of the text
+  and the second line
+</p>
+<div  ><p  >alpha</p></div>

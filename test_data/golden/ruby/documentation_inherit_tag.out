@@ -1,0 +1,24 @@
+x = 1
+
+# (see Foo#bar)
+# @param a
+# @return
+def f(a)
+	return a
+end
+
+# 説明
+# (see Foo#bar)
+# @param a
+# @return
+def g(a)
+	return a
+end
+
+#
+# @param a
+# @return
+# @inheritDoc
+def h(a)
+	return a
+end

@@ -1,0 +1,15 @@
+count !alpha;
+count = alpha beta /* 次の
+値 */ /* 回
+数 */ as Gamma;
+
+if(alpha beta) gamma() /* 回数 */ /* 次の
+ * 値 */ delta();
+
+if(alpha) beta gamma() /* 次の
+ * 値 */ delta();
+
+interface Epsilon {
+	alpha: beta gamma /* 次の
+	 * 値 */ delta: Zeta
+}

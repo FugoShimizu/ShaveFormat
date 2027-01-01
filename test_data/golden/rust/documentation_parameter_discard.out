@@ -1,0 +1,50 @@
+/**
+ * 読捨の仮引数だけの関数
+ */
+fn alpha(_: i32) -> () {
+	work();
+	// 終了
+	return;
+}
+
+/**
+ * 名前の在る仮引数と読捨の仮引数の関数
+ * # Arguments
+ * * `count` - 数
+ */
+fn beta(count: i32, _: i32) -> () {
+	work();
+	// 終了
+	return;
+}
+
+/**
+ * 名前を導入しない分解の関数
+ */
+fn gamma((_, _): (i32, i32), &_: &i32) -> () {
+	work();
+	// 終了
+	return;
+}
+
+/**
+ * 空の組の関数
+ */
+fn delta((): ()) -> () {
+	work();
+	// 終了
+	return;
+}
+
+/**
+ * Value
+ * # Arguments
+ * * `x` - ✅ 値
+ * # Returns
+ * ⚠ Value, unchanged
+ */
+fn value(x: i32) -> i32 {
+	return x;
+}
+
+const END: i32 = 1;

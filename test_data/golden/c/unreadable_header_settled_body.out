@@ -1,0 +1,29 @@
+void f(__IO uint32_t n) {
+	while(n--) g(n);
+}
+
+static void h(int a, MOVE sds data) {
+	if(a) g(data);
+}
+
+static int i(int a, int data UNUSED) {
+	if(a) g(data);
+	return 0;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param c
+ */
+void j(
+	int a,
+	#ifdef X
+	bool b,
+	#endif
+	int c
+) {
+	if(a) g(a);
+	return;
+}

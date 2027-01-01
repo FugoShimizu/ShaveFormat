@@ -1,0 +1,30 @@
+class C {
+	/**
+	 * First line
+	 * <dl>
+	 * </dl> *
+	 * Second line
+	 */
+	int value;
+}
+
+/**
+ * Sum
+ */
+class Sum {
+	/**
+	 * Value
+	 */
+	int value;
+
+	/**
+	 * Read
+	 * @param a ✅ foo, bar
+	 * @return ❌ foo: bar, baz
+	 */
+	int read(int a) {
+		return a;
+	}
+}
+
+class Next {}

@@ -1,0 +1,31 @@
+class A {
+	/**
+	 *
+	 * @param a
+	 * @return
+	 * @inheritDoc
+	 */
+	public int f(int a) {
+		return a;
+	}
+
+	/**
+	 * {@inheritDoc}
+	 * @param a
+	 * @return
+	 */
+	public int g(int a) {
+		return a;
+	}
+}
+
+class B {
+	/**
+	 * {@inheritdoc}
+	 * @param a
+	 * @return
+	 */
+	int f(int a) {
+		return a;
+	}
+}

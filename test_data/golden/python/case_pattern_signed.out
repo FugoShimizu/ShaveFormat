@@ -1,0 +1,23 @@
+match alpha:
+	case -1:
+		f()
+	case -1.5:
+		f()
+	case -1:
+		f()
+	case -1 as x:
+		f(x)
+	case -1 if x:
+		f()
+	case [-1]:
+		f()
+	case {"a": -1}:
+		f()
+	case A(-1):
+		f()
+	case -1, 2:
+		f()
+	case (
+		-12345678901234567890123456789012345
+	):
+		f()

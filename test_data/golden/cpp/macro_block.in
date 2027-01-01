@@ -1,0 +1,86 @@
+/**
+ * 要素を巡る
+ */
+void Visit() {
+  each(a, b) { if (a) { g( a ); } h( b ); }
+  g( 1 );
+}
+
+/**
+ * 仮引数の宣言と読める実引数を渡す
+ */
+void Pass() {
+  each(void) { g( 1 ); }
+  each() { g( 2 ); };
+  each(int a, b) { g( a ); }
+}
+
+/**
+ * 値を探す
+ * @return 値
+ */
+int Find() {
+  each(a, b) { return 1; }
+  return 0;
+}
+
+/**
+ * 入れ子の要素を巡る
+ */
+template <class T> void Nest() {
+#if X
+  each(a, b) { ns::each(c, d) { g( c ); } }
+#endif
+  auto l = [] { each(a, b) { g( a ); } };
+}
+
+/**
+ * 本体の中のコメントを保つ
+ */
+void Note() {
+  each(a, b) {
+    // 後の処理
+  }
+}
+
+/**
+ * 制御構文の本体に置く
+ */
+void Guard() {
+  if (x) { each(a, b) { g( a ); } }
+  else h();
+}
+
+/**
+ * 局所の型を作る
+ */
+void Local() {
+  struct A {
+    A() { g( 1 ); }
+  };
+}
+#define EACH(p, d) for(p = d; p; p = p->next)
+/** 巡回 */
+void walk(){
+	EACH(p, d)
+		if(p->x)
+			g(p);
+	return;
+}
+int  after;
+#include "visitor.h"
+/** 訪問 */
+void visit(){
+	VISIT(p,d)
+		if(p->x)g(p);
+	WALK(p,d) if(p->y)h(p);
+	return;
+}
+int  end;
+/** 参照 */
+void use(){
+	APPLY(x)
+		g(x);
+	return;
+}
+int  last;

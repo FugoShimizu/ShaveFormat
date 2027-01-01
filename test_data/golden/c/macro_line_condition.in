@@ -1,0 +1,9 @@
+/**
+ * 状態の確認
+ * @param state 状態
+ */
+void check(int state) {
+	WHEN(state)
+	state == 1 && report(state);
+	if(1 && state) report(0);
+}

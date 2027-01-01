@@ -1,0 +1,12 @@
+g(aaaaaaaaaa := bbbbbbbbbb)
+h = (
+	aaaaaaaaaa or
+	bbbbbbbbbb
+	# alpha
+)
+k = 1
+m = (
+	a or b
+	# beta
+)
+n = 2

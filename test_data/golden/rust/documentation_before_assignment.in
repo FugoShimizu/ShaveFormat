@@ -1,0 +1,6 @@
+const WINE: i32
+/// Wine
+= 1;
+const MEAD: i32 =
+/// Mead
+1;

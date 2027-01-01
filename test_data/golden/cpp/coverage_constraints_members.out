@@ -1,0 +1,235 @@
+template<typename T> concept Shape = requires(T t) {
+	t.Area();
+	typename T::Unit;
+	{t.Size()} noexcept -> Same<int>;
+};
+
+template<typename T> requires Shape<T> && Small<T> || Large<T> int Measure(T t);
+
+struct Widget {
+	explicit(true) Widget(int x);
+
+	virtual void Draw() const & override;
+	void Paint(this Widget &self) final;
+	void Close() throw();
+};
+
+/**
+ * 生成と呼出を並べる
+ * @param n 要素数
+ * @return 状態
+ */
+Task Generate(int n) {
+	use(new int[n], value.template Get<int>(), alignof(int), offsetof(Widget, x), __extension__ 0);
+	use(Point{.x = 1, [0] = 2, [1 ... 2] = 3}, _Generic(n, int: 1, default: 0));
+	[[likely]] co_yield n;
+	template for(auto x : list) use(x);
+	co_return;
+}
+
+/**
+ *
+ * @param v
+ */
+void Branch(int v) {
+	if(v) [[unlikely]] {
+		fail();
+	}
+	if(v) [[likely]] {
+		fail();
+		fail();
+	} else [[unlikely]] {
+		fail();
+	}
+	while(v) [[likely]] {
+		fail();
+	}
+	for(int i = 0; i < v; ++i) [[unlikely]] {
+		fail();
+		fail();
+	}
+	return;
+}
+
+consteval {
+	Check();
+}
+
+[[=1]] int Annotated;
+alignas(16) int Aligned;
+
+#ifdef A
+
+int a;
+
+#elifdef B
+
+int b;
+
+#endif
+
+struct Derived : Widget {
+	using Widget::operator bool;
+
+	inline friend int Rank(Derived);
+	friend inline int Order(Derived);
+
+	int flags: 3 = 1;
+	int count: 2{1};
+};
+
+/**
+ * 値を生成する
+ * @param self 対象
+ * @param other 元
+ * @return 生成した値
+ */
+template<typename T> typename T::Value Produce(T *self, const T &other) {
+	self->T::operator=(other);
+	use(typename T::Value(), typename T::Value{}, typeid(int *), typeid(T));
+	return typename T::Value(1);
+}
+
+template<class ...Bases> struct Merged : Bases... {
+	using Bases::operator()...;
+};
+
+/**
+ * 評価時点を区別する
+ * @return 実行時は２，コンパイル時は１
+ */
+constexpr int Mode() {
+	if !consteval {
+		return 2;
+	} else {
+		return 1;
+	}
+}
+
+template<class T> struct Holder {
+	/**
+	 *
+	 */
+	~Holder<T>() {}
+};
+
+int following;
+
+/**
+ *
+ * @param x
+ */
+void destroy(Holder<int> &x) {
+	x.~Holder<int>();
+	return;
+}
+
+int remainder;
+
+/**
+ *
+ * @param p
+ */
+void release(Holder<int> *p) {
+	p->Holder<int>::~Holder();
+	return;
+}
+
+int index;
+
+/**
+ *
+ */
+void read() {
+	Box *p = get();
+	const Model::Text &s(p->value);
+	return;
+}
+
+int count;
+
+/**
+ *
+ * @param p
+ * @param mask
+ */
+void check(Box *p, int mask) {
+	mask & read(p->value);
+	return;
+}
+
+int marker;
+
+struct Owner {
+	static void (Owner::*ptr)();
+};
+
+void (Owner::*Owner::ptr)() = nullptr;
+long end;
+void use(int &__restrict__ value);
+int next;
+
+struct Pair {
+	/**
+	 *
+	 * @return
+	 */
+	bool inline friend operator==(Pair, Pair) {
+		return true;
+	}
+};
+
+int more;
+
+auto id = [](int x) __attribute__((always_inline)) {
+	return x;
+};
+
+long last;
+
+struct Box {
+	static int (Box::*b)(int);
+	int c(int);
+	static int (Box::*d[2])();
+};
+
+int (Box::*Box::b)(int) = &Box::c;
+int (Box::*Box::d[2])() = {};
+long tail;
+
+template<class> int factor = 1;
+
+int step(int);
+
+/**
+ *
+ * @param x
+ */
+void products(int x) {
+	factor<int> * step(x++);
+	factor<int> * step(x++);
+	factor<int> & step(1);
+	step(x);
+	return;
+}
+
+struct Item {
+	int n;
+};
+
+struct Data {
+	Item d;
+	Item *p;
+};
+
+/**
+ *
+ * @param c
+ */
+void direct(Data *c) {
+	Item &b(c->d), &e(c->d);
+	step(1);
+	return;
+}
+
+long after;

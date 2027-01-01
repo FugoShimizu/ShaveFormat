@@ -1,0 +1,17 @@
+package alpha
+
+// .! beta
+func Gamma() {
+	return
+}
+
+// .?
+func Delta() {
+	return
+}
+
+// ...
+// . ! epsilon
+func Zeta() {
+	return
+}

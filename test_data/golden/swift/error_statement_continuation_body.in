@@ -1,0 +1,3 @@
+func alpha() {
+    let beta = gamma; as Delta
+}

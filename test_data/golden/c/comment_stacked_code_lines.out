@@ -1,0 +1,20 @@
+/**
+ * 数える
+ * @param x 値
+ * @return 値
+ */
+int f(int x) {
+	++x; // Value // ~~~ // ; x : y // ... // ~~~ // after: text; more
+	--x; // Value // ``` // ; x : y // ... // ``` // after: text
+	++x; // Value // @note: text
+	--x; // @note: text
+	return x;
+}
+
+/**
+ * alpha // beta
+ * @return
+ */
+int g() {
+	return 1;
+}

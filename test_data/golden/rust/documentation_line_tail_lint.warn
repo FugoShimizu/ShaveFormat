@@ -1,0 +1,5 @@
+1:1: Violation: Documentation is missing a summary
+4:4: Review: Add an explicit return type to this function
+4:10: Violation: Documentation is missing a description for parameter 'beta'
+9:1: Violation: Use outer Rust block documentation for this documentation
+10:4: Review: Add an explicit return type to this function

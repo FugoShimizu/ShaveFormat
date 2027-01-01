@@ -1,0 +1,9 @@
+/**
+ * 値を更新する
+ * - Parameter p: 対象の節
+ */
+func update(p: Node) {
+	(count) = 1
+	((count)) += 2
+	(p.e) = 3
+}

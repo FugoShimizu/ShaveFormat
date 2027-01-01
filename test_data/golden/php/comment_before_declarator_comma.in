@@ -1,0 +1,7 @@
+<?php
+function alpha() {
+	static $beta = 1
+	// gamma
+	, $delta = 2;
+	epsilon($beta, $delta);
+}

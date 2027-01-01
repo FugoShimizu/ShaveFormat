@@ -1,0 +1,13 @@
+/**
+ * Long first
+ * @param alpha One
+ * @param b Two
+ */
+fun h(alpha: Int = 1111111111 + 2222222222, b: (Int) -> Int = { it + 1 }) {}
+
+/**
+ * Long last
+ * @param b One
+ * @param alpha Two
+ */
+fun k(b: (Int) -> Int = { it + 1 }, alpha: Int = 1111111111 + 2222222222) {}

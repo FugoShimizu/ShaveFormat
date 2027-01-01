@@ -1,0 +1,46 @@
+/** 加算 */
+function add(
+	// 前
+	a: number,
+	/** 次 */
+	b: number,
+): number {
+	return a + b;
+}
+
+function sub(
+	// 前
+	a: number,
+	/** 次 */
+	b: number,
+): number {
+	return a - b;
+}
+
+/** 乗算 */
+// 後
+function mul(
+	// 前
+	a: number,
+	/** 次 */
+	b: number,
+): number {
+	return a * b;
+}
+
+// 前
+// 中 "*/"
+// 後
+function div(a: number): number {
+	return a;
+}
+
+abstract class BeforeEnd {
+	abstract alpha(): void
+	// 前
+	;
+
+	abstract beta(): void
+	/** 説明 */
+	; // 後
+}

@@ -1,0 +1,31 @@
+<?php
+echo "p{$o->f(
+	aaaaaaaaa,
+	bbbbbbbbb,
+	ccccccccc,
+	ddddddddd
+)
+}q";
+
+echo "p$aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaq";
+
+echo <<<TEXT
+p{$o->f(
+	aaaaaaaaa,
+	bbbbbbbbb,
+	ccccccccc,
+	ddddddddd
+)
+}q
+TEXT;
+
+echo "${name}";
+echo "${d["k"]}";
+echo "${d['k']}";
+echo "${d[ 0 ]}";
+
+echo <<<ALPHA
+${name} ${d["k"]} ${d['k']} ${d[ 0 ]}
+ALPHA;
+
+echo "p$o->value and $o->other $d[0]q";

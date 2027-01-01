@@ -1,0 +1,8 @@
+/**
+ * 比較の関数
+ */
+void compared() {
+	const bool first = p->c < b && s.c > (b + 1) * 2, second = n::c < b && s.c > (b + 1) * 2;
+	const int third = p->c<int>(1);
+	return;
+}

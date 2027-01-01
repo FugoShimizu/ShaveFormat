@@ -1,0 +1,30 @@
+/**
+ * 残りだけを読み捨てる仮引数の関数
+ */
+fn alpha(Point { .. }: Point) -> () {
+	work();
+	// 終了
+	return;
+}
+
+/**
+ * 名前の在る分解と，名前の無い分解の仮引数の関数
+ * # Arguments
+ * * `first` - 先頭の値
+ */
+fn beta((first, ..): (i32, i32), (_, _): (i32, i32)) -> () {
+	work();
+	// 終了
+	return;
+}
+
+/**
+ * 省略形の仮引数と読捨の仮引数の関数
+ * # Arguments
+ * * `x` - 横の位置
+ */
+fn gamma(Point { x, .. }: Point, _: i32) -> () {
+	work();
+	// 終了
+	return;
+}

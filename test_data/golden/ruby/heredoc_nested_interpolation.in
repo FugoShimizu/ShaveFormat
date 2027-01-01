@@ -1,0 +1,35 @@
+alpha = <<~A
+	#{[1].map { |beta| <<~B }.join}
+		gamma
+	B
+	#{ <<~B+<<-C }delta
+		#{<<~D}
+			gamma
+		D
+	B
+		epsilon
+	C
+	zeta
+A
+beta = "gamma #{ <<~B } delta
+	epsilon
+B
+zeta"
+gamma = [<<~A,"alpha
+	beta
+A
+delta"]
+delta = [<<~A,<<~'B','alpha\
+	#{ 1+1 } "\n
+A
+	#{ 1+1 } "\'
+B
+#{beta} "\'']
+epsilon = [<<~A,/alpha
+	#{ 1+1 }
+A
+beta/]
+zeta = [<<~A,:'gamma
+	#{ 1+1 }
+A
+delta']

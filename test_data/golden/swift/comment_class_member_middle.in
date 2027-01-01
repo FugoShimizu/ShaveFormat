@@ -1,0 +1,42 @@
+/**
+ * Sum
+ */
+class Sum {
+	private var total: Int = alpha /* beta */ + gamma
+}
+
+/**
+ * Count
+ */
+class Count {
+	private var value: Int /* initial */ = 1
+}
+
+/**
+ * Chain
+ */
+class Chain {
+	private var length: Int = alpha
+		/* note */
+		.count
+}
+
+/**
+ * Area
+ */
+class Area {
+	private var width: Int = 1
+	/* note */ private var height: Int {
+					return width
+	}
+}
+
+/**
+ * Size
+ */
+class Size {
+	private var area: Int
+	/* note */ {
+					return 1
+	}
+}

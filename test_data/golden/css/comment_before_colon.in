@@ -1,0 +1,5 @@
+.alpha{color/* beta */: red;--gamma/* zeta */: 1px}
+a{color:/* x */b}
+b{color:red}
+a:hover,a:hover,a:hover,b{color:red}
+b{c:d}

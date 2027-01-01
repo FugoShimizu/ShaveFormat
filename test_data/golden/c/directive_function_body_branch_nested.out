@@ -1,0 +1,94 @@
+/**
+ * 値を１つ増やす
+ * @param value 元の値
+ * @return 増やした値
+ */
+int grow(int value) {
+	return value + 1;
+}
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int pick(int value)
+#if ALPHA
+{
+	return value;
+}
+#else
+{
+	return -value;
+}
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int other(int value)
+#if BETA
+{
+	return 1;
+}
+#else
+{
+	return 2;
+}
+#endif
+
+int third;
+
+#endif
+
+/**
+ * 値を２つ増やす
+ * @param value 元の値
+ * @return 増やした値
+ */
+int climb(int value) {
+	return value + 2;
+}
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int deep(int value)
+#if ALPHA
+#if BETA
+{
+	return 1;
+}
+#else
+{
+	return 2;
+}
+#endif
+#else
+{
+	return 3;
+}
+#endif
+
+/**
+ *
+ * @param value
+ * @return
+ */
+int *point(int value)
+#ifdef ALPHA
+{
+	return 0;
+}
+#elif BETA
+{
+	return 0;
+}
+#else
+{
+	return 0;
+}
+#endif

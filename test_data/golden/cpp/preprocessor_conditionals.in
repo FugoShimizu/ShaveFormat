@@ -1,0 +1,72 @@
+#include "a.h"
+
+#ifdef __APPLE__
+#include <pthread.h>
+#endif
+
+#ifdef DEBUG
+void Foo() {
+	DoA();
+}
+void Bar() {
+	DoB();
+}
+#endif
+
+#if defined(WIN32)
+int Counter = 0;
+const int MaxCount = 100;
+#elif defined(LINUX)
+int Counter = 1;
+#else
+int Counter = 2;
+#endif
+
+#if X
+const char *s = R"(a"  
+b"  
+)";
+#endif
+
+void Choose(int a) {
+#ifdef ALPHA
+if(a) g(1);
+#elifdef BETA
+g(2);
+#endif
+if(a)
+#ifdef ALPHA
+g(3);
+#else
+g(4);
+#endif
+if(a)
+#if ALPHA
+g(5);
+#elif BETA
+g(6);
+#else
+g(7);
+#endif
+if(a)
+#ifdef ALPHA
+g(8);
+#elifdef BETA
+g(9);
+#else
+g(10);
+#endif
+do
+#ifdef ALPHA
+g(11);
+#else
+g(12);
+#endif
+while(a);
+do if(a) g(13);
+#ifdef ALPHA
+else g(14);
+#endif
+while(a);
+g(15);
+}

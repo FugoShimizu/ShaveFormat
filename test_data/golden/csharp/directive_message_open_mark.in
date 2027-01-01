@@ -1,0 +1,6 @@
+#region Alpha /* beta
+class Gamma {}
+#endregion /* Delta
+
+#warning epsilon /* zeta */ /* eta
+class Theta {}

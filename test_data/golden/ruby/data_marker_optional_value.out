@@ -1,0 +1,9 @@
+foo a: __END__
+foo b, a: __END__
+foo a: __END__ + 1, b: 2
+foo.bar a: __END__
+
+x in a: __END__
+x in 1, __END__
+
+z = 1

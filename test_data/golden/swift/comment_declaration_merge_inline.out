@@ -1,0 +1,31 @@
+/**
+ *
+ */
+func f() {
+	let a = 1, /* c */ b = 2
+	return
+}
+
+/**
+ *
+ */
+func g() {
+	let a = 1, b = 2, /* e */ d = 3
+	return
+}
+
+/**
+ *
+ */
+func h() {
+	let a = 1, b = /* i */ /* j */ 2
+	return
+}
+
+/**
+ *
+ */
+func k() {
+	let a = 1 /* l */ , b = 2
+	return
+}

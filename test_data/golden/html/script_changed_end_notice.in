@@ -1,0 +1,7 @@
+<script>
+// <!-- a
+document.write("<script src='a.js'><\/script>");
+while(x-->0) f(x);
+</script>
+<p   class="a">q</p>
+<script>f();

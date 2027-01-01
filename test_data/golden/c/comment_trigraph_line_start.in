@@ -1,0 +1,9 @@
+int a = 0;
+// note ??/
+int hidden = 1;
+int beta = 2;
+int  c = 0;
+// note ??/
+int  wide = 1 +
+2;
+int  d = 3;

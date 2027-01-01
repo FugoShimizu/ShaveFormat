@@ -1,0 +1,14 @@
+package a
+
+var aa = []A{
+	Mm{
+		Kkkkkk: Bb{Cc: dddd, Ee: ffff},
+	},
+}
+var bb = []A{
+	Mm{
+		Kkkkkk: Bb{Cc: dddd, Ee: fff},
+	},
+}
+var cc = f(g(aaaa(bbbbbb, cccccccc)))
+var dd = f(g(aaaa(bbbbbb, ccccccc)))

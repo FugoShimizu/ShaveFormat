@@ -1,0 +1,12 @@
+/**
+ * 値を更新する
+ * @param p 対象の節
+ */
+fun Update(p: Node) {
+	(p as Leaf).e = 3
+	count = 1
+	count += 2
+	if(p.e) count = 5
+	// 終了
+	return
+}

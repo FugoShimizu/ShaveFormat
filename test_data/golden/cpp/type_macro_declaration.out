@@ -1,0 +1,30 @@
+alpha int beta();
+int gamma() delta;
+int beta_long() alpha_beta_gamma;
+alpha theta int gamma_pair(int count);
+alpha theta Box *box_pair(int count);
+alpha Box *box_wrapped(unsigned int count) delta;
+int count_call(int count) delta(1);
+int count_calls(int count) delta(1) epsilon(2, 3);
+alpha theta int count_both(int count) delta(1);
+alpha void count_void(int count) delta(1);
+alpha box_context *box_create(unsigned int count) delta;
+alpha box_context *box_wrapped(unsigned int count) delta;
+
+/**
+ *
+ * @param count
+ * @return
+ */
+alpha box_context *box_define(unsigned int count) {
+	return 0;
+}
+
+struct Hooks {
+	void *(epsilon *call)(int count);
+	void *(alpha_beta_gamma *next)(int count);
+};
+
+#define ALPHA_TYPE int *
+
+int (alpha *beta_pointer)(ALPHA_TYPE count);

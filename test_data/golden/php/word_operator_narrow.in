@@ -1,0 +1,3 @@
+<?php
+g($aaaaaaaaaa instanceof Bbbbbbbbbb);
+$aaaaaaaaaa and bbbbbbbbbb();

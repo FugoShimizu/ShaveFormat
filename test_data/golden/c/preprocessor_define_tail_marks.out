@@ -1,0 +1,8 @@
+#define A b // c /* d
+
+int e;
+
+#define F g/
+#define H i
+
+int j;

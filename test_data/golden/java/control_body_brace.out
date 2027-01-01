@@ -1,0 +1,125 @@
+class T {
+	/**
+	 *
+	 * @param a
+	 */
+	void f(int a) {
+		if(a == 1) {
+			final int x = 1;
+		}
+		return;
+	}
+}
+
+class A {
+	/**
+	 *
+	 * @param a
+	 * @param b
+	 * @param c
+	 */
+	void f(boolean a, boolean b, boolean c) {
+		if(a) {
+			if(b) x();
+			else if(c) y();
+		} else z();
+		if(a) {
+			if(b) x();
+		} else z();
+		if(a) x();
+		else if(b) y();
+		else z();
+		return;
+	}
+}
+
+class A {
+	/**
+	 *
+	 * @param a
+	 * @param b
+	 */
+	void f(boolean a, boolean b) {
+		if(a) {
+			if(b) x();
+			else y();
+		}
+		while(a) {
+			do x();
+			while(b);
+		}
+		if(a) x();
+		else {
+			do y();
+			while(b);
+		}
+		if(a) if(b) {} else {}
+		if(a) if(b) {} else {}
+		if(a) do {} while(b);
+		if(a) do {} while(b);
+		return;
+	}
+}
+
+class C {
+	/**
+	 *
+	 * @param a
+	 * @param b
+	 */
+	void f(boolean a, boolean b) {
+		if(a) if(b) {
+			final int x = read(), /* first */ y = read();
+			/* second */ use(x, y);
+		}
+		return;
+	}
+}
+
+class Registry {
+	/**
+	 *
+	 * @param sourceText
+	 * @param position
+	 * @param languageMode
+	 * @param handlers
+	 */
+	void register(String sourceText, int position, int languageMode, java.util.List<Integer> handlers) {
+		if(
+			position < sourceText.length() && sourceText.charAt(position) != '\n' &&
+			shouldBreakAfterExpandedBrace("\n}", sourceText.substring(position), languageMode)
+		) handlers.add(position);
+		return;
+	}
+}
+
+class A {
+	/**
+	 *
+	 * @param n
+	 * @return
+	 */
+	int f(int n) {
+		int x = 0;
+		final int y = switch(n) {
+		case 0 -> x++;
+		default -> 1;
+		};
+		switch(n) {
+		case 0 -> ++x;
+		default -> {}
+		}
+		return x + y;
+	}
+}
+
+class Alpha {
+	/**
+	 * 確かめる
+	 * @param beta 条件
+	 */
+	void check(boolean beta) {
+		if(beta) gamma:;
+		return;
+	}
+}

@@ -1,0 +1,28 @@
+/**
+ * 状態の更新
+ */
+func alpha() -> Void {
+	beta()
+	/* 条件 */if isReady {
+		gamma()
+		delta()
+	}
+	/* 資産 */asset.load()
+	/* 状態 */isReady.toggle()
+	switch count {
+	case 0:
+		beta()
+	default:
+		gamma()
+	}
+	/* 後続 */asynchronous()
+	return
+}
+
+/**
+ * 節
+ */
+enum Node {
+	case leaf
+	/* 枝 */indirect case branch(Node)
+}

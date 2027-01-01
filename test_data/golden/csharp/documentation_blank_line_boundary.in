@@ -1,0 +1,17 @@
+class A {
+	/// <summary>
+
+	/// Alpha.
+
+	/// Beta.
+
+	/// </summary>
+	void F() {}
+}
+
+/// <summary>
+
+/// Alpha.
+
+/// </summary>
+class B {}

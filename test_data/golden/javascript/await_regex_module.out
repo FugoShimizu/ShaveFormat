@@ -1,0 +1,8 @@
+import a from "a";
+
+await /x/ / a; // k
+
+export default function() {}
+
+/a/.test(x);
+next();

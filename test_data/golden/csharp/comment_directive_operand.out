@@ -1,0 +1,7 @@
+class C {
+	int y /* d */ ;
+
+	#line 5
+
+	int x;
+}

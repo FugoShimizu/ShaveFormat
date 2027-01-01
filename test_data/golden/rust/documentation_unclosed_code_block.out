@@ -1,0 +1,12 @@
+/**
+ * a
+ * ```
+ * b
+ */
+/**
+ * @param x v
+ * @return c
+ */
+fn f(x: i32) -> i32 {
+	return x;
+}

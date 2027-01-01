@@ -1,0 +1,32 @@
+let alpha = /* one */ beta!
+let gamma = /* one */ beta?.delta
+let epsilon = /* one */ -beta
+let zeta = /* one */ !beta
+let eta = /* one */ /* two */ beta!
+let theta = /* one */ /* two */ -beta
+let iota = beta /* one */ .delta!.gamma
+let kappa: /* one */ Beta? = gamma
+let lambda = beta /* one */ + /* two */ -gamma
+let mu = beta /* one */ .delta
+let nu = beta /* one */ ? /* two */ -gamma : delta
+let xi = /* one
+ * two */ beta!
+let omicron = pi( /* one */ &beta, /* two */ beta?[0], /* three */ beta?(gamma), [ /* four */ -beta])
+let rho: /* one
+ * two */ Beta&Gamma = delta
+let sigma = beta as /* one */ Gamma&Delta
+let tau = beta as Gamma& /* one */ Delta
+
+typealias Upsilon = /* one
+ * two */ Beta&Gamma
+
+let phi = -beta( /* one */ )
+let chi = !beta.gamma( /* one
+ * two */ ) && delta
+let psi = [.gamma( /* one */ ), beta]
+let omega = try .gamma( /* one */ ) + beta(-gamma( /* two */ ).delta)
+let digamma: Beta = . /* one */ gamma
+
+let stigma = -beta /* one */ {
+	gamma
+}

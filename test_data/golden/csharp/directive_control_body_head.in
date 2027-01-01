@@ -1,0 +1,67 @@
+class Box {
+    void Run() {
+        if (ready)
+#if ALPHA
+            Start();
+#else
+            Stop();
+#endif
+    }
+
+    void Walk() {
+        if (ready)
+#if ALPHA
+            Start();
+#endif
+        Finish();
+    }
+
+    int Head(int x, Box a) {
+#if ALPHA
+        for (i = 0, j = 1; i < 2; ++i, ++j)
+#else
+        for (int k = 0; k < 3; ++k)
+#endif
+        Start();
+#if ALPHA
+        if (x > 1) Start(); else if (x > 2) Stop(); else if (x > 3)
+#elif BETA
+        if (x > 4) Start(); else if (x > 5) Stop(); else if (x > 6)
+#else
+        if (x > 7) Start(); else if (x > 8) Stop(); else if (x > 9)
+#endif
+        Finish();
+        var y = a
+#if ALPHA
+        ?.Left()
+#else
+        ?.Right()
+#endif
+        .Size;
+#if ALPHA
+        switch (x)
+#else
+        switch (y)
+#endif
+        { case 1: Start(); break; default: Stop(); break; }
+        // 返戻
+        return y;
+    }
+}
+class Chains{void Run(){
+#if X
+if(a)
+if(b)
+if(c)
+#else
+while(a)
+if(b)
+#endif
+Work();Next();
+if(a)First();
+#if X
+else
+if(b)
+if(c)
+#endif
+Last();Next();return;}}

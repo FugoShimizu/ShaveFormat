@@ -1,0 +1,4 @@
+<?php
+echo -2. * ALPHA;
+echo -1. . "beta";
+echo ALPHA ? -1. : -2.;

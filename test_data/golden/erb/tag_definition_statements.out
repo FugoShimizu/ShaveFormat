@@ -1,0 +1,27 @@
+<% def alpha; end %>
+<p>x</p><%
+#
+# @return
+def beta
+	return 1
+end
+%>
+<%
+a = 1
+b = 2
+%>
+<%= a + b %>
+<%
+# 足す
+# @param a 左
+# @param b 右
+# @return
+def gamma(a, b)
+	return a
+end
+%>
+<%
+# =end 乙
+x = 1
+y = 2
+%>

@@ -1,0 +1,18 @@
+/**
+ *
+ * @param beta
+ * @param count
+ * @return
+ */
+int alpha(
+	double _Complex (*beta)(
+		double,
+		int
+	),
+	int count
+) {
+	return count;
+}
+
+void f(int _Complex (*a)(int));
+int later = 1;

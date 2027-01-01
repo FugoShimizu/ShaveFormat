@@ -1,0 +1,13 @@
+/**
+ *
+ */
+void f() {
+	g(1, 2);
+	h(a + b);
+	g(1, 2);
+	return;
+}
+
+#include <alpha \
+
+int w;

@@ -1,0 +1,23 @@
+class Alpha {
+	[Foo]
+#if BETA
+	int Load() { Open( ); }
+#endif
+	void Save() { Close( ); }
+}
+
+class Gamma {
+	void Load() { Open( ); }
+#endif
+	void Save() { Close( ); }
+}
+public class Parent {int beforeOpening=1;}
+public class Box<T>
+#if FEATURE
+: Parent {
+#else
+{
+#endif
+int value=1;
+}
+class Following {int afterOpening=2;}

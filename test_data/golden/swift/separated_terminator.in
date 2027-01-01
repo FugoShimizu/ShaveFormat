@@ -1,0 +1,65 @@
+x(); y() ; z()
+a()
+; b()
+c() /* k */ ; d()
+e() // m
+; f()
+let alpha=2
+;
+let beta=1
+
+struct S {
+	var g = 5 ; var h = 6
+	let i = 7 /* n */ ; let j = 8
+}
+
+protocol P {
+	func q() ; func r()
+}
+
+switch t {
+case 1: u() ; v()
+default: w()
+}
+
+let k = l; -.m.n()
+let o = p; !.q
+let r = s; -(t + 1)
+let x = y; <(z, a)>(b)
+let c = { return; d() }
+let e = { return; f = g }
+let h = { return; if i { j() } }
+let s = { return; #l() }
+let m = { return; let n = o }
+let p = {
+	return
+	q()
+}
+
+func spacedBoundary(_ flag:Bool){if flag{print(1)} ;let value=2;print(value)}
+func nestedBoundary(_ flag:Bool){if flag{while flag{break} ;print(3)}	;print(4)}
+func closureBoundary(){let action={print(5)} ;action()}
+func localBoundary(){func action(){print(6)} ;action()}
+func trailingBoundary(){run{print(7)} ;print(8)}
+func emptyBoundary(){} ;let boundaryValue=9
+
+struct U {
+	#warning("v") // w
+	;var x = 1
+}
+
+enum A {
+	#warning("b")
+	; case c
+}
+
+func literalBoundary(_ flag:Bool){if flag{} ;{}}
+
+func memberBoundary(){beta()
+#warning("d")
+.gamma()
+#if OMEGA
+delta()
+#endif
+.epsilon()
+}

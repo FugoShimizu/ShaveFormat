@@ -1,0 +1,6 @@
+function alpha(): void { beta();
+/* gamma
+delta */ }
+function zeta(): void { return;
+/* gamma
+delta */ }

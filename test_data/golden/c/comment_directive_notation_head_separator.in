@@ -1,0 +1,9 @@
+//go:build ? alpha
+int f(void) {
+	return 0;
+}
+
+//go:build ?
+int g(void) {
+	return 0;
+}

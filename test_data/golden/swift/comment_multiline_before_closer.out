@@ -1,0 +1,8 @@
+/**
+ *
+ */
+func alpha() {
+	/* gamma
+	 * delta */ beta()
+	return
+}

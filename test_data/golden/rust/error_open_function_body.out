@@ -1,0 +1,12 @@
+'ab'
+
+/**
+ *
+ */
+fn alpha() {
+	let beta = 2;
+	gamma(beta);
+	return;
+}
+
+const DELTA: i32 = 1;

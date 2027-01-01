@@ -1,0 +1,30 @@
+int alpha(int a);
+
+#if WIDE
+static int
+load(box_t *box, int  flag)
+#elif DEEP
+static int
+load(box_t *box, long  flag)
+#else
+static int
+load(box_t *box)
+#endif
+{
+    if (!box) {
+        return  1;
+    }
+    return  0;
+}
+#endif
+
+int delta(int a);
+
+#if (USE_BETA == 1)
+typedef struct KappaTag
+#else
+typedef struct
+#endif
+{
+  int count;
+} Kappa;

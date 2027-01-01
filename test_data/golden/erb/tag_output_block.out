@@ -1,0 +1,6 @@
+<%= form_with(model: x) do |f| %>
+<p><%= f.text_field :name %></p>
+<% end %>
+<%# One
+ * Two %>
+<p><%# One %><%# Two %></p>

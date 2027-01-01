@@ -1,0 +1,79 @@
+#define EXPECT_EQ(a, b) ((void)((a) == (b)))
+
+/**
+ *
+ */
+void Verify() {
+	EXPECT_EQ((Pair<int, long>{1, 2}), other);
+	NormalCall(alpha + bravo);
+	// 終了
+	return;
+}
+
+/**
+ * 呼出先の前処理の状態で実引数の括弧を判断する
+ */
+void CallArgumentStates() {
+	RAW_CALL(1 + 2);
+	raw_call(1 + 2);
+	MixedCall(1 + 2);
+	RAW_CALL(1 + 2, 3, 4 + 5);
+	Api::RAW_CALL(1 + 2);
+	#define raw_call(Value) Value
+	raw_call((1 + 2));
+	#define RAW_CALL raw_call
+	RAW_CALL((1 + 2));
+	#undef raw_call
+	raw_call(1 + 2);
+	RAW_CALL(1 + 2);
+	#include "unread.h"
+	#undef RAW_CALL
+	#if CHOICE
+	#define RAW_CALL(Value) Value
+	#endif
+	RAW_CALL((1 + 2));
+	#undef RAW_CALL
+	RAW_CALL(1 + 2);
+	// 終了
+	return;
+}
+
+#include "unread.h"
+
+/**
+ * 未読のインクルード後の実引数の括弧を保つ
+ */
+void IncludedCallArguments() {
+	RAW_CALL((1));
+	raw_call((1));
+	MixedCall((1));
+	// 終了
+	return;
+}
+
+/**
+ *
+ */
+void Trace() {
+	LOG({ out << 'x' << L'\n'; });
+	return;
+}
+
+#define ID(x) x
+#define LIST(...) __VA_ARGS__
+#define TO_INT(x) static_cast<int>(x)
+
+/**
+ *
+ * @param Value
+ */
+void ExposedOperators(int Value) {
+	Value = 1 ^ (ID(2 bitor 5) & 3);
+	Value = 1 ^ ID(2 bitand 5) & 3;
+	Value = 1 ^ (2 bitor 5);
+	Value = 1 ^ 2 bitand 5;
+	Value = ID(not 2) * 2 + 1;
+	Value = TO_INT(2) * 2 + 1;
+	Value = Value ? 1 : ID(Value = 2);
+	throw (LIST(1, 2));
+}

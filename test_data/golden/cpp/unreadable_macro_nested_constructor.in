@@ -1,0 +1,11 @@
+class Beta {
+	GAMMA
+	class Delta {
+		Delta() = default;
+		inline Delta(Delta &epsilon) : Zeta(epsilon) { }
+	};
+};
+void kappa(int lambda) {
+  nu( lambda );
+}
+int  omicron;

@@ -1,0 +1,63 @@
+/**
+ *
+ */
+func f() {
+	let aaaaaaaa = 1
+	let /* c */ bbbbbbbb = 2
+	return
+}
+
+/**
+ *
+ */
+func g() {
+	let /* d */ aaaaaaaa = 1
+	let bbbbbbbb = 2
+	return
+}
+
+/**
+ *
+ */
+func h() {
+	let aaaaaaaa = 1
+	let /* e */ bbbbbbbb = 2
+	return
+}
+
+/**
+ *
+ */
+func i() {
+	let a = 1, b = 2, c = 3
+	let d = 4, /* j */ e = 5
+	return
+}
+
+/**
+ *
+ */
+func k() {
+	var aaaaaaaa /* l */ : Int
+	var bbbbbbbb: Int
+	return
+}
+
+/**
+ *
+ */
+func m() {
+	var aaaaaaaa: Int
+	var bbbbbbbb /* n */ : Int
+	var cccccccc: Int
+	return
+}
+
+/**
+ *
+ */
+func o() {
+	var aaaaaaaa: Int
+	var bbbbbbbb /* p */ : Int
+	return
+}

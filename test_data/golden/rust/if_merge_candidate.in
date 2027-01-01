@@ -1,0 +1,25 @@
+/**
+ * 条件分岐の検査
+ */
+fn inspect() -> () {
+	if a { f(); }
+	if b { f(); }
+	if c { f(); }
+	if a { f(); } else if b { f(); } else if c { f(); }
+	if a { if b { f(); } }
+	if a { if b { if c { f(); } } }
+	// 終了
+	return;
+}
+/**
+ * 束縛の検査
+ */
+fn bindings() -> () {
+if a { f(); } else { if let Some(v) = next() { g(v); } }
+let (x) = 1;
+for (i) in items { g(i); }
+let apply = |(a)| a;
+g(apply(x));
+// 終了
+return;
+}

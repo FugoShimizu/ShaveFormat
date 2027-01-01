@@ -1,0 +1,19 @@
+struct Cell{var alpha:Int{yielding borrow{yield count}yielding mutate{yield &count}}
+var beta:Int{borrow{return count}mutate{return &count}}
+var gamma:Int{nonmutating yielding borrow{yield count}mutating
+yielding mutate{yield &count}}
+subscript(index:Int)->Int{yielding borrow{yield values[index]}}
+var name:Int{yielding.count}
+var flag:Int{borrow}}
+struct Sum{static var alpha:Int{get{let beta=1
+let gamma=2
+return beta+gamma}}}
+struct Watch{var first=Cell(){didSet(old){note(old)}}
+var second:Phase = .idle{willSet{note(newValue)}didSet{note(oldValue)}}
+var third=list.count
+{@Track didSet{note(third)}}
+var fourth=wrap{count}}
+struct Gauge{var level:Int{get{1}@Track set{note(newValue)}}
+var total=0{@Track willSet{note(newValue)}@Track didSet{note(oldValue)}}
+var next=1}
+done()

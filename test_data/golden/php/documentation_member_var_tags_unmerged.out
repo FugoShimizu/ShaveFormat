@@ -1,0 +1,10 @@
+<?php
+class Box {
+	/**
+	 * @var array alpha
+	 */
+	/**
+	 * @var array beta
+	 */
+	private $count;
+}

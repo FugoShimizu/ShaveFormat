@@ -1,0 +1,15 @@
+class A {
+	/**
+	 * <summary></summary>
+	 * <param name="t"></param>
+	 * <returns></returns>
+	 */
+	int F(int t) {
+		#if X
+		if(t > 0) {
+			return ComputeFastPathWithLongName(firstArgumentValue, secondArgumentValue, thirdArgumentValue, fourthValue, fifthValue, sixth);
+		} else
+		#endif
+		return t;
+	}
+}

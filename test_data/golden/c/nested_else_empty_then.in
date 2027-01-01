@@ -1,0 +1,139 @@
+void alpha(void) {
+	if (a) {
+		if (b) {} else { if (c) { x(); } else { y(); } }
+	} else {
+		z();
+	}
+}
+
+#define NIL
+#define C(x)
+void branch(int a,int b){
+if(a) g(); NIL else h();
+if(a){g();k();} C(x)
+else a=1;
+if(a){if(b)g();} NIL else return;
+if(a)g();else NIL h();
+if(b)g(); NIL /* note */ C(x) else {k();h();}
+if(a)g(); NIL else if(b)k();
+do g(); NIL while(a);
+z();
+}
+
+void sequence(){
+if(a)g();NIL   NIL C(x)
+ NIL else h();
+do g();NIL NIL while(a);
+z();
+}
+
+#define CC(x,y)
+int value CC(a,b)=1;
+int after() CC(a,b);
+CC(a,b) int before();
+int next;
+void arguments(){
+CC(a,b);
+if(a)g();CC(a,
+ b) else h();
+if(a) C(1 /* c */ +2) g();
+while(a) CC(f(a,b),x+y) g();
+if(b)g();NIL CC(a,b) C(x+y) else h();
+if(b)g();C(a  +) else h();
+z();
+return;
+}
+
+void loops(){
+for(;;) NIL g();
+for(;;) CC(a,b) {g();h();}
+z();
+return;
+}
+
+void branches(){
+if(a) g();else NIL {h();}
+if(a) g();else CC(a,b) {h();}
+z();
+}
+
+void repeat(){
+do NIL {g();} while(a);
+do CC(a,b) g();while(a);
+z();
+}
+
+void combined(){
+while(a) NIL CC(a,
+ b) {g();}
+do C(f(a,b)+1)
+NIL g();while(a);
+if(a) g(); C(a+(b*c)) else h();
+z();
+}
+
+void nested(void){
+// 呼出
+NIL C(2) {g(1);} g(2);
+// 条件付の呼出
+NIL C(3) if(test(1)){g(3);} g(4);return;
+}
+
+void statements(){
+NIL g();
+NIL h();
+NIL a=1;
+NIL b=2;
+NIL2 g();
+NIL2 h();
+z();
+}
+int lead;
+NIL enum e { B };
+int trail;
+static struct s;
+struct t;
+int value;
+struct s *ptr;
+int following;
+#define R return
+int direct(int x){R x;}
+void stop(){R;}
+int selectValue(int x,int y){R x ? y : 1;}
+#undef R
+int result;
+#define QUAL const
+void qualified(){
+NIL
+QUAL
+static int k;
+use(k);
+}
+struct Members{
+NIL
+QUAL
+int y;
+int z;
+};
+int finalValue;
+void nestedStatements(){
+#if TEST
+NIL g();
+NIL h();
+#endif
+C(f(1,2)) g();
+NIL /* test */ C(2) h();
+z();
+}
+void emptyUses(){
+if(a) {NIL} k();
+if(a) g();else {NIL}
+while(a) {C(1)}
+if(a) {NIL /* inner */}
+z();
+}
+void product(){
+int x=1,y=2;
+NIL x*(y);
+z();
+}

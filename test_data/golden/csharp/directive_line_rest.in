@@ -1,0 +1,13 @@
+int  alpha = 1;
+
+#if BETA
+
+int  gamma = 2;
+
+#else; int  delta = 3;
+
+int  epsilon = 4;
+
+#endif
+
+int  zeta = 5;

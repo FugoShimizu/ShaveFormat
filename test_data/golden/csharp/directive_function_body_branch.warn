@@ -1,0 +1,7 @@
+37:2: Violation: Documentation is missing a summary
+42:2: Violation: Documentation is missing a return-value description
+42:15: Violation: Documentation is missing a description for parameter 'value'
+53:17: Violation: Documentation is missing a description for parameter 'value'
+62:2: Violation: Documentation is missing a summary
+67:2: Violation: Documentation is missing a return-value description
+67:17: Violation: Documentation is missing a description for parameter 'x'

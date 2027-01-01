@@ -1,0 +1,33 @@
+import alpha from "beta"
+(alpha).gamma()
+debugger
+[alpha].forEach(alpha)
+export * from "delta"
+`epsilon`.trim()
+let zeta
++alpha
+zeta++
+(alpha).eta()
+zeta--
+[alpha.theta, zeta] = alpha()
+alpha.iota = () => { zeta() }
+-alpha
+alpha.kappa = async () => {}
+/lambda/.exec(zeta)
+
+class Mu {
+	nu
+	[alpha]() {}
+	#xi
+	*omicron() {}
+	static pi
+	*rho() {}
+	sigma = () => {}
+	[zeta]() {}
+	get
+	*tau() {}
+}
+
+count++
+/=value/.test(input)
+finish()

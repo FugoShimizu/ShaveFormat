@@ -1,0 +1,12 @@
+/**
+ *
+ * @return
+ */
+async function f() {
+	await /x/ / b; // k
+	g(await /=x/g / c);
+	return;
+}
+
+async x => await x;
+next();

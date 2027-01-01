@@ -1,0 +1,12 @@
+@supports selector(a :/*alpha*/hover){b{c:d;}}
+@supports selector(a:/*alpha*/hover) and selector(a::/*beta*/before){b{c:d;}}
+@supports selector(a/*alpha*/:hover){b{c:d;}}
+@supports not selector(a./*alpha*/b){b{c:d;}}
+@supports selector([a/*alpha*/=/*beta*/b]){b{c:d;}}
+@supports selector(:not(a,b/*alpha*/.c)){b{c:d;}}
+@supports selector(a /**/.b){b{c:d;}}
+@supports selector(a/**/.b){b{c:d;}}
+@supports selector(a/**/#b){b{c:d;}}
+@supports selector(a /*alpha*/.b){b{c:d;}}
+@supports selector(a/*alpha*/>/*beta*/b){b{c:d;}}
+@container selector(a/*alpha*/.b){b{c:d;}}

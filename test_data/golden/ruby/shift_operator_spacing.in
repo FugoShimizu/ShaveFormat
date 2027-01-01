@@ -1,0 +1,82 @@
+@alpha<<beta
+@alpha <<値
+@@alpha<<Beta
+@@alpha	<<~beta
+$alpha <<"beta"
+self <<beta
+alpha.beta<<Beta
+alpha[0] <<beta
+"alpha"<<beta
+"alpha" <<beta<<値
+alpha<<"beta"
+Alpha <<@beta
+Alpha::BETA <<$gamma
+alpha.beta <<@@gamma
+alpha <<@beta
+alpha <<~beta
+	gamma
+beta
+x=1
+x <<値
+alpha=1
+alpha <<beta
+finish
+beta=2
+alpha <<beta+1
+alpha <<beta.to_i
+alpha <<beta[0]
+alpha <<beta <<beta
+alpha <<Foo::Bar
+alpha <<"x".size
+gamma=alpha <<beta ?1:2
+alpha <<beta.to_s
+puts( 1,2 )
+beta
+finish
+items=[]
+items <<first
+items <<second
+text="items <<third"
+# items <<fourth
+message=<<DOC
+items <<fifth
+DOC
+items <<last
+finish
+a=1
+a <<b
+a <<b
+b
+finish
+p +1, 2
+a <<c
+a <<c
+finish
+foo <<b
+a <<b
+b
+b
+finish
+a <<b
+a <<b
+foo(<<b, <<b)
+a <<b
+b
+a <<b
+b
+finish
+out=[]
+out [0]=1
+out <<"abc"
+out <<~b
+out <<-b
+out <<é
+out <<`b`
+p <<T1
+v1 = 1
+out <<b
+T1
+v1 <<T2
+v2 = 1
+T2
+finish

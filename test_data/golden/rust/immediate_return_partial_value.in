@@ -1,0 +1,23 @@
+/**
+ * 分割した値の１つを返す
+ * # Arguments
+ * * `p` - 点
+ * # Returns
+ * 値
+ */
+fn alpha(p: Point) -> i32 {
+	let Point { a }: Point = p;
+	// 値の返戻
+	return a;
+}
+
+/**
+ * 呼出の結果を其の儘返す
+ * # Returns
+ * 値
+ */
+fn beta() -> i32 {
+	let a: i32 = rest();
+	// 値の返戻
+	return a;
+}

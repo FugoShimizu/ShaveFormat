@@ -1,0 +1,28 @@
+<div><svg><script>
+<!--
+s = "a";
+-->
+</script></svg></div>
+<div><math><script>
+a();
+<!-- b();
+c(); -->
+d( )
+</script></math></div>
+<div><svg><script type="module">
+x = a <!-- b -->
++ c;
+</script></svg></div>
+<div><svg><script><![CDATA[
+a( )
+]]></script></svg></div>
+<div><svg><script>
+//<![CDATA[
+if(b<c) d( )
+//]]>
+</script></svg></div>
+<div><svg><foreignObject><script>
+<!--
+s( )
+-->
+</script></foreignObject></svg></div>

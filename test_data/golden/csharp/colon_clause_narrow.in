@@ -1,0 +1,14 @@
+class Aaaaaa : Bbbbbbbbbb {}
+class Aaaaaa : Bb<Cc>, Dd {}
+class Aaa<T> where T : Bbbbbbb {}
+enum Aaaaaa : Bbbbbbbbbb {
+	C
+}
+class Aaaa {
+	/**
+	 * <summary>
+	 * a の生成
+	 * </summary>
+	 */
+	public Aaaa() : base(bbbbbb) {}
+}

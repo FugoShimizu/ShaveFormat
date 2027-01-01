@@ -1,0 +1,21 @@
+foo a, b
+
+x = "a" "b"
+y = a + b
+
+c if d
+
+foo.bar
+raise Foo, "x" "y"
+
+p %w[
+	a
+	\
+
+	b
+]
+
+w = 1..2
+
+# 説明
+p 1..2

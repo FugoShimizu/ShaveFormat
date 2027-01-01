@@ -1,0 +1,11 @@
+@use "sass:map" asbeta;
+.a {
+  b: c;
+}
+(d: e)
+.f {
+  g: h;
+}
+.i {
+	--j: a -/**/1px;
+}

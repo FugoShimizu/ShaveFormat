@@ -1,0 +1,29 @@
+using System.Runtime.ExceptionServices;
+
+class Alpha {
+	/**
+	 * <summary>仮引数の型から解決する</summary>
+	 * <param name="info">保存した例外</param>
+	 */
+	void Beta(ExceptionDispatchInfo info) {
+		info.Throw();
+	}
+
+	/**
+	 * <summary>変数の型から解決する</summary>
+	 * <param name="error">例外</param>
+	 */
+	void Gamma(Exception error) {
+		ExceptionDispatchInfo info = ExceptionDispatchInfo.Capture(error);
+		info.Throw();
+	}
+
+	/**
+	 * <summary>同じ名前の別のメソッドを呼び出す</summary>
+	 * <param name="info">対象</param>
+	 */
+	void Delta(Box info) {
+		info.Throw();
+		return;
+	}
+}

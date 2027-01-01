@@ -1,0 +1,103 @@
+struct Base {};
+
+class alpha Named {
+public:
+
+	int count;
+	int get() const;
+};
+
+class alpha Derived : public Base {
+public:
+
+	int count;
+
+	virtual alpha ~Derived() = default;
+};
+
+template<class T> class alpha Generic {
+public:
+
+	T count;
+
+	typedef T Type;
+};
+
+class alpha beta(1) Both final : public Base {
+public:
+
+	int count;
+};
+
+struct Members {
+	explicit alpha Members(int count);
+
+	virtual alpha Named get() const;
+	int total alpha;
+};
+
+struct Sized {
+	static alpha std::size_t span;
+	mutable alpha std::uint32_t mask = 1;
+};
+
+struct Owner {
+	/**
+	 *
+	 * @param count
+	 */
+	explicit alpha Owner(int count) : total(count), size(count) {}
+
+	int total;
+	int size;
+};
+
+extern alpha Generic<int> &reference(alpha const Generic<int> &count);
+int (alpha *pointer)(int count);
+
+typedef int (alpha *Callback)(int count);
+
+static alpha int started(1);
+extern alpha Named rows[3], last;
+
+template<class T> requires Bound<T> alpha T limited(T count);
+
+enum class Kind : int {First beta(1), Second beta(1) = 1};
+
+/**
+ * 件数の取得関数
+ * @param count 元の値
+ * @return 件数
+ */
+static alpha typename Generic<int>::Type nested(const Named &count) {
+	// 件数の返戻
+	return count.get();
+}
+
+/**
+ *
+ * @param x
+ */
+alpha A::A(int x) : b(x) {}
+
+class Shown {
+	alpha Named get();
+
+	/**
+	 *
+	 * @return
+	 */
+	alpha Named other() {
+		return 1;
+	}
+
+	alpha Named rows[4];
+	int size;
+};
+
+int last = 1;
+X_API void dispatch(int (*)(int callback(int (*next)(int *x))));
+// 後続の宣言
+void finish(int status);
+X_API void deliver(B (*)(C g(B (*)(C h(int *x)))));
+void stop(int code);

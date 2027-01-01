@@ -1,0 +1,38 @@
+#ifndef WIDGET
+
+#if LEVEL
+
+/**
+ *
+ * @param count
+ */
+void alpha(int count) {
+	f(count);
+	return;
+}
+
+void beta( ) {
+    for(;;) {
+#ifdef TRACE
+        g( );
+    }
+#else
+        h( );
+    }
+#endif
+}
+
+/**
+ *
+ * @param count
+ */
+void delta(int count) {
+	k(count);
+	return;
+}
+
+#endif
+
+#endif
+
+int gamma = 1;

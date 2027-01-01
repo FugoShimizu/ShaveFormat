@@ -1,0 +1,30 @@
+var {alpha: await} = {alpha: x => x};
+
+console.log(await(1));
+alpha = (await) in beta;
+alpha = (yield) instanceof Beta;
+alpha = (await) as number;
+alpha = await.beta;
+
+alpha = `${
+	await
+	in beta
+}`;
+
+alpha = `${
+	await
+	instanceof Beta
+}`;
+
+/**
+ *
+ */
+function gamma() {
+	await;
+	return;
+}
+
+x = yield / `/`;
+x = yield / `/`;
+x = yield / `/`;
+finish();

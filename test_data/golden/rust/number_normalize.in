@@ -1,0 +1,21 @@
+fn main() {
+	let hex = 0xff;
+	let typed = 0xdead_beefu32;
+	let float = 1.5e3;
+	let suffixed = 1.5f32;
+	let whole = 1.0f32;
+	let grouped = 1_000_i64;
+	let big = 100usize;
+	let bin = 0b1010;
+}
+
+#[cfg(any())]
+fn unused(x: Length) -> bool {
+	return x == 0xfgh || x == 1.5e3px;
+}
+
+fn dotted() {
+	let root = 1. .sqrt();
+	let size = 2.
+		.abs();
+}

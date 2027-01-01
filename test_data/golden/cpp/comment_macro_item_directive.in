@@ -1,0 +1,45 @@
+ALPHA(Beta)
+// gamma
+#if DELTA
+#endif
+int epsilon(Beta)
+{
+	return zeta();
+}
+
+struct K {
+MM(aa)
+#ifdef A
+MM(bb)
+// alpha
+/* beta */ /* gamma */
+#else
+MM(cc)
+#endif
+MM(dd)
+};
+
+#ifdef A
+DECLARE(a)
+#else
+DECLARE(b)
+#endif
+;
+
+/**
+ * Runs the task
+ */
+void run() {
+	g(1)
+#ifdef A
+	;
+#else
+	+h(2);
+#endif
+	k(3,4);
+}
+M()
+#ifdef A
+int  f;
+#endif
+int  x;

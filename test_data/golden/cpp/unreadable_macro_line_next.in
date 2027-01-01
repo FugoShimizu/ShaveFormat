@@ -1,0 +1,21 @@
+int  alpha;
+
+BETA_CLASS(
+  Gamma
+)
+  const  Delta  *epsilon;
+  int  zeta;
+};
+
+int  eta;
+
+#if THETA
+
+BETA_BEGIN
+  struct Iota { int  kappa; };
+  int  lambda;
+};
+
+int  mu;
+
+#endif

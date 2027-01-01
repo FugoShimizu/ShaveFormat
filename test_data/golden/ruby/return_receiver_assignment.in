@@ -1,0 +1,62 @@
+# 条件付で代入した並びを変換して走査する
+# @param lines 並び
+# @param is_ready 代入するか
+# @return 走査した並び
+def alpha(lines, is_ready)
+	lines = rest if is_ready
+	lines = lines.compact
+	lines.each do |line|
+		save(line)
+		work(line)
+	end
+end
+
+# 条件付で代入したメンバーの値のメソッドを呼び出す
+# @param text 値
+# @param is_ready 代入するか
+# @return 変換した値
+def beta(text, is_ready)
+	text = rest.value if is_ready
+	text.strip
+end
+
+# ブロックの中で条件付で代入した変数を読む
+# @param is_ready 代入するか
+# @return 処理した値
+def gamma(is_ready)
+	work(1) do |item|
+		text = rest(item) if is_ready
+		save(text)
+	end
+end
+
+# ブロックの仮引数へ条件付で代入して読む
+# @param is_ready 代入するか
+# @return 処理した値
+def delta(is_ready)
+	work(1) do |item|
+		item = rest(item) if is_ready
+		save(item)
+	end
+end
+
+# 外側のブロックで条件付で代入した変数を，内側のブロックで読む
+# @param is_ready 代入するか
+# @return 処理した値
+def epsilon(is_ready)
+	work(1) do |item|
+		text = rest(item) if is_ready
+		work(2) do |other|
+			save(text)
+			save(other)
+		end
+	end
+end
+
+# 条件付で代入した対象の，標準の終端と同じ名前のメソッドを呼び出す
+# @param owner 所有者
+# @param is_ready 代入するか
+def zeta(owner, is_ready)
+	owner = Process if is_ready
+	owner.exit
+end

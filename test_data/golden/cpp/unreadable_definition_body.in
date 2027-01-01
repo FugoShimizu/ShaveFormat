@@ -1,0 +1,8 @@
+int  a;
+interface IFoo {
+	int  b = 1;
+	int  c = 2;
+	void  f() { g(b); }
+	void  h();
+};
+int  z;

@@ -1,0 +1,6 @@
+$beta: true;
+
+.alpha {
+	color: if(sass($beta): red; else: blue);
+	width: if(style(--gamma: 1): 1px; else: 2px);
+}

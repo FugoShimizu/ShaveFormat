@@ -1,0 +1,7 @@
+class Alpha {
+	void beta() {
+		int gamma = ;
+		// delta
+		epsilon();
+	}
+}

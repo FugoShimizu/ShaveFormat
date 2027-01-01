@@ -1,0 +1,25 @@
+.alpha {
+	beta: "#{";
+	gamma: "}";
+}
+
+.alpha {
+	content: "#{";
+}
+
+.beta {
+	content: "}";
+}
+
+.alpha {
+	beta: url("#{");
+	gamma: url("}");
+}
+
+alpha[beta="#{"] {
+	content: "}";
+}
+
+.alpha:not([beta="#{"]) {
+	gamma: "}";
+}

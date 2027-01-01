@@ -1,0 +1,18 @@
+package p
+func f(x int){switch x{case 1:
+// c
+; default:}}
+func g(c chan int){select{case <-c: /* d */ ; default:}}
+func h(v any){switch v.(type){case int:
+// e
+; default: ;}}
+func i(x int){switch x{case 1:; default: /* f */ ;}}
+
+func j(x int){switch x{case 0: /* empty case */ ; default:}}
+
+func f(){;;if true{/* c */;};;}
+func k(){a();;b(); ;c()
+;;;d()}
+func split(){a=x.y
+{ b() }
+c()}

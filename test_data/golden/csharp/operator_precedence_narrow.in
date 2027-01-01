@@ -1,0 +1,3 @@
+class Box {
+public bool Alpha => beta.gamma?.delta == epsilon.zeta || (beta.gamma?.delta == epsilon.eta && beta.gamma.theta != null);
+}

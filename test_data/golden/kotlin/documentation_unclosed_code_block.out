@@ -1,0 +1,13 @@
+/**
+ * a
+ * ```
+ * b
+ */
+/**
+ *
+ * @param x v
+ * @return c
+ */
+fun f(x: Int): Int {
+	return x
+}

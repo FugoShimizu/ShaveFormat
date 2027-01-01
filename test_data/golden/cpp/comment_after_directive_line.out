@@ -1,0 +1,4 @@
+namespace Alpha {
+	/* delta
+	 * epsilon */ #define BETA(gamma) gamma
+}

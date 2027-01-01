@@ -1,0 +1,20 @@
+/**
+ * 分割した値の１つを返す
+ * @param p 組
+ * @return 値
+ */
+fun alpha(p: Pair<Int, Int>): Int {
+	val (a: Int) = p
+	// 値の返戻
+	return a
+}
+
+/**
+ * 呼出の結果を其の儘返す
+ * @return 値
+ */
+fun beta(): Int {
+	val a: Int = rest()
+	// 値の返戻
+	return a
+}

@@ -1,0 +1,28 @@
+class A {
+	/**
+	 * 値の出力関数
+	 */
+	void Print() {
+		var value = 1;
+		System.out.println(value);
+		// 終了
+		return;
+	}
+}
+
+class B {
+	final IntBinaryOperator beta = (gamma, delta) -> gamma + delta;
+}
+
+class C {
+	/**
+	 * 値の出力関数
+	 */
+	void Print() {
+		var alpha = 1;
+		var beta = 1.5;
+		System.out.println(alpha + beta);
+		// 終了
+		return;
+	}
+}

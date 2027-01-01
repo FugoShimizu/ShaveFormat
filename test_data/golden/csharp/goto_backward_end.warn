@@ -1,0 +1,13 @@
+7:17: Review: Replace this jump with structured control flow
+12:3: Review: Replace this jump with structured control flow
+21:17: Review: Replace this jump with structured control flow
+26:3: Review: Replace this jump with structured control flow
+37:18: Review: Replace this jump with structured control flow
+51:4: Review: Replace this jump with structured control flow
+64:4: Review: Replace this jump with structured control flow
+67:4: Review: Replace this jump with structured control flow
+77:18: Review: Replace this jump with structured control flow
+82:3: Violation: Add the required comment before this `return`
+90:17: Review: Replace this jump with structured control flow
+95:3: Review: Replace this jump with structured control flow
+97:3: Violation: Remove the unreachable trailing `return`

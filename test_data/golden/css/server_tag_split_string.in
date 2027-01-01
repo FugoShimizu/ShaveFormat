@@ -1,0 +1,5 @@
+a{content:'{{x''}}'}
+b{content:'{{x'/*a*/;color:red}c{content:'}}'}
+@media n{o{p:'{{';filter:progid:q.r(s="t",u="v")}}
+@media w{x{filter:progid:y.z(s="{{")}}
+d{e:'{{f'attr(g)'}}' '{{h'1'}}';i:'{{ 'j' }}';k:'{% l('.') %}';m:'{{'n'}}'}

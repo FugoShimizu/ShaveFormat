@@ -1,0 +1,20 @@
+package p
+
+// Section comment about helpers
+func F(a int) {}
+
+// H
+func H() {
+	return
+}
+
+// Tail section
+func I() {
+	return
+}
+
+// A
+func A() {}
+// Helpers
+// G does g
+func G() {}

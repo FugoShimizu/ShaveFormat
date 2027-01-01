@@ -1,0 +1,13 @@
+x(<<~E) # k
+  t
+E
+
+a.each(<<~E) { # k
+  t
+E
+}
+
+a.each(<<~E) do # k
+  t
+E
+end

@@ -1,0 +1,34 @@
+a.each(<<~E) do # k
+  t
+E
+  y
+end
+
+a.each(<<~E) { # k
+  t
+E
+  y
+}
+
+a.each(<<~E) do # k
+  t
+E
+end
+
+a.each(<<~E) do # k
+  t
+E
+  ;
+end
+
+if c(<<~E) then # k
+  t
+E
+  y
+end
+
+while c(<<~E) do # k
+  t
+E
+  y
+end

@@ -1,0 +1,11 @@
+struct S {
+	int  a;
+	int  b; // x ??/
+	int  c;
+	int  d;
+};
+enum E {
+	A  = 1, // x ??/
+	B,
+	C  = 3
+};

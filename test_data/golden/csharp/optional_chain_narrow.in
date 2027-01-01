@@ -1,0 +1,8 @@
+a = aaaaaaaa?.bbbbbbbbb;
+b = aaaaaaaa?
+.bbbbbbbbb;
+c = aaaaaaaa?[bbbbbbbbb];
+d = aaaaaaaa?.bbbbbb(1);
+e = aaaaaaaa?.bbbbbbbbb?[ccccccccc].ddddddddd;
+f = aa ? .bb;
+g = aaaaaaaa ? bbbbbbbbb : ccccccccc;

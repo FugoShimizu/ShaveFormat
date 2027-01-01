@@ -1,0 +1,31 @@
+union Pet(Cat, Dog);
+
+public partial union Result<TValue, TError>(TValue, TError) : IResult where TValue: notnull {
+	public bool IsSuccess => this is TValue;
+}
+
+union Shape(Circle, Square) {}
+
+class Alpha {
+	/**
+	 * <summary>行を探す</summary>
+	 * <param name="rows">行</param>
+	 * <param name="pointer">位置</param>
+	 * <returns>値</returns>
+	 */
+	unsafe int Search(int[][] rows, int* pointer) {
+		List<int> beta = [with(capacity: 32), 1, ..rows[0]];
+		HashSet<int> gamma = [with()];
+		var delta = from a in rows select a into b select b.Length into c select c + 1;
+		Use(beta, gamma, delta);
+	outer:
+		foreach(var row in rows) {
+			foreach(var item in row) {
+				if(item == 0) continue outer;
+				if(item < 0) break outer;
+			}
+			Use(row);
+		}
+		return unsafe(*pointer) + 1;
+	}
+}

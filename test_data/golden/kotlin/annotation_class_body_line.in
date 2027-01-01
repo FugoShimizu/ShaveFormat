@@ -1,0 +1,22 @@
+@Serializable
+sealed class Shape { abstract val edges: Int }
+
+@Serializable
+data class Circle(val r: Double) : Shape()
+
+@Marker
+open class Box { val count: Int = 1 }
+
+/** 値を増やす */
+fun step(){(@S(1) @T(2) n++)
+val x=(@S(1) @T(2) n++)
+return}
+val a:@A() Int=1
+val b:@A() (Int) -> Unit=f
+val x=if(c) @S(1)
+fun() {} else y
+@Use([1 /** First */,2]) class One
+@F(100 /** Second */,20) class Two
+class Three
+fun example(){(@S(1) (object : A {}))
+next()}

@@ -1,0 +1,49 @@
+<?php
+f(
+	[
+		// 成員の深さ
+		"first_collection_member_with_a_long_name" => 1,
+		"second_collection_member_with_a_long_name" => 2,
+		"third_collection_member_with_a_long_name" => 3
+	]
+);
+
+$x = 1;
+// First sentence
+// Second sentence
+$y = 2;
+
+class U {
+	/**
+	 * 構築子
+	 * @param $name
+	 * @param $age
+	 * @var string 名前
+	 */
+	public function __construct(private string $name, private int $age) {}
+}
+
+$a = new A;
+// m
+$a->b();
+$s = $x /* c */ + 1;
+
+/**
+ * Keep boundaries
+ */
+function emptyBoundary(): void { /* Read */ /* Return */ }
+/**
+ * Keep boundaries
+ */
+function emptyBoundaryPair(): void { /* Read */ /* Return */ }
+
+class Values {
+	// 先の値
+	// 後の値
+	const ITEMS = ["a" => 1, "b" => 2];
+	// 宣言の説明
+	const HEAD = 3;
+
+	// 属性の値
+	#[Mark(1)] public int $marked;
+}

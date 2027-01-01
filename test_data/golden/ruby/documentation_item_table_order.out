@@ -1,0 +1,29 @@
+# 足す
+# @param a 左
+# @return [Integer] 和
+# @raise [E] 失敗
+# @see g
+def f(a)
+	return a
+end
+
+# 型と参照先を保つ
+# @return [Hash{
+# :a? => String
+# }] 表
+# 次の文
+# @yieldreturn [:a, :b] 値
+# @see ::Foo 参照
+def g
+	return {}
+end
+
+# 例を保つ
+# @param a 左
+# @return [Integer] 和
+# @example 使い方。次の文。
+# :a.b。c
+# !d
+def h(a)
+	return a
+end

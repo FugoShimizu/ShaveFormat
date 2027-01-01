@@ -1,0 +1,27 @@
+</pre>
+<p>a</p>
+<p>b</p>
+<div>
+	<p>a</p>
+	<div <% x %>> c <p>b</p></div>
+</div>
+<fieldset>
+	<legend>a</legend>
+	<div <% x %>> c </div>
+	<div <% y %>> d </div>
+</fieldset>
+<ul>
+	<li>a</li>
+	<li <%= b %>>c</li>
+</ul>
+<div><section <%= b %>> c </section></div>
+<div>
+	<i>a</i>
+	<p <%= x %>>b</p>
+	<i>c</i>
+</div>
+<div>
+	<p>a</p>
+	<br <%= y %>>
+</div>
+<p>a <b <%= x %>>k</b><i>c</i> d</p>

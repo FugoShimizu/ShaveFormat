@@ -1,0 +1,30 @@
+package p
+
+// counts the values
+// @param box the box
+type Counter struct {
+	Box int
+}
+
+// Counts values
+func G() int {
+	// 値の返戻
+	return 1
+}
+
+// H returns the count.
+// @param box the box
+// @return the count
+func H(box int) int {
+	// 値の返戻
+	return box
+}
+
+// Size counts the box
+func (r *Counter) Size(count int) int {
+	// 値の返戻
+	return count
+}
+
+// Rank
+func (r *Counter) Rank(count int, _ string) {}

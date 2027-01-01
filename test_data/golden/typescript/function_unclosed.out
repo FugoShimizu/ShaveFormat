@@ -1,0 +1,4 @@
+const alpha: number = 1;
+
+function beta(): void {
+	gamma(2);

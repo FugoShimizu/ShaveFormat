@@ -1,0 +1,12 @@
+/**
+ * 確認
+ * @param x 値
+ * @param y 値
+ * @return 和
+ */
+fn alpha<T, U>(x: T, y: U) -> T where T: Copy, U: Copy {
+	return match x {
+		1 => add(x, y),
+		_ => x
+	};
+}

@@ -1,0 +1,4 @@
+void (*Alpha::sent)(void) = 0;
+int (*Alpha::count)() = beta;
+void (*Alpha::failed)();
+void f(gamma_t (*callback)(void));

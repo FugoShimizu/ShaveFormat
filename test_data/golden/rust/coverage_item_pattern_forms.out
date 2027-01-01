@@ -1,0 +1,120 @@
+extern crate alloc;
+
+use std::{fmt, io::*};
+use crate::model::{Item, self};
+use super::Parent;
+use x::{a::z, ab};
+use y::{io::{Read}, iob};
+
+extern "C" {
+	fn printf(format: *const u8, ...) -> i32;
+}
+
+pub extern "C" {
+	pub type Handle;
+}
+
+struct Point(i32, i32);
+
+union Bits {int: u32, float: f32}
+
+struct Buffer<const N: usize> {data: [u8; N]}
+struct Size {width: u32 = 1, height: u32}
+struct Grid<const N: usize> where [(); N]: {data: [u8; N]}
+
+type Callback = for<'a> fn(&'a u8);
+type Handler = for<> fn();
+type Slot = model::Buffer::<4>;
+type Signed = Buffer<-2>;
+type Keyed = Table<KEY = 1>;
+type Bounded: Shape = Bits;
+
+pub impl Point {}
+
+trait Shape where Self: Sized {
+	type Output;
+
+	fn area(&self) -> f64;
+}
+
+/**
+ * 境界の形を並べる
+ * # Arguments
+ * * `f` - 呼出先
+ * * `t` - 値
+ * # Returns
+ * 反復子
+ */
+fn bounds<F, T: ?Sized>(f: F, t: &T) -> impl Iterator<Item = u32> + use<F, T> where F: for<'a> Fn(&'a str) {
+	return <T as Shape>::area(t);
+}
+
+/**
+ * 照合の形を並べる
+ * # Arguments
+ * * `value` - 値
+ * * `items` - 要素
+ * * `point` - 点
+ */
+fn patterns(value: Option<i32>, items: &[i32], point: Point) {
+	match value {
+		Some(1 | 2) => run(()),
+		Some(-1) => run(()),
+		Some(0..=9) => run(()),
+		Some::<i32>(n) => run(n),
+		None::<i32> => run(())
+	}
+	let Point(a, b) = point;
+	let [first, ..] = items;
+	let Buffer{data, ..} = make();
+	let &c = &a;
+	let box d = make::<>();
+	let Parent{box e, ..} = make();
+	if let Some(x) = value && x > 0 {
+		run("\n");
+	}
+	for i in items {
+		continue;
+	}
+	run(Buffer::<4>{data});
+	run(Buffer{data, ..Default::default()});
+	run(Size{height: 2, ..});
+	run(Size{..});
+	return;
+}
+
+/**
+ * 区画の形を並べる
+ */
+fn blocks() {
+	let a = async {
+		run(1);
+	};
+	let g = gen {
+		yield 1;
+	};
+	let c = const {
+		1
+	};
+	let t = try {
+		run(2)?
+	};
+	return;
+}
+
+unsafe extern "C" {
+	safe fn a(x: i32) -> i32;
+
+	pub safe static A: i32;
+	unsafe static B: i32;
+
+	fn safe();
+}
+
+struct Entry {safe: i32}
+struct End;
+
+unsafe extern "C" {
+	safe::safe::safe::x!(a);
+	safe::y!(b);
+}

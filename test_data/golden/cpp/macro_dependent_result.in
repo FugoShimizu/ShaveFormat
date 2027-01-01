@@ -1,0 +1,1 @@
+IGL_INLINE typename X::Y f(const X &a) { return  a; }

@@ -1,0 +1,26 @@
+package p
+
+// doc "x
+//go:generate y"
+//go:generate Next
+func i() {}
+
+// j
+func j() {
+	// doc "x
+	//go:generate y"
+	//go:generate Next
+	g()
+	return
+}
+
+// k
+func k() {
+	g() // //go:noinline b
+	g() // //go:noinline b
+	g() // //go:noinline b
+	g() // required to use //go:linkname
+	g() // //go:noinline b
+	g() // //go:noinline b // c
+	return
+}

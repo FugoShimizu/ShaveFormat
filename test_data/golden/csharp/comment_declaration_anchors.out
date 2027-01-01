@@ -1,0 +1,212 @@
+f(
+	[
+		// 成員の深さ
+		FirstCollectionMemberWithANameLongEnoughForWrapping,
+		SecondCollectionMemberWithANameLongEnoughForWrapping,
+		ThirdCollectionMemberWithANameLongEnoughForWrapping
+	]
+);
+
+class C {
+	/**
+	 * <summary></summary>
+	 */
+	void F() {
+		List< /* c */ /* d */ int> a = null, b = null;
+		System.Console.WriteLine(a == b);
+		return;
+	}
+}
+
+int A = 1;
+int B = 2 /* top */ ;
+
+class K {
+	int S = 1;
+	int T = 2 /* c1 */ ;
+
+	/**
+	 * <summary></summary>
+	 */
+	void M() {
+		int P = 1 /* c2 */ , R = 2, Q = 3, U = 4; // c3
+		return;
+	}
+}
+
+int C;
+int D = 2; // note3
+int E = 1;
+int G = 2; // note4
+
+class C {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 */
+	void F(int a) {
+		if(a > 0) {
+			G();
+			G();
+		// 別の枝の説明
+		} else if(a < -1) {
+			K();
+			K();
+		}
+		return;
+	}
+}
+
+class A {
+	/**
+	 * <summary></summary>
+	 */
+	void F() {
+		G(
+			x => { // 本体
+				H();
+				I();
+			}
+		);
+		return;
+	}
+}
+
+class A {
+	/**
+	 * <summary>独立</summary>
+	 * <param name="a"></param>
+	 * <param name="b"></param>
+	 */
+	void F(int a /* 文中 */ , int b) { // 行末
+		var x = new[]{1, /* 文中 */ 2};
+		F(a, /* c */ b);
+		return;
+	// 塊の末尾
+	}
+}
+
+class A {
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 */
+	void F(int a) {
+		try { // t
+			G();
+		} finally { // f
+			H();
+		}
+		if(a > 0) G(); // 真
+		else H(); // 偽
+		return;
+	}
+}
+
+class BoundaryProbe {
+	/**
+	 * <summary>Keep boundaries</summary>
+	 */
+	void EmptyBoundary() { /* Read */ /* Return */ }
+	/**
+	 * <summary>Keep boundaries</summary>
+	 */
+	void EmptyBoundaryPair() { /* Read */ /* Return */ }
+}
+
+class Box {
+	/**
+	 * <summary></summary>
+	 */
+	void Alpha() {
+		try {
+			foreach(Box beta in gamma) {
+				try {
+					Beta(
+						this.Gamma,
+						delegate {
+							value = true;
+							if(count < 1) count = 1;
+							else ++count;
+						// alpha
+						}
+					);
+				} catch {}
+			}
+		} catch {}
+		return;
+	}
+}
+
+class Values {
+	// <summary>先の値</summary>
+	// <summary>後の値</summary>
+	int[] Items = {1, 2};
+	// <summary>実引数</summary>
+	Box Created = Make(1);
+	// <summary>被演算子</summary>
+	int Sum = 1 + 2;
+	// <summary>属性の値</summary>
+	[Mark(1)] int Marked;
+	// <summary>宣言の説明</summary>
+	int Head = 3;
+}
+
+class Members {
+	Box Created = new Box{
+		/**
+		 * <summary>幅</summary>
+		 */
+		Width = 1,
+		/**
+		 * <summary>高さ</summary>
+		 */
+		HeightLongNameToExpandTheLine = 2000000000,
+		DepthLongNameToExpandTheLine = 3000000,
+		OtherLongNameToExpandTheLine = 4000000
+	};
+
+	Box Copied = Source with {
+		/**
+		 * <summary>幅</summary>
+		 */
+		Width = 1,
+		HeightLongNameToExpandTheLine = 2000000000,
+		DepthLongNameToExpandTheLine = 3000000,
+		OtherLongNameToExpandTheLine = 4000000
+	};
+
+	Table Indexed = new Table{
+		// <summary>先頭</summary>
+		["first long name to expand the line"] = 1000000000,
+		["second long name to expand the line"] = 2000000000,
+		["third long name to expand the line"] = 3000000
+	};
+
+	int[] Assigned = {
+		// <summary>先頭</summary>
+		FirstLongNameToExpandTheLine = 1000000000,
+		SecondLongNameToExpandTheLine = 2000000000,
+		ThirdLongNameToExpandTheLine = 300000000
+	};
+
+	/**
+	 * <summary>処理
+	 * <summary>属性の値</summary></summary>
+	 */
+	[Mark(1)] void Run() {}
+}
+
+class Defaults {
+	// <summary>後の被演算子</summary>
+	int this[int index = 1 + 2] => index;
+}
+
+// <summary>実引数</summary>
+record Derived(int Total) : Base(Total);
+
+class Heads {
+	int LongHead =
+	// <summary>長い値</summary>
+	FirstAdditionalOperandName + SecondAdditionalOperandName + ThirdAdditionalOperandName + FourthAdditionalOperandName;
+}

@@ -1,0 +1,6 @@
+alpha = (1,2 2)
+beta = (1,2 2,3)
+gamma = alpha[(1,2 2)]
+delta = (1,2)
+epsilon = (for )
+zeta  = 1

@@ -1,0 +1,34 @@
+# 対を分ける関数
+# @param a
+# @param b
+# @param c
+def f((a, b), c)
+	return
+end
+
+# 内側も分ける関数
+# @param a
+# @param b 内側の値
+# @param c
+# @param d
+# @param e
+# @param f
+# @param h
+# @param i
+def g(((a, b), *c), d = 1, *e, f:, **h, &i)
+	return
+end
+
+# 全ての名前を説明する関数
+# @param a 前の値
+# @param b 後の値
+def j((a, b))
+	return
+end
+
+# 名前の無い残りを持つ関数
+# @param a
+# @param b
+def k((a, *), b)
+	return
+end

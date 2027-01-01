@@ -1,0 +1,77 @@
+int before;
+
+#ifndef ALPHA.h
+
+int  top =
+#if V
+  2;
+#else
+  3;
+#endif
+
+int low;
+
+#endif
+
+#ifdef BETA || GAMMA
+
+/**
+ *
+ * @param t
+ */
+void call(int t) {
+	use(
+		t,
+		#if V
+		1
+		#elif W
+		2
+		#else
+		3
+		#endif
+	);
+	use(t);
+	return;
+}
+
+#endif
+
+#ifndef DELTA EPSILON
+
+#ifndef ZETA ETA
+
+int inner;
+
+#endif
+
+int outer;
+
+#pragma iota int kappa;
+
+int lambda;
+
+#pragma mu \ 
+
+int nu;
+
+#ifdef XI PI
+
+int rho;
+
+#endif
+
+#endif
+
+void nested(int t) {
+	#ifndef THETA.h
+	t =
+#if V
+      2;
+#else
+      3;
+#endif
+	use(t);
+	#endif
+}
+
+int after;

@@ -1,0 +1,11 @@
+class A {
+	int _x;
+
+	/// <summary>値</summary>
+	int P {
+		/// <summary>取得</summary>
+		get { int a = 1; int b = 2; return _x + a + b; }
+		/// <summary>設定</summary>
+		set { _x = value; }
+	}
+}

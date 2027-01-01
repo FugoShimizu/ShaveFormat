@@ -1,0 +1,49 @@
+/**
+ *
+ * @param n
+ * @param a
+ * @return
+ */
+fun f(n: Int, a: Boolean): Any {
+	return when(n) {
+		1 -> if(a) "a" else "b"
+		n + 1 -> if(a) "c" else "d" // c1 // c2
+		else -> 6
+	}
+}
+
+/**
+ *
+ * @param c
+ * @param d
+ * @param x
+ */
+fun f(c: Boolean, d: Boolean, x: Int) {
+	val h = xs.map { x ->
+		if(x > 0) "p" else "n"
+	}
+	val a = when(x) {
+		1 -> if(c) "a" else "b"
+		2 -> if(c) "a" else if(d) "b" else "c"
+		3 -> if(c) "b" else "o"
+		4 -> if(c) "b" else "o"
+		else -> if(c) "b" else "o"
+	}
+	val b = if(c) "b"
+	else "o"
+	return
+}
+
+val joined = when(value) {
+	1 -> if(flag) first() else if(other) second() else third()
+	else -> fallback()
+}
+
+val v = when(s) {
+	is Ready -> if(aaaaaaaaaaaaaaaaaa) {
+		"none"
+	} else {
+		"${state.posts.size} posts are waiting for the next synchronization of this account and device"
+	}
+	else -> h()
+}

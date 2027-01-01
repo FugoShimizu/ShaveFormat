@@ -1,0 +1,7 @@
+#if A
+int  x; }
+#endif
+int  y;
+#if B
+int  z;  )
+#endif

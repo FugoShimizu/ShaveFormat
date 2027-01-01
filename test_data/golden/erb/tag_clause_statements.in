@@ -1,0 +1,8 @@
+<p><% if a %>x<% else   foo(1) %><% end %></p>
+<p><% if a %>x<% elsif b then foo(1)%><% end %></p>
+<p><% unless a %>x<% else foo( 1 ) %><% end %></p>
+<p><% case a when 1 %>x<% else foo(1)   %><% end %></p>
+<p><% if a then   foo(1) %><% else %>x<% end %></p>
+<p><% case a when 1 then foo( 1 ) %><% when 2 then bar  %><% end %></p>
+<p><% if a %>x<% else foo(1) %>y<% end %></p>
+<p><% if a %>x<% else foo(1); bar %><% end %></p>

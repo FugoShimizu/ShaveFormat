@@ -1,0 +1,16 @@
+int  alpha;
+
+#if BETA
+
+int  gamma;
+
+#endif; int  delta;
+
+int  epsilon;
+#if X
+#endif /
+#if Y
+#endif/
+#if Z
+#endif FOO/
+int omega;

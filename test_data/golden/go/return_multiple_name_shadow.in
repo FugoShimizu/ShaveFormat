@@ -1,0 +1,142 @@
+package p
+
+import ("log"; "os")
+
+// alpha は２番目の名前でパッケージを遮蔽して呼び出す
+func alpha() {
+	x, log := work()
+	log.Fatal(x)
+}
+
+// beta は１番目の名前でパッケージを遮蔽して呼び出す
+func beta() {
+	log, err := work()
+	log.Fatal(err)
+}
+
+// gamma は値を並べた宣言でパッケージを遮蔽して呼び出す
+func gamma() {
+	a, os := load(), save()
+	os.Exit(a)
+}
+
+// delta は組込の関数を遮蔽して呼び出す
+func delta() {
+	x, panic := work()
+	panic(x)
+}
+
+// epsilon は初期化文で組込の関数を遮蔽して両方の枝で呼び出す
+func epsilon() {
+	if x, panic := work(); x {
+		panic(1)
+	} else {
+		panic(2)
+	}
+}
+
+// zeta は受信の宣言でパッケージを遮蔽して呼び出す
+// @param c 受信元
+func zeta(c chan logger) {
+	select {
+	case log, ok := <-c:
+		log.Fatal(ok)
+	}
+}
+
+// eta は型の選択の別名でパッケージを遮蔽して呼び出す
+func eta() {
+	switch log := work().(type) {
+	default:
+		log.Fatal(2)
+	}
+}
+
+// theta は遮蔽しない名前を宣言し，復帰しない関数を呼び出す
+func theta() {
+	x, err := work()
+	y, err := load(x)
+	log.Fatal(y, err)
+}
+
+// iota は受信の別の節でだけパッケージを遮蔽する
+// @param c 受信元
+func iota(c chan logger) {
+	select {
+	case log, ok := <-c:
+		use(log)
+		panic(ok)
+	case <-c:
+		log.Fatal(1)
+	}
+}
+
+// kappa は選択の初期化文の外で，遮蔽の終わったパッケージを呼び出す
+func kappa() {
+	switch log := work(); log.Kind() {
+	case 1:
+		use(log)
+	}
+	log.Fatal(1)
+}
+
+// lambda は復帰しない関数の別名を２番目に宣言して呼び出す
+func lambda() {
+	x, stop := 1, os.Exit
+	stop(x)
+}
+
+// mu は宣言済の別名へ復帰する関数を代入して呼び出す
+func mu() {
+	stop := os.Exit
+	x, stop := 1, use
+	stop(x)
+}
+
+// nu は宣言済の名前へ復帰しない関数を代入して呼び出す
+func nu() {
+	stop := use
+	x, stop := 1, os.Exit
+	stop(x)
+}
+
+// xi は仮引数へ復帰しない関数を代入して呼び出す
+// @param stop 終了の処理
+func xi(stop func(int)) {
+	x, stop := 1, os.Exit
+	stop(x)
+}
+
+// omicron は復帰する関数を代入した別名を呼び出す
+func omicron() {
+	stop := os.Exit
+	stop = use
+	stop(1)
+}
+
+// pi は復帰しない関数を代入した別名を呼び出す
+func pi() {
+	stop := use
+	stop = os.Exit
+	stop(1)
+}
+
+// rho は受信した関数を代入した別名を呼び出す
+// @param c 受信元
+func rho(c chan func(int)) {
+	stop := os.Exit
+	select {
+	case stop = <-c:
+		stop(1)
+	}
+}
+
+// sigma は条件付で代入した別名を呼び出す
+// @param code 終了コード
+func sigma(code int) {
+	stop := use
+	if code > 0 {
+		stop = os.Exit
+	}
+	stop(code)
+}

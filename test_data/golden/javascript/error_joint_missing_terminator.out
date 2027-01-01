@@ -1,0 +1,4 @@
+export { a } // k
+from "m" "n";
+
+c(1);

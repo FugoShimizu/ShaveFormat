@@ -1,0 +1,9 @@
+alpha { beta(gamma; delta) };
+.epsilon()
+
+var zeta: Int {
+	init(eta) initializes(theta) accesses(iota) { theta = eta }
+	get {
+		theta
+	}
+}

@@ -1,0 +1,79 @@
+#include "alpha.h"
+
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+int alpha(const char *a BETA, void *b BETA) {
+	if(count) return 0;
+	return 1;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param c
+ * @return
+ */
+int gamma(const struct delta *a BETA, int b BETA, void *c) {
+	if(count) return 0;
+	return 1;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+int epsilon(char *BETA a, char *BETA b) {
+	if(count) return 0;
+	return 1;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param c
+ * @return
+ */
+int zeta(BETA item a, ETA item b, int c) {
+	if(count) return 0;
+	return 1;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+int theta(int BETA a, item b BETA) {
+	if(count) return 0;
+	return 1;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+int iota(int a[2] BETA, int *b BETA) {
+	if(count) return 0;
+	return 1;
+}
+
+/**
+ *
+ * @param a
+ * @return
+ */
+int kappa(int BETA, void *a BETA) {
+	if(count) return 0;
+	return 1;
+}

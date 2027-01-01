@@ -1,0 +1,13 @@
+x =
+bravo || __END__
+
+for a in b
+	y
+	x = bravo ||
+	__END__
+end
+
+foo(
+	__END__,
+	bravo
+)

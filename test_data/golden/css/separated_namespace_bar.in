@@ -1,0 +1,5 @@
+alpha|beta{gamma:delta}
+|beta{gamma:delta}
+alpha | beta{gamma:delta}
+alpha | | beta{gamma:delta}
+zeta{gamma:delta}

@@ -1,0 +1,63 @@
+/**
+ *
+ * @param a
+ * @return
+ * \copydoc g
+ */
+int f(int a) {
+	return a;
+}
+
+/**
+ * S @inheritdocExtra
+ * @param a Alpha
+ * @param b Beta
+ * @return
+ */
+int InheritancePrefix(int a, int b) {
+	return a + b;
+}
+
+/**
+ * Use `@inheritdoc` here
+ * @param a Alpha
+ * @param b Beta
+ * @return
+ */
+int InheritanceCode(int a, int b) {
+	return a + b;
+}
+
+/**
+ * Use {@link @inheritdoc} here
+ * @param a Alpha
+ * @param b Beta
+ * @return
+ */
+int InheritanceReference(int a, int b) {
+	return a + b;
+}
+
+/**
+ * @inheritdoc
+ * @param a
+ */
+void ActualInheritance(int a) {}
+
+/**
+ * Example \code x
+ */
+int sample(int value) {
+	return value;
+}
+
+/**
+ *
+ * @return
+ */
+int main() {
+	return 0;
+// base
+}
+
+int tail;

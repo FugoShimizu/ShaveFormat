@@ -1,0 +1,7 @@
+val  t=1
+
+fun f() {
+  val  t=1
+  val s="a  // b  c; d()
+  val  u=2
+}

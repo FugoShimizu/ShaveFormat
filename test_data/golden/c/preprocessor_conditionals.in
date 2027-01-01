@@ -1,0 +1,69 @@
+#ifdef A
+int a;
+#elifdef B
+int b;
+#elifndef C
+int c;
+#endif
+#if defined(FEATURE_ALPHA_ENABLED) && defined(FEATURE_BETA_ENABLED) && defined(FEATURE_GAMMA_ENABLED) && !defined(FEATURE_DELTA_DISABLED)
+int Mode = 1;
+#endif
+
+#if - 1
+int NegativeCondition;
+#endif
+#if + 1
+int PositiveCondition;
+#endif
+#if __has_warning("-Walpha") && CHECK(u8"beta", 1)
+int Warned;
+#endif
+
+#ifndef FEATURE_H
+#define FEATURE_H
+int Value;
+#undef TRANSIENT
+#endif
+
+void Choose(int a) {
+#ifdef ALPHA
+if(a) g(1);
+#elifdef BETA
+g(2);
+#endif
+if(a)
+#ifdef ALPHA
+g(3);
+#else
+g(4);
+#endif
+if(a)
+#if ALPHA
+g(5);
+#elif BETA
+g(6);
+#else
+g(7);
+#endif
+if(a)
+#ifdef ALPHA
+g(8);
+#elifdef BETA
+g(9);
+#else
+g(10);
+#endif
+do
+#ifdef ALPHA
+g(11);
+#else
+g(12);
+#endif
+while(a);
+do if(a) g(13);
+#ifdef ALPHA
+else g(14);
+#endif
+while(a);
+g(15);
+}

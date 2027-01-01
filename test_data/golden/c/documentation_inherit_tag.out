@@ -1,0 +1,20 @@
+int x;
+
+/**
+ * @inheritDoc
+ * @param a
+ * @return
+ */
+int f(int a) {
+	return a;
+}
+
+/**
+ *
+ * @param a
+ * @return
+ * \copydoc g
+ */
+int h(int a) {
+	return a;
+}

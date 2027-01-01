@@ -1,0 +1,33 @@
+$beta: 3;
+
+.alpha {
+	--gamma: calc(1#{$beta}px + 2px);
+	--delta: rgb(0 0 1#{$beta} / 50%);
+	--zeta: 0.#{$beta} * 2;
+}
+
+.alpha {
+	width: -webkit-calc(1#{$beta}px / 2);
+	grid-area: 1#{$beta} / 3;
+	height: 1#{$beta}#{$beta}px + 2;
+}
+
+@media (min-width: 1#{$beta}px / 2) {
+	.alpha {
+		gamma: delta;
+	}
+}
+
+.alpha {
+	--gamma: rgba(0, 0, 0, .#{$beta});
+	--delta: .#{$beta};
+	--zeta: rgb(0 0 0 / .#{$beta});
+	width: -webkit-calc(.#{$beta}px + 1px);
+}
+
+.alpha {
+	--gamma: 2+3;
+	--delta: 2+#{$beta};
+	--zeta: gamma(2%-3%);
+	--eta: #{1 + 2};
+}

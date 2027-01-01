@@ -1,0 +1,18 @@
+const edged = first + [alpha, \ beta, gamma];
+
+const paired = call(
+	alpha \ beta, gamma \ delta +
+	epsilon,
+	zeta
+);
+
+const bodied = first + call(
+	alpha \ beta,
+	() => {
+		run();
+		stop();
+	}
+);
+
+const cast = <\ Alpha>beta;
+const chained = call(alpha \ beta)[gamma];

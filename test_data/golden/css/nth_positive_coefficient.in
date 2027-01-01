@@ -1,0 +1,24 @@
+alpha:nth-child(+n){beta:gamma}
+alpha:nth-child(+n + 3){beta:gamma}
+alpha:nth-child(+n+3){beta:gamma}
+alpha:nth-child( +N of .beta){gamma:delta}
+alpha:has(+nav){beta:gamma}
+alpha:nth-child(+n OF beta>.gamma){beta:gamma}
+alpha:nth-child(2n-1 of .beta){gamma:delta}
+#alpha:nth-child(2n + 1){beta:gamma}
+alpha:nth-child(n+ 3){beta:gamma}
+alpha:nth-child(-n- 2 of .beta){beta:gamma}
+alpha:nth-last-child(n+/* delta */3){beta:gamma}
+alpha:nth-child(2n +1){beta:gamma}
+alpha:nth-child(2n -1){beta:gamma}
+alpha:nth-child(2n+ 1){beta:gamma}
+alpha:nth-child(2n- 1){beta:gamma}
+alpha:nth-child(2n + 1 of .beta-gamma-delta-epsilon-zeta-eta-theta-iota-kappa-lambda-mu-nu-xi-omicron-pi-rho-sigma-tau-upsilon-phi-chi-psi-omega){beta:gamma}
+alpha:nth-child(+n-1){beta:gamma}
+alpha:nth-child(+n-1 of .beta){beta:gamma}
+alpha:nth-child(n-2  of .beta,.gamma){beta:gamma}
+alpha:nth-child(-n-  2 of .beta){beta:gamma}
+alpha:nth-last-child(even  of .beta){beta:gamma}
+alpha:nth-child(odd of .beta){beta:gamma}
+alpha:nth-child(EVEN OF .beta){beta:gamma}
+alpha:nth-child(N-2 OF .beta){beta:gamma}

@@ -1,0 +1,7 @@
+a
+def b(# c
+)
+	yield(# d
+	)
+	return 1
+end

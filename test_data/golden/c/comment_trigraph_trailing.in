@@ -1,0 +1,9 @@
+int y = 1; // a ??/\
+
+int z;
+int w = 2; // b \\
+
+int v = 3; // c ?\
+?/
+int u;
+int t = 4; // d

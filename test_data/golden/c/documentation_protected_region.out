@@ -1,0 +1,13 @@
+int a;
+
+/**
+ * \internal
+ * \brief Internal module
+ */
+},
+
+int b;
+
+//! Pointer on the configuration
+//! @param x Value
+},

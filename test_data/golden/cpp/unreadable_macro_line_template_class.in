@@ -1,0 +1,11 @@
+int  alpha;
+BETA
+template <class GAMMA>
+class DELTA : public EPSILON
+{
+public:
+    DELTA (void) {}
+    ZETA  eta ();
+    ZETA  theta () {}
+};
+int  iota;

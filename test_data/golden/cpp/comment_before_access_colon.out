@@ -1,0 +1,13 @@
+class B {
+// c
+public:
+
+	/**
+	 *
+	 * @param a
+	 */
+	B(int a) {
+		b();
+		return;
+	}
+};

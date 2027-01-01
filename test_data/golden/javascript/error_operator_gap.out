@@ -1,0 +1,45 @@
+count ++alpha;
+count = alpha beta /* 次の
+ * 値 */ gamma;
+count = alpha beta
+/* 次の
+ * 値 */ gamma;
+count = alpha beta;
+/* 次の
+ * 値 */ gamma();
+
+) class Alpha {}
+
+/* 次の
+ * 値 */ beta();
+
+if(alpha beta) {
+	gamma();
+	delta();
+}
+
+/* 次の
+ * 値 */ epsilon();
+
+do {
+	alpha();
+	beta();
+} while(gamma delta)
+
+epsilon();
+
+) gamma()
+/* 次の
+ * 値 */ delta();
+
+class Zeta {
+	alpha = beta gamma /* 次の
+	 * 値 */ ;
+	delta = 1;
+}
+
+class Eta {
+	alpha = gamma beta /* 次の
+	 * 値 */ ;
+	delta = 1;
+}

@@ -1,0 +1,10 @@
+class A {
+	void f() {}
+	//
+	void h() {}
+	// .
+	void k() {}
+	int g(int a) {
+		return a;
+	}
+}

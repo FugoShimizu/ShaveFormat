@@ -1,0 +1,6 @@
+@media (min-width: 100px) and
+(max-width: 200px) {
+	a {
+		b: c;
+	}
+}

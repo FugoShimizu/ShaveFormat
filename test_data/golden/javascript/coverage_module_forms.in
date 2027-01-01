@@ -1,0 +1,37 @@
+import * as path from 'path'
+import data from "./data.json" with {type:"json"};
+import {delete  as drop,undefined as none} from "./words.js";
+export * as tools from "./tools";
+
+export {path,data as config};
+export {if,typeof  as kind,data as class} from "./words.js";
+@sealed class Child extends Base {
+	/**
+	 * 値を返す
+	 * @return 値
+	 */
+	value() { return super.value(); }
+}
+/**
+ * 文の形を並べる
+ * @param items 要素
+ */
+function statements(items) {
+	using handle = open();
+	for (const x of items) {
+		if (x) {
+			continue;
+		}
+		use({x, handle}, <svg:rect/>);
+	}
+	// 終了
+	return;
+}
+for(using e of f){}
+for(await using e of f){}
+for(using e=a();;){g(e);}
+finish();
+import {if as x} from "beta";
+export {if as class} from "beta";
+export {x as while};
+done();

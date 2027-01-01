@@ -1,0 +1,117 @@
+<?php
+declare(strict_types=1);
+
+namespace App\Service;
+
+use App\Model\Item;
+use Psr\Log\LoggerInterface as Logger;
+
+interface Payable
+{
+    public function pay(float $amount): bool;
+}
+
+trait Loggable
+{
+    protected array $log = [];
+
+    public function note(string $msg): void
+    {
+        $this->log[] = $msg;
+    }
+}
+
+abstract class Base implements Payable
+{
+    use Loggable;
+
+    public const RATE = 0.08;
+
+    private static ?self $instance = null;
+
+    public function __construct(private readonly string $name, protected int $count = 0)
+    {
+    }
+
+    abstract public function label(): string;
+
+    public static function make(string $n): static
+    {
+        return new static($n);
+    }
+}
+
+final class Cart extends Base
+{
+    /** @var array<int, Item> */
+    private array $items = [];
+
+    public function label(): string
+    {
+        return "Cart:{$this->name}";
+    }
+
+    public function add(Item $item, int $qty = 1): void
+    {
+        if ($qty <= 0) {
+            return;
+        }
+        $this->items[] = $item;
+    }
+
+    public function pay(float $amount): bool
+    {
+        $total = $amount + $amount * self::RATE;
+        return $total > 0;
+    }
+}
+
+class Names {
+	/**
+	 * 値の参照を返す
+	 * @return 値の参照
+	 */
+	public function &print(): int {
+		return $this->value;
+	}
+}
+
+/**
+ * 名前付実引数を渡す
+ */
+function readonly(): void {
+	send(list:1,print:2,new:3,clone:4,yield:5,include:6,require:7);
+	return;
+}
+
+nextCall();
+
+class Options {
+	#[Beta(static function() { return new class { public function count() { return 2; } }; })]
+	public $first, $second;
+}
+
+readOptions();
+$alpha=readonly ( );
+$beta=bool ($alpha)===NULL;
+try{alpha();}catch(mixed|string $gamma){throw new object;}
+null($a);
+true($a);
+false($a);
+self($a);
+parent($a);
+null(...);
+true(...);
+false(...);
+self(...);
+parent(...);
+NULL::a();
+true::A;
+False::A;
+self::A;
+parent::f();
+keep(null,true,false);
+finish();
+
+for(;;): ?>text<?php endfor;
+for(;;): echo 1; ?>text<?php endfor;

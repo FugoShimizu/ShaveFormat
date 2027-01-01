@@ -1,0 +1,25 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * 後続を取り込む式を被演算子の右端に置く
+ * @param $a 先の条件
+ * @param $b 次の条件
+ * @param $c 代入先
+ * @param $d 代入する値
+ * @return 評価の結果
+ */
+function f(bool $a, bool $b, mixed $c, mixed $d): bool {
+	$x = $a || ($b && $c = $d) || $d;
+	$x = $a || ($b && !$c = $d) || $d;
+	$x = $a || ($b && throw $c) || $d;
+	$x = ($b && $c = $d) || $a;
+	$x = $a || ($b && $c = $d);
+	$x = $a || ($b && $c) || $d;
+	$x = $a << (-$c = $d) . $b;
+	$x = $a . $b << (-$c = $d) < $d;
+	$x = $a || ($b && $c . !$c = $d) || $d;
+	$x = $a << (-$c) . $b;
+	$x = $a . $b << (-$c = $d);
+	return $x;
+}

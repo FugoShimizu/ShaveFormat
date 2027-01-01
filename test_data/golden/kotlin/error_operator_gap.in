@@ -1,0 +1,8 @@
+fun alpha() {
+	count !alpha
+}
+
+fun beta() {
+	alpha count   /* 次の値 */;
+	gamma()
+}

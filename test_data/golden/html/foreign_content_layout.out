@@ -1,0 +1,18 @@
+<link rel="stylesheet" href="a.css">
+<header>
+	<svg class="logo" viewBox="0 0 30 40">
+		<title> Logo </title>
+		<!-- c -->
+		<g id="m" style="display:none">
+			<path d="M1 2" />
+			<circle r="1" />
+		</g>
+		<text x="1"> a <tspan>b</tspan><tspan>c</tspan> <tspan>d</tspan> </text>
+		<foreignObject> <div> e</div> </foreignObject>
+	</svg>
+	<math>
+		<mi> x </mi><mo>=</mo>
+		<mrow> <mn>1</mn> </mrow>
+	</math>
+</header>
+<p>f<svg><b>g</b><b>h</b></svg>i</p>

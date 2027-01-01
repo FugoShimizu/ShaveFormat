@@ -1,0 +1,11 @@
+int a;
+
+#if V1
+
+int x1;
+
+#elif B
+
+int x2;}
+
+#endif

@@ -1,0 +1,2 @@
+namespace A;
+class B {} /* c */ ;

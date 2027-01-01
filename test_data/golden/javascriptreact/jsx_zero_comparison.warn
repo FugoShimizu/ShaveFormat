@@ -1,0 +1,4 @@
+1:23: Review: Use `!!x` for nonzero in JSX condition
+1:39: Review: Use `!!x` for nonzero in JSX condition
+1:49: Review: Use `!!x` for nonzero in JSX condition
+1:67: Review: Use the zero-test form required for this numeric type

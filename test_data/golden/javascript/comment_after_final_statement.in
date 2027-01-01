@@ -1,0 +1,12 @@
+function alpha() { return; /* beta
+gamma */ }
+
+{ if(alpha) { beta(); } /* gamma */ }
+
+{ if(alpha) { beta(); } /*
+ * delta
+ */ }
+
+class Epsilon { zeta() { eta(); } /* theta */ }
+
+while(alpha) { if(beta) { gamma(); } /* iota */ }

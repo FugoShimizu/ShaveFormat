@@ -1,0 +1,2 @@
+$delta/* epsilon */: 1px;
+.alpha{color/* beta */: red;--gamma/* zeta */: 1px}

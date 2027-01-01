@@ -1,0 +1,10 @@
+.alpha {color:red}
+@custom-variant dark (&:is(.dark *));
+@custom-variant alpha (&:where(.alpha, .alpha *));
+@custom-variant beta (&::-webkit-details-marker);
+.beta {color:blue}
+@custom-variant x (&:is/*x*/(a));
+@custom-variant y (&:where /*x*/(.a,.b) .c);
+@import "a.css" source/*x*/("b");
+@import "c.css" source/*x*/("d","e");
+z{d:1}

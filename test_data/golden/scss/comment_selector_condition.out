@@ -1,0 +1,45 @@
+@supports selector(.alpha/* beta */.gamma) {
+	a {
+		b: c;
+	}
+}
+
+@supports selector(.alpha/* beta */:hover) {
+	a {
+		b: c;
+	}
+}
+
+@supports selector(.alpha:/* beta */hover) {
+	a {
+		b: c;
+	}
+}
+
+@supports selector(.alpha :/* beta */hover) {
+	a {
+		b: c;
+	}
+}
+
+@supports selector(.alpha .gamma) {
+	a {
+		b: c;
+	}
+}
+
+@scope (.alpha/* beta */.gamma) to (.delta:not(.alpha/* beta */.gamma)) {
+	a {
+		b: c;
+	}
+}
+
+@scope (.alpha:/* beta */hover) {
+	a {
+		b: c;
+	}
+}
+
+.alpha /* beta */ .gamma {
+	b: c;
+}

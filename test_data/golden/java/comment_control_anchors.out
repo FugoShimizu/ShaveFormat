@@ -1,0 +1,202 @@
+class A { // 本体
+	int x;
+
+	/**
+	 *
+	 */
+	void f() { // 処理
+		g();
+		h();
+		return;
+	}
+}
+
+class C {
+	/**
+	 *
+	 */
+	void f() {
+		try {
+			g();
+		// 例外の説明
+		} catch(Exception e) {
+			h();
+		}
+		return;
+	}
+}
+
+class A {
+	/**
+	 *
+	 */
+	/* c1 */ void m() {
+		x(); // c2
+		return;
+	}
+}
+
+class B {
+	/**
+	 *
+	 */
+	void n() {
+		y() /* c3 */ ;
+		return;
+	}
+}
+
+class A {
+	/**
+	 *
+	 */
+	void f() {
+		if(x) {
+			y();
+			v();
+		// c
+		} else if(a && b) {
+			z();
+			w();
+		}
+		return;
+	}
+}
+
+class A {
+	/**
+	 *
+	 * @param x
+	 */
+	void f(int x) {
+		switch(x) {
+		case 1:
+			break;
+		default:
+		// 既定
+		}
+		switch(x) {
+		case 2:
+		// 空の case
+		}
+		return;
+	}
+}
+
+class A {
+	/**
+	 *
+	 */
+	void f() {
+	label:
+		/* x */ ;
+		for(int i = 0; /* c */ ; ++i) break;
+		formFeedA();
+		// own
+		formFeedC();
+		return;
+	}
+}
+
+class A {
+	/**
+	 * c8
+	 * c9
+	 */
+	void f() {}
+
+	/**
+	 *
+	 */
+	void g() {
+		x();
+		return;
+	}
+}
+
+class A {
+	/**
+	 * 面積
+	 * 幅
+	 * @param w
+	 * @param h
+	 * @return
+	 */
+	int area(int w, int h) {
+		return w * h;
+	}
+}
+
+class A {
+	static { // s
+		g();
+	}
+
+	{}
+
+	/**
+	 *
+	 * @param a
+	 */
+	void f(int a) {
+		try { // t
+			g();
+		} finally { // f
+			h();
+		}
+		if(a > 0) g(); // 真
+		else h(); // 偽
+		return;
+	}
+}
+
+class EmptyProbe {
+	int tail; // "b"; //
+
+	/**
+	 *
+	 */
+	void f() {
+		// 甲
+		while(x);
+		// 乙
+		if(x);
+		// 丙
+		else;
+		switch(x) {
+		case 1:
+		// 丁
+		}
+	}
+
+	int last;
+// 戊
+}
+
+class BoundaryProbe {
+	/**
+	 * Keep boundaries
+	 */
+	void EmptyBoundary() { /* Read */ /* Return */ }
+	/**
+	 * Keep boundaries
+	 */
+	void EmptyBoundaryPair() { /* Read */ /* Return */ }
+}
+
+class BranchProbe {
+	/**
+	 *
+	 */
+	void closeBeforeElse() {
+		if(a) for(int i = 0; i < n; ++i) {
+			b();
+			c();
+		// c
+		} else {
+			d();
+			e();
+		}
+		return;
+	}
+}

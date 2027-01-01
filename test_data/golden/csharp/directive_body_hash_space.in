@@ -1,0 +1,5 @@
+class A {
+	#region #  a b
+	int a;
+	#endregion #	a b
+}

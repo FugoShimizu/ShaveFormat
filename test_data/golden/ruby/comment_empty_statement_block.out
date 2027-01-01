@@ -1,0 +1,14 @@
+a.each do end # k
+
+a.each do # k
+	y
+end
+
+a.each do end # k
+a.each do |x| end # k
+a.each do end # k
+a.each {} # k
+a.each {} # k
+a.each {} # k
+
+f = -> {} # k

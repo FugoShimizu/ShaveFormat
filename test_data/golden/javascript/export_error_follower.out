@@ -1,0 +1,4 @@
+export beta from "beta"
+export  default  from  "delta"
+
+f(1);

@@ -1,0 +1,75 @@
+/**
+ * 更新
+ * @param count 計数
+ */
+void step(int count) {
+	GUARD
+	{
+		count = 1;
+	}
+	stop();
+}
+
+#define OTHERWISE else
+#define GIVE return
+#define KEPT static
+
+KEPT int count;
+
+/**
+ *
+ * @param count
+ * @return
+ */
+int choose(int count) {
+	KEPT unsigned size;
+	if(count) first();
+	OTHERWISE second();
+	GIVE count;
+}
+
+/**
+ *
+ * @param count
+ * @param size
+ * @return
+ */
+int nested(int count, int size) {
+	if(count) {
+		if(size) first();
+	}
+	OTHERWISE second();
+	if(count) {
+		while(size) if(size) first();
+	}
+	OTHERWISE {
+		second();
+	}
+	if(count) {
+		if(size) first();
+	}
+	OTHERWISE
+	if(size) second();
+	if(count) {
+		if(size) first();
+		else second();
+	}
+	OTHERWISE third();
+	GIVE count * size + 1;
+}
+
+/**
+ *
+ * @param count
+ * @param size
+ * @return
+ */
+int paired(int count, int size) {
+	if(count) if(size) first();
+	OTHERWISE second();
+	OTHERWISE third();
+	if(count) if(size) first();
+	OTHERWISE count = 1;
+	OTHERWISE count = 2;
+	GIVE count;
+}

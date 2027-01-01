@@ -1,0 +1,53 @@
+void f() {
+	for(;;) doThing();
+}
+
+void g() {
+	for ( ; ; ) {
+		doThing();
+		if(stop) break;
+	}
+}
+
+void h() {
+	// 既存の `while(true)` は不変
+	while(true) doThing();
+}
+
+void k() {
+	// 範囲 for は対象外
+	for(int &x : items) doThing(x);
+}
+
+void labeled() {
+	// label 付きでも変換 (但し C++ には label-break が無いので影響無し)
+	for(;;) {
+		if(done()) break;
+	}
+}
+
+void LiteralWhile(){while(2){}}
+
+void LiteralFor(){for(;0x2;){}}
+
+void LiteralDo(){do{}while(-1);}
+
+void LiteralFloat(){while(1.0){}}
+
+void LiteralString(){while("x"){}}
+
+void LiteralWrapped(){while(((2))){}}
+
+void LiteralZero(){while(0){}}
+
+void LiteralBreak(){while(2){break;}}
+
+void LiteralHex(){while(0x1){}}
+
+void LiteralBinaryZero(){while(0b0){}}
+
+void TrueFor(){for(;true;){}}
+
+void TrueForParen(){for(;(true);){}}
+
+void OneFor(){for(;1;){}}

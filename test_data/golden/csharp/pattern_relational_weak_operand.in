@@ -1,0 +1,13 @@
+class Box {
+	void Alpha(int item, int beta) {
+		var gamma = item is > beta = 1;
+	}
+
+	void Beta(int item) {
+		var gamma = item is > beta => beta;
+	}
+
+	bool Gamma(int item, int beta) {
+		return  item  is >  beta + 1;
+	}
+}

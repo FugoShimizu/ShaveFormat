@@ -1,0 +1,56 @@
+/**
+ * 加算
+ * 前
+ * 次
+ * @param a
+ * @param b
+ * @return
+ */
+function add(a: number, b: number): number {
+	return a + b;
+}
+
+/**
+ * 前
+ * 次
+ * @param a
+ * @param b
+ * @return
+ */
+function sub(a: number, b: number): number {
+	return a - b;
+}
+
+/**
+ * 乗算
+ * 後
+ * 前
+ * 次
+ * @param a
+ * @param b
+ * @return
+ */
+function mul(a: number, b: number): number {
+	return a * b;
+}
+
+// 前
+// 中 "*/"
+// 後
+/**
+ *
+ * @param a
+ * @return
+ */
+function div(a: number): number {
+	return a;
+}
+
+abstract class BeforeEnd {
+	// 前
+	abstract alpha(): void;
+	/**
+	 * 説明
+	 */
+	abstract beta(): void; // 後
+}

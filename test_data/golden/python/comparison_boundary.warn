@@ -1,0 +1,22 @@
+8:2: Review: Merge the conditions of these identical branch bodies
+8:7: Review: Use a strict inequality with an equivalent adjusted boundary
+9:3: Violation: Add the required comment before this `return`
+10:13: Review: Use a strict inequality with an equivalent adjusted boundary
+11:3: Violation: Add the required comment before this `return`
+12:2: Violation: Add the required comment before this `return`
+25:11: Review: Use a strict inequality with an equivalent adjusted boundary
+26:11: Review: Use the zero-test form required for this numeric type
+27:11: Review: Use a strict inequality with an equivalent adjusted boundary
+28:11: Review: Use a strict inequality with an equivalent adjusted boundary
+29:12: Review: Use a strict inequality with an equivalent adjusted boundary
+30:12: Review: Use a strict inequality with an equivalent adjusted boundary
+31:11: Review: Use a strict inequality with an equivalent adjusted boundary
+32:11: Review: Use a strict inequality with an equivalent adjusted boundary
+33:12: Review: Use a strict inequality with an equivalent adjusted boundary
+34:12: Review: Use a strict inequality with an equivalent adjusted boundary
+35:11: Review: Use a strict inequality with an equivalent adjusted boundary
+36:11: Review: Use a strict inequality with an equivalent adjusted boundary
+37:11: Review: Use a strict inequality with an equivalent adjusted boundary
+38:12: Review: Use a strict inequality with an equivalent adjusted boundary
+54:11: Review: Use the zero-test form required for this numeric type
+55:11: Review: Use the zero-test form required for this numeric type

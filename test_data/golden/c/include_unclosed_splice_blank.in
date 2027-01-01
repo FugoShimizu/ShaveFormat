@@ -1,0 +1,13 @@
+int  z(void) {
+	return  1;
+}
+
+#include <\
+
+int  g(void) {
+	return  2;
+}
+
+#include <alpha \
+
+int  w;

@@ -1,0 +1,12 @@
+void f() {
+	L("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" P "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" P "cccccccccccccccccccccccccccccccccccccccc" P, x);
+}
+void g() {
+	L("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" P "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+		P
+		"cccccccccccccccccccccccccccccccccccccccc"
+		P, x);
+}
+void h() {
+	L("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" P "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" P "cccccccccccccccccccccccccccccccccccccccc" P, x = = y, z);
+}

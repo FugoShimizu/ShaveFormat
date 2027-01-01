@@ -1,0 +1,12 @@
+int size = 1;
+
+int Open(Model *model, int  count,
+         const char *label)
+{
+#ifndef TRACE
+  {
+    g( count );
+  }
+}
+
+int total = 2;

@@ -1,0 +1,37 @@
+class C {
+	/**
+	 * 境界の比較
+	 * @param x 整数
+	 * @param y 長整数
+	 * @param z 実数
+	 */
+	void Check(int x, long y, double z) {
+		if(x <= 100) return;
+		if(x <= 2147483647) return;
+		if(y <= 2147483647) return;
+		if(y <= 2147483646L) return;
+		if(z >= 1) return;
+		return;
+	}
+
+	/**
+	 * 指数と境界の検査関数
+	 */
+	void InspectExponents() {
+		X += 1E0_1;
+		X -= 1E+0_1;
+		X += 1E-0_1;
+		Consume(X >= B + 1E0_1);
+		Consume(X <= B - 1E-0_1);
+		Consume(B + 1E+0_1 <= X);
+		Consume(B - 1E0_1 >= X);
+		X += 1E0_0;
+		Consume(X >= B + 1E0_0);
+		Consume(X == 0E1_0);
+		X += 0X1P1F;
+		Consume(X >= B + 0X1P-1F);
+		X -= 1E+0_1F;
+		// 終了
+		return;
+	}
+}

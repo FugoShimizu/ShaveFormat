@@ -1,0 +1,15 @@
+{
+	"name": "shave-format",
+	"owner": { "name": "foogoo" },
+	"metadata": { "description": "Agent skill that applies Shave Format and the coding standards of this repository" },
+	"plugins": [
+		{
+			"name": "apply-standards",
+			"description":
+			"Applies Shave Format, then fixes the reported warnings and any violations of the coding-standard rules that Shave Format does not apply",
+			"source": "./",
+			"strict": false,
+			"skills": ["./skills/apply-standards"]
+		}
+	]
+}

@@ -1,0 +1,19 @@
+#include "box.h"
+
+static DECLFW(*Alpha) {
+	if (a)
+		x = 1;
+}
+
+static DECLFW(*Beta) {
+	if (a)
+		x = 1;
+}
+
+/**
+ *
+ */
+static void gamma() {
+	if(a) x = 1;
+	return;
+}

@@ -1,0 +1,26 @@
+.u {
+	a: min(red, $b + $c);
+	b: min(RED, $b + $c);
+	c: min(transparent, $b + $c);
+	d: min(&, $b + $c);
+	e: min([a], $b + $c);
+	f: min(not $a, $b + $c);
+	g: min(U+0-7F, $b + $c);
+	h: min(url(x.png), $b + $c);
+	i: min(#foo, $b + $c);
+	j: min(!important, $b + $c);
+	k: min((), $b + $c);
+	l: min(a and b, $b + $c);
+}
+
+.s {
+	a: min(redx, $b+$c);
+	b: min(a b, $b+$c);
+	c: min(url($a), $b+$c);
+	d: min(url("x"), $b+$c);
+	e: min(if($p, 1, 2), $b+$c);
+	f: min(-1.5px, $b+$c);
+	g: min(#{$a}px, $b+$c);
+	h: min((1px), $b+$c);
+	i: min(-webkit-calc(1px), $b+$c);
+}

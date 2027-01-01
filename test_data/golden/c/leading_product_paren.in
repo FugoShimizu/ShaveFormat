@@ -1,0 +1,10 @@
+void alder(void) { (b * c) = 1; }
+void birch(void) { (b & c) = 1; }
+void cedar(void) { (b * *c) = 1; }
+void elder(void) { (b * c); }
+void hazel(void) { (b * c), d = 1; }
+void holly(void) { for((b * c) = 1;;) {} }
+void larch(void) { (b * c) += 1; }
+void maple(void) { (b * c * d), e = 1; }
+void rowan(void) { (b * 3) = 1; }
+void aspen(void) { if((b * c)) {} }

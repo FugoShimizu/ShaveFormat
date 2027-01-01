@@ -1,0 +1,7 @@
+11:1: Violation: Documentation is missing a summary
+15:11: Violation: Documentation is missing a return-value description
+27:10: Violation: Documentation is missing a return-value description
+35:10: Violation: Documentation is missing a return-value description
+43:10: Violation: Documentation is missing a return-value description
+51:23: Violation: Documentation is missing a description for parameter 'xs'
+56:24: Violation: Documentation is missing a description for parameter 'opts'

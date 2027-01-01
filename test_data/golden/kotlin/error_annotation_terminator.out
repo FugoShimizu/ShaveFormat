@@ -1,0 +1,16 @@
+fun alpha() {
+	@beta() ;
+	gamma()
+}
+
+fun delta() {
+	@
+	epsilon()
+	zeta()
+}
+
+fun eta() {
+	@theta (iota);
+	class Kappa
+	lambda()
+}

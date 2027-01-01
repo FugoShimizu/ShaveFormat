@@ -1,0 +1,5 @@
+#define ALPHA // One. Two.
+#define BETA// Three
+#define GAMMA
+#undef DELTA // 四。五。
+class Epsilon {}

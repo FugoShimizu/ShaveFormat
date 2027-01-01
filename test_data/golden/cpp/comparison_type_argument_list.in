@@ -1,0 +1,42 @@
+void alpha() {
+	bravo(charlie < delta, (echo > (golf)));
+	bravo(charlie < delta, (echo > (golf, hotel)));
+	bravo(charlie < delta, (echo > ::golf));
+	bravo(charlie < delta, (echo > golf));
+	bravo(charlie < delta, india, (echo > (golf, hotel)));
+	bravo(charlie < delta, (echo > (golf, hotel)) && india);
+	bravo(india && (charlie < delta), echo > (golf, hotel));
+	bravo(india && (charlie < delta), echo > golf);
+	bravo(india && (charlie < delta), echo + 1 > (golf, hotel));
+	bravo(charlie < delta, india && (echo > (golf, hotel)));
+	bravo((charlie < delta), hotel->india);
+	bravo((charlie < delta), hotel->india, echo > (golf, hotel));
+	india = (charlie < delta), echo > (golf, hotel);
+	india = (charlie < delta) ? echo : golf > (hotel, india);
+	india = (charlie < delta) ? echo > (golf, hotel) : india;
+	india = charlie < delta ? echo : (golf > (hotel, india));
+	india = (charlie < delta) ? hotel + 1 : echo > (golf);
+	india = (charlie < delta) && hotel ? india : echo > (golf);
+	india = (charlie < delta) ? hotel ? echo : india > (golf) : india;
+	india = hotel ? (charlie < delta) : echo > (golf);
+	india = hotel ? charlie < delta : (echo > (golf));
+	bravo((charlie < delta) ? india, hotel : echo, golf > (hotel));
+	india = (charlie < delta + 1), echo > (golf, hotel);
+	india = (charlie < delta && hotel), echo > ::golf;
+	india = (charlie < delta + 1) > (golf, hotel);
+	bravo(india && (charlie < delta + 1), echo > ::golf);
+	bravo(india && (charlie < delta), hotel{ 1 }, echo > (golf, hotel));
+	bravo(india && (charlie < delta), hotel<echo>, echo > (golf, hotel));
+}
+
+void juliet(int charlie, int delta, int echo, int golf) {
+	bravo(charlie < delta, (echo > ::golf));
+	bravo(golf && (charlie < delta), echo > ::golf);
+	bravo(india && (charlie < delta + 1), echo > (golf, hotel));
+	india = (charlie < delta) && echo > (golf, hotel);
+	india = (charlie < delta && hotel), echo > (golf, hotel);
+	bravo(india ? (charlie < delta + 1), echo > (golf, hotel) : hotel);
+}
+/** 比較 */
+void compare(){bravo(india && (charlie < delta + 1), echo > (golf, hotel));}
+int afterComparison;

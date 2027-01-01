@@ -1,0 +1,6 @@
+# coding: big5-hkscs
+class C
+  def f(È|)
+    [È|, "ü¹"]
+  end
+end

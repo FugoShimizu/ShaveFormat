@@ -1,0 +1,4 @@
+interface A {
+get a
+b: c
+}

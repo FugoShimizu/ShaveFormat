@@ -1,0 +1,27 @@
+const a = <div>
+{b // '{ c
+}
+<p className="value_number_0">text number 0</p>
+<p className="value_number_1">text number 1</p>
+<p className="value_number_2">text number 2</p>
+{d // }' e
+}
+</div>;
+const f = <div>
+{g // '{ h
+}
+<p className="value_number_0">text number 0</p>
+<p className="value_number_1">text number 1</p>
+<p className="value_number_2">text number 2</p>
+</div>; // }' i
+const j = <div>
+{
+// '{ k
+l}
+<p className="value_number_0">text number 0</p>
+<p className="value_number_1">text number 1</p>
+<p className="value_number_2">text number 2</p>
+{
+// }' m
+n}
+</div>;

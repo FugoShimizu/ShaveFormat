@@ -1,0 +1,17 @@
+<p>a</p>
+<?php ?>
+<?php ?>
+<?php // f
+?>
+<?php
+?>
+<?php h() /* i */ ; ?>
+<?php
+j();
+k() /* l */ ;
+?>
+<?php if(m) /* n */ : ?>o<?php endif; ?>
+<?php if(p) /* q */ { ?>r<?php } ?>
+<?php /* s */ t(); ?>
+<?php u() /* v */ ; ?>
+<?php

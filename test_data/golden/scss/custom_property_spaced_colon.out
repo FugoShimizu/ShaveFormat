@@ -1,0 +1,26 @@
+.alpha {
+	--beta: /* gamma */ {
+		delta: zeta;
+	};
+	color: red;
+}
+
+.alpha {
+	font: {
+		family: beta;
+	}
+	color: red;
+}
+
+.alpha ::before {
+	color: red;
+}
+
+.alpha {
+	.beta :hover {
+		color: red;
+	}
+	&:focus {
+		color: red;
+	}
+}

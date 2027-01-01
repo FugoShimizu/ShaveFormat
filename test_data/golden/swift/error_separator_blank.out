@@ -1,0 +1,17 @@
+func alpha() {
+	if beta {gamma(}
+	delta()
+}
+
+func epsilon() {
+	zeta {
+		{eta(}
+		theta()
+	}
+}
+
+func iota() {
+	kappa {
+		{lambda(}
+	}
+}

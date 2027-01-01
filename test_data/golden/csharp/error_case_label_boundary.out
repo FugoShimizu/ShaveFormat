@@ -1,0 +1,162 @@
+class Alpha {
+	/**
+	 * <summary></summary>
+	 */
+	void Load() {
+		Open(1);
+		return;
+	}
+
+	void Pick(object item) {
+		switch(item) {
+		case Kind.A | Kind.+ when item  is 1:
+			Show(2);
+			break;
+		}
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void Save() {
+		Close(3);
+		return;
+	}
+}
+
+class Gamma {
+	/**
+	 * <summary></summary>
+	 */
+	void Load() {
+		Open(1);
+		return;
+	}
+
+	void Pick(object item) {
+		switch(item) {
+		case Kind.A or Kind.+:
+			Show(2);
+			break;
+		}
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void Save() {
+		Close(3);
+		return;
+	}
+}
+
+class Delta {
+	/**
+	 * <summary></summary>
+	 */
+	void Load() {
+		Open(1);
+		return;
+	}
+
+	void Pick(object item) {
+		switch(item) {
+		case Load(Kind.+):
+			Show(2);
+			break;
+		}
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void Save() {
+		Close(3);
+		return;
+	}
+}
+
+class Epsilon {
+	/**
+	 * <summary></summary>
+	 */
+	void Load() {
+		Open(1);
+		return;
+	}
+
+	void Pick(object item) {
+		switch(item) {
+		case Kind.Load(Kind.+):
+			Show(2);
+			break;
+		}
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void Save() {
+		Close(3);
+		return;
+	}
+}
+
+class Zeta {
+	/**
+	 * <summary></summary>
+	 */
+	void Load() {
+		Open(1);
+		return;
+	}
+
+	void Pick(object item) {
+		switch(item) {
+		case Load(Kind.Part.+):
+			Show(2);
+			break;
+		}
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void Save() {
+		Close(3);
+		return;
+	}
+}
+
+class Eta {
+	/**
+	 * <summary></summary>
+	 */
+	void Load() {
+		Open(1);
+		return;
+	}
+
+	void Pick(object item) {
+		switch(item) {
+		case (Kind.+):
+			Show(2);
+			break;
+		}
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void Save() {
+		Close(3);
+		return;
+	}
+}
+
+class Theta {
+	void Run(bool a) {
+		if(a) L: F();
+		G(1);
+	}
+}

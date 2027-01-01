@@ -1,0 +1,7 @@
+3:1: Parser could not read part of the source; formatting is partial
+[notice] <stdin>:3:1: parser recognition failed; verify the source syntax
+4:13: Violation: Function is missing a documentation comment
+23:8: Violation: Documentation is missing a return-value description
+23:22: Violation: Documentation is missing a description for parameter 'a'
+36:8: Violation: Documentation is missing a return-value description
+36:22: Violation: Documentation is missing a description for parameter 'a'

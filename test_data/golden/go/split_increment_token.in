@@ -1,0 +1,6 @@
+package main
+
+func f() {
+	a = foo ++x
+	b = 1
+}

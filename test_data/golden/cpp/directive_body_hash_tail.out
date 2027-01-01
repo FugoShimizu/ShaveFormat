@@ -1,0 +1,10 @@
+#define ALPHA(...) # __VA_ARGS__
+#define BETA(x) # ## #
+#define GAMMA(x) # x "b"
+#define DELTA(x) # @ x
+#define EPSILON(x) #@ x
+%:define ZETA(x) # x
+#define ETA(x) # x /
+#define THETA(x) # x + 1 // KC
+
+#warning # x y

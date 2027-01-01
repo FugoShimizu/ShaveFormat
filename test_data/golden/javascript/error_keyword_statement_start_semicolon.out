@@ -1,0 +1,5 @@
+function h() {
+	let b = 2;
+	if (for) {}
+	g( b );
+}

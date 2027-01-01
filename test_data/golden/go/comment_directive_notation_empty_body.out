@@ -1,0 +1,41 @@
+package p
+
+// Alpha
+/*line */
+func Alpha() {
+	x := 1
+	_ = x
+	return
+}
+
+// Beta
+/*line */
+func Beta() {
+	x := 1
+	_ = x
+	return
+}
+
+// Gamma works
+/*line */
+func Gamma() {
+	x := 1
+	_ = x
+	return
+}
+
+// Delta
+/*line
+ */
+func Delta() {
+	x := 1
+	_ = x
+	return
+}
+
+/*line
+ */
+var epsilon int = 1
+/*line
+ */
+var zeta int = 2

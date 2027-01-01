@@ -1,0 +1,10 @@
+#ifndef ALPHA
+ALPHA_ALIGN
+BETA_SECTION_CONSTDATA_L1
+#endif
+
+/**
+ * Runs
+ */
+GAMMA_SECTION_INITCODE
+void delta() {}

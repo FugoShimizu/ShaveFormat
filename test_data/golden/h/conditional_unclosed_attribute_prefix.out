@@ -1,0 +1,13 @@
+#if A
+
+/**
+ *
+ * @return
+ */
+__attribute__((always_inline)) __STATIC_INLINE int f() {
+	return g();
+}
+
+int s(int a)
+{
+  g(a);

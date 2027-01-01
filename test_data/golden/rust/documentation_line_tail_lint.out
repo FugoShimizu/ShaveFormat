@@ -1,0 +1,10 @@
+/**
+ *
+ */
+fn alpha(beta: i32) {
+	gamma(beta, beta); // delta //! epsilon
+	return;
+}
+
+/// a */ b
+fn zeta() {}

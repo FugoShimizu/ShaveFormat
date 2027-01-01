@@ -1,0 +1,47 @@
+infix operator <> : MultiplicationPrecedence
+
+/**
+ *
+ * - Parameter lhs:
+ * - Parameter rhs:
+ * - Returns:
+ */
+func <>(lhs: Int, rhs: Int) -> Int {
+	return lhs * rhs
+}
+
+let value = 1 + 2 <> 3
+
+precedencegroup Alpha {
+	associativity: right
+	higherThan: AdditionPrecedence
+}
+
+infix operator <+> : Alpha
+
+let alpha = 1 <+> 2 + 3
+let count = 1+2 <~> 3
+let delta = 1+2 <~> /* one
+two */ 3
+let epsilon = 1+2 /* one
+two */ <~> 3
+let zeta = eta(/* one
+two */ 1+2) <~> 3
+let theta = 1 <~> /* one
+two */ /* three
+four */ 2
+let iota = 1 <~> { print(1)/* one
+two */print(2) }
+let beta = 4 + 5
+let nested = "\("\(1 + 2)")"
+let next = 3 + 4
+
+precedencegroup Delta {
+	associativity: left
+	higherThan: Alpha
+}
+
+infix operator <^> : Delta
+
+let combined = a <^> b <+> c
+let last = 5 + 6

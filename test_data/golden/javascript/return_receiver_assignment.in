@@ -1,0 +1,50 @@
+/**
+ * 条件付で代入した値を変換して代入する
+ * @param {string} text 値
+ * @param {boolean} isReady 代入するか
+ */
+function alpha(text, isReady) {
+	if(isReady) text = "b";
+	text = text.trim();
+}
+
+/**
+ * 条件付で代入した値を，値の有無を確かめて変換する
+ * @param {string} text 値
+ * @param {boolean} isReady 代入するか
+ */
+function beta(text, isReady) {
+	if(isReady) text = "b";
+	text = text?.trim();
+}
+
+/**
+ * 条件付で代入した値の，計算した名前のメソッドを呼び出す
+ * @param {string} text 値
+ * @param {string} name メンバーの名前
+ * @param {boolean} isReady 代入するか
+ */
+function gamma(text, name, isReady) {
+	if(isReady) text = "b";
+	text = text[name]();
+}
+
+/**
+ * 条件付で代入したメンバーの値のメソッドを呼び出す
+ * @param {Owner} owner 所有者
+ * @param {boolean} isReady 代入するか
+ */
+function delta(owner, isReady) {
+	if(isReady) owner = rest.next;
+	owner.run();
+}
+
+/**
+ * 条件付で代入した関数を呼び出す
+ * @param {Function} run 関数
+ * @param {boolean} isReady 代入するか
+ */
+function epsilon(run, isReady) {
+	if(isReady) run = rest;
+	run();
+}

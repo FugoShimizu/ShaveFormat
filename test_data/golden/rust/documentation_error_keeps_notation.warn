@@ -1,0 +1,9 @@
+1:1: Violation: Use outer Rust block documentation for this documentation
+3:6: Violation: Documentation is missing a description for parameter 'count'
+4:2: Violation: Use inner Rust block documentation for this documentation
+6:4: Parser could not read part of the source; formatting is partial
+[notice] <stdin>:6:4: parser recognition failed; verify the source syntax
+11:4: Violation: Use # Arguments for this documentation item
+13:4: Violation: Use # Returns for this documentation item
+15:4: Violation: Use # Errors for this documentation item
+17:4: Violation: Use # Panics for this documentation item

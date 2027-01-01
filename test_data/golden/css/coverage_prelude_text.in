@@ -1,0 +1,11 @@
+@import "alpha.css" layer(beta) supports(display:flex) screen;
+.alpha{@apply w-[10px] !w-[10px] bg-[#fff] [&>a]:flex hover:!flex content-['a'] !important;--alpha:{{beta}};--beta:{gamma:delta;};width:;height:1px}
+@container (1px<width<3px){.alpha{width:1px;}}
+@custom-media --alpha (width<1px);
+.alpha:has(beta:is([class*="gamma" i])){width:1px;}
+@container \61  (width>1px){.alpha{width:1px;}}
+@alpha\62  gamma\63  {width:1px;}
+@beta \62>delta{width:1px;}
+@beta \63
+/* alpha */
+gamma{width:1px;}

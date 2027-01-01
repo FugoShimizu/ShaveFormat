@@ -1,0 +1,26 @@
+/**
+ *
+ */
+fun f() {
+	if(
+		a.b {
+			c()
+			d()
+		}
+	) e()
+	return
+}
+
+/**
+ *
+ */
+fun g() {
+	when(
+		val part = beta {
+			gamma
+		}
+	) {
+		1 -> delta()
+	}
+	return
+}

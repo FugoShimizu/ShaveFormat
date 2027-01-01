@@ -1,0 +1,27 @@
+alpha() /* one
+ * two */ ;
+beta();
+gamma = () => {} /* three
+ * four */ ;
+[delta].epsilon();
+
+export {gamma} /* five
+ * six */ ;
+
+zeta();
+
+class Eta {
+	theta = {} /* seven
+	 * eight */ ;
+	iota = 1;
+}
+
+export default function() {}
+
+/* nine
+ * ten */ kappa();
+
+const b = a /* x
+ * y */ ;
+
+++c;

@@ -1,0 +1,30 @@
+/**
+ * Defaults
+ * @param alpha One
+ * @param beta Two
+ */
+fun f(
+	alpha: Int = 1,
+	beta: Int = 222
+) {}
+
+/**
+ * Comment
+ * @param alpha One
+ * @param beta Two
+ */
+fun g(
+	alpha: Int = 1, // note
+	beta: Int = 222
+) {}
+
+/**
+ * Long
+ * @param alpha One
+ * @param b Two
+ */
+fun h(
+	alpha: Int =
+	1111111111 + 2222222222 + 3333333333,
+	b: Int = 2
+) {}

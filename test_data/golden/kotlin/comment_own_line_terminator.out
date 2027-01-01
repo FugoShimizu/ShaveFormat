@@ -1,0 +1,24 @@
+/**
+ *
+ */
+fun alpha() {
+	a() // gamma
+	// beta
+	b()
+	return
+}
+
+c()
+// delta
+d()
+/* eta */ e()
+
+/**
+ *
+ */
+fun epsilon() {
+	// zeta
+	while(a);
+	b()
+	return
+}

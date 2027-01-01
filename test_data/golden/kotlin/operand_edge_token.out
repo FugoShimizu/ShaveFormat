@@ -1,0 +1,5 @@
+val alpha: Beta = beta(gamma(), ::delta)
+val epsilon: Beta = beta(::delta, ::eta, Theta::iota)
+val first = Alpha<Int>?::beta
+val second = Alpha<Int>? /* note */ ::beta
+val last = 1

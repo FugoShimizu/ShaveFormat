@@ -1,0 +1,9 @@
+def f(a = (B = 1))
+end
+
+def g(a: (C = 1))
+end
+
+def h
+  y
+end

@@ -1,0 +1,23 @@
+thread_local! { static COUNT: u8 = 1; }
+scoped::item! {}
+
+struct Holder {kind: kind! { a }, other: kind! { b }}
+
+macro_rules! rule {(left! { $a: tt }) => { right! { $a } }; ($n: ident! { $a: tt }) => { $n! { $a } };}
+
+/**
+ *
+ */
+fn calls(value: Value) {
+	statement! { a }
+	finished! { a };
+	let object = json! { { "a": 1 } };
+	let typed: kind! { a } = value;
+	let pattern! { a } = object;
+	let negated = !check! { a };
+	call(first! { a }, second!(b), third![c]);
+	nested! { inner! { deep! { a } }, other!(x = ! { b }, name! { c }) };
+	attribute!(#![b], #! { a });
+	text(stringify!(name! { a }));
+	return;
+}

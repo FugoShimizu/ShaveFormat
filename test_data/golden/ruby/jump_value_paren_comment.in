@@ -1,0 +1,8 @@
+loop do
+  next(alpha # 説明
+  )
+  break(
+    # 理由
+    beta
+  )
+end

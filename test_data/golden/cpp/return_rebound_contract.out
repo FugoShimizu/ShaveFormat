@@ -1,0 +1,30 @@
+// 送出する処理
+struct Stopper {
+	[[noreturn]] void fail(); // 送出する
+	void run(); // 実行する
+};
+
+/**
+ * 条件付で代入した対象の，戻らないメンバー関数を呼び出す
+ * @param isReady 代入するか
+ * @param first 対象
+ * @param second 別の対象
+ */
+void alpha(bool isReady, Stopper &first, Stopper &second) {
+	Stopper *owner = &first;
+	if(isReady) owner = &second;
+	owner->fail();
+}
+
+/**
+ * 条件付で代入した対象の，契約の無いメンバー関数を呼び出す
+ * @param isReady 代入するか
+ * @param first 対象
+ * @param second 別の対象
+ */
+void beta(bool isReady, Stopper &first, Stopper &second) {
+	Stopper *owner = &first;
+	if(isReady) owner = &second;
+	owner->run();
+	return;
+}

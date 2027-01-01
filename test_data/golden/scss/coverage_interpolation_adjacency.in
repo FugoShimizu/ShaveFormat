@@ -1,0 +1,17 @@
+$alpha:(beta:var(--#{$gamma}delta),theta:2px-#{$gamma});
+.alpha{width:a#{$beta}/2;height:a#{$beta}*2;margin:2px-#{$gamma};padding:1-#{$gamma};top:1 - #{$gamma};left:$delta-#{$gamma};right:#{$gamma}-$delta;}
+.beta{width:#{$gamma}2px;height:$delta#{$gamma};margin:f(1)#{$gamma};padding:-#{$gamma}d;top:1px/c#{$delta};left:a#{$beta}/c#{$delta};}
+.gamma{width:var(--#{$gamma}delta,1px);--#{$gamma}delta:e;alpha-#{$gamma}-beta:e;}
+a:nth-child(2n + #{$gamma}){top:1px}
+a:nth-child(2n-#{$gamma}){top:1px}
+a:nth-child(-#{$gamma}n + 1){top:1px}
+a + #{$gamma}{top:1px}
+a#{$gamma}>b{top:1px}
+a{+#{$gamma}{top:1px}}
+@media (min-width:a#{$beta}) and (#{$gamma}-width:1px){a{top:1px}}
+@if a#{$beta}==c#{$delta}{a{top:1px}}
+.delta{width:/#{$gamma}/d;height:/ $delta;margin:f(/#{$gamma});}
+.#{$alpha}-2x{width:1px;}
+@x b(c)/#{$gamma} [d]/#{$gamma} e/#[f] g(h)/#[i];
+@x 1/#f a/# b c/#(d);
+@x b(c)/f(d) a[c](d);

@@ -1,0 +1,10 @@
+/**
+ * Yields the next pair
+ * @param start First value
+ * @return Pairs
+ */
+function* pairs(start) {
+	const next = start + 1;
+	const after = next + 1;
+	yield [next, after];
+}

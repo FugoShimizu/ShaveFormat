@@ -1,0 +1,22 @@
+<?php
+ReceiverWithANameLongEnoughForScopeReferences
+::make();
+
+$property =
+ReceiverWithANameLongEnoughForScopeReferences
+::$value;
+
+$constant =
+ReceiverWithANameLongEnoughForScopeReferences
+::VALUE;
+
+$type =
+ReceiverWithANameLongEnoughForScopeReferences
+::class;
+
+$dynamic =
+$receiverWithANameLongEnoughForScopeReferences
+::VALUE;
+
+$beta =
+(string)$receiverWithANameLongEnoughForScopeReferences;

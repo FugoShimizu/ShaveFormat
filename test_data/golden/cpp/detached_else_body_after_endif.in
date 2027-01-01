@@ -1,0 +1,250 @@
+/**
+ * alpha
+ * @param a alpha
+ * @param b beta
+ * @return count
+ */
+int alpha(int a, int b) {
+int count=0;
+#if FLAG
+if(a) { if(b) count=1; } else
+#endif
+count=2;
+// count
+return count;
+}
+
+/**
+ * beta
+ * @param value input
+ * @return result
+ */
+#if LOCAL
+static inline
+#endif
+int beta(int value){
+if(value>20)return value;
+#if FIRST
+value+=1;
+if(value > 3)value+=2;
+else if(value < 0)
+#endif
+{
+value+=3;
+}
+// next
+value+=4;
+#if SECOND
+if(value!=5)
+#elif THIRD
+if(value!=6)
+#else
+if(value!=7)
+#endif
+{
+value+=8;
+}
+else value+=12;
+#if LAST
+if(value)value+=9;
+else
+#endif
+if(value < 10)value+=11;
+#if EMPTY
+if(value<0)value+=13;else
+#endif
+;
+// finish
+return value;
+}
+
+/**
+ * eta
+ * @param value input
+ */
+void eta(int value){
+#if FIRST
+if(value)
+#endif
+value+=1;
+#if SECOND
+value+=2;
+if(value>3)
+#elif THIRD
+if(value<4)
+#endif
+{
+value+=5;
+}
+// next
+value+=6;
+#if LAST
+for(int item:Items)
+#endif
+{value+=7;}
+value+=8;
+}
+
+#if LOCAL
+inline
+#endif
+Theta::Theta():iota(1){eta(2);}
+
+#if LOCAL
+inline
+#endif
+Theta::operator int(){return iota;}
+int  kappa=3;
+
+/**
+ * mu
+ * @param value input
+ */
+void mu(int value){
+#if FIRST
+for(int index=0;index<value;++index)
+#endif
+{value+=9;}
+#if SECOND
+while(value>10)
+#endif
+{value-=2;}
+value+=10;
+}
+int  nu=4;
+
+/**
+ * Stop processing
+ * @param value input
+ */
+void stop(int value){
+#if FIRST
+if(value==1)
+#elif SECOND
+if(value==2)
+#endif
+{return;}
+}
+
+/**
+ * Adjust the value
+ * @param value input
+ * @return result
+ */
+int adjust(int value){
+if(value>0){
+#if FIRST
+if(value==1)
+#elif SECOND
+// second
+if(value==2)
+#elif THIRD
+if(value==3)
+#endif
+{value+=4;value*=2;}
+// next
+value-=1;
+}
+return value;
+}
+
+/**
+ * Select a step
+ * @param value input
+ * @return result
+ */
+int step(int value){
+if(value<0)value+=1;
+#ifdef A
+else
+#endif
+value+=2;
+// next
+value+=3;
+#if B
+if(value)
+#else
+while(value>2)
+#endif
+value-=2;
+value+=1;
+if(value<0)value+=2;
+else
+#ifdef C
+if(value>1)
+#endif
+value-=1;
+value+=2;
+#if D
+switch(value)
+#else
+switch(value+1)
+#endif
+{case 0:value+=3;break;}
+// finish
+return value;
+}
+
+/**
+ * Choose a value
+ * @param n input
+ * @return result
+ */
+int choose(int n){
+if(n)
+#if X
+n+=2;
+#else
+n-=1;
+#endif
+n+=3;
+if(n<0)n+=1;
+#if X
+else if(n>1)
+#else
+else
+#endif
+n-=2;
+// next
+return n;
+}
+
+/**
+ * Reduce the value
+ * @param n input
+ */
+void reduce(int n) {
+for(;n;)while(n)if(n>1){if(n>2)n-=2;}
+#if X
+else n-=1;
+#endif
+// next
+n+=2;
+return;
+}
+
+/**
+ * Keep the empty body
+ * @param n input
+ */
+void keep(int n) {
+	if(n) n += 3;
+	#if X
+	else
+	#endif
+	;
+	// next
+	n+=1;
+	#if X
+	while(n)
+	#else
+	while(n > 2)
+	#endif
+	#if X
+	;
+	#else
+	n -= 1;
+	#endif
+	n += 2;
+	return;
+}

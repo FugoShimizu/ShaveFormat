@@ -1,0 +1,15 @@
+int a;
+
+MY_STRUCT(Alpha) {
+	PADDING(16);
+	STATIC_ASSERT(sizeof(int) == 4);
+};
+
+MY_STRUCT(Beta) {
+  int  a : 3;
+  T : 5;
+  FIELD(int) *b;
+  GETTER(b) { return  b; }
+};
+
+int b;

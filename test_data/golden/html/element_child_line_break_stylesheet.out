@@ -1,0 +1,11 @@
+<link rel="stylesheet" href="a.css">
+<footer class="bg-dark text-light p-3 fixed-bottom">
+	<div class="col-4 d-flex justify-content-center align-items-center"> <span class="text-light">© 2021 Company, Inc</span> </div>
+</footer>
+<blockquote>
+	<p>The server cannot process the request due to a client error. Please check the request and try again, and ask us.</p>
+</blockquote>
+<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+	<li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="/a/b">c</a> </li>
+</ul>
+<div class="alpha"> <p>beta</p> </div>

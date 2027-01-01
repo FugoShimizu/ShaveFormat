@@ -1,0 +1,46 @@
+/**
+ *
+ */
+static DECLFW(Alpha) {
+	count = 1;
+}
+
+/**
+ *
+ */
+BEGIN_TEST(alpha, beta) {
+	if(count) total = 1;
+}
+
+/**
+ *
+ * @return
+ */
+int zeta() {
+	return 0;
+}
+
+static DECLFN(zeta, const char *) {
+	char *text;
+	if(count) total = 1;
+}
+
+/**
+ *
+ */
+DECLFR(Gamma) {
+	return value[0];
+}
+
+/**
+ *
+ * @param argc
+ * @param argv
+ * @return
+ */
+main(int argc, char **argv) {
+	Gamma(argc);
+	return 0;
+}
+
+*epsilon(){return   0;}

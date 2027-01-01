@@ -1,0 +1,3 @@
+<!--
+@import "alpha.css";.alpha{color:red}.beta{color:red}
+-->.gamma{color:red} <!-- delta -->

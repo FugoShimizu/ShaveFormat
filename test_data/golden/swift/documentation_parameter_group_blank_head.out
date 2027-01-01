@@ -1,0 +1,16 @@
+/**
+ * Adds
+ * - Parameter a: First
+ * - Parameter b: Second
+ */
+func append(a: Int, b: Int) {}
+
+/**
+ * Adds
+ * - Parameter a: First
+ * - Parameter b:
+ * - Returns: Sum
+ */
+func sum(a: Int, b: Int) -> Int {
+	return a
+}

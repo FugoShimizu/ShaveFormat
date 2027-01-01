@@ -1,0 +1,13 @@
+ALPHA
+void BETA gamma(int delta) {
+	epsilon(delta);
+}
+ALPHA
+void BETA zeta(void);
+ALPHA void BETA eta(void);
+ALPHA
+void BETA *theta(void);
+ALPHA
+int BETA iota(int kappa) {
+	return kappa;
+}

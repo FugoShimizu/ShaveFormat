@@ -1,0 +1,16 @@
+<?php
+
+for(;;) {
+	echo 1;
+	break;
+}
+
+for(;true;) {
+	echo 2;
+	break;
+}
+
+for(;;): b();
+// a
+endfor;
+c();

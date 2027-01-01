@@ -1,0 +1,5 @@
+type Alpha = Box<Beta /* gamma */>;
+type Delta = Box</* epsilon */ Beta>;
+type Zeta = Box< /* eta */ Beta, Beta /* theta */ >;
+const iota = kappa</* lambda */mu;
+const nu = kappa/* xi */>mu;

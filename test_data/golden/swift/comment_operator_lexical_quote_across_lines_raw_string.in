@@ -1,0 +1,7 @@
+func g0() {
+	let a0 = y +/* k"
+"m */0
+	let t1 = "a \(b +/* c */1) d"
+}
+let t2 = "a \(b +/* c */1) d"
+let t3 = #"p +/* q"#

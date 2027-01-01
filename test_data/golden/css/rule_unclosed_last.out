@@ -1,0 +1,13 @@
+@import "alpha";
+
+@media beta {
+	gamma {
+		delta: epsilon;
+	}
+}
+
+alpha {
+	beta: gamma;
+}
+
+delta{width:0;height:1

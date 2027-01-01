@@ -1,0 +1,28 @@
+class A {
+	/**
+	 * 和
+	 * 前
+	 * 中
+	 * 次
+	 * 後
+	 * @param a
+	 * @param m
+	 * @param b
+	 * @param c
+	 * @return
+	 */
+	int add(int a, int m, int b, int c) {
+		return a + b;
+	}
+
+	/**
+	 * 前
+	 * 次
+	 * @param a
+	 * @param b
+	 * @return
+	 */
+	int sub(int a, int b) {
+		return a - b;
+	}
+}

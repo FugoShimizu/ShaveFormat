@@ -1,0 +1,14 @@
+.alpha {
+	li {
+		color: red;
+		.beta(gamma);
+		width: 1px;
+	}
+}
+
+.alpha {
+	.beta(1px);
+	li {
+		color: red;
+	}
+}

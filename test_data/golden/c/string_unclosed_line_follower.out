@@ -1,0 +1,12 @@
+void f() {
+	x = 1;
+	y = 'a' 'p  q
+}
+
+/**
+ *
+ */
+void g() {
+	y = 2;
+	return;
+}

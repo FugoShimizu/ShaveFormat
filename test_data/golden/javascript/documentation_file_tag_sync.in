@@ -1,0 +1,2 @@
+/** @overview Tool. */
+function f(a) { return a; }

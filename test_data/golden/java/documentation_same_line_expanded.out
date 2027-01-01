@@ -1,0 +1,10 @@
+class Box {
+	/**
+	 * abc
+	 * @param count
+	 * @return
+	 */
+	int alpha(int count) {
+		return count;
+	}
+}

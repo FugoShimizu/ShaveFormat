@@ -1,0 +1,8 @@
+if(a) { b(); if(c) { d(); e(); } /* alpha */ }
+if(a) { b(); if(c) { d(); e(); } else { f(); g(); } /* beta */ }
+if(a) { b(); h: while(c) { d(); e(); } /* gamma */ }
+namespace Delta { export class Epsilon { zeta = 1; } /* eta */ }
+
+if(a){ i(); { g(); h(); } /* w1
+w2 */ /* w3 */ }
+k();

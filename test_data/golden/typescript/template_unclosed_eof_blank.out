@@ -1,0 +1,5 @@
+const alpha: number = 1;
+
+let beta: string = `gamma
+
+

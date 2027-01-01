@@ -1,0 +1,7 @@
+#define LIMIT 1
+
+// 解析の説明
+int parse() P;else/* ! P */
+#if(B)
+else
+int bytes

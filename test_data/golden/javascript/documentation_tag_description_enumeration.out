@@ -1,0 +1,9 @@
+/**
+ * Doc
+ * @param v 1
+ * First
+ * @return
+ */
+function f(v) {
+	return v;
+}

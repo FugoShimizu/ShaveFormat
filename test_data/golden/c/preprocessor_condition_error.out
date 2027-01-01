@@ -1,0 +1,65 @@
+#if alpha(<a.h>) && !defined(A)
+
+#define B 1
+
+#elif alpha(<b.h>) || 2
+
+int b;
+
+#endif
+
+int a = B;
+
+void gamma() {
+	#if alpha(<a.h>) && !defined(A)
+	int b;
+	#endif
+}
+
+void zeta() {
+	#if A
+	eta();
+	#elif B
+	THETA
+	#endif
+	#if A
+	#elif B
+	#elif C // iota
+	THETA
+	#endif
+}
+
+/**
+ *
+ * @param a
+ */
+void delta(int a) {
+	if(a) return;
+	#if true
+	else epsilon();
+	#endif
+	return;
+}
+
+void kappa() {
+	int lambda(int)
+	#ifdef A
+	MU(1)
+	#elifdef B
+	NU(2)
+	#pragma pi
+	;
+	#else
+	;
+	#endif
+}
+
+void xi() {
+	int lambda(int)
+	#ifdef A
+	MU(1)
+	#else
+	NU(2)
+	#endif
+	;
+}

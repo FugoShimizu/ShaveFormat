@@ -1,0 +1,5 @@
+func f() {
+	g(aaaaaaaaaa is Bbbbbbbbbb)
+	g(aaaaaaaaaa as? Bbbbbbbbbb)
+	g(aaaaaaaaaa &+ bbbbbbbbbb)
+}

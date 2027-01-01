@@ -1,0 +1,129 @@
+type NestedKey = keyof keyof A;
+type ReadonlyKey = keyof readonly A[];
+type UnionKey = keyof A|B;
+type UnionRightKey = A|keyof B;
+type IntersectionKey = keyof A&B;
+type IntersectionRightKey = A&keyof B;
+type UnionReadonly = readonly A[]|B;
+type IntersectionReadonly = A&readonly B[];
+type LookupKey = A[keyof A];
+type LookupUnion = A["a"|"a"];
+type LookupConditional<X> = A[X extends A ? "a" : "a"];
+type RestReadonly = [...readonly A[]];
+type RestUnion = [...A[]|B[]];
+type RestIntersection = [...A[]&B[]];
+type KeepKey = keyof (A|B);
+type KeepArray = (keyof A)[];
+type KeepOptional = [(A|B)?];
+type KeepFunction = (() => A)|B;
+type KeepConstructor = (new () => A)&B;
+type KeepIntersection = A&(B&C);
+type KeepInfer<X> = X extends (() => infer R extends string) ? R : 0;
+type PrefixUnion = keyof readonly A[]|B;
+type PrefixIntersection = keyof readonly A[]&B;
+type PrefixConditional = keyof readonly A[] extends B ? A : C;
+type PrefixMany = keyof readonly A[]|B|C;
+type PrefixMiddle = C|keyof readonly A[]|B;
+type PrefixRight = B|keyof readonly A[];
+type PrefixTuple = keyof readonly [A, B]|C;
+type PrefixArray = (keyof readonly A[])[];
+type PrefixRawUnion = keyof readonly A[]|B;
+type PrefixRawArray = (keyof readonly A[])[];
+
+let prefixUnion: keyof readonly A[]|B;
+let prefixIntersection: keyof readonly A[]&B;
+let prefixConditional: keyof readonly A[] extends B ? A : C;
+let prefixMany: keyof readonly A[]|B|C;
+let prefixMiddle: C|keyof readonly A[]|B;
+let prefixRight: B|keyof readonly A[];
+let prefixTuple: keyof readonly [A, B]|C;
+let prefixArray: (keyof readonly A[])[];
+
+null as keyof readonly A[]|B;
+null as keyof readonly A[]&B;
+null as keyof readonly A[] extends B ? A : C;
+null as keyof readonly A[]|B|C;
+null as C|keyof readonly A[]|B;
+null as B|keyof readonly A[];
+null as keyof readonly [A, B]|C;
+null as (keyof readonly A[])[];
+
+import type from from "m";
+
+type Names = type[];
+type Reference = abstract;
+type Check = (asserts: unknown) => asserts is string;
+
+class Owner {
+	/**
+	 * 所有者の初期化
+	 * @param as 番号
+	 */
+	constructor(private as: number) {}
+}
+
+abstract class Shape {
+	@dec abstract area(): number;
+}
+
+class Keys {
+	/**
+	 * 値の取得
+	 */
+	[(async a => a)]() {}
+}
+
+result = (value as Kind) < low > high;
+check((value satisfies Kind) < low > high);
+finish();
+
+import type from = Alpha.Beta;
+import type abc = Alpha.Beta;
+
+export import type xyz = Alpha.Beta;
+
+import type external = require("x");
+
+finish();
+
+type Symbols = (unique symbol)[];
+type Item = (unique symbol)["a"];
+type Only = unique symbol;
+type Query = typeof source[];
+type Inferred = (infer B)[];
+type Nested = (readonly A[])[];
+
+finish();
+flag = (infer || strict) && !strict;
+ratio = unique.length / alpha * 100;
+label = is(1, 2) ? "a" : "b";
+list = unique<number>([1, 1]);
+check(keyof, (is as Kind).size);
+
+type Plain = is;
+type Several = (is|Kind)[];
+type Guard = (is: unknown) => is is Kind;
+type Mapped = (is: Kind, infer?: Kind) => void;
+
+finish();
+
+for(using handle: Resource = open();;) check(handle);
+for(using of = open(), next: Resource = open();;) check(of, next);
+
+for(const of of list) check(of);
+
+if(flag) {
+	using last: Resource = open();
+}
+
+using first: Resource = open();
+
+check(first);
+
+type Query = typeof type[];
+
+finish();
+
+for(await using left: Resource = open(), right: Resource = open();;) check(left, right);
+
+finish();

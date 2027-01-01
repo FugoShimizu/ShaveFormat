@@ -1,0 +1,6 @@
+SAFE
+static std::uint64_t alpha(int beta) {
+  return beta;
+}
+
+int gamma;

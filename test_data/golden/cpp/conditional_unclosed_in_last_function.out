@@ -1,0 +1,12 @@
+int size = 1;
+
+int main(int, char **) {
+	#ifndef TRACE
+	if(size)
+	#endif
+	{
+		g(size);
+	}
+	else
+	{}
+}

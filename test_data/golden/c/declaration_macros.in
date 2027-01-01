@@ -1,0 +1,60 @@
+typedef int Type;
+
+extern alpha Type outer;
+extern alpha const Type fixed;
+int alpha *pointed;
+int alpha total;
+int items[3] alpha;
+int count alpha=1;
+int beta(,)  empty;
+Type*alpha pointer_result(Type count);
+void params(alpha Type count,alpha int total);
+void suffixed(int count alpha);
+struct alpha Named{int count;};
+struct beta(1) Called{int count;};
+typedef struct alpha Alias{int count;}Alias;
+typedef int(alpha*Callback)(int count);
+enum Kind{First beta(1),Second beta(1)=1,Third};
+static enum Kind alpha kinded(int count);
+static Type  alpha known(Type count);
+static struct Named*alpha named(int count);
+void restricted(const float*__restrict count)
+beta(1);
+
+/**
+ * 件数の取得関数
+ * @param count 元の件数
+ * @return 件数
+ */
+static alpha const Type*documented(Type count)
+{
+	// 件数の返戻
+	return count;
+}
+
+/**
+ * 件数の選択関数
+ * @param count 元の件数
+ * @return 件数
+ */
+int alpha beta(1)  chosen(int count)
+#if DELTA
+;
+#else
+{
+	// 件数の返戻
+	return count;
+}
+#endif
+
+#if GAMMA /* 取得関数の型
+ * 件数を渡す
+ */
+typedef Type (alpha * Reader)
+	(Type, int*);
+#endif
+X_API void dispatch(int (*)(int callback(int (*next)(int*x))));
+// 後続の宣言
+void finish( int status );
+X_API void deliver(B (*)(C g(B (*)(C h(int*x)))));
+void stop( int code );

@@ -1,0 +1,4 @@
+void alpha(int count, Box total) {
+	count++ beta;
+	total++ beta;
+}

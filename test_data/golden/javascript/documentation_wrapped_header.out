@@ -1,0 +1,7 @@
+/**
+ * text
+ * @return
+ */
+export function alpha() {
+	return 1;
+}

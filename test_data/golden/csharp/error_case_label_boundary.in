@@ -1,0 +1,78 @@
+class Alpha {
+	void Load() { Open( 1 ); }
+	void Pick(object item) {
+		switch(item) {
+		case Kind.A | Kind.+ when item  is 1:
+		Show( 2 );
+		break;
+		}
+	}
+	void Save() { Close( 3 ); }
+}
+
+class Gamma {
+	void Load() { Open( 1 ); }
+	void Pick(object item) {
+		switch(item) {
+		case Kind.A or Kind.+:
+		Show( 2 );
+		break;
+		}
+	}
+	void Save() { Close( 3 ); }
+}
+
+class Delta {
+	void Load() { Open( 1 ); }
+	void Pick(object item) {
+		switch(item) {
+		case Load(Kind.+):
+		Show( 2 );
+		break;
+		}
+	}
+	void Save() { Close( 3 ); }
+}
+
+class Epsilon {
+	void Load() { Open( 1 ); }
+	void Pick(object item) {
+		switch(item) {
+		case Kind.Load(Kind.+):
+		Show( 2 );
+		break;
+		}
+	}
+	void Save() { Close( 3 ); }
+}
+
+class Zeta {
+	void Load() { Open( 1 ); }
+	void Pick(object item) {
+		switch(item) {
+		case Load(Kind.Part.+):
+		Show( 2 );
+		break;
+		}
+	}
+	void Save() { Close( 3 ); }
+}
+
+class Eta {
+	void Load() { Open( 1 ); }
+	void Pick(object item) {
+		switch(item) {
+		case (Kind.+):
+		Show( 2 );
+		break;
+		}
+	}
+	void Save() { Close( 3 ); }
+}
+
+class Theta {
+	void Run(bool a) {
+		if(a) L: F();
+		G( 1 );
+	}
+}

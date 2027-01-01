@@ -1,0 +1,10 @@
+package a
+
+// f
+func f() {
+	switch x := y.( /* c */ type) {
+	case int:
+		g(x)
+	}
+	return
+}

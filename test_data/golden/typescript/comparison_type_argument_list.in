@@ -1,0 +1,16 @@
+alpha((bravo < charlie), (delta > (echo, golf)));
+alpha(hotel && (bravo < charlie), delta > (echo, golf));
+alpha(hotel && ((bravo < charlie)), ((delta > (echo, golf))));
+alpha(hotel = (bravo < charlie), delta > (echo, golf));
+alpha(hotel ? india : (bravo < charlie), delta > (echo, golf));
+alpha(hotel && (bravo < charlie), (item?: Box) => (item > (echo || golf)));
+alpha(hotel && (bravo < charlie), [delta > (echo || golf)]);
+alpha(hotel && (bravo < charlie), { golf: delta > (echo || golf) });
+alpha(hotel && (bravo < charlie), delta > echo);
+alpha(hotel && (bravo < charlie), delta() > (echo, golf));
+alpha((bravo < charlie), () => delta);
+hotel = (bravo < charlie) | (delta > (echo, golf));
+hotel = (bravo < charlie) & (delta > `text`);
+hotel = (bravo < charlie) && (delta > (echo, golf));
+hotel = (bravo < charlie) | (delta > echo);
+const india: Map<string, Map<string, Set<number> > > = juliet;

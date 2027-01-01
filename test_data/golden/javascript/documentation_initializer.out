@@ -1,0 +1,9 @@
+class A {
+	/**
+	 * 準備
+	 */
+	static {
+		const a = 1, b = 2;
+		load(a, b);
+	}
+}

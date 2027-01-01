@@ -1,0 +1,21 @@
+class  _ {}
+
+class  const {}
+
+class  goto {}
+
+class Box {
+	int  goto;
+	const  alpha;
+	int  _;
+}
+
+class Parameter {
+	void alpha(int  _) {}
+}
+
+record Pair(int  _) {}
+
+class Tail {
+	int count = 4;
+}

@@ -1,0 +1,14 @@
+function f() {
+  x  = 1;
+  y = 'a' 'p  q
+}
+function g() {
+  y  = 2;
+}
+
+function h() {
+  z = 'a' + 'r  s;
+}
+function k() {
+  z  = 3;
+}

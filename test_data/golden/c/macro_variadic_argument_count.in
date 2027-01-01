@@ -1,0 +1,26 @@
+#define TAIL(x, y) f(x, #y)
+#define FORWARD(...) TAIL(__VA_ARGS__)
+#define LAST(x, y, z) f(x, y, #z)
+#define APPEND(...) LAST(__VA_ARGS__, 0)
+#define PICK(a, b, name, ...) name
+#define LOG1(x) puts(#x)
+#define LOG2(x, y) printf("%d", x + y)
+#define LOG(...) PICK(__VA_ARGS__, LOG2, LOG1, 0)(__VA_ARGS__)
+#define COUNT_(a, b, c, n, ...) n
+#define COUNT(...) COUNT_(__VA_ARGS__, 3, 2, 1, 0)
+#define JOIN_(a, b) a##b
+#define JOIN(a, b) JOIN_(a, b)
+#define WRITE(...) JOIN(LOG, COUNT(__VA_ARGS__))(__VA_ARGS__)
+#define EACH1(w, x) w(x)
+#define EACH2(w, x, ...) w(x) EACH1(w, __VA_ARGS__)
+#define EACH(w, ...) JOIN(EACH, COUNT(__VA_ARGS__))(w, __VA_ARGS__)
+#define PLAIN(x) (x)
+#define TEXT(x) #x
+int  a = FORWARD(g+h,i+j);
+int  b = APPEND(g+h,i+j);
+int  c = LOG(g+h,0xab);
+int  d = LOG(g+h);
+int  e = WRITE(g+h,0xab);
+int  f = WRITE(g+h);
+int  k = EACH(PLAIN,0xab,g+h);
+const char  *l = EACH(TEXT,0xab,g+h);

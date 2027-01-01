@@ -1,0 +1,4 @@
+int f() {
+	#define A \ 
+	return 0;
+}

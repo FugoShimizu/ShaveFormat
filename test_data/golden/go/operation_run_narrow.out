@@ -1,0 +1,6 @@
+package p
+
+type A interface {
+	Aaaaaa|Bbbbbb|
+	Cccccc|Dddddd
+}

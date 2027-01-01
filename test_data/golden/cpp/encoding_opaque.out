@@ -1,0 +1,2 @@
+int alphaé = 1;
+const char *text = "é";

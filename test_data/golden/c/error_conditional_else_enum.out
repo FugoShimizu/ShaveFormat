@@ -1,0 +1,12 @@
+int x0;
+
+enum E0 { A0,
+#if V1
+#if N1
+X1,};
+
+#else
+
+X8,};
+#endif
+#endif

@@ -1,0 +1,13 @@
+void f() {
+	alpha beta, gamma
+	delta zeta
+}
+
+int epsilon = 1;
+
+struct A {
+	int count;
+	BETA GAMMA
+};
+
+int tail;

@@ -1,0 +1,341 @@
+package p
+
+// f は値を使う
+func f() {
+	a, _, b, _ := 1, 2, 3, 4
+	use(a, b)
+	return
+}
+
+// f は値を使う
+func f() {
+	a, _ := 1, 2
+	a, b := 3, 4
+	use(a, b)
+	return
+}
+
+// f は値を返す
+func f(ch <-chan int) int {
+	select {
+	case x := <-ch:
+		p := &x
+		_ = p
+		x, y := 2, 3
+		z := *p
+		// 値を返す
+		return y + z
+	default:
+		break
+	}
+	// 値を返す
+	return 0
+}
+
+// f は値を返す
+func f(xs ...int) int {
+	p := &xs
+	_ = p
+	xs, y := []int{7}, 2
+	z := len(*p)
+	// 値を返す
+	return y + z
+}
+
+// f 短い変数宣言の統合
+func f(p int) int {
+	x, y := p + 1, "s" // 文字列
+	z, alphaValueWithLongName, bravoValueWithLongName := x * 2, computeSomethingWithLongName(1), computeSomethingWithLongName(2)
+	charlieValueWithLongName := computeSomethingWithLongName(3)
+	return x + len(y) + z + alphaValueWithLongName + bravoValueWithLongName + charlieValueWithLongName
+}
+
+// f 変数の統合
+func f() {
+	// 先頭
+	var a, b, c, d int // 二番目
+	var e, g string
+	var h = 1
+	use(a, b, c, d, e, g, h)
+	return
+}
+
+// constants 定数の統合
+func constants() {
+	const a, b = 1, 2
+	println(a, b)
+	return
+}
+
+// swap は並列の束縛を保つ
+func swap(first, second int) int {
+	{
+		first, second := second, first
+		return first * 10 + second
+	}
+}
+
+// shadowVar は初期値の外側の束縛を保つ
+func shadowVar(value int) int {
+	{
+		var value, other = 7, value
+		return value * 10 + other
+	}
+}
+
+const value = 4
+
+// shadowConst は初期値の外側の定数を保つ
+func shadowConst() int {
+	const value, other = 7, value
+	return value * 10 + other
+}
+
+// reassigned は既存の束縛を再代入する
+func reassigned(e error) {
+	var err error
+	number, err := 5, e
+	use(number, err)
+	return
+}
+
+// member は選択子の名前を束縛に数えない
+func member(e Box, m int) {
+	e.z := m
+	use(e)
+	return
+}
+
+// orderedReads は呼出・受信と，変わり得る値の読取の順を保つ
+func orderedReads(values []int, item *Box, limit int) {
+	first := values[0]
+	second := change(values)
+	third := change(1)
+	fourth := item.count
+	fifth, sixth := change(2), limit
+	seventh := <-queue
+	eighth := string(values)
+	use(first, second, third, fourth, fifth, sixth, seventh, eighth)
+	return
+}
+
+// capturedReads はクロージャが変える変数の読取と呼出の順を保つ
+func capturedReads() int {
+	total := 1
+	add := func() int {
+		total++
+		return total
+	}
+	println(total)
+	before := total
+	after := add()
+	return before * 10 + after
+}
+
+// unsplitReads は評価順の定まらない多値の宣言を，幅を超えても分けない
+func unsplitReads(values []int) {
+	alphaValueWithLongName, bravoValueWithLongName :=
+	values[computeIndexWithLongName(0)], computeSomethingWithLongName(12345678901234)
+	use(alphaValueWithLongName, bravoValueWithLongName)
+	return
+}
+
+// genericReads は型引数を明示した呼出と，変わり得る値の読取の順を保つ
+func genericReads(values []int) {
+	first := values[0]
+	second := change[int](values)
+	use(first, second)
+	return
+}
+
+// keyedReads はマップのキーの読取と呼出の順を保つ
+func keyedReads() {
+	first := map[int]int{marker: 1}
+	second := change(1)
+	use(first, second)
+	return
+}
+
+// shadowedReads は同名の別の変数のアドレスの取得に依らず統合する
+func shadowedReads(limit int) {
+	if limit > 1 {
+		limit := 2
+		use(&limit)
+	}
+	first, second := limit, change(1)
+	use(first, second)
+	return
+}
+
+// constantReads は先に在る定数に依らず，変数の読取と呼出の順を保つ
+func constantReads() {
+	const step = 2
+	count := 1
+	first := count
+	second := change(&count)
+	use(first, second, step)
+	return
+}
+
+// reboundReads は型の分岐の別名へ再代入した後も，変数の読取と呼出の順を保つ
+func reboundReads(item any) {
+	switch count := item.(type) {
+	case int:
+		place := &count
+		count, step := 2, 3
+		first := count
+		second := change(place)
+		use(first, second, step)
+	}
+	return
+}
+
+// innerConstants は別の初期値の中の定数に依らず，変数の読取と呼出の順を保つ
+func innerConstants() {
+	var (
+		make = func() int {
+			const step = 2
+			return step
+		}
+		count = 1
+	)
+	first := count
+	second := change(&count)
+	use(first, second, make)
+	for index := func() int {
+		const step = 2
+		return step
+	}(); index < 3; index++ {
+		first := index
+		second := change(&index)
+		use(first, second)
+	}
+	return
+}
+
+// mergedConstants は定数の読取と呼出を統合する
+func mergedConstants() {
+	const step = 2
+	first, second := step, change(1)
+	use(first, second)
+	return
+}
+
+type Table map[int]int
+
+type Entry struct {
+	marker int
+}
+
+// pick は値を其の儘返す
+func pick[T any](value T) T {
+	return value
+}
+
+// namedKeys は構造体と確定しない型のキーの読取と呼出の順を保つ
+func namedKeys() {
+	first := Table{marker: 1}
+	second := change(1)
+	third := []map[int]int{{marker: 1}}
+	fourth := change(2)
+	fifth := Unknown{marker: 1}
+	use(first, second, third, fourth, fifth)
+	return
+}
+
+// fieldNames は入力の構造体のフィールドの名前を値の読取に数えない
+func fieldNames(limit int) {
+	first, second, third, fourth, fifth := Entry{marker: limit}, change(1), []*Entry{{marker: 1}}, change(2), pick[int](limit)
+	use(first, second, third, fourth, fifth)
+	return
+}
+
+// fixedReads は書換える経路の無い変数の読取を呼出と統合する
+func fixedReads(item any) {
+	count := 1
+	_ = &count
+	show := func() int {
+		return count
+	}
+	first, second := count, change(1)
+	use(first, second, show)
+	switch value := item.(type) {
+	case string:
+		use(&value)
+	case int:
+		third, fourth := value, change(2)
+		use(third, fourth)
+	}
+	return
+}
+
+// capturedHeads は反復と受信の頭部が変える変数の読取と呼出の順を保つ
+func capturedHeads(values []int) {
+	last := 0
+	scan := func() int {
+		for last = range values {
+			use(last)
+		}
+		return last
+	}
+	first := last
+	second, seen := scan(), 0
+	wait := func() int {
+		select {
+		case seen = <-queue:
+			use(seen)
+		}
+		return seen
+	}
+	third := seen
+	fourth := wait()
+	use(first, second, third, fourth)
+	return
+}
+
+// dividedFirst は除算のパニックと呼出の順を保つ
+func dividedFirst(total, count int) {
+	share := total / count
+	second := scan()
+	use(share, second)
+	return
+}
+
+// shiftedFirst はパニックを起こし得ない演算と呼出を纏める
+func shiftedFirst(n int) {
+	next, wide, half, same := scan(), 1 << 20, n / 2, n == 0
+	use(next, wide, half, same)
+	return
+}
+
+// convertedTypes は組込の型の変換を値の読取として纏める
+func convertedTypes(wire uint64, n int) {
+	field, form, rest := int32(wire >> 3), int(wire & 7), n / int(wire)
+	use(field, form, rest)
+	wide, next := uint64(n), scan()
+	use(wide, next)
+	return
+}
+
+// shadowedType は遮蔽した型の名前の呼出の順を保つ
+func shadowedType(n int) {
+	int64 := func(v int) int {
+		return change(v)
+	}
+	first := int64(n)
+	last := total
+	use(first, last)
+	return
+}
+
+// readerCalls は他の値を変えない組込の関数と型の宣言を纏め，利用者の関数の呼出との順を保つ
+func readerCalls(x, y []byte, c chan int) {
+	first, second := string(y), any(x)
+	use(first, second)
+	size, room := len(x), float64(cap(y))
+	use(size, room)
+	held := len(c)
+	next := scan()
+	use(held, next)
+	return
+}

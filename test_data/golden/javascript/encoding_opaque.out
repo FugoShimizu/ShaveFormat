@@ -1,0 +1,3 @@
+const alpha = "café"; // note é
+
+f("cafés", /és/, "ƒA");

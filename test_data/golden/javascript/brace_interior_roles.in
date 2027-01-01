@@ -1,0 +1,5 @@
+const alpha = [ () => ({ }), () => ({ beta }), () => ({ beta, gamma }), () => ({ beta: 1 }), () => ({ beta: 1, gamma: 2 }) ];
+const delta = [ () => ({ "beta": 1 }), () => ({ [beta]: gamma }), () => ({ ...beta }), () => ({ beta: { gamma: 1 } }), () => ({ beta: () => ({ gamma: 1 }) }) ];
+const epsilon = () => {return () => {return { zeta: () => {return 1;} };};};
+const eta = theta(/* a */beta, {/* b */}, [gamma/* c */], {/* d */beta: 1/* e */}, () => {/* f */});
+const iota = `${ { beta: 1 }.beta }`;

@@ -1,0 +1,9 @@
+/**
+ * 甲
+ */
+function f() {}
+/**
+ * c8
+ * c9
+ */
+function f() {}

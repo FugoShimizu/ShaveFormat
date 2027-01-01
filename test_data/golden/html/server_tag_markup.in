@@ -1,0 +1,20 @@
+<p   >a</p>
+{% assign alpha = " <i>beta</i>  <b   class='gamma'>delta</b>" | replace: "The title of the link to the page", element | split: "<br/>" %}{{ content }}
+<p   >b</p>
+<div   >{{ x | append: "<p>a</p><p>b</p>" }}</div>
+{{ x | replace: "a", "<a class='btn btn-outline-secondary btn-lg' href='https://example.com/alpha/beta' title='The title of the link to the page'>c</a>" }}
+<p   >c</p>
+{% assign x = "<b>a</b>
+      <i>b</i>"
+  | append: "<!--c  -->" %}
+<p   >d</p>
+{{ x | append: "<script>a( 1 )</script>" }}
+<p   >k</p>
+<input   value={{ form.alpha.value }} class="btn btn-outline-secondary btn-lg" title="The title of the link to the page" id="alpha-beta-gamma">
+<div   class="btn btn-outline-secondary btn-lg" title="The title of the link to the page" id="alpha-beta" {% if a and b %}hidden{% endif %}>x</div>
+<!-- {{ -->
+<p   >e</p><p   >f</p>
+<script   >a( "{{" )</script>
+<p   >g</p><p   >h }}</p>
+<p   >Use {{ to open.</p>
+<p   >i</p><p   >j</p>

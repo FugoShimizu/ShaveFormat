@@ -1,0 +1,37 @@
+// a
+// b
+f();
+// a
+// b
+f();
+// ```
+// a();
+// b();
+// ```
+f();
+// Example:
+// a();
+// b();
+g();
+// Example:
+// a();
+// b();
+h();
+// <pre>
+// a();
+// b();
+// </pre>
+k();
+// `x` is used
+// a = b
+f();
+// > Para
+// > a = b
+g();
+// ```
+// a
+f();
+// {@code A B}
+// {@literal A B}
+// (@dot A B @enddot)
+// (@f$ A B @f$)

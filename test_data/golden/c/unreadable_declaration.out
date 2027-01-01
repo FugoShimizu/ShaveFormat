@@ -1,0 +1,19 @@
+int alpha;
+
+BETA(a, b)
+
+long gamma;
+int delta _((int));
+long epsilon;
+
+struct Zeta {
+	ETA int theta /* iota */ ;
+	int kappa;
+	ETA int lambda /* mu */ ;
+};
+
+struct Nu {
+	ETA int xi /* omicron */ ;
+	int pi;
+	ETA int rho /* sigma */ /* tau */ ;
+};

@@ -1,0 +1,29 @@
+#define ALPHA "a" /**< The path **/
+
+struct Gamma {
+	int delta; /**< The size **/
+};
+
+/** The epsilon **/
+extern int epsilon;
+
+/**
+ * Adds zeta
+ * @param a The eta
+ * @return The **theta** **/
+int Zeta(int a) {
+	return a;
+}
+
+/**
+The iota
+@param a The value
+**/
+void Iota(int a) {
+	/** The kappa **/
+	Zeta(a);
+	/** **/
+	Zeta(/** The lambda **/ a);
+	/* int **/
+	Zeta(a);
+}

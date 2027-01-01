@@ -1,0 +1,36 @@
+<?php
+if($a) {
+	if($b) h()
+?>
+<?php
+	else f();
+}
+
+g();
+	?>
+<p>a</p>
+<?php
+if($a) if($b) h();
+	else i()
+?>
+<?php
+else f();
+
+g();
+?>
+<p>b</p>
+<?php
+foreach($c as $d) {
+	h();
+	if($a);
+?>
+<?php } ?>
+<p>c</p>
+<?php
+if($a) {
+	if($b)
+?>
+<?php
+	else f();
+}
+	?>

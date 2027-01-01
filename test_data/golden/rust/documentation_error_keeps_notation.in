@@ -1,0 +1,22 @@
+/// Alpha
+#[inline]
+fn f(count: i32) {
+	//! Beta
+	g();
+	a b;
+}
+
+/**
+ * Summary
+ * # arguments
+ * - alpha: Value
+ * # RETURNS
+ * Value
+ * # errors
+ * Value
+ * # panics
+ * Value
+ */
+fn stopped(alpha: i32) -> i32 {
+	a b
+}

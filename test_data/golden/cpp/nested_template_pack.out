@@ -1,0 +1,47 @@
+/**
+ *
+ */
+template<class ...T> void alder() {
+	a::b<a::c<a::i, a::d<T...>>>(e{g});
+	return;
+}
+
+/**
+ *
+ */
+template<class ...T> void birch() {
+	b<c<i, d<T...>>>(e);
+	return;
+}
+
+/**
+ *
+ */
+template<class ...T> void cedar() {
+	b<c<i, d<T...>>>();
+	return;
+}
+
+/**
+ *
+ */
+template<class ...T> void elder() {
+	b<c<i, d<k<T...>>>>(e);
+	return;
+}
+
+/**
+ *
+ */
+template<class ...T> void hazel() {
+	b<c<i, d<k<T>...>>>(e);
+	return;
+}
+
+/**
+ *
+ */
+template<class ...T> void holly() {
+	b<c<i, d<T::value...>>>(e);
+	return;
+}

@@ -1,0 +1,50 @@
+class A {
+	const bool Run = true;
+
+	/// <summary>仮引数が定数を隠す繰返</summary>
+	/// <param name="Run">続けるか</param>
+	void F(bool Run) {
+		while(Run) {
+			Run = G();
+		}
+	}
+
+	/// <summary>続けるかの判定</summary>
+	/// <returns>続けるか</returns>
+	bool G() {
+		return true;
+	}
+}
+
+class A {
+	const bool Run = true;
+
+	/// <summary>脱出の無い定数条件の繰返</summary>
+	void H() {
+		while(Run) {
+			G();
+		}
+	}
+
+	/// <summary>条件が偽の後判定の繰返</summary>
+	void Q() {
+		do {
+			G();
+		} while(false);
+	}
+
+	/// <summary>脱出の有る定数条件の繰返</summary>
+	void F() {
+		while(Run) {
+			if(G()) {
+				break;
+			}
+		}
+	}
+
+	/// <summary>続けるかの判定</summary>
+	/// <returns>続けるか</returns>
+	bool G() {
+		return true;
+	}
+}

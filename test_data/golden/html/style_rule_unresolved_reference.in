@@ -1,0 +1,3 @@
+<svg><style>p::before{content:"&foo;"}</style></svg>
+<div> <p>a</p>
+  <b>b</b></div>

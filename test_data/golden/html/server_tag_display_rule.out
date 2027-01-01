@@ -1,0 +1,6 @@
+<div <%= x %>><style>
+	p {
+		display: inline;
+	}
+</style></div><p>a</p>
+<p>b</p>

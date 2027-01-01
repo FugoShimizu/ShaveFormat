@@ -1,0 +1,59 @@
+<xmp>a</Box  >b</b  >c</my-el  >d</xmp>
+<div><xmp>a</Box  >b</b  >c</my-el  >d</xmp></div>
+<p><xmp>a</Box  >b</b  >c</my-el  >d</xmp></p>
+<div><XMP>a</Box  >b</XMP></div>
+<div><Xmp>a</BOX  >b</xmP></div>
+<div><xmp>a<xmp>b</Box  >c</xmp></div>
+<div><xmp>a<iframe>b</Box  >c</iframe>d</xmp></div>
+<div><xmp>a</Box  >b</xmp></div>
+<div><iframe>a</Box  >b</b  >c</my-el  >d</iframe></div>
+<div><noembed>a</Box  >b</b  >c</my-el  >d</noembed></div>
+<div><noframes>a</Box  >b</b  >c</my-el  >d</noframes></div>
+<textarea>a</Box  >b</b  >c</my-el  >d</textarea>
+<div><textarea>a</Box  >b</b  >c</my-el  >d</textarea></div>
+<p><textarea>a</Box  >b</b  >c</my-el  >d</textarea></p>
+<div><TEXTAREA>a</Box  >b</TEXTAREA></div>
+<div><Textarea>a</BOX  >b</textareA></div>
+<div><textarea>a<textarea>b</Box  >c</textarea></div>
+<div><textarea>a<iframe>b</Box  >c</iframe>d</textarea></div>
+<div><textarea>a</Box  >b</textarea></div>
+<div><title>a</Box  >b</b  >c</my-el  >d</title></div>
+<div><xmp>a</div  >b</xmp></div>
+<p><xmp>a</p  >b</xmp></p>
+<div><xmp>a</xmpx  >b</xmp></div>
+<div><xmp>a<!-- c -->b</xmp></div>
+<div><xmp>a<script>x</script>b</xmp></div>
+<div><textarea>a</div  >b</textarea></div>
+<p><textarea>a</p  >b</textarea></p>
+<div><textarea>a</textareax  >b</textarea></div>
+<div><textarea>a<!-- c -->b</textarea></div>
+<div><textarea>a<script>x</script>b</textarea></div>
+<math><annotation-xml encoding="text/html"><textarea>a<b  >x</b  >c</textarea></annotation-xml></math>
+<math><mi><title>a</Box  >b</title></mi></math>
+<svg><foreignObject><textarea>a</div  >b</textarea></foreignObject></svg>
+<math><annotation-xml encoding="TEXT/HTML"><textarea>a</div  >b</textarea></annotation-xml></math>
+<math><annotation-xml><textarea><mrow>x</mrow></textarea></annotation-xml></math>
+<svg><p><xmp>a</Box  >b</xmp></p></svg>
+<svg><font color="red"><xmp>a</Box  >b</xmp></font></svg>
+<svg><p></p><xmp>a</Box  >b</xmp></svg>
+<svg></p><xmp>a</Box  >b</xmp></svg>
+<math><annotation-xml encoding="text&#47;html"><textarea>a<b  >x</b  ></textarea></annotation-xml></math>
+<div><textarea/>a<b  >x</b  ></textarea></div>
+<div><xmp/>a</Box  >b</xmp></div>
+<textarea/>a<b  >x</b  ></textarea>
+<math><mi></foo><textarea>a<u2  >x</u2  ></textarea></mi></math>
+<svg><g><foreignObject><div></g><textarea>a<u2  >x</u2  ></textarea></div></foreignObject></g></svg>
+<script>
+	// </scripts >
+	a = "</script-b  >";
+</script>
+<script>
+// <
+</script>
+<style>
+	/* </styles > */ a {
+		b: c;
+	}
+</style>
+<div><my-el.b>a</my-el.b><my-要素_c>b</my-要素_c></div>
+<plaintext>a</Box  >b</b  >c</my-el  >d</plaintext  >e</div  >f

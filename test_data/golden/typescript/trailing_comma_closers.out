@@ -1,0 +1,1 @@
+type Alpha<T, U> = Beta<T>|U;

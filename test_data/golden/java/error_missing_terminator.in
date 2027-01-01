@@ -1,0 +1,8 @@
+class Alpha {
+	static {
+		beta(1)
+		gamma( 2 );
+	}
+
+	int  delta = 3;
+}

@@ -1,0 +1,11 @@
+class ALPHA Beta { };
+enum ALPHA Gamma { one, two };
+struct Delta epsilon { 1 };
+struct Delta *zeta { };
+struct outer::Delta eta { };
+int theta { 1 };
+Delta *iota = new Delta { 1 };
+struct Kappa {
+	class ALPHA Lambda { };
+	struct Delta mu { 1 };
+};

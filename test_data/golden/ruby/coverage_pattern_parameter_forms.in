@@ -1,0 +1,38 @@
+puts __ENCODING__, __FILE__, __LINE__, ?a, "a" "b"
+
+END {puts :done}
+
+undef helper
+
+* rest,last = list
+
+value => { name: }
+
+matched = value in Integer
+
+case value
+in [*,1,*] then puts :found
+in 1 | 2 then puts :small
+in Integer => number then puts number
+in ^(limit + 1) then puts :limit
+in ^ expected then puts :expected
+in __LINE__ | __FILE__ | __ENCODING__ then puts :keyword
+in (3 | 4) then puts :paren
+in n unless n.zero? then puts n
+end
+
+# 対を順に処理する
+# @param key 鍵
+# @param item 値
+def each_pair((key, item), ** nil)
+  puts key,item
+  return
+end
+
+# 呼出を転送する
+# @return 転送先の結果
+def forward(...) = target(...)
+
+loop do
+  redo if again?
+end

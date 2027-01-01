@@ -1,0 +1,14 @@
+BEGIN
+struct Texts;
+void  show(Texts* a);
+
+BEGIN
+struct QTexts;
+void  show(QTexts* a);
+
+BEGIN
+typedef struct QTextsWidget QTextsWidget;
+void  find(QTextsWidget* a) {
+  QTextsWidget* b;
+  show( b );
+}

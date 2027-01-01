@@ -1,0 +1,4 @@
+function* g(a) {
+	yield (a, 1);
+	throw (a, 1);
+}

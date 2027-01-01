@@ -1,0 +1,55 @@
+declare function f<T>(x: T): T;
+declare const o: any;
+
+const a = f<number> * o;
+const b = f<number> / o;
+const c = (f<number>) + o;
+const d = (f<number>) - o;
+const e = (f<number>) >= o;
+const g = f<number> === o;
+const h = f<number> && o;
+const i = (f<number>)(1);
+const j = (f<number>).name;
+const k = (f<number>)[0];
+const l = [f<number>, o];
+const m = f<number> ?? o;
+const n = f<number> % o;
+const p = f<number> ** o;
+const q = (f<number>)`x`;
+const r = (f<number>)?.name;
+const s = -f<number>;
+const t = f<number> as any;
+const u = f<number> ? 1 : 2;
+const v = f<number> satisfies any;
+const w = f<number> instanceof o;
+const x = f<number> in o;
+
+declare function f<T>(x: T): T;
+declare let o: any;
+declare let a: any;
+
+const s1 = (f<number>) >= o;
+const s2 = (f<number>) > o;
+const s3 = (f<number>) < o;
+const s5 = (f<number>) >> o;
+const s6 = f<number> == o;
+const s7 = (f<number>)!;
+const s8 = (a + f<number>) > o;
+const s9 = f<number> != o;
+const x = (a ?? b)<string>;
+const y = (a || b)<T>;
+const z1 = (new A<number>) - b;
+const z2 = (new A.B<T>) + 1;
+const z3 = (new A<T>) < 1;
+const z4 = (a - new A<T>) > b;
+const z5 = new A<T> * b;
+const z6 = new A<T>() + 1;
+
+type asserts = number;
+
+const z7 = (a as asserts) as string;
+const z8 = (a as asserts) in b;
+const z9 = a as asserts || b;
+const zA = a as c.asserts as string;
+const zB = a as typeof asserts in b;
+const zB = a as asserts[] as string;

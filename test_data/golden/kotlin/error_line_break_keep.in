@@ -1,0 +1,13 @@
+fun f() {
+  val b = 1 +
+
+  val c = 2
+}
+
+fun g(n: Int, c: Int) {
+	when(c) {
+		1 -> else "b"
+		n+1->h( )
+		else -> h()
+	}
+}

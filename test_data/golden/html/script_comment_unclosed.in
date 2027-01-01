@@ -1,0 +1,15 @@
+<div>
+<script>
+b( 1 );
+/* y
+  z
+</script>
+<script>
+b( 1 );
+/* y</script>
+<script>
+b( 1 );
+/* y
+	</script>
+<p   class="a">x</p>
+</div>

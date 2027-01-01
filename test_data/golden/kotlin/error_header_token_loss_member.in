@@ -1,0 +1,10 @@
+class C {
+	internal fun alpha(): {{ Box.name() }} {
+	}
+
+	fun beta() {
+		val  y=2
+	}
+}
+
+val  w=4

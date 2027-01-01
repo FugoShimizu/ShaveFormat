@@ -1,0 +1,25 @@
+def f a = <<~E; y
+  t
+E
+end
+def g a = <<~E; y; z
+  t
+E
+  w
+end
+x do |q, a = <<~E|; y
+  t
+E
+end
+x { |q, a = <<~E| y
+  t
+E
+}
+l = ->(a = <<~E) { y
+  t
+E
+}
+class A < B(<<~E); y
+  t
+E
+end

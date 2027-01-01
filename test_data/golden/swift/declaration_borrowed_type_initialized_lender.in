@@ -1,0 +1,9 @@
+func alpha() {
+	var a, b: Int = 1
+	print(a, b)
+}
+
+struct Box {
+	var a, b: Int = 1
+	var c, d: Int
+}

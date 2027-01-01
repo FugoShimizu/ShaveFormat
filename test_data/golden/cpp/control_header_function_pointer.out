@@ -1,0 +1,8 @@
+/**
+ *
+ */
+void g() {
+	if(int (*fp)(foo_t *a) = h) k();
+	for(int (*p)(foo_t *a) = f; p;) g();
+	return;
+}

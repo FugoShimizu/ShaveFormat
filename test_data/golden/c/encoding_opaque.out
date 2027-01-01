@@ -1,0 +1,17 @@
+int alphaé = 1;
+const char *text = "é"; // ¶Ë¿Ú
+long beta = 1; // ºÃ¶ã€‚‘ºÃ
+// ºÃã€ºÃ
+char gamma = 2; // aå¥½ºÃb
+// ï¼ˆç”² ºÃï¼‰
+short delta;
+// ï¼ˆºÃ ç”²ï¼‰
+float epsilon;
+// ã€ŒºÃ ç”²ä¹™ã€
+double zeta;
+// ºÃã€‚
+// ä¹™
+unsigned eta;
+// ºÃï¼
+// ä¹™
+unsigned char theta;

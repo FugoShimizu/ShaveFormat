@@ -1,0 +1,7 @@
+<?php
+});
+
+function f() { % for % }
+
+$y = "a";
+$z = 1;

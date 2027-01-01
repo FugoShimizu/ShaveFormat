@@ -1,0 +1,14 @@
+<div><svg><script>
+a( );
+<!-- it's
+   `x -->
+<!-- c
+  d -->
+e( )
+</script></svg></div>
+<div><svg><script>
+x = a <!-- b
+ c -->
++ c
+d( )
+</script></svg></div>

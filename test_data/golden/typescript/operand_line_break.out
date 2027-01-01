@@ -1,0 +1,13 @@
+a = new B(c);
+new D(e); // k
+
+/**
+ *
+ * @param g
+ */
+function f(g: H): asserts g is I {}
+
+x = (a as B) < c > d;
+y = (a satisfies B) < c > d;
+f((a as B) < c, d > e);
+x = ((a as B) < c) > `d`;

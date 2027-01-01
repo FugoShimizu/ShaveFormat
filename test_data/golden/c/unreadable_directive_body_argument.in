@@ -1,0 +1,25 @@
+beta(
+    "gamma"
+#define DELTA(x) \
+    { \
+    int a; \
+    }
+);
+
+int  eta;
+
+beta(
+	"gamma"
+#define DELTA(x) \
+	{ \
+		int  a;
+	}
+);
+
+beta(
+	"gamma"
+#define DELTA(x) \
+	{
+		int  a; \
+	}
+);

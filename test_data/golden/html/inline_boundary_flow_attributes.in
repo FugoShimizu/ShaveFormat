@@ -1,0 +1,46 @@
+<div style="float: left">
+c
+</div>
+<div style="position:absolute">
+<p>
+c
+</p>
+</div>
+<div><p>a</p><p style="float: left">b</p><p>c</p></div>
+<div><b>a</b><p style="float: left">b</p><p>c</p></div>
+<div><p style="float: left">b</p><i>c</i></div>
+<div><b>a</b> <p style="float: left">c</p><i>d</i></div>
+<div><b>a</b><p style="float: left">c</p>
+<i>d</i></div>
+<div>a<p style="float: left">b</p>c</div>
+<div>a<b><p style="float: left">b</p></b>c</div>
+<div><b>a</b><p style="float: left">c</p><p style="position: absolute">e</p><i>d</i></div>
+<div><b>a</b><p style="float: left">c</p><!-- k --><i>d</i></div>
+<div><b>a</b><p style="position: fixed">c</p><i>d</i></div>
+<div><b>a</b><p style="float: inline-end">c</p><i>d</i></div>
+<div><b>a</b><p style="position: absolute !important">c</p><i>d</i></div>
+<div><b>a</b><p style="float: var(--x)">c</p><i>d</i></div>
+<div><b>a</b><p style="float: inherit">c</p><i>d</i></div>
+<div><b>a</b><p style="position: relative">c</p><i>d</i></div>
+<div><b>a</b><p style="position: -webkit-sticky">c</p><i>d</i></div>
+<div><b>a</b><p style="float: none !important">c</p><i>d</i></div>
+<div><b>a</b><p style="float: ;">c</p><i>d</i></div>
+<div><b>a</b><p style="float: foo">c</p><i>d</i></div>
+<div><b>a</b><p style="position: left">c</p><i>d</i></div>
+<div><b>a</b><p style="float: lef\t">c</p><i>d</i></div>
+<div><b>a</b><p style="float: inline-start">c</p><i>d</i></div>
+<div><b>a</b><p style="float: revert-layer">c</p><i>d</i></div>
+<div><b>a</b><p style="float: fixed">c</p><i>d</i></div>
+<div><b>a</b><p style="float: left">c</p><p style="float: left">e</p><i>d</i></div>
+<div><b>a</b><table align="left"><tr><td>c</td></tr></table><i>d</i></div>
+<div><b>a</b><table align="RIGHT"><tr><td>c</td></tr></table><i>d</i></div>
+<div><b>a</b><table align="center"><tr><td>c</td></tr></table><i>d</i></div>
+<div><b>a</b><p style="float: left !important">c</p><i>d</i></div>
+<div><b>a</b><p style="float: none">c</p><i>d</i></div>
+<div><b>a</b><p style="position: static">c</p><i>d</i></div>
+<div><b>a</b><p style="position: sticky">c</p><i>d</i></div>
+<div><b>a</b><table align="&foo;"><tr><td>c</td></tr></table><i>d</i></div>
+<div><b>a</b><p align="left">c</p><i>d</i></div>
+<div><b>a</b><p style="position: absolute">c</p><i>d</i></div>
+<div>x<b> <p style="float: right">c</p></b>y</div>
+<div><section><p>e</p></section><section><p style="position: relative">f</p></section></div>

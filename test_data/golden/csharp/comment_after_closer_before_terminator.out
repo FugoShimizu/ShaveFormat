@@ -1,0 +1,10 @@
+class Alpha {
+	/**
+	 * <summary></summary>
+	 */
+	void Beta() {
+		do gamma();
+		while(delta) /* epsilon */ ;
+		zeta();
+	}
+}

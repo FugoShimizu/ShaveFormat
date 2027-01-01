@@ -1,0 +1,7 @@
+x = (alpha?.()).beta;
+x = (alpha?.<Beta>(gamma)).delta();
+x = (alpha?.(beta)(gamma))[0];
+x = (alpha?.())!.beta;
+delete (alpha?.()).beta;
+x = (alpha?.());
+x = (alpha()).beta;

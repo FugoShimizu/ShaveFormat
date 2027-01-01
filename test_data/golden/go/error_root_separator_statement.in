@@ -1,0 +1,9 @@
+package alpha
+
+beta = 1 +; gamma = 2
+delta = 3 +; // eta
+theta = 4
+
+func delta() {
+alpha(); ([]Beta)
+}

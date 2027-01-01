@@ -1,0 +1,80 @@
+using System.Diagnostics.CodeAnalysis;
+
+/**
+ * <summary>
+ * 送出する処理
+ * </summary>
+ */
+class Stopper {
+	/**
+	 * <summary>
+	 * 送出する
+	 * </summary>
+	 */
+	[DoesNotReturn] public void Fail() {
+		throw new Exception("a");
+	}
+
+	/**
+	 * <summary>
+	 * 完全な名前の属性で宣言して送出する
+	 * </summary>
+	 */
+	[System.Diagnostics.CodeAnalysis.DoesNotReturn] public void Stop() {
+		throw new Exception("a");
+	}
+
+	/**
+	 * <summary>
+	 * 同じ型の戻らないメソッドを呼び出す
+	 * </summary>
+	 */
+	public void Alpha() {
+		Fail();
+	}
+
+	/**
+	 * <summary>
+	 * 条件付で代入した対象の，戻らないメソッドを呼び出す
+	 * </summary>
+	 * <param name="first">対象</param>
+	 * <param name="second">別の対象</param>
+	 * <param name="isReady">代入するか</param>
+	 */
+	public void Beta(Stopper first, Stopper second, bool isReady) {
+		if(isReady) first = second;
+		first.Stop();
+	}
+
+	/**
+	 * <summary>
+	 * 条件付で代入した対象の，契約の無いメソッドを呼び出す
+	 * </summary>
+	 * <param name="first">対象</param>
+	 * <param name="second">別の対象</param>
+	 * <param name="isReady">代入するか</param>
+	 */
+	public void Gamma(Stopper first, Stopper second, bool isReady) {
+		if(isReady) first = second;
+		first.Alpha();
+		return;
+	}
+}
+
+class Contextual {
+	/**
+	 * <summary></summary>
+	 */
+	[DoesNotReturn] void join() {
+		throw new System.Exception();
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void Call() {
+		join();
+	}
+
+	int next;
+}

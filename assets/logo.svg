@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img" aria-label="Shave Format">
+	<metadata>https://www.desmos.com/calculator/hr5niq0mq5</metadata>
+	<defs>
+		<linearGradient id="r" gradientUnits="userSpaceOnUse" x1="76" y1="80" x2="119" y2="212">
+			<stop offset="0" stop-color="#D63100" />
+			<stop offset=".28" stop-color="#FF4D08" />
+			<stop offset=".65" stop-color="#FF1839" />
+			<stop offset="1" stop-color="#F50050" />
+		</linearGradient>
+		<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="121" y1="64" x2="178" y2="157">
+			<stop offset="0" stop-color="#72002D" />
+			<stop offset=".39" stop-color="#D10039" />
+			<stop offset="1" stop-color="#FF1547" />
+		</linearGradient>
+		<linearGradient id="c" gradientUnits="userSpaceOnUse" x1="40" y1="110" x2="216" y2="24">
+			<stop offset="0" stop-color="#FF6400" />
+			<stop offset=".27" stop-color="#FF9D00" />
+			<stop offset=".62" stop-color="#FF560D" />
+			<stop offset="1" stop-color="#FF133F" />
+		</linearGradient>
+		<linearGradient id="t" gradientUnits="userSpaceOnUse" x1="152" y1="110" x2="116" y2="230">
+			<stop offset="0" stop-color="#8E0028" />
+			<stop offset=".35" stop-color="#DB0034" />
+			<stop offset=".75" stop-color="#FF1453" />
+			<stop offset="1" stop-color="#F00057" />
+		</linearGradient>
+		<clipPath id="e">
+			<path
+				d="M0 0H248V24L206 80H256V256H8V232L30.249 202.334c3.028-4.036 4.967-6.644 6.709-8.675 2.319-2.703 4.932-5.182 8.411-6.921 3.479-1.74 7.03-2.343 10.584-2.576 1.679-.11 3.463-.144 5.481-.155 1.159-.007 2.961-.007 5.484-.007V167H0Z"
+			/>
+		</clipPath>
+		<mask id="s">
+			<path
+				fill="none"
+				stroke="#fff"
+				stroke-width="48"
+				d="M250 48H105.523c-3.906 0-6.575 0-8.492 .034-3.901 .068-8.028 .293-12.35 1.164-17.789 3.587-28.099 16.272-30.278 29.7-2.179 13.428 3.59 28.723 19.332 37.751 5.677 3.256 11.26 5.016 19.394 7.727L114.871 131.624c8.134 2.711 13.717 4.471 19.394 7.727 15.742 9.028 21.511 24.323 19.332 37.751-2.179 13.428-12.489 26.113-30.278 29.7-4.322 .871-8.449 1.096-12.35 1.164-1.917 .034-4.586 .034-8.492 .034H6"
+			/>
+		</mask>
+		<mask id="f">
+			<path fill="#fff" d="M0 0H256V256H0Z" />
+			<path
+				fill="none"
+				stroke="#000"
+				stroke-width="60.22291236"
+				d="M93.129 124.376L114.871 131.624c8.134 2.711 13.717 4.471 19.394 7.727 15.742 9.028 21.511 24.323 19.332 37.751"
+			/>
+		</mask>
+	</defs>
+	<path mask="url(#f)" fill="url(#b)" d="M124.611 72l-24 32L148 149.666H200l36-48H150.361L172.611 72Z" />
+	<g clip-path="url(#e)" mask="url(#s)">
+		<path fill="url(#r)" d="M0 0H256V256H0Z" />
+		<path
+			fill="url(#c)"
+			d="M0 0H256V72H105.523c-3.953 0-6.626 0-8.594 .035-4.12 .072-8.613 .314-13.383 1.276-19.498 3.931-31.099 17.641-33.426 31.98-1.292 7.964 .264 16.056 4.58 22.883 3.888 6.15 9.021 9.722 12.487 11.709 5.146 2.951 10.331 4.588 18.353 7.262L0 118.632Z"
+		/>
+		<path
+			fill="url(#t)"
+			d="M0 256H256V153.368L122.46 108.855c8.022 2.674 13.207 4.311 18.353 7.262 3.466 1.987 8.599 5.559 12.487 11.709 4.316 6.827 5.872 14.919 4.58 22.883-2.327 14.339-13.928 28.049-33.426 31.98-4.77 .962-9.263 1.204-13.383 1.276-1.968 .035-4.641 .035-8.594 .035H0Z"
+		/>
+	</g>
+</svg>

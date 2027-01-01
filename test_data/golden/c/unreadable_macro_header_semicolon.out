@@ -1,0 +1,89 @@
+int a;
+
+MY_STRUCT(Beta) {
+	int b;
+	int c;
+};
+
+int d;
+
+/**
+ * 値の設定
+ */
+TEST(Gamma, Delta) {
+	f(1);
+}
+
+MY_STRUCT(Epsilon) {
+	int b;
+}
+
+#pragma alpha
+
+;
+
+int e;
+
+MY_STRUCT(Zeta) {
+	int b;
+}
+
+#ifdef A
+
+;
+
+#else
+
+int f;
+
+#endif
+
+/**
+ * 値の設定
+ */
+TEST(Eta, Theta) {
+	if(a) f(1);
+}
+
+#pragma alpha
+
+/**
+ * 値の設定
+ */
+TEST(Iota, Kappa) {
+	f(1);
+}
+
+#pragma alpha
+
+int g;
+
+MY_STRUCT(Lambda) {
+	int b;
+}
+
+#ifdef A
+
+int h;
+
+#else
+
+;
+
+#endif
+
+MY_STRUCT(Mu) {
+	int b;
+}
+
+#ifdef A
+
+int i;
+
+#endif
+
+;
+
+int j;
+
+}

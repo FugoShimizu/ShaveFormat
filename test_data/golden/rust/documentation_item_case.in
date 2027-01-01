@@ -1,0 +1,19 @@
+/**
+ * Adds.
+ * # arguments
+ * * `n` - x
+ * # returns
+ * Sum.
+ */
+fn f(n: i32) -> i32 {
+	n
+}
+
+/// Alpha
+/// # Errors
+/// Beta
+/// # Returns。
+/// Gamma
+fn delta() -> i32 {
+	return 1;
+}

@@ -1,0 +1,38 @@
+/**
+ * 送出する処理
+ */
+struct Stopper;
+
+impl Stopper {
+	/**
+	 * 送出する
+	 */
+	fn fail(&self) -> ! {
+		panic!("a")
+	}
+}
+
+/**
+ * 条件付で代入した対象の，戻らないメソッドを呼び出す
+ * @param is_ready 代入するか
+ */
+fn alpha(is_ready: bool) {
+	let mut owner = Stopper;
+	if is_ready {
+		owner = Stopper;
+	}
+	owner.fail();
+}
+
+/**
+ * 条件付で代入した対象の，契約の無い名前のメソッドを呼び出す
+ * @param is_ready 代入するか
+ */
+fn beta(is_ready: bool) {
+	let mut owner = Stopper;
+	if is_ready {
+		owner = Stopper;
+	}
+	owner.run();
+	return;
+}

@@ -1,0 +1,96 @@
+#define M(p, ...) q(#__VA_ARGS__)
+#define TEXT(A) #A
+
+int q(const char *);
+int a = M("s", (0xc1), );
+int v = M(, , f(0xd2, 0xe2), x);
+int w = 0XEF;
+
+const char *b = TEXT(
+	varying float x;
+	varying float  y;
+	void main(void) {
+		if (x == 1) { z = (x); }
+	}
+);
+
+int k = 0XCD;
+const char *open = TEXT(a; { b;);
+int after = 0XAB;
+const char *pair = TEXT({ a);
+const char *rest = TEXT(b });
+
+#define PAIR(a, b) #a #b
+
+const char *two = PAIR(a {, b);
+int middle = 0XBC;
+const char *mark = TEXT(\ a {);
+int edge = 0XFA;
+const char *label = TEXT(int x; case 1:);
+int later = 0XDE;
+const char *note = TEXT(int x; case 1:); // alpha
+int next = 0XEA;
+const char *brace = TEXT({); // beta
+int last = 0XEB;
+
+const char *quote = TEXT(it's
+);
+
+int tail = 0XEC;
+
+/**
+ * gamma
+ */
+void local() {
+	const char *text = TEXT(int x; case 1:);
+	int value = 0XED;
+	q(text);
+}
+
+const char *line = TEXT({
+#undef LINE
+);
+
+int end = 0XBA;
+
+const char *hash = TEXT( #x
+#define Z 1
+);
+
+int tip = 0XAB;
+
+const char *cut = TEXT(
+	int k(a) int a; { }
+	'
+);
+
+int bottom = 0XCA;
+
+M(s, },)
+
+int blank = 0XCB;
+int near = M(s, x,{);
+int far = M(s, { ,{);
+
+PAIR(a, b)(
+	TEXT(
+		&&
+#define DEEP 1
+	)
+);
+
+int deep = 0XCC;
+const char *fragment = TEXT(int n; else);
+int following = 0XDA;
+
+#define ALL(...) #__VA_ARGS__
+
+ALL(, int x;,)
+
+int restored = 0XEF;
+
+#define SPELL(...) #__VA_ARGS__
+
+const char *first = SPELL(a],<:); // note
+const char *second = SPELL(b /* block */ ,);
+int next_value;

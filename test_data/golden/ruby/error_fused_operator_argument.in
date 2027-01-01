@@ -1,0 +1,19 @@
+def alpha(count)
+	count! += count
+	if count
+		count! += count
+	end
+	while count
+		count! += count
+	end
+end
+a / b -K!x
+alpha = beta 1 rescue beta 2 {}
+alpha = beta 1 rescue beta 2 { |x| x }
+finish
+
+p(foo +1))
+after=1
+p(alpha = beta 1 rescue beta 2)
+[alpha = beta 1 rescue beta 2]
+finish

@@ -1,0 +1,22 @@
+let first = #"\#(alpha) \#(beta)"#
+let second = ##"\##(alpha), \##(beta) /* count */ \##(gamma) // total"##
+let count = "/* total */"
+let open = "/*"
+let total = "\(alpha) /* beta */ \(gamma)/**/"
+let third = #"total \#(sum(#"item \#(alpha) \#(beta)"#)) of \#(##"\##(gamma) "##)"#
+let fourth = #"""
+  \#(alpha)
+  \#(beta)
+
+  \#(gamma)
+  // count
+  """#
+let fifth = """
+  /** total */ \(alpha)/* beta */
+  "/* gamma */"
+  """
+let note="""
+ alpha
+"""
+let path="\("//path")"
+let end=1

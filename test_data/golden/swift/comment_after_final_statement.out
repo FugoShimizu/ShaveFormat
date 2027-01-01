@@ -1,0 +1,19 @@
+/**
+ *
+ */
+func alpha() {
+	/* delta */ if beta {
+		gamma()
+	}
+	return
+}
+
+class Epsilon {
+	/**
+	 *
+	 */
+	/* theta */ func zeta() {
+		eta()
+		return
+	}
+}

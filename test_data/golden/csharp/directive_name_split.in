@@ -1,0 +1,13 @@
+#ifA
+
+class A {}
+
+#endif
+
+class B  {}
+
+#ifé
+
+class C {}
+
+#endif

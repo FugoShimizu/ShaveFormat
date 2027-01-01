@@ -1,0 +1,6 @@
+async function f() {
+await /x/ / b; // k
+g(await /=x/g/c);
+}
+async x => await(x)
+next();

@@ -1,0 +1,19 @@
+#define LEFT(x) Counter x##tr
+#define RIGHT(x) Counter x%:%:tr
+
+/**
+ * 結合で宣言する名前に隠れ得る仮引数の増減
+ * @param ptr 値
+ */
+void Advance(int ptr) {
+	if(ptr) {
+		LEFT(p);
+		ptr++;
+	} else {
+		RIGHT(p);
+		ptr++;
+	}
+	++ptr;
+	// 終了
+	return;
+}

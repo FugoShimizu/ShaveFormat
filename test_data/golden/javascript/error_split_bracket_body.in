@@ -1,0 +1,6 @@
+function m() {
+f(1; let  c=4; )
+}
+function n() {
+  a = [1; let  c=4; ];
+}

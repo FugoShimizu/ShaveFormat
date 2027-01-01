@@ -1,0 +1,10 @@
+<form>
+    <input type="text">
+    <input type="radio">
+</form>
+<div><p>a</p><p>b</p><input type="text"></div>
+<div><b>c</b><div style="display:none">d</div><i>e</i><div hidden><b>f</b></div><i>g</i></div>
+<div><p>h</p><p hidden>i</p><p>j</p></div>
+<details open><summary>k</summary><p>l</p></details>
+<div><p>m</p><p popover>n</p><p>o</p></div>
+<span>a</span><div hidden></div><span>b</span>

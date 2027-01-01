@@ -1,0 +1,174 @@
+class Alpha {
+	/**
+	 * <summary></summary>
+	 * <param name="low"></param>
+	 * <returns></returns>
+	 */
+	int Load(int low) {
+		return low;
+	}
+
+	bool Check(object item, int high) {
+		return item is not null
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Save(object item) {
+		return Close(item);
+	}
+}
+
+class Beta {
+	/**
+	 * <summary></summary>
+	 * <param name="low"></param>
+	 * <returns></returns>
+	 */
+	int Load(int low) {
+		return low;
+	}
+
+	bool Check(object item, int high) {
+		return item is Box or Empty
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Save(object item) {
+		return Close(item);
+	}
+}
+
+class Gamma {
+	/**
+	 * <summary></summary>
+	 * <param name="low"></param>
+	 * <returns></returns>
+	 */
+	int Load(int low) {
+		return low;
+	}
+
+	bool Check(object item, int high) {
+		return item is not Box
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Save(object item) {
+		return Close(item);
+	}
+}
+
+class Delta {
+	/**
+	 * <summary></summary>
+	 * <param name="low"></param>
+	 * <returns></returns>
+	 */
+	int Load(int low) {
+		return low;
+	}
+
+	bool Check(object item, int high) {
+		return item is 0 or (..high)
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Save(object item) {
+		return Close(item);
+	}
+}
+
+class Epsilon {
+	/**
+	 * <summary></summary>
+	 * <param name="low"></param>
+	 * <returns></returns>
+	 */
+	int Load(int low) {
+		return low;
+	}
+
+	bool Check(object item, int high) {
+		return item is not 1 + Limit
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Save(object item) {
+		return Close(item);
+	}
+}
+
+class Zeta {
+	/**
+	 * <summary></summary>
+	 * <param name="low"></param>
+	 * <returns></returns>
+	 */
+	int Load(int low) {
+		return low;
+	}
+
+	bool Check(object item, int high) {
+		return item is 0 or 1..Limit
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Save(object item) {
+		return Close(item);
+	}
+}
+
+class Eta {
+	/**
+	 * <summary></summary>
+	 * <param name="low"></param>
+	 * <returns></returns>
+	 */
+	int Load(int low) {
+		return low;
+	}
+
+	bool Check(object item, int high) {
+		return item is Box?
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <returns></returns>
+	 */
+	bool Save(object item) {
+		return Close(item);
+	}
+}
+
+class S {
+	class T { a b c d }
+
+	int g;
+	int h;
+}

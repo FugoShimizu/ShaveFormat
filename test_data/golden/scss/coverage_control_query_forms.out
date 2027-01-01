@@ -1,0 +1,135 @@
+@import "base";
+
+@debug "start";
+
+@warn "deprecated";
+
+@error "stop";
+
+@function double($n) {
+	@if $n > 10 {
+		@return $n;
+	} @else if $n > 5 {
+		@return $n * 2;
+	} @else {
+		@return 0;
+	}
+}
+
+@for $i from 1 through 3 {
+	.item-#{$i} {
+		width: 10px * $i;
+	}
+}
+
+$count: 3;
+
+@while $count > 0 {
+	.w-#{$count} {
+		width: 1px;
+	}
+	$count: $count - 1;
+}
+
+.parent {
+	@at-root {
+		.child {
+			color: red;
+		}
+	}
+}
+
+@supports not ((display: grid)) and selector(a > b) {
+	.grid {
+		float: left;
+	}
+}
+
+// query's {:}
+@media screen and (min-width: 1px) {
+	.query {
+		width: 1px;
+	}
+}
+
+@supports (display: grid) {
+	.query {
+		width: 2px;
+	}
+}
+
+$flag: true;
+
+@if #{$flag} {
+	.shown {
+		color: red;
+	}
+} @else {
+	.shown {
+		color: blue;
+	}
+}
+
+@if #{$flag} {
+	.first {
+		color: red;
+	}
+} @else if $count == 0 {
+	.first {
+		color: blue;
+	}
+} @else {
+	.first {
+		color: green;
+	}
+}
+
+$p: 1;
+$q: 2;
+
+@if $p $q {
+	.one {
+		a: b;
+	}
+} @else if $p $q {
+	.two {
+		a: c;
+	}
+}
+
+@if $p, $q {
+	.three {
+		a: d;
+	}
+}
+
+@if false {
+	@while $p $q {
+		$p: 0;
+	}
+}
+
+.after {
+	a: e;
+}
+
+.tile {
+	grid-area: 1 / 1 / 1 / 2;
+}
+
+.next {
+	display: grid;
+}
+
+@container beta not(width > 1px) {
+	.alpha {
+		color: blue;
+	}
+}
+
+@import url("a.css") layer(b) (min-width: 700px) and (max-width: 900px);
+@import "b.css" supports(display: grid) (min-width: 1px);
+
+.end {
+	color: red;
+}

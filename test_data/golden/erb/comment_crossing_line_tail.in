@@ -1,0 +1,12 @@
+<% if c
+  ; # alpha %>
+x
+<% end %>
+<% foo
+bar # beta %>
+<% foo(
+1) # gamma %>
+<% foo
+# delta %>
+<% foo; # epsilon %>
+<% foo # zeta %>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx

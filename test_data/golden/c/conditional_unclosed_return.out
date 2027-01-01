@@ -1,0 +1,13 @@
+#if A
+
+/**
+ *
+ */
+void f() {
+	g();
+	return;
+}
+
+int s(int a)
+{
+  g(a);

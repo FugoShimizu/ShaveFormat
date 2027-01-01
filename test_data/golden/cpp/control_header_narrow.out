@@ -1,0 +1,31 @@
+/**
+ *
+ */
+void f() {
+	try {
+		x();
+	} catch(
+		...
+	) {
+		y();
+	}
+	return;
+}
+
+/**
+ *
+ */
+void g() {
+	while(
+		/* d */ true
+	) z();
+	while(
+		/* e */ /* f */ /* g */ true
+	) z();
+	while(
+		/* h */ true
+	) z();
+	while(
+		/* i */ true
+	) z();
+}

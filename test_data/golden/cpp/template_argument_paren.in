@@ -1,0 +1,76 @@
+#include <cstdio>
+#include <type_traits>
+#include <bitset>
+template <bool B> int tf(int v) { return B ? v : -v; }
+template <typename T, std::enable_if_t<(sizeof(T) > 4), int> = 0> void g(T) {}
+int main() {
+	int y = tf<(3 > 2)>(5);
+	std::bitset<(8 > 4)> b;
+	std::bitset<(8)> c;
+	std::printf("%d\n", y);
+	return 0;
+}
+
+template <int N = (1 > 2)> struct S {};
+template <int N = (1 < 2), typename T = X<(3 > 2)>> struct U {};
+void h() {
+	int v = (a > b);
+	f<(3 > 2)>(5);
+	f<(1+1)>(2);
+	f<1+1>(2);
+	f<(1&&1)>(2);
+	f<(1<<2)>(2);
+	f<((4>>1))>(2);
+	f<((1<2))>(2);
+}
+
+template <class T> class ExplicitBox {};
+template <class T> union ExplicitStorage {};
+namespace ExplicitInstantiation {
+	template <class T> struct Record {};
+}
+extern template class ExplicitBox< int >;
+template class ExplicitBox< int >;
+extern template struct ExplicitInstantiation::Record< ExplicitBox< int > >;
+template struct ExplicitInstantiation::Record< ExplicitBox< int > >;
+extern template union ExplicitStorage< int >;
+template union ExplicitStorage< int >;
+
+void k() { CHECK(( Same< Box::Wrap<Type, Box::List<Value> >::Type, int >::value )); }
+
+void comparisons(int a, int b, int c) {
+	n::f<a+1, (b>1)>(c);
+	f<a<=3, (b>>1)>(c);
+	x = !(a < b > (c + 1));
+	y = !(p < 1 && q > (c + 1));
+	if(p < 1 && b > (c, a)) x = y;
+}
+
+template <int A, int B> int pick(int v) { return v; }
+
+void listed() {
+	f(x<n-1, y>(z));
+	f(1+x<n*2, m, y>(z)+1);
+	f(x<n-1, y>-z);
+	f(x<n-1, y>*z);
+	f(x<n-1, y>&z);
+	f(x<(n-1), y>(z));
+	T a{x<n-1, y>(z)};
+	f(pick<n-1, 3>(z));
+	f(bar<n-1, 3>());
+	f(bar<n-1, 3>{});
+	f(x<n-1>(z));
+	f([] { bar<n-1, 3>(z); });
+	f((bar<n-1, 3>(z)));
+	b = bar<n-1, 3>(z);
+}
+
+int values[3];
+std::array<int, std::size (values)> sized;
+std::array<int, largest(values[0])> element;
+std::array<int, largest(values&other)> masked;
+std::array<int, int(values)> converted;
+using Mask = __typeof__(values);
+void read(){x=(get<0>(t));x=1+((foo<Bar>(t)));x=b<(a.get<0>(t));f(x<// item
+(n-1),y>(z));}
+int  last=0xed;

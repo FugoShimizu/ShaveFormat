@@ -1,0 +1,26 @@
+int a;
+
+int First(int count) {
+	#ifdef TRACE
+	// １つ目 /* 内側
+	g(count);
+	*/
+	#endif
+	h(count, 1);
+	return count;
+}
+
+int Second(int count) {
+	if(count) {
+		#ifdef TRACE
+		g(1);
+		*/
+		#else
+		g(2);
+		#endif
+		h(count, 2);
+	}
+	return count;
+}
+
+int b;

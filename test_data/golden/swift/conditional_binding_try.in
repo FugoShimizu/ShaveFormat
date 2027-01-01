@@ -1,0 +1,9 @@
+func alpha() throws {
+ switch value {
+ case .alpha:
+  if let count = try beta() { print(count) }
+ case .beta:
+  if let count = try beta(), let total = try gamma() { print(count, total) }
+ default: break
+ }
+}

@@ -1,0 +1,10 @@
+val a = 1
+
+fun alpha(count: Int): Int {
+	when (count) {
+		else -> { // note
+		}
+	}
+	return count
+}
+??/

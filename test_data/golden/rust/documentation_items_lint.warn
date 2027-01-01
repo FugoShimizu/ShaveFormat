@@ -1,0 +1,15 @@
+8:16: Violation: Documentation is missing a description for parameter 'b'
+8:27: Violation: Documentation is missing a return-value description
+15:1: Violation: Documentation is missing a summary
+29:21: Violation: Documentation is missing a description for parameter 'x'
+39:23: Violation: Documentation is missing a return-value description
+43:1: Violation: Use outer Rust block documentation for this documentation
+44:1: Violation: Documentation is missing a summary
+53:1: Violation: Documentation is missing a summary
+66:2: Violation: Documentation is missing a summary
+77:1: Violation: Documentation is missing a summary
+82:18: Violation: Documentation is missing a description for parameter 'x'
+113:11: Review: Add an explicit type to parameter #1
+113:14: Review: Add an explicit type to parameter #2
+130:20: Violation: Documentation is missing a description for parameter 'x'
+130:31: Violation: Documentation is missing a return-value description

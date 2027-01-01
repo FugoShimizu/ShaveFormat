@@ -1,0 +1,3 @@
+// note
+const A = () => (<div>{}<span>x</span></div>);
+const B = <a>{}</a>;

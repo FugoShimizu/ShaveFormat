@@ -1,0 +1,14 @@
+namespace System.Diagnostics.CodeAnalysis;
+
+abstract class Caller {
+	[DoesNotReturn] public abstract void Stop();
+
+	/**
+	 * <summary>再宣言した標準の属性</summary>
+	 */
+	public void CallStop() {
+		Stop();
+	}
+}
+
+class DoesNotReturnAttribute : Attribute {}

@@ -1,0 +1,7 @@
+#! /usr/bin/env swift
+let s = "\#(notInterp)"
+
+let t = """
+    \({ #warning("")
+    }()) \( c )
+    """

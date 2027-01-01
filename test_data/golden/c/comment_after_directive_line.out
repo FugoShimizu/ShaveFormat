@@ -1,0 +1,33 @@
+/**
+ *
+ */
+void alpha() {
+	/* gamma
+	 * delta */ #define BETA 1
+	return;
+}
+
+/**
+ *
+ */
+void epsilon() {
+	zeta();
+	/* theta */ #include "eta.h"
+	return;
+}
+
+struct Iota {
+	int kappa;
+
+	/* lambda */ #pragma pack(pop)
+};
+
+/**
+ *
+ */
+void mu() {
+	#if NU
+	/* omicron */ #undef XI
+	#endif
+	return;
+}

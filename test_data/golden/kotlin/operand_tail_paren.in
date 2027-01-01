@@ -1,0 +1,19 @@
+/**
+ * 後続を取り込む式を被演算子の右端に置く
+ * @param a 条件
+ * @param b 先の値
+ * @param c 次の値
+ * @return 評価の結果
+ */
+fun f(a: Boolean, b: Int, c: Int): Int {
+	val d = (-if(a) b else c) + c
+	val e = b + (c * if(a) b else c) + c
+	val g = (-if(a) b else c) as Long
+	val h = b to (fun() = b) to c
+	val i = a || (a && return b) || a
+	val j = (-if(a) b else { c }) + c
+	val k = b + (c * if(a) b else c)
+	val l = (fun() = b)!!
+	val m = b + (try { b / c } catch(n: Exception) { c }) + c
+	return b
+}

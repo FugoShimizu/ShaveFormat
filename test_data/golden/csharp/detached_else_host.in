@@ -1,0 +1,93 @@
+class A {
+	/**
+	 * <summary>alpha</summary>
+	 */
+	void F() {
+		if (a) { if (b) x(); }
+#if P
+		else if (c) { if (d) y(); }
+#endif
+#if Q
+		else z();
+#endif
+		if (a) { if (b) x(); }
+#if P
+		w();
+#else
+		else y();
+#endif
+		if (a) { if (b) x(); }
+#if P
+#if Q
+		else if (c) { if (d) y(); }
+#endif
+#endif
+		else z();
+		if (a) { x(); }
+#if P
+		else y();
+#endif
+		return;
+	}
+}
+
+class Guard {
+	/** <summary>確認</summary> */
+	void Check() {
+if(a) f();
+#if X
+#pragma warning disable
+else if (b) g();
+#endif
+h();
+return;
+}
+int next=3;
+}
+class Tail {
+	/** <summary>末尾</summary> */
+	void G() {
+if(a)
+while(b) { if(c) x(); }
+else if(d) y();
+#if P
+else z();
+#endif
+if(a)
+#if P
+if(b) x();
+#else
+y();
+#endif
+#if P
+else z();
+#endif
+if(a)
+if(b) x();
+#if P
+else while(d) { if(c) y(); }
+#endif
+else z();
+return;
+}
+}
+class Zone {
+	/** <summary>行の後の枝</summary> */
+	void G() {
+if(a) { if(b) x(); }
+#region 節
+else z();
+#endregion
+if(a) { if(b) x(); }
+#pragma warning disable
+#nullable disable
+else if(c) { if(d) x(); }
+#line 3
+else z();
+if(a) { x(); }
+#region 節
+else { z(); }
+#endregion
+return;
+}
+}

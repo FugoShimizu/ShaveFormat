@@ -1,0 +1,27 @@
+function mergeTwo() {
+	const firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+	const secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+/* 甲 */ }
+
+function mergeThree() {
+	const firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"); // 乙
+	const secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+	// 丙
+	const thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma");
+/* 丁 */ }
+
+function splitOne() {
+	const firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"), secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 戊 */, thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma");
+/* 己 */ }
+
+function mergeShort() {
+	const a = 1;
+	const b = 2;
+/* 庚 */ }
+
+function splitDocument() {
+	const a = 1;
+	/** 辛 */
+	const B = class { m() { return a; } };
+	return B;
+}

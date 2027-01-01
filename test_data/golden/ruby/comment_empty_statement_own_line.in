@@ -1,0 +1,59 @@
+while c
+  # own
+  ;
+end
+until c
+  # own
+  ; # k
+end
+if c
+  z
+elsif d
+  # own
+  ;
+end
+case x
+when 1
+  # own
+  ;
+when 2
+  z
+end
+begin
+  z
+rescue
+  # own
+  ;
+ensure
+  z
+end
+def f(a)
+  # own
+  ; # k
+end
+f do
+  # own
+  ;
+end
+if a; b; else
+  ; c
+end
+unless a
+  b
+else
+  ; ; c
+end
+case x
+when 1
+  b
+else
+  # own
+  ; c
+end
+case [x]
+in [1]
+  b
+else
+  ; c
+end
+puts x

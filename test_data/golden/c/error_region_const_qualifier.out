@@ -1,0 +1,2 @@
+int MACRO const int alpha = 1;
+const int beta = 2;

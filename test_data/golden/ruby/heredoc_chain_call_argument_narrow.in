@@ -1,0 +1,5 @@
+<<~E.each(aaaa, bbbb) do |q|
+  t
+E
+  y
+end

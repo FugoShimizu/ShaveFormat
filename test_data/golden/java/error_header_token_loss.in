@@ -1,0 +1,9 @@
+class A {
+	void f() throws {
+		int  x=1;
+	}
+
+	void g() {
+		int  y=2;
+	}
+}

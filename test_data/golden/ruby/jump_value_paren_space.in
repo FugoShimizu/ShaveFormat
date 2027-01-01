@@ -1,0 +1,32 @@
+x.each do |a|
+  next(+a) if a
+  break(+a) if a
+end
+def g
+  yield(1) + 1
+end
+def h(x)
+  return(- 1.abs)
+end
+def i(x)
+  return(- x)
+end
+def j(x)
+  return(+x)::T
+end
+def k(x, y)
+  return(x + y).z
+end
+def l(x, y)
+  return(-x)[0] if y
+  return(x and y)
+end
+def m(x)
+  (- 1.abs)
+end
+def n(x, y)
+  (+x) + y
+end
+def o(x, y)
+  (- 1.abs) + y
+end

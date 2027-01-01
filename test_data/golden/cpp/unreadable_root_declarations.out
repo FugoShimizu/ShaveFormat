@@ -1,0 +1,27 @@
+template<typename T> struct Alpha {
+	T bravo;
+};
+
+template struct Alpha<int>;
+
+namespace charlie {
+	int delta;
+}
+
+extern "C" {
+	int echo;
+}
+
+void  foxtrot( ) {
+  GOLF( H india(j), 1);
+  K<H> lima(j);
+  GOLF( H mike(lima) , 1);
+}
+void  november( ) {
+  for(int i = 0; i < 3; i++) {
+    oscar( );
+  }
+  {
+    papa( );
+  }
+}

@@ -1,0 +1,8 @@
+v = <a>b</
+a>;
+w = <a>b</a
+>;
+x = <>b</ >;
+y = <a:b>c</a : b>;
+z = <Aaaaaa.Bbbbbb>c</Aaaaaa.
+Bbbbbb>;

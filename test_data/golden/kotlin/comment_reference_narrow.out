@@ -1,0 +1,7 @@
+val x =
+aaaaaaaa // 参照
+.bbbbbbbbb
+
+val y =
+aaaaaaaa // 安全呼出
+?.bbbbbbbbb

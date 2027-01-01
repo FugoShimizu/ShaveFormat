@@ -1,0 +1,21 @@
+class A {
+	static {
+		class B {
+			static {
+				c();
+				/* e */ }
+			/* d */ }
+		/* f */ }
+}
+
+class G {
+	static {
+		h(); // i
+		/* j */ }
+	/* k */ }
+
+class L {
+	static {
+		class M { /* n */ }
+		/* o */ }
+}

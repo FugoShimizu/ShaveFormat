@@ -1,0 +1,30 @@
+.alpha {
+	--beta: /* gamma */ {
+		delta: zeta;
+	};
+	color: red;
+}
+
+.alpha {
+	--beta: {
+		delta: zeta;
+	};
+	color: red;
+}
+
+.alpha {
+	--beta /* gamma */ : {
+		delta: zeta;
+	};
+	color: red;
+}
+
+.alpha ::before {
+	color: red;
+}
+
+.alpha {
+	.beta :hover {
+		color: red;
+	}
+}

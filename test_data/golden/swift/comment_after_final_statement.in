@@ -1,0 +1,3 @@
+func alpha() { if beta { gamma() } /* delta */ }
+
+class Epsilon { func zeta() { eta() } /* theta */ }

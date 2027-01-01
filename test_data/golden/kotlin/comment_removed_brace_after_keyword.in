@@ -1,0 +1,9 @@
+fun f(a: Int) {
+	do // 繰返
+	{
+		g(3)
+	} while (a > 0)
+	do /* 繰返 */ {
+		g(4)
+	} while (a > 0)
+}

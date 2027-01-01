@@ -1,0 +1,21 @@
+class Cask {
+	// <summary>a
+	/**
+	 * <summary></summary>
+	 * <param name="pear"></param>
+	 * <returns></returns>
+	 */
+	int Wine(int pear) {
+		return pear;
+	}
+
+	// a < b
+	/**
+	 * <summary></summary>
+	 * <param name="pear"></param>
+	 * <returns></returns>
+	 */
+	int Mead(int pear) {
+		return pear;
+	}
+}

@@ -1,0 +1,6 @@
+/**
+ * example(1);
+ * @param a
+ * @see other
+ */
+function g(a) {}

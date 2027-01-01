@@ -1,0 +1,142 @@
+namespace Standard {
+	using System.Diagnostics.CodeAnalysis;
+	using Analysis = System.Diagnostics.CodeAnalysis;
+	using Halt = System.Diagnostics.CodeAnalysis.DoesNotReturnAttribute;
+
+	abstract class Caller {
+		[DoesNotReturnAttribute] public abstract void Full();
+		[global::System.Diagnostics.CodeAnalysis.DoesNotReturn] public abstract void Rooted();
+		[Analysis.DoesNotReturn] public abstract void Spaced();
+		[Halt] public abstract void Aliased();
+
+		/**
+		 * <summary>接尾辞を付けた標準の属性</summary>
+		 */
+		public void CallFull() {
+			Full();
+		}
+
+		/**
+		 * <summary>最上位から指定した標準の属性</summary>
+		 */
+		public void CallRooted() {
+			Rooted();
+		}
+
+		/**
+		 * <summary>名前空間の別名で指定した標準の属性</summary>
+		 */
+		public void CallSpaced() {
+			Spaced();
+		}
+
+		/**
+		 * <summary>別名で指定した標準の属性</summary>
+		 */
+		public void CallAliased() {
+			Aliased();
+			return;
+		}
+	}
+}
+
+namespace Plain {
+	abstract class Caller {
+		[DoesNotReturn] public abstract void Short();
+		[System.Diagnostics.CodeAnalysis.DoesNotReturn] public abstract void Stop();
+
+		/**
+		 * <summary>後ろで定義した属性</summary>
+		 */
+		public void CallShort() {
+			Short();
+		}
+
+		/**
+		 * <summary>完全な名前で指定した標準の属性</summary>
+		 */
+		public void CallStop() {
+			Stop();
+		}
+	}
+
+	class DoesNotReturn : System.Attribute {}
+}
+
+namespace Own {
+	abstract class Caller {
+		[DoesNotReturn] public abstract void Short();
+		[global::Own.DoesNotReturn] public abstract void Rooted();
+
+		/**
+		 * <summary>接尾辞を省いて指定した属性</summary>
+		 */
+		public void CallShort() {
+			Short();
+			return;
+		}
+
+		/**
+		 * <summary>最上位から指定した属性</summary>
+		 */
+		public void CallRooted() {
+			Rooted();
+		}
+	}
+
+	class DoesNotReturnAttribute : System.Attribute {}
+}
+
+namespace Other {
+	using Own;
+	using Never = Own.DoesNotReturnAttribute;
+
+	abstract class Caller {
+		[DoesNotReturn] public abstract void Imported();
+		[Never] public abstract void Aliased();
+
+		/**
+		 * <summary>別の名前空間から取り込んだ属性</summary>
+		 */
+		public void CallImported() {
+			Imported();
+		}
+
+		/**
+		 * <summary>別名で指定した属性</summary>
+		 */
+		public void CallAliased() {
+			Aliased();
+		}
+	}
+}
+
+abstract class Nest {
+	class DoesNotReturnAttribute : System.Attribute {}
+
+	[DoesNotReturn] public abstract void Short();
+
+	/**
+	 * <summary>入れ子の型で定義した属性</summary>
+	 */
+	public void CallShort() {
+		Short();
+	}
+}
+
+class Base {
+	public class DoesNotReturnAttribute : System.Attribute {}
+}
+
+abstract class Derived : Base {
+	[DoesNotReturn] public abstract void Halt();
+
+	/**
+	 * <summary>継承した属性を持つメソッドの呼出</summary>
+	 */
+	public void Run() {
+		Halt();
+	}
+}
+
+class Following {}

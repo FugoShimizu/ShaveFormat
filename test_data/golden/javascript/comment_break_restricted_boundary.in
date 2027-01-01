@@ -1,0 +1,37 @@
+/**
+ * alpha
+ * @return beta
+ */
+function alpha() {
+	if(gamma) return (/* one
+two */ beta);
+	if(delta) throw (/* three
+four */ epsilon);
+	return (/* five */ /* six
+seven */ beta) + zeta;
+}
+
+/**
+ * eta
+ * @return theta
+ */
+function* eta() {
+	const iota = yield (/* one
+two */ kappa);
+	yield* (/* three
+four */ lambda);
+	return /* five
+six */;
+}
+const mu = async (/* one
+two */ nu) => nu;
+const rho = async (/* one
+two */) => mu;
+const xi = (nu /* one
+two */) => nu;
+const omicron = (pi /* one
+two */)++;
+const tau = upsilon + (/* one
+two */ ++pi);
+const phi = upsilon => (/* one
+two */ pi);

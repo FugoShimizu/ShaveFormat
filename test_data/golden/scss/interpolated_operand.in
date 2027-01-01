@@ -1,0 +1,9 @@
+$beta:1;
+.alpha{width:6/"y#{$beta}";height:2px+"y#{$beta}";top:"x"/"y#{$beta}";left:f(1)/"y#{$beta}"}
+.alpha{width:a+"y#{$beta}";height:a"y"}
+.alpha{width:(#{$beta}-#ABC);height:[#{$beta}-#ABC]}
+.alpha{width:"#{/* " */1}";height:"#{// }
+1}";top:"#{url(//a)}"}
+.alpha{width:"a#{'b#{"c"}d'}e";height:"a#{#{"b#{$beta}c"}+"d"}e";top:"#{url(//a#{"b#{$beta}c"}//d)}"}
+.alpha [beta="#{"c;"}d;"]{width:1px}
+.alpha-#{"b#{"c"+"d"}e"}f:hover{width:1px}

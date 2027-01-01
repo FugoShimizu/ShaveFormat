@@ -1,0 +1,7 @@
+function alpha() {} /*
+ * beta
+ */ gamma();
+
+if(delta) { while(epsilon) { zeta(); } } /*
+ * eta
+ */ theta();

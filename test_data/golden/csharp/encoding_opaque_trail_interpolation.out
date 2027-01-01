@@ -1,0 +1,10 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	string M(int count) {
+		return $"•{count}";
+	}
+}

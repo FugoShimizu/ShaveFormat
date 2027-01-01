@@ -1,0 +1,27 @@
+extern "C" try { g(); } catch(...) { h(); }
+
+int  first;
+
+struct  Holder {
+	int  count;
+	try { g(); } catch(...) { h(); }
+};
+
+void run()
+{
+	x try { g(); } catch(...) { h(); }
+}
+
+x try { g(); } catch(...) { h(); }
+
+int  last;
+
+const char *alpha = "beta"
+const char *gamma  = "delta";
+
+int  epsilon;
+
+const char *zeta  = "eta"
+char8_t  theta;
+
+int  iota;

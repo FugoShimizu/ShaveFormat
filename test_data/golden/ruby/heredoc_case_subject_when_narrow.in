@@ -1,0 +1,5 @@
+case g(<<~E); when "t\n" then y
+  t
+E
+else z
+end

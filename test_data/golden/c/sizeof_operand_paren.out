@@ -1,0 +1,29 @@
+#define UNIT (int)
+
+int count = sizeof(table) / sizeof(table[0]);
+int item = sizeof(*p) + sizeof(p->item[1]);
+int sign = sizeof(-n) + sizeof(!n);
+int nested = sizeof(sizeof(n));
+int text = sizeof("abc");
+int call = sizeof(next(n)) + sizeof(n++);
+int literal = sizeof((struct Box){0});
+int field = sizeof((struct Box){0}.item) + sizeof((int[]){1, 2}[0]);
+int member = sizeof(p->item[0]) + sizeof((*p)[0]);
+int grouped = sizeof(n) + sizeof(n) + sizeof(int);
+int note = sizeof /* width */ (n);
+int unit = sizeof UNIT;
+int unread = sizeof((n)->item) + sizeof((n)[1]);
+
+#define HEAD (p)
+
+int kept = sizeof(HEAD)->item;
+
+/**
+ *
+ * @param p
+ * @param q
+ * @return
+ */
+int received(struct Box *p, int (*q)(int)) {
+	return sizeof(p->item) + sizeof(p[0]) + sizeof(q(1)) + sizeof(p++);
+}

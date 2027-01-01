@@ -1,0 +1,7 @@
+# Doc
+# @param v 1
+# First
+# @return
+def f(v)
+	return v
+end

@@ -1,0 +1,8 @@
+/**
+ * alpha
+ */
+func beta() {
+	gamma()
+	delta()
+	return
+}(func epsilon

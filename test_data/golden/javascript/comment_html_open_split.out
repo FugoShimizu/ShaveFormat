@@ -1,0 +1,24 @@
+var x = 1;
+var y = a <!--b
+
+z = a <!--c
+;
+
+x = a <!--b ? c : d
+= c;
+
+a <!--b
+c();
+
+/**
+ *
+ * @return
+ */
+function F() {
+	let b = 5;
+	return a <!--b
+}
+
+while(true) {
+	a <!--b; f()
+}

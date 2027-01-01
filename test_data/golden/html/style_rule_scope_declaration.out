@@ -1,0 +1,7 @@
+<style>
+	@scope (div) {
+		white-space: pre;
+	}
+</style>
+<div> <p>a</p>
+  <b>b</b></div>

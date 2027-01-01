@@ -1,0 +1,14 @@
+class A {
+	f(): void {
+		x = 1;
+		y = 'a' 'p  q
+	}
+
+	/**
+	 *
+	 */
+	g(): void {
+		y = 2;
+		return;
+	}
+}

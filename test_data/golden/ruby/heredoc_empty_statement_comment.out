@@ -1,0 +1,59 @@
+begin
+	x
+rescue c(<<~E) # k
+  t
+E
+end
+
+a.each(<<~E) do # k
+  t
+E
+end
+
+a.each do
+	x
+rescue c(<<~E) # k
+  t
+E
+end
+
+if c(<<~E) # k
+  t
+E
+	y
+end
+
+case x
+in [<<~E] # k
+  t
+E
+end
+
+begin
+	x
+rescue c(<<~E) # k
+  t
+E
+ensure
+	z
+end
+
+begin
+	x
+rescue c(<<~E) => e # k
+  t
+E
+end
+
+if c(<<~E) # k
+  t
+E
+	y
+	z
+end
+
+while c(<<~E) # k
+  t
+E
+	y
+end

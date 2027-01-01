@@ -1,0 +1,4 @@
+template<class T>
+struct A { using T::operator()... ...; };
+
+int a;

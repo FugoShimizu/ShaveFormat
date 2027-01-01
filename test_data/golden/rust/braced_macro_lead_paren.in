@@ -1,0 +1,15 @@
+fn operations_on_macros(x: u8, count: u8) {
+(check! { x } || flush());
+(check! { count }) && flush();
+(check! { x } + 1);
+(select! { x }..count);
+(select! { x } as u8);
+(select! { x }[0] + 1);
+(select! { x }.len() + 1);
+(select! { x }? + 1);
+(check!(x) || flush());
+let total = (select! { x } + count);
+report(total);
+return;
+}
+fn closure_over_macro(x: u8) -> bool { (check! { x } || flush()) }

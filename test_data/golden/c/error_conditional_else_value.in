@@ -1,0 +1,9 @@
+int a0 = b9
+#if V1
+
+int  x1;
+
+#else
+
+int  x2;  }
+#endif

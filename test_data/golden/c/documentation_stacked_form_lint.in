@@ -1,0 +1,4 @@
+enum Alpha { Beta, // gamma
+	Delta }; //!< epsilon
+
+void Zeta(int eta /*!< theta. iota. */);

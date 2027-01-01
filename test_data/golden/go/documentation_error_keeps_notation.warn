@@ -1,0 +1,4 @@
+3:1: Violation: Use Go declaration documentation for this documentation
+8:2: Parser could not read part of the source; formatting is partial
+[notice] <stdin>:8:2: parser recognition failed; verify the source syntax
+16:1: Violation: Use Go declaration documentation for this documentation

@@ -1,0 +1,5 @@
+if c
+  x(<<~E); # k
+  t
+E
+end

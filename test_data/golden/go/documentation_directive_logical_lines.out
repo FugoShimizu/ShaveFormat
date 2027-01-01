@@ -1,0 +1,10 @@
+package p
+
+// F
+//go:embed a?
+//go:embed ~~~
+func F() {}
+// G
+/*line b
+ * c */
+func G() {}

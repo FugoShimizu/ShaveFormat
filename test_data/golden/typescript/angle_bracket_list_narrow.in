@@ -1,0 +1,4 @@
+type Alpha = Box<AlphaAlphaAlpha>;
+type Beta = Box<AlphaAlpha, BetaBeta>;
+type Box<AlphaAlpha, BetaBeta> = {};
+make<AlphaAlphaAlpha>();

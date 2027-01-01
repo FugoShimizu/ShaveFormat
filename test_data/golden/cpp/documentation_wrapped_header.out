@@ -1,0 +1,32 @@
+/**
+ * text
+ * body
+ */
+template<class T> void Alpha() {
+	return;
+}
+
+/**
+ * text
+ */
+void Beta() try {} catch(...) {}
+
+struct Gamma {
+	#if A
+
+	/**
+	 * 型引数を持つメンバー
+	 */
+	template<class T> void Delta() {
+		return;
+	}
+
+	/**
+	 * フレンド
+	 */
+	friend void Epsilon() {
+		return;
+	}
+
+	#endif
+};

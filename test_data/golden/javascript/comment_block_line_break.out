@@ -1,0 +1,11 @@
+const f = async () => {
+	a(); // k // n
+	await b; // p // q // r
+	x = c /* s
+	 */ ;
+	/* t */ ++d;
+};
+
+yield = yield / `/`;
+yield = yield / `/`;
+yield = yield / `/`;

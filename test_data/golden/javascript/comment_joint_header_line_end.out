@@ -1,0 +1,35 @@
+export default class A { // a
+	/**
+	 *
+	 */
+	b() {
+		c();
+		return;
+	}
+}
+
+class D {
+	/**
+	 *
+	 */
+	static f() { // e
+		g();
+		return;
+	}
+
+	/**
+	 *
+	 */
+	h() {
+		i();
+		return;
+	}
+
+	/**
+	 *
+	 * @return
+	 */
+	get k() {	// j
+		return 1;
+	}
+}

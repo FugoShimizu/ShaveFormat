@@ -1,0 +1,10 @@
+function alpha() {
+	a();
+	; // beta
+}
+
+function gamma() {
+	if(b) c();
+	; // delta
+	d();
+}

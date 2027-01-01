@@ -1,0 +1,7 @@
+---
+@alpha:   1
+----
+...
+beta {
+	color: red;
+}

@@ -1,0 +1,32 @@
+#include "symbols.h"
+
+#define COMBINE(op, a, b) ((a) op (b))
+#define REDUCE(seed, a, b, outer, inner) ((seed) outer (a) outer (b) inner (a))
+
+/**
+ * 記号だけの実引数を持つ呼出の値を足す
+ * @param a 左の値
+ * @param b 右の値
+ * @return 足した値
+ */
+int combined(int a, int b) {
+  int sum=COMBINE( +,a,b );
+  sum+=COMBINE(*,a,b);
+  sum-=COMBINE(  &  ,a,b);
+  if(COMBINE(==,a,COMBINE(-,b,1))) sum+=COMBINE(<<,a,b);
+  // 足した値の返戻
+  return sum+REDUCE(0,a,b,+,^);
+}
+
+/**
+ * 記号だけの実引数を持つ文を並べる
+ * @param a 左の値
+ * @param b 右の値
+ */
+void checked(int a, int b) {
+  CHECK( *,a,b );
+  CHECK(a ,+,b);
+  CHECK(a,<<=  ,b);
+  // 終了
+  return;
+}

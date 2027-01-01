@@ -1,0 +1,35 @@
+<style>
+	a {
+		b: url('{% static "c" %}');
+		d: "{{ e }}";
+		q: url("<?php echo r('s'); ?>");
+	}
+</style>
+<script>
+	f('<%= g("h") %>', "{% i %}");
+	j('<?php echo k("l"); ?>', "m\"n", '{{ "o" | p }}');
+</script>
+<style>
+	a {
+		content: "{% trans 'b;c' %}";
+		d: e;
+	}
+
+	f {
+		content: "{{ 'g}h' }}";
+	}
+</style>
+<style>
+	a {
+		content: "{{x" "}}";
+	}
+
+	b {
+		content: "{{x" /* a */ ;
+		color: red;
+	}
+
+	c {
+		content: "}}";
+	}
+</style>

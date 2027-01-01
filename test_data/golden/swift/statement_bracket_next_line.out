@@ -1,0 +1,114 @@
+/**
+ *
+ * - Parameter first:
+ * - Parameter second:
+ * - Parameter items:
+ * - Parameter left:
+ * - Parameter right:
+ */
+func alpha(first: Box?, second: Box, items: [Box], left: inout Int, right: inout Int) async {
+	if second.isReady {
+		second.load()
+	}
+	[1, 2].forEach {
+		print($0)
+	}
+	while second.isReady {
+		second.load()
+	}
+	(first ?? second).load()
+	if second.isReady, items.isEmpty {
+		second.load()
+	}
+	[left, right].forEach {
+		print($0)
+	}
+	for item in items {
+		item.load()
+	}
+	(left, right) = (right, left)
+	switch second.count {
+	default:
+		second.load()
+	}
+	[left, right].forEach {
+		print($0)
+	}
+	second.count
+	(first ?? second).load()
+	let total = second.count
+	(left, right) = (right, left)
+	items.count
+	(first ?? second).load()
+	items.count
+	// note
+	(first ?? second).load()
+	let action: (Int) async -> Int = second.convert
+	items.count
+	/* note */ /* item */ (left, right) = (right, left)
+	second.load()
+	/* note */ /* item */ /* last */ (first ?? second).load()
+	items.count
+	/* note */ /* item */ [left, right].forEach {
+		print($0)
+	}
+	items.count
+	// note
+	/* item */ (first ?? second).load()
+	items.count
+	// note
+	// item
+	(first ?? second).load()
+	second.load()
+	/* note */ /* item */ second
+	let count: Int
+	(first ?? second).load()
+	let size: Int
+	async let list = second.load()
+	let width: Int
+	async(second)
+	let height: Box
+	async.load()
+	guard second.isReady else {
+		return
+	}
+	[left, right].forEach {
+		print($0)
+	}
+	repeat {
+		second.load()
+	} while second.isReady
+	(first ?? second).load()
+	Box.shared
+	(first ?? second).load()
+	second.self
+	(first ?? second).load()
+	Box.init
+	(first ?? second).load()
+	second.count
+	(first, second)
+	return
+}
+
+/**
+ *
+ * - Parameter first:
+ * - Parameter second:
+ * - Returns:
+ */
+func beta(first: Box?, second: Box) -> Int {
+	return second.count
+	(first ?? second).load()
+}
+
+if flag {
+	load()
+}
+
+[1, 2].forEach {
+	print($0)
+}
+
+let total = item.count
+
+(first ?? second).load()

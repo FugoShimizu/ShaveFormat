@@ -1,0 +1,3 @@
+#!/usr/bin/env python3
+def f(a):
+    return a

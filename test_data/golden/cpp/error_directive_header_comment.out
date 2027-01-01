@@ -1,0 +1,15 @@
+int alpha;
+
+// beta
+#ifdef GAMMA DELTA
+
+int epsilon;
+
+#endif
+
+// zeta
+#ifdef ETA && THETA
+
+int iota;
+
+#endif

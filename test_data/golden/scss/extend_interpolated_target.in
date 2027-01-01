@@ -1,0 +1,3 @@
+$beta:3;
+.alpha{@extend .#{$beta}.gamma;@extend .#{$beta}:hover;@extend .#{$beta},.gamma;@extend #abc;@extend .gamma !OPTIONAL;@extend #eta-#{$beta} !optional}
+@if false{a{@extend a:b(c);@extend a:b:c;}}

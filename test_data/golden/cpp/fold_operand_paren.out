@@ -1,0 +1,99 @@
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Bare(T ...x) {
+	return (x + ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Sum(T ...x) {
+	return ((x + 1) + ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Negated(T ...x) {
+	return (0 + ... + -x);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Cast(T ...x) {
+	return ((int)x + ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Assign(T ...x) {
+	return ((x = 1), ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> auto Size(T ...x) {
+	return (sizeof(x) + ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> bool Least(T ...x) {
+	return (x >= ...);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> bool Most(T ...x) {
+	return (... >= x);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> bool Bounded(T ...x) {
+	return (0 >= ... >= x);
+}
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class ...T> bool Checked(T ...x) {
+	return ((x >= 1) && ...);
+}
+
+/**
+ * 畳込の結合を保つ
+ * @tparam T 要素の型
+ * @param A 要素
+ * @return 畳込の値
+ */
+template<class ...T> auto FoldShift(T ...A) {
+	return (1 << ... << A);
+}

@@ -1,0 +1,36 @@
+val x = first + call(
+	alpha,
+	beta \ gamma,
+	{
+		run()
+		stop()
+	}
+)
+
+fun caught() {
+	try {
+		run()
+	} catch(\ e: Failure) {
+		stop()
+	}
+}
+
+/**
+ *
+ */
+fun untyped() {
+	try {
+		run()
+	} catch(e:) {
+		e.stop()
+	}
+	return
+}
+
+/**
+ *
+ */
+fun<> generic() {
+	stop()
+	return
+}

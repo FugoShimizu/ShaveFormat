@@ -1,0 +1,21 @@
+<table>
+	<thead><tr><th>alpha
+	<tbody>
+		<tr><td>beta
+		<tr><td>gamma
+	<tfoot><tr><td>delta
+</table>
+<ul>
+	<li><p>epsilon
+	<li><p>zeta
+</ul>
+<dl>
+	<dt>eta
+	<dd><p>theta
+	<dt>iota
+	<dd>kappa
+</dl>
+<datalist><option>lambda<hr></datalist>
+<ul><li><dd>mu<li>nu</ul>
+<dl><dd><li>xi<dd>omicron</dl>
+<div><option>pi<p>rho<option>sigma</div>

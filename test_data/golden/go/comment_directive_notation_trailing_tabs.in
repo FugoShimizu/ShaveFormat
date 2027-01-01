@@ -1,0 +1,9 @@
+package p
+
+// f は呼ぶ
+func f() {
+	g()		//go:generate echo a. 次の文
+	g()		// 通常 a. 次の文
+	g()	//go:generate echo ./b/. 実行する. 次の文
+	return
+}

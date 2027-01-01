@@ -1,0 +1,8 @@
+@layer selector;
+@import url(alpha.css) supports(selector(:focus-visible));
+@import url(alpha.css) supports(selector(a :hover) and (not (selector(a[b]))));
+@import url(alpha.css) layer(beta) supports(selector(#abc)) screen;
+@IMPORT url(alpha.css) supports(SELECTOR(A::before));
+@container selector (a:b){a{b:c;}}
+@supports SELECTOR(a :hover,>:focus){a{b:c;}}
+a{b:if(supports(selector(a :hover)):c;else:d);e:selector(1,2);}

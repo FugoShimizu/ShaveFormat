@@ -1,0 +1,2 @@
+int alpha(void){ int  a, b }
+__attribute__((cold)) int beta(void){ return  1; }

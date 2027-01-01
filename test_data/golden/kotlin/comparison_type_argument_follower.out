@@ -1,0 +1,44 @@
+/**
+ *
+ */
+fun alpha() {
+	g((a < out(1)), c > d)
+	g((a < out(-b) + 2), c > d)
+	g(e[a < out(-b)], (c > d))
+	g(f((a < out(-b))), c > d)
+	g(!((a < out(-b))), c > d)
+	a < out(out(-b))
+	c
+	g((c > d))
+	return
+}
+
+/**
+ *
+ * @return
+ */
+fun beta(): Boolean {
+	if(c) out(-b)
+	if(d) return a < b
+	if(out(-b)) return a < b
+	for(e in f) if(c) {
+		return a < out(-b)
+	}
+	return d > e
+}
+
+/**
+ *
+ * @return
+ */
+fun gamma(): Boolean {
+	x = a < out(-b)
+	for(e in f) {
+		return d > e
+	}
+	while(c) {
+		if(d) g()
+		return d > e
+	}
+	return d
+}

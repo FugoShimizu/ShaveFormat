@@ -1,0 +1,22 @@
+/// Alpha
+func f(count: Int) {
+	a b
+}
+
+/**
+ * Summary
+ * - Parameter 🙋‍♂️2: Value
+ */
+func emojiSequenceSingle(🙋‍♂️2: Int) -> Void {}
+
+/**
+ * Summary
+ * - Parameters:
+ * - alpha: Value
+ * - PARAMETER `b:c`: Value
+ * - returns: Value
+ * - throws: Value
+ */
+func stopped(alpha: Int, `b:c`: Int) throws -> Int {
+	a b
+}

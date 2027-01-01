@@ -1,0 +1,3 @@
+alpha.each do |beta|
+	gamma = 1 +;
+end

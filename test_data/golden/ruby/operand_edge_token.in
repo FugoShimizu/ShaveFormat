@@ -1,0 +1,9 @@
+alpha(beta, :gamma => delta)
+puts({ "eta" => 1, :theta => 2 })
+alpha(beta, ::Iota.new => 1)
+alpha(beta, :"kappa lambda" => 1)
+mu = %w.nu. & xi
+mu = %i.nu. == xi
+mu = omicron ? %w.nu. : xi
+mu = %W.nu#{pi}. + xi
+mu = %q.nu. if xi

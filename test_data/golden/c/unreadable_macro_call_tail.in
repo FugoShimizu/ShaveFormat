@@ -1,0 +1,3 @@
+int  alpha(void){return 1;}
+BETA(alpha)
+int  gamma;

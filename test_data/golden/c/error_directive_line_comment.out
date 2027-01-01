@@ -1,0 +1,20 @@
+static int alpha[] = {
+	1,
+	#define BETA(a) f(a /* 甲 */ , 2) /* 乙 */ + 3 // 丙
+	2,
+	#undef /* 丁 */ GAMMA // 戊
+	3
+};
+
+static long delta[] = {
+	4,
+	#define (a) f(a /* 庚 */, 5)
+	6
+};
+
+#if ALPHA
+#elif
+#pragma omp /* 己 */ parallel
+"gamma"
+
+#endif

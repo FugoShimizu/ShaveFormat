@@ -1,0 +1,20 @@
+const alpha = /* one
+ * two */ beta as Gamma;
+const delta = /* one
+ * two */ beta satisfies Gamma;
+const epsilon = /* one
+ * two */ beta!;
+const mu = beta as /* one
+ * two */ Gamma;
+
+type Zeta = /* one
+ * two */ Eta[];
+type Theta = /* one
+ * two */ Eta["iota"];
+type Kappa = /* one
+ * two */ Eta extends Gamma ? Zeta : Theta;
+type Lambda = keyof /* one
+ * two */ Eta;
+
+declare function nu(xi: Eta): asserts xi /* one
+ * two */ is Gamma;

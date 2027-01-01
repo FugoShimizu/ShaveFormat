@@ -1,0 +1,18 @@
+/**
+ * alpha
+ * @param count beta
+ * @return gamma
+ */
+int alpha(int count) {
+#if BETA
+if(count) gamma(); else
+#else
+if(count) delta();else
+#endif
+count=2;
+#if BETA
+if(count) gamma();else
+#endif
+count=3;
+return count;
+}

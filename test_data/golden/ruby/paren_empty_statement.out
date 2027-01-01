@@ -1,0 +1,30 @@
+x = ()
+y = () + 1
+s = p(())
+t = ()
+z = [(), 1]
+u = a
+v = b
+w = (a; b)
+
+if ()
+	c
+	d
+end
+
+"#{x}" # k1
+
+`#{x; y}` # k2
+
+p(..b)
+a.b(..c)
+
+x = <<~E
+  t
+E
+
+#
+# @return
+def w
+	return yield(+1)
+end

@@ -1,0 +1,15 @@
+package p
+
+/* m <i
+ a  b j>k. */
+func G() {}
+
+/* m <i
+ a  b j>k. */
+type T int
+
+/*
+m <i
+a  b j>k.
+*/
+var V = 1

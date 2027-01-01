@@ -1,0 +1,30 @@
+/**
+ * @details
+ * Text d
+ * @brief Brief b
+ */
+void f() {}
+/**
+ * @param[in] s Source
+ */
+/**
+ *
+ * @param s
+ * \par Description:
+ */
+void g(int s) {}
+/**
+ * @param s Source
+ */
+/**
+ * Desc
+ * @param s
+ */
+void k(int s) {}
+/**
+ * @note Note n
+ */
+/**
+ * Desc
+ */
+void m() {}

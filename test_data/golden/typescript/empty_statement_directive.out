@@ -1,0 +1,15 @@
+namespace Alpha {
+	;
+	"use strict";
+	beta();
+}
+
+/**
+ *
+ */
+function gamma(): void {
+	;
+	"use strict";
+	beta();
+	return;
+}

@@ -1,0 +1,38 @@
+/**
+ * 値を１つ増やす
+ * @param value 元の値
+ * @return 増やした値
+ */
+int grow(int  value){return value+1;}
+int pick(int value)
+#if ALPHA
+{
+    return value;
+}
+#else
+{
+    return -value;
+}
+#endif
+/**
+ * 値を２つ増やす
+ * @param value 元の値
+ * @return 増やした値
+ */
+int climb(int  value){return value+2;}
+int keep(int value)
+#if ALPHA
+;
+#else
+;
+#endif
+int (*rows(void))[3]
+#if ALPHA
+{
+    return 0;
+}
+#else
+{
+    return 0;
+}
+#endif

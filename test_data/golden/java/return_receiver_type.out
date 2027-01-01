@@ -1,0 +1,34 @@
+class Alpha {
+	/**
+	 * 仮引数の型から解決する
+	 * @param runtime 実行環境
+	 */
+	void beta(Runtime runtime) {
+		runtime.exit(1);
+	}
+
+	/**
+	 * 変数の型から解決する
+	 */
+	void gamma() {
+		final Runtime runtime = Runtime.getRuntime();
+		runtime.halt(1);
+	}
+
+	/**
+	 * 完全修飾名の型から解決する
+	 * @param runtime 実行環境
+	 */
+	void delta(java.lang.Runtime runtime) {
+		runtime.halt(1);
+	}
+
+	/**
+	 * 同じ名前の別のメソッドを呼び出す
+	 * @param runtime 対象
+	 */
+	void epsilon(Box runtime) {
+		runtime.exit(1);
+		return;
+	}
+}

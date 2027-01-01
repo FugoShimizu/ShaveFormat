@@ -1,0 +1,5 @@
+<?php
+class Alpha {
+	#[Beta(static function() { static $p; static $q; return new class { public $r, $s; }; })]
+	public $a, $b;
+}

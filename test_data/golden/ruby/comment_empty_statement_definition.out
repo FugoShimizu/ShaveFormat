@@ -1,0 +1,13 @@
+#
+def f # k
+end
+
+#
+# @param a
+def f(a) end # k
+
+#
+def f # k
+end
+
+class A end # k

@@ -1,0 +1,17 @@
+# @param count
+def alpha(count)
+	a = (1 2)
+end
+
+#
+# @param count
+def beta(count)
+	a = (1 2)
+end
+
+# 甲です
+# 乙です
+# @param count 値
+def gamma(count)
+	a = (1 2)
+end

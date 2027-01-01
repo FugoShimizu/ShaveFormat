@@ -1,0 +1,56 @@
+/**
+ *
+ */
+func alpha() {
+	switch beta {
+		#if GAMMA
+	case 1:
+		delta()
+		#endif
+	/* epsilon */ }
+	return
+}
+
+/**
+ *
+ */
+func zeta() {
+	switch eta {
+	case 1:
+		theta()
+		#if IOTA
+	case 2:
+		kappa()
+		#else
+	case 3:
+		lambda()
+		#endif
+	/* mu */ }
+	return
+}
+
+/**
+ *
+ */
+func nu() {
+	/* sigma */ xi()
+	#if OMICRON
+	.pi()
+	#else
+	.rho()
+	#endif
+	return
+}
+
+/**
+ *
+ */
+func tau() {
+	/* omega */ upsilon()
+	#if PHI
+	#if CHI
+	.psi()
+	#endif
+	#endif
+	return
+}

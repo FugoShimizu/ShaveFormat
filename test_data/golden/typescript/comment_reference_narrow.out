@@ -1,0 +1,6 @@
+x = aaaaaaaa // 省略可能な参照
+?.bbbbbbbbb;
+
+y = aaaaaaaa
+.bbbbbbbbb // 連鎖の途中
+?.ccccccccc;

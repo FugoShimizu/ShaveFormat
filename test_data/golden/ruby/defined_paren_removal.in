@@ -1,0 +1,13 @@
+defined?(x)
+y = defined?(a)
+z = defined?((a rescue b)).nil?
+w = defined?(((a; b))) == "expression"
+o = defined?(((a; b)))
+n = defined?((a rescue b))
+m = [defined?(()), defined?((a if b))]
+v = defined?(if a then b end).nil?
+u = defined?((while a do b end)).nil?
+t = defined?(case a when 1 then b end).nil?
+s = defined? (if a then b end).nil?
+r = defined?(begin; a; end).nil?
+p defined?(a)

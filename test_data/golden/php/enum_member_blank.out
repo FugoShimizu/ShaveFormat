@@ -1,0 +1,25 @@
+<?php
+enum Suit: string implements HasLabel {
+	use Named;
+	use Counted;
+
+	const Wild = self::Spades;
+	const Low = self::Clubs;
+
+	case Clubs = "c";
+	case Spades = "s";
+
+	/**
+	 *
+	 */
+	public function label(): void {}
+	/**
+	 *
+	 */
+	public function rank(): void {}
+
+	// Last
+	case Hearts = "h";
+
+	const High = self::Hearts;
+}

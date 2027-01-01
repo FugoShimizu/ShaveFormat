@@ -1,0 +1,16 @@
+void f() {
+	alpha = (bravo < charlie) > delta;
+	alpha = (bravo < charlie) > (delta);
+	alpha = (bravo < charlie) > (delta + echo);
+	alpha = (bravo < charlie) > (delta, echo);
+	alpha = (bravo < charlie) > &&delta;
+	alpha = (bravo < charlie) > *delta;
+	alpha = (bravo < charlie) > -delta;
+	alpha = (bravo < charlie) > ::delta;
+	alpha = (bravo < charlie) > !delta;
+	alpha = (bravo < charlie) > ++delta;
+	alpha = (bravo < charlie) > (int)delta;
+	alpha = (bravo > charlie) > (delta);
+	int golf = 1;
+	alpha = (golf < charlie) > (delta);
+}

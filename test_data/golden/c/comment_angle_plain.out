@@ -1,0 +1,30 @@
+int a;
+// <b
+// x>y
+int b;
+// z <a
+// >w
+int c;
+// z <br
+// />w
+int d;
+// x<y の時
+// z>w の時
+int e;
+// a "<b x y>" c
+int f;
+// a "<b x y" c
+int g;
+// <b
+// x
+int a;
+int g; // x<y の時に返す
+// n<m なら真
+// 偽なら続ける
+int b;
+// i <j の時
+// 次へ
+int c;
+// a<b なら真
+// 偽
+int d;

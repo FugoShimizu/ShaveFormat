@@ -1,0 +1,13 @@
+module M
+	# shareable_constant_value: literal
+	A = [1, 2]
+
+	puts A if $DEBUG
+end
+
+module N
+	module Inner
+		# shareable_constant_value: literal
+		B = [3, 4]
+	end
+end

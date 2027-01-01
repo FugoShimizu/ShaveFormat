@@ -1,0 +1,33 @@
+/**
+ * 値を返す
+ * \attention 注意
+ * @tparam T 型
+ * @param a 先の値
+ * @param b 後の値
+ * @return 結果
+ * \retval 0 成功
+ * @throws E 失敗
+ * @deprecated 旧い
+ * \warning 警告
+ * @note 注記
+ * @since 1
+ * @version 2
+ */
+template<typename T> T f(T a, T b) {
+	return a;
+}
+
+/**
+ * 項目を保つ
+ * @tparam
+ * 別の型の続き
+ * @param count 引数の値
+ * @param[in]
+ * 方向の続き
+ * @param
+ * 値の続き
+ * @return 返す値
+ */
+template<typename T> T alpha(T count) {
+	return count;
+}

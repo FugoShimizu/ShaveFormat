@@ -1,0 +1,53 @@
+/**
+ * 点
+ */
+// 横
+// 縦
+data class P(val x: Int, val y: Int)
+/**
+ * 線
+ */
+// 始点
+// 終点
+class L(val a: Int, val b: Int)
+// 幅
+// 高さ
+data class Q(val w: Int, val h: Int)
+
+class R {
+	// 属性の値
+	@Mark(1) val marked: Int = 2
+}
+
+class BackingAnchors {
+	// 後の被演算子
+	val items: List<Int> field = first + second
+}
+
+class ClassDefaults(
+	// 後の被演算子
+	val firstAdditionalTotal: Int = firstAdditionalOperand + secondAdditionalOperand,
+	val secondAdditionalTotal: Int = thirdAdditionalOperand
+)
+
+// 実引数
+class Derived : Base(1) {
+	val total: Int = 1
+}
+
+/**
+ * 処理
+ * @param total
+ * @return
+ */
+fun run(total: Int = first + /* 後の被演算子 */ second): Int {
+	return total
+}
+
+/**
+ *
+ * @param [a] hello
+ */
+fun linked(a: Int) {}
+
+val following = 1

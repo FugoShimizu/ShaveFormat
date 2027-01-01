@@ -1,0 +1,51 @@
+/**
+ * 全分岐から終了する
+ * @param code 分岐値
+ */
+function all(code: number): void {
+	switch(code) {
+	case 0:
+		return;
+	default:
+		return;
+	}
+}
+
+/**
+ * 全分岐終端後の返戻を検査する
+ * @param code 分岐値
+ */
+function allTail(code: number): void {
+	switch(code) {
+	case 0:
+		return;
+	default:
+		return;
+	}
+	// 終了
+	return;
+}
+
+/**
+ * 既定節の無い分岐の後へ返戻を補わない
+ * @param code 分岐値
+ */
+function noDefault(code: number): void {
+	switch(code) {
+	case 0:
+		return;
+	}
+}
+
+/**
+ * 既定節の無い分岐の後の返戻を到達不能としない
+ * @param code 分岐値
+ */
+function noDefaultTail(code: number): void {
+	switch(code) {
+	case 0:
+		return;
+	}
+	// 終了
+	return;
+}

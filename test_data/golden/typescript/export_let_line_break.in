@@ -1,0 +1,19 @@
+let
+a!: B;
+let // c
+d!: E, f!: G;
+export // h
+default a;
+export
+as namespace J;
+export
+import K = require("m");
+export type { L }
+from "n" with {type:"json"};
+for(let as of b) use(as);
+class M { static declare n:A }
+class O { static [p:string]:A }
+const q = (r? // s
+: A) => r;
+export { t } from "u"
+with(q) q();

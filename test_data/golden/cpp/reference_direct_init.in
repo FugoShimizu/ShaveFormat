@@ -1,0 +1,5 @@
+void g(int b) { const Foo &p(b); }
+void h(int a, int b) { Foo *const p( a,b ); static const Foo &q(a /* 元の値 */); }
+class A{};
+void read(B*c){A&b(c->d);b.g();}
+int tail;

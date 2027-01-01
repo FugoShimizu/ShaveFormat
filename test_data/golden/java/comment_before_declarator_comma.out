@@ -1,0 +1,13 @@
+class Alpha {
+	/**
+	 *
+	 */
+	void beta() {
+		// delta
+		int gamma = 1, epsilon = 2;
+		++gamma;
+		++epsilon;
+		zeta(gamma, epsilon);
+		return;
+	}
+}

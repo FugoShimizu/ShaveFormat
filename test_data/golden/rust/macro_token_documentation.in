@@ -1,0 +1,39 @@
+bitflags! {
+    /// Flags
+    pub struct Kind: u32 { /// Alpha
+        const ALPHA = 1;
+        /** Beta */ const BETA = 2; }
+}
+
+macro_rules! item { ($(#[$meta:meta])+ $name:ident) => { $(#[$meta])+ pub struct $name; }; }
+macro_rules! documented { ($name:ident) => { //! Alpha
+pub struct $name; /** Beta
+     continued
+   */ pub struct Gamma; }; () => {}; }
+macro_rules! pattern { (/// Alpha
+$name:ident) => {}; }
+
+item!(/// Alpha
+/// Beta
+Gamma);
+item!(Alpha /// Beta
+);
+item![alpha, /** Beta */ beta, gamma];
+item! {
+    // 前の通常コメント
+    /// Alpha
+    struct Alpha; // 行末の通常コメント
+    //// 印を持たない行
+    struct /* 行内の通常コメント */ Beta;
+    /*! Gamma */
+}
+
+pub macro delta { ($name:ident) => { /// Alpha
+struct $name; } }
+macro epsilon($name:ident) { /** Alpha */ struct $name; }
+
+mod items {
+    item! { /// Alpha
+    struct Alpha; }
+    struct Beta;
+}

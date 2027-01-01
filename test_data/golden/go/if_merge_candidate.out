@@ -1,0 +1,49 @@
+package p
+
+// inspect 条件分岐の検査
+func inspect() {
+	if a {
+		f()
+	}
+	if b {
+		f()
+	}
+	if c {
+		f()
+	}
+	if a {
+		f()
+	} else if b {
+		f()
+	} else if c {
+		f()
+	}
+	if a {
+		if b {
+			f()
+		}
+	}
+	if a {
+		if b {
+			if c {
+				f()
+			}
+		}
+	}
+	// 終了
+	return
+}
+
+// choose 条件を調べる
+func choose() int {
+	if a {
+		f()
+	} else if x := 1; x > 0 {
+		g()
+	}
+	// 値の返戻
+	return 1
+}
+
+var d func() int
+var e func() (int, string)

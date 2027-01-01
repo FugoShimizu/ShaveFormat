@@ -1,0 +1,7 @@
+int alpha;
+
+int  add(int a int b) {
+	return a;
+};
+
+int beta;

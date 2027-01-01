@@ -1,0 +1,19 @@
+import typing
+import typing_extensions as te
+
+from typing import Annotated
+from typing import Annotated as A
+
+x: type(1 | 2)
+y: Annotated[int, 1 | 2]
+z: list[Alpha | Beta]
+u: Alpha | type(1 | 2)
+v: box.Alpha | None
+w: box.inner.Beta | box.Gamma | None
+t: Annotated[int, Alpha | Beta, re.I | re.M]
+s: typing.Annotated[Alpha | Beta, Gamma | Delta]
+r: te.Annotated[int, a|b]
+q: A[int, a|b]
+
+def alpha(count: box.Alpha | None = None) -> box.Alpha | None:
+	return count

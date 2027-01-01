@@ -1,0 +1,122 @@
+#pragma checksum "alpha\path.cs" "{00000000-0000-0000-0000-000000000000}" "00"
+
+internal ref partial struct Box {}
+
+unsafe class Alpha {
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 * <returns></returns>
+	 */
+	int Read(int* count) {
+		return *(int*)count;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <returns></returns>
+	 */
+	int ReadCall() {
+		return *Beta();
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="count"></param>
+	 */
+	void Write(int* count) {
+		*count++ = 1;
+		return;
+	}
+}
+
+class Gamma {
+	/**
+	 * <summary></summary>
+	 */
+	void G() {
+		W($"{a?[0]:N2} {a?.b?[c]:yyyy-MM-dd} {a ?? b?[0]:b-c}");
+		W($@"{a?[^1]:N2} {a is int?[]:b-c}");
+		W($"""{a?[0]?[1]:b-c}""");
+		W($$"""{{a?[0]!:b-c}}""");
+		W($"{a?[0]:b-c} {(a ? [0] : b):b-c} {(a ? [0] : b)}");
+		W($"{$"{a?[0]:b-c}"}");
+		W($"{a:b?[0]:c-d} {-a?[0]:b:c-d} {a::b.c-d}");
+		W($"{a?[0]:b is c or d or e or f or g or h or i or j or k or l or m} {a://b-c}");
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="o"></param>
+	 * <param name="a"></param>
+	 * <returns></returns>
+	 */
+	bool M(object o, int a) {
+		var x = o is (T)a;
+		var y = o is not (N.T)a.b or (T<U>)a(1);
+		var z = o is T{P: (T)a, Q: (_, (N.T)a)};
+		var u = o is (var m, var n) p && o is (T b) q;
+		var v = o is ((T)) p || o is ((N.T<U>)) _ || o is ((T<U>)) w || o is (1) q || o is T && u;
+		var w = o is (T b) c || o is ((_)) d || o is ((int)) e || o is ((T[])) f;
+		var s = o is int || o is not T[] || o is A::T or T<U>[] || o is {P: int};
+		var t = o is global::N.T g || o is A::N.T<U>[] h || o is ((A::N.T)) k;
+		switch(o) {
+		case (T)a:
+		case (N.T)a when x:
+		case T when a > 1:
+		case (T)b:
+		case (T)c or (int)c:
+		case int:
+		case T<U>[] and V:
+		case long when a > 2:
+		case global::N.T{P: 1} i:
+		case A::N.T<U> j when a > 3:
+			return u;
+		}
+		return o switch {
+			(T)a => true,
+			global::N.T k => t,
+			[(T)b, ..] => y,
+			N.T or T when a => x,
+			{P: (T)when(a)} => y,
+			_ => z
+		};
+	}
+}
+
+class E {
+	string first =
+	"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""a""" +  b  + """c""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""";
+
+	string second =
+	$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$"""a  {  b  }""";
+
+	int third = 1;
+}
+
+class F {
+	string first =
+	$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$"""a{b}""";
+
+	/**
+	 * <summary></summary>
+	 */
+	void Cast() {
+		z = (T)([1, 2]);
+		z = (a.T)([a]);
+		z = (T[])[1, 2];
+		return;
+	}
+}
+
+class Patterns {
+	/**
+	 * <summary></summary>
+	 * <param name="x"></param>
+	 * <returns></returns>
+	 */
+	bool Match(object x) => x is (int, int)[];
+
+	int next;
+}

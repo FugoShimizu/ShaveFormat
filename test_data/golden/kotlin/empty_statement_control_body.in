@@ -1,0 +1,30 @@
+fun alpha() {
+	for(a in b) { ; }
+	if(b) { ; } else { ; }
+	if(b) c() else { ; }
+	val d = if(b) { ; } else { c() }
+	e(d)
+}
+
+fun beta() {
+	if(b) c(); else;
+	d()
+	if(b) c(); else d(); e()
+	if(b) c()
+	; else if(d) e(); else; f()
+	if(b) { c() }; else { d() }
+	if(b); c()
+	while(b); c()
+	if(b) c(); // f
+	else d()
+	when(b) { 1 -> if(c) d(); else e()
+	2 -> c(); else if d -> e(); else -> f() }
+}
+
+fun gamma(a: IntRange) {
+	for(k in a) {}
+	for(k in a)
+
+	// 項目の処理
+	c(k)
+}

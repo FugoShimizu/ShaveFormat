@@ -1,0 +1,34 @@
+/**
+ *
+ * @return
+ */
+function alpha() {
+	return beta;
+}
+
+/**
+ * delta
+ * @param zeta
+ */
+/* gamma */ function epsilon(zeta) {}
+
+if(alpha) eta();
+
+/* gamma */ /* delta
+ */ eta();
+
+export default function() {}
+
+/* gamma */ /* delta
+ */ ++theta;
+++theta;
+/* gamma */ /* delta
+ */ eta();
+--theta;
+/* beta */ /* gamma */ /* delta
+ */ [eta].mu();
+
+let iota /* kappa
+ */ ;
+
+/lambda/.mu();

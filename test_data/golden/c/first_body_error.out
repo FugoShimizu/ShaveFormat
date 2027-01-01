@@ -1,0 +1,5 @@
+void alpha(int count) {
+	if(count) beta(1,, 2);
+	while(count) gamma(1,, 2);
+	delta();
+}

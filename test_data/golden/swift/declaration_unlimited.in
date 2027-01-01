@@ -1,0 +1,2 @@
+func f() { let a: (Int).Type = Int.self, b: (Int).Type = Int.self; print(a, b) }
+func g(c: @escaping () -> Void) { let d = [{ print(1); print(2) }, c]; print(d) }

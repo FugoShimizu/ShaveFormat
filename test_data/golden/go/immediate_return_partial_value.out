@@ -1,0 +1,29 @@
+package p
+
+// alpha は複数の結果の１つを返す
+func alpha() int {
+	var a, _ int = work()
+	// 値の返戻
+	return a
+}
+
+// beta は呼出の結果を其の儘返す
+func beta() int {
+	var a int = rest()
+	// 値の返戻
+	return a
+}
+
+// gamma は短縮宣言で受け取った複数の結果の１つを返す
+func gamma() int {
+	a, _ := work()
+	// 値の返戻
+	return a
+}
+
+// delta は短縮宣言で受け取った呼出の結果を其の儘返す
+func delta() int {
+	a := rest()
+	// 値の返戻
+	return a
+}

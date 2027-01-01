@@ -1,0 +1,20 @@
+func mergeTwo() {
+	let firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha")
+	let secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta")
+/* 甲 */ }
+
+func mergeThree() {
+	let firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha") // 乙
+	let secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta")
+	// 丙
+	let thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma")
+/* 丁 */ }
+
+func splitOne() {
+	let firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"), secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta")
+/* 戊 */ }
+
+func mergeShort() {
+	let a = 1
+	let b = 2
+/* 己 */ }

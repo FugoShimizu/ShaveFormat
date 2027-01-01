@@ -1,0 +1,47 @@
+void alpha(int a, int b) {
+	if (a) { if (b) gamma(); }
+#ifdef X
+	else gamma();
+#elif defined(Y)
+	else if (b) { gamma(); delta(); }
+	else delta();
+#else
+	else { delta(); }
+	gamma();
+#endif
+}
+int beta(int a, int b) {
+	int n=0;
+	if (a) n=1;
+#if defined(X)
+#ifdef Y
+	else if (b) n=2;
+#endif
+#endif
+	else { if (a) n=3; }
+	if (b) return n;
+#ifndef X
+	// note
+	else while (n) { gamma(); }
+#endif
+	return a;
+}
+void chain(int a, int b) {
+	if(a) { if(b) gamma(); }
+#ifdef X
+	else
+#endif
+	delta();
+	if(a)
+#ifdef X
+	if(b)
+#else
+	while(b)
+#endif
+	gamma();
+#ifdef X
+	else
+#endif
+	delta();
+	return;
+}

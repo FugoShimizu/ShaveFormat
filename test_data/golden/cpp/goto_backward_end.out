@@ -1,0 +1,99 @@
+void Observe(int Count);
+
+/**
+ * 前の終了へ戻る
+ * @param Count 件数
+ */
+void Rejoin(int Count) {
+	if(Count) goto Later;
+Done:
+	// 終了
+	return;
+Later:
+	goto Done;
+}
+
+/**
+ * 件数を返す処理へ戻る
+ * @param Count 件数
+ * @return 件数
+ */
+int Select(int Count) {
+	if(Count) goto Later;
+Done:
+	// 件数の返戻
+	return Count;
+Later:
+	goto Done;
+}
+
+/**
+ * ループの中から前の文へ戻る
+ * @param Count 件数
+ */
+void Repeat(int Count) {
+Again:
+	Observe(Count);
+	while(true) {
+		if(Count) goto Again;
+		Observe(Count);
+	}
+}
+
+/**
+ * ループの末尾から前の文へ戻る
+ * @param Count 件数
+ */
+void Retry(int Count) {
+Again:
+	Observe(Count);
+	do {
+		Observe(Count);
+		goto Again;
+	} while(Count);
+}
+
+/**
+ * 全ての枝から前の文へ戻る
+ * @param Count 件数
+ */
+void Choose(int Count) {
+Again:
+	Observe(Count);
+	switch(Count) {
+	case 1:
+		goto Again;
+	default:
+		Observe(Count);
+		goto Again;
+	}
+}
+
+/**
+ * ループの後のラベルへ出る
+ * @param Count 件数
+ */
+void Leave(int Count) {
+	while(true) {
+		if(Count) goto Later;
+		Observe(Count);
+	}
+Later:
+	Observe(Count);
+	return;
+}
+
+/**
+ * 到達しない終了を残す
+ * @param Count 件数
+ */
+void Trail(int Count) {
+	if(Count) goto Later;
+Done:
+	// 終了
+	return;
+Later:
+	goto Done;
+	// 終了
+	return;
+}

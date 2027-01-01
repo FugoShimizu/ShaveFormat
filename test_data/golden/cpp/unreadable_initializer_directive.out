@@ -1,0 +1,20 @@
+int gamma = 1;
+
+int alpha[] = {
+	#ifdef WIDGET
+	2,
+	#else
+	3,
+	#endif
+	4
+};
+
+int beta = 2;
+
+int delta[] = {
+	#ifdef WIDGET
+	f(2),
+	#endif
+};
+
+void zeta();

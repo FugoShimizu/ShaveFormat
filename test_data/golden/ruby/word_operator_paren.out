@@ -1,0 +1,119 @@
+not a and b
+b or not a
+a and (b or c)
+(a = b rescue c) and d
+
+(a = b rescue c) in Integer
+
+(a = b rescue c) => e
+
+x if not a
+x if a and b
+
+x = (not a)
+x = {(a = b rescue c) => 1}
+x = p 1 rescue z
+
+x += a rescue b
+
+x = (a rescue p 1)
+
+x = (a rescue b) and c
+
+x = (a rescue b rescue c)
+x = (p 1 rescue p 2)
+x = p 1 rescue p(2)
+x, y = (p 1 rescue b)
+
+x += (p 1 rescue p 2)
+
+(not a = b) rescue c
+not a rescue c
+p a = b rescue c rescue d
+x if (a += b) rescue c
+
+f { x = ((break 1) rescue a) }
+
+#
+# @return
+def f = a rescue b
+#
+# @return
+def g = (a rescue p 1)
+#
+# @return
+def i = (return 1) rescue a
+
+#
+# @return
+def h
+	x = (super 1 rescue p 2)
+	y = (yield 1 rescue p 2)
+	x = yield rescue y
+	y = (if a then return 1 else return 2 end rescue b)
+	y = a ? (return 1) : b rescue c
+	y = (
+		begin
+			return 1
+		rescue
+			return 2
+		ensure
+			b
+		end rescue a
+	)
+	return x + y
+end
+
+#
+# @return
+def j
+	y = (
+		begin
+			a
+		ensure
+			return 1
+		end rescue c
+	)
+	y = begin
+		return 1
+	rescue
+		a
+	end rescue c
+	y = (
+		begin
+			return 1
+		rescue
+			return 2
+		end rescue c
+	)
+	y = begin
+		return 1
+	rescue
+		a
+	else
+		b
+	end rescue c
+	y = begin
+		a
+	rescue
+		b
+	else
+		return 1
+	end rescue c
+	y = (
+		begin
+			return 1
+		rescue
+			a
+		else
+			return 2
+		end rescue c
+	)
+	return y + z
+end
+
+q(&a..b)
+q(*a || b, **c ? d : e)
+q(&(a and b))
+
+()::Foo

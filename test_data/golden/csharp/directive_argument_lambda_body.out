@@ -1,0 +1,16 @@
+class C {
+	/**
+	 * <summary></summary>
+	 */
+	void F() {
+		G(
+			this,
+			#line 30 "a.razor"
+			x => {
+				y();
+			}
+			#line default
+		);
+		return;
+	}
+}

@@ -1,0 +1,97 @@
+<?php
+/**
+ * 前の終了へ戻る
+ * @param $count 件数
+ */
+function rejoin(int $count): void {
+	if($count > 0) goto Later;
+Done:
+	// 終了
+	return;
+Later:
+	goto Done;
+}
+
+/**
+ * 件数を返す処理へ戻る
+ * @param $count 件数
+ * @return int 件数
+ */
+function select(int $count): int {
+	if($count > 0) goto Later;
+Done:
+	// 件数の返戻
+	return $count;
+Later:
+	goto Done;
+}
+
+/**
+ * ループの中から前の文へ戻る
+ * @param $count 件数
+ */
+function repeat(int $count): void {
+Again:
+	observe($count);
+	while(true) {
+		if($count > 0) goto Again;
+		observe($count);
+	}
+}
+
+/**
+ * ループの末尾から前の文へ戻る
+ * @param $count 件数
+ */
+function retry(int $count): void {
+Again:
+	observe($count);
+	do {
+		observe($count);
+		goto Again;
+	} while($count > 0);
+}
+
+/**
+ * 全ての枝から前の文へ戻る
+ * @param $count 件数
+ */
+function choose(int $count): void {
+Again:
+	observe($count);
+	switch($count) {
+	case 1:
+		goto Again;
+	default:
+		observe($count);
+		goto Again;
+	}
+}
+
+/**
+ * ループの後のラベルへ出る
+ * @param $count 件数
+ */
+function leave(int $count): void {
+	while(true) {
+		if($count > 0) goto Later;
+		observe($count);
+	}
+Later:
+	observe($count);
+}
+
+/**
+ * 到達しない終了を残す
+ * @param $count 件数
+ */
+function trail(int $count): void {
+	if($count > 0) goto Later;
+Done:
+	// 終了
+	return;
+Later:
+	goto Done;
+	// 終了
+	return;
+}

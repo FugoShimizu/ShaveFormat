@@ -1,0 +1,21 @@
+int mead(int pear,
+// good
+int wine
+// @code wqa
+) { return pear; }
+
+/** Doc. */
+int kvass(int pear,
+// @code wqa
+int wine) { return pear; }
+
+int ale(int pear,
+// @code wqa
+int wine
+// @endcode
+) { return pear; }
+
+template<class Tin,
+// @code wqa
+class Urn>
+int holt(int wine) { return wine; }

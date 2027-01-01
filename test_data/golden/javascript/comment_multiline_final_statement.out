@@ -1,0 +1,25 @@
+/**
+ *
+ */
+function alpha() {
+	beta() /* gamma
+	 * delta */ ;
+	return;
+}
+
+class Epsilon {
+	zeta = 1 /* eta
+	 * theta */ ;
+}
+
+while(alpha) {
+	beta();
+	break /* iota
+	 * kappa */ ;
+}
+
+while(alpha) {
+	beta();
+	break /* lambda
+	 * mu */ ;
+}

@@ -1,0 +1,27 @@
+if(alpha) {
+	/*
+	 * beta
+	 */ gamma();
+	delta();
+}
+
+/*
+ * epsilon
+ */ zeta();
+
+switch(alpha) {
+case 1:
+	/*
+	 * beta
+	 */ gamma();
+	break;
+default:
+	delta();
+}
+
+class Alpha {
+	/*
+	 * beta
+	 */ gamma = 1;
+	delta = 2;
+}

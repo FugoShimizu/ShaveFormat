@@ -1,0 +1,10 @@
+mod alpha {
+	/* gamma */ beta! {}
+}
+
+mod delta {
+	/**
+	 *
+	 */
+	/* zeta */ fn epsilon() {}
+}

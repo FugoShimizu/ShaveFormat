@@ -1,0 +1,10 @@
+package p
+
+import (
+	"os"
+	. // 名前の導入
+	"strings"
+)
+
+var x aaaaaaaa. // 型
+	Bbbbbbbbb

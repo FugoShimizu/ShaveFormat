@@ -1,0 +1,1 @@
+static ALPHA: f64 = -2. * BETA;

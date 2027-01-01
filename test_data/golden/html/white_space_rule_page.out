@@ -1,0 +1,28 @@
+<html>
+	<head>
+		<style>
+			.x:hover > .a, #b::before {
+				white-space: pre-wrap;
+			}
+
+			@media print {
+				main pre.c {
+					white-space: pre;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<p>d</p>
+		<div class="e a">
+<b>f</b>  <i>g</i>
+<script>
+	h();
+</script>
+</div>
+		<div>
+			<p>i</p>
+			<p id="b">j  <b>k</b></p>
+		</div>
+	</body>
+</html>

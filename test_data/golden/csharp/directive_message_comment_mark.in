@@ -1,0 +1,24 @@
+#region // One two. Three.
+class Alpha {}
+#endregion // One two. Three.
+
+#region /* Four. */ five
+class Beta {}
+#endregion /* Four. */ five
+
+#region
+class Gamma {}
+#endregion
+
+#warning // Six. Seven.
+#warning
+#warning eight // Nine. Ten.
+class Delta {}
+
+#error /* Eleven. */ twelve
+#error
+class Epsilon {}
+
+#region zeta  
+class Eta {}
+#endregion	

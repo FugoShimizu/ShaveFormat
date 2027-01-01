@@ -1,0 +1,94 @@
+class C {
+	/** 和 */
+	int f(
+		// 前
+		// a */ b
+		// 後
+		int a
+	) {
+		return a;
+	}
+
+	int g(
+		// 前
+		// a */ b
+		int a
+	) {
+		return a;
+	}
+}
+
+class Between {
+	/** First. */
+	// Middle.
+	/** Last. */
+	int f(int x) { return x; }
+}
+
+class HeaderBetween {
+	/** First */
+	// middle
+	@Deprecated
+	/** Second */
+	public int alpha(int x) { return x; }
+}
+
+class PlainBeforeHeader {
+	// 注記
+	@Deprecated
+	/** 説明 */
+	public int alpha(int x) { return x; }
+}
+
+class MixedForms {
+	/// 概要
+	@Deprecated
+	/** 説明 */
+	int first(int x) { return x; }
+
+	/// 概要
+	// 注記
+	@Deprecated
+	// 補足
+	/** 説明 */
+	int second(int x) { return x; }
+
+	/** 説明 */
+	/// 概要
+	// a */ b
+	int third(int x) { return x; }
+
+	/** 説明 */
+	// 注記
+	/// 概要
+	// 補足
+	int fourth(int x) { return x; }
+
+	/** 説明 */
+	@Deprecated
+	/** 詳細 */
+	/// 概要
+	int fifth(int x) { return x; }
+}
+
+class HeaderTarget {
+	@Deprecated
+	// 節
+	// a */ b
+	/** 説明 */
+	public int alpha(int x) { return x; }
+}
+
+interface BeforeEnd {
+	void alpha()
+	// 前
+	;
+
+	void beta()
+	/** 説明 */
+	; // 後
+
+	int gamma();
+	// 次
+	int delta();
+}

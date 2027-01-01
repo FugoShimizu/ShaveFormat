@@ -1,0 +1,4 @@
+// CHECK-LABEL: @pick(
+int pick(int a) {
+	return a;
+}

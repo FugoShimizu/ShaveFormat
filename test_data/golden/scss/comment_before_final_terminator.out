@@ -1,0 +1,13 @@
+a {
+	b: c;
+	&:hover {
+		// beta
+		d: e;
+	}
+	// gamma
+	@include i;
+}
+
+f {
+	g: h;
+}

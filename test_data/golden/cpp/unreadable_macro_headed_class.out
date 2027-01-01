@@ -1,0 +1,16 @@
+#if ALPHA
+
+int beta;
+
+GAMMA_BEGIN
+template <typename Delta>
+class Epsilon {
+    Epsilon& operator=(Epsilon&& zeta) {
+    }
+    void  Eta() {}
+    void  Theta() {}
+};
+
+int iota;
+
+#endif

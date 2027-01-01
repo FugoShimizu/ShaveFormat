@@ -1,0 +1,12 @@
+<style>
+	@-webkit-keyframes a {
+		from {
+			white-space: pre;
+		}
+		to {
+			color: red;
+		}
+	}
+</style>
+<div> <p>a</p>
+  <b>b</b></div>

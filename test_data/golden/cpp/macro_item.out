@@ -1,0 +1,198 @@
+class Model : public Base {
+	ALPHA
+	BETA(int count READ total)
+	BETA(Name text READ label)
+
+public:
+
+	int count;
+};
+
+class Other {
+	int count;
+
+	GAMMA(Other)
+};
+
+class Panel {
+public slots:
+
+	void first();
+
+signals:
+
+	void second();
+
+private hooks:
+
+	int total;
+};
+
+struct Width {
+	int first;
+	Kind: 3;
+};
+
+/**
+ * 鍵を外す
+ */
+void Run() {
+	g(1);
+	UNLOCK(total)
+}
+
+/**
+ * 鍵を掛けて選ぶ
+ */
+void Choose() {
+	LOCK(total)
+	if(count) g(1);
+}
+
+class Frame {
+	ALPHA
+
+public:
+
+	Frame();
+};
+
+class Label {
+	ALPHA
+
+protected:
+
+	int size;
+};
+
+/**
+ * 並びを巡る
+ */
+void Visit() {
+	g(1);
+	EACH(count, &list) {
+		g(count);
+	}
+	LOCK(total)
+	EACH(count, 1) {
+		g(1);
+		if(count) break;
+	}
+	g(2);
+}
+
+/**
+ * 数を使わない
+ * @param count 数
+ */
+void Skip(int count) {
+	UNUSED(count)
+}
+
+class Pair {
+	/**
+	 * 数を使わない
+	 * @param count 数
+	 */
+	void skip(int count) override {
+		UNUSED(count)
+	}
+};
+
+/**
+ * 数を巡る
+ */
+void Count() {
+	int size = 2;
+	EACH(size, size * total) {
+		g(size);
+	}
+	EACH(Kind kind, size) {
+		g(kind);
+	}
+	EACH(const Kind *kind, size[1]) {
+		g(kind);
+	}
+}
+
+/**
+ * 次の行の宣言と分ける
+ * @param count 数
+ */
+void Part(int count) {
+	GUARD
+	int total = count;
+	GUARD
+	Kind first = count, second;
+	GUARD
+	Kind *third = &first;
+	GUARD
+	static const int fourth = 1;
+	GUARD int fifth = 2;
+}
+
+SIGMA(char);
+SIGMA(size_t);
+SIGMA(uint64_t);
+TAU(const char)
+TAU(char)
+
+#undef TAU
+
+/**
+ *
+ */
+void MacroCalls() {
+	printk(KERN_ERR PFX "x" SUFFIX, size);
+	printk(KERN_ERR PFX L"wide", size);
+	if(size) emit p->g(1);
+	while(size) emit obj.g(1);
+	EACH(Kind kind, 3) {
+		g(kind);
+	}
+	EACH(Kind kind, other) g(kind);
+	foreach(int x, list) g(x);
+	// 次の処理
+	next();
+}
+
+TEST(A, B) {
+	EXPECT_EQ(f(), 2);
+};
+
+ALIGN(T, m_) {};
+
+DECLARE_INTERFACE_(A, B) {
+	STDMETHOD(f)(THIS) PURE;
+};
+
+int following;
+
+#include "panel.h"
+
+class Slider : public Base {
+	ALPHA
+	BETA(int count READ total)
+	BETA(int size READ width)
+
+public:
+
+	int value;
+};
+
+class Knob : public Base {
+	int count;
+
+	GAMMA(Knob)
+	DELTA(Knob)
+};
+
+int finish;
+
+#define MAKE_TYPE(Name) class Name
+
+MAKE_TYPE(Record) {
+	int field;
+};
+
+/* end */ long last;

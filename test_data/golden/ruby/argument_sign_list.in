@@ -1,0 +1,25 @@
+puts +alpha, beta
+x   = 1
+puts +2, 3 # 説明
+A::Foo.bar +alpha, *beta, k: 1 do |v|
+  v
+end
+puts +alpha * beta, 3 if gamma
+puts +alpha ? beta : gamma, 3
+!puts +alpha, 3
+!puts +alpha
+
+def foo(*a) = a
+x = foo +1, 2
+p x
+x = foo +1
+p(foo (+1))
+foo = 10
+p(foo (-2))
+y = - 2.abs
+z = -(2).abs
+v = (bar) -1
+w = foo +1 ? 2 : 3
+u = foo +1..5
+z1=quux +1
+z2=quuz -2

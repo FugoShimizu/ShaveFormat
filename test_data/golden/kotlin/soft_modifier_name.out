@@ -1,0 +1,102 @@
+enum class Plain {inline}
+enum class Listed {inner, open, sealed}
+// 後の列挙子
+enum class Commented {data, value}
+
+enum class WithBody {
+	data;
+
+	val size = 1
+}
+
+/**
+ * 修飾語と同じ綴りの値を分岐の本体に置く
+ * @param data 真の値
+ * @param open 偽の値
+ */
+fun choose(data: Int, open: Int) {
+	if(data > 1) data
+	else open
+	val chosen: Int = data
+	while(data > chosen) data
+	class Local
+	print(chosen + data)
+	data class Record(val x: Int)
+	return
+}
+
+/**
+ * 修飾語と同じ綴りの値だけの文を後の宣言と分ける
+ * @param data 前の値
+ * @param open 後の値
+ */
+fun separate(data: Int, open: Int) {
+	data;
+	val size = 1
+	open;
+	class First
+	data open data;
+	object Second {}
+	@Checked open;
+	typealias Third = Int
+	data;
+	(val left, val right) = pair
+	data.inc()
+	val next = 2
+	`data`
+	val last = 3
+	data
+	print(size + next + last)
+	return
+}
+
+/**
+ * アノテーションの付いた修飾語の値だけの文を後の宣言と分ける
+ * @param data 前の値
+ * @param open 後の値
+ */
+fun mark(data: Int, open: Int) {
+	data open @Checked data;
+	val size = 1
+	data(open)
+	val next = 2
+	print(size + next)
+	return
+}
+
+/**
+ * ラベルの直後の修飾語と同じ綴りの値を後の宣言と分ける
+ * @param data 前の値
+ * @param open 後の値
+ */
+fun tag(data: Int, open: Int) {
+	alpha@ data
+	val size = 1
+	beta@ open
+	class First
+	@Checked gamma@ data
+	val next = 2
+	delta@ @Checked val last = 3
+	print(size + next + last)
+	return
+}
+
+/**
+ * 括弧で囲んだ修飾語と同じ綴りの値を後の宣言と分ける
+ * @param data 前の値
+ */
+fun wrap(data: Int) {
+	data;
+	class First
+	print(data)
+	return
+}
+
+/**
+ * アノテーションを挟む修飾語の並び
+ */
+class Holder {
+	enum @Checked class Second {ALPHA}
+
+	companion @Checked private object Third {}
+}

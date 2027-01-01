@@ -1,0 +1,9 @@
+alpha* __thiscall beta(alpha*, const char**);
+#define GAMMA \
+    if (delta & 2) \
+    { \
+    } \
+    epsilon(); \
+    if (delta & 1) zeta();
+
+int eta;

@@ -1,0 +1,10 @@
+switch alpha {
+case 1:
+	beta(); /* gamma */ ; case 2:
+	delta(1)
+default:
+	epsilon(); ; }
+
+func zeta() {
+	eta();; theta(2)
+}

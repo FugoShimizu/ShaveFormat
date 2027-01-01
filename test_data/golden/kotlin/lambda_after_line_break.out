@@ -1,0 +1,107 @@
+/**
+ *
+ * @param flag
+ * @return
+ */
+fun alpha(flag: Boolean): () -> Unit = run {
+	if(flag) beta();
+	{
+		beta()
+	}
+}
+
+/**
+ *
+ * @param flag
+ * @param items
+ */
+fun gamma(flag: Boolean, items: List<Int>) {
+	if(flag) beta()
+	else delta();
+	{
+		beta()
+	}
+	while(flag) beta();
+	{
+		beta()
+	}
+	for(item in items) {
+		beta()
+		delta()
+	};
+	// count
+	{
+		beta()
+	}
+	do beta()
+	while(flag);
+	{
+		beta()
+	}
+	when(flag) {
+		true -> beta()
+		else -> delta()
+	};
+	{
+		beta()
+	}
+	try {
+		beta()
+	} finally {
+		delta()
+	};
+	{
+		beta()
+	}
+	val box = object : Box {};
+	{
+		beta()
+	}
+	val action = fun() {
+		beta()
+	};
+	{
+		beta()
+	};
+	{
+		delta()
+	}
+	items[0];
+	{
+		beta()
+	}
+	return
+}
+
+/**
+ *
+ * @param flag
+ */
+fun epsilon(flag: Boolean) {
+	beta {
+		delta()
+	}
+	beta {
+		delta()
+	} {
+		beta()
+	}
+	if(flag) {
+		beta {
+			delta()
+		}
+	}
+	val box = object {
+		val count = 1
+	}
+	val action = fun() {
+		beta()
+	}
+	return
+}
+
+val zeta = @X {
+	it + 1
+}
+
+val eta = 1

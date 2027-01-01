@@ -1,0 +1,7 @@
+
+  
+head <
+<?php echo 2; ?>a <
+<?php echo 3; ?>b <
+<?php
+echo  1;

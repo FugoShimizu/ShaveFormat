@@ -1,0 +1,5 @@
+@function --alpha(--beta <length>,--gamma:1px) returns <length>{result:calc(var(--beta)*2)}
+@function --alpha(--beta type(<length> | <percentage>),--gamma <color>#:red,blue){result:1}
+@function --alpha(--beta){result:1}
+@function --alpha() returns type(*){result:1}
+@FUNCTION --alpha() RETURNS type(<length> | <percentage>){result:1}

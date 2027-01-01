@@ -1,0 +1,22 @@
+<?php
+alpha();
+
+// epsilon
+$first = <<<ALPHA
+beta {$gamma->delta($zeta)} eta
+ALPHA;
+
+$second = <<<ALPHA
+beta {$gamma->delta($zeta)} eta {$theta}
+ALPHA; // epsilon // iota
+
+// epsilon
+$third = <<<ALPHA
+beta {$gamma->delta($zeta) /* iota */ } eta
+ALPHA;
+
+$fourth = <<<ALPHA
+beta
+gamma {$beta
+	->gamma($delta) /* c */ } epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon phi chi psi omega
+ALPHA;

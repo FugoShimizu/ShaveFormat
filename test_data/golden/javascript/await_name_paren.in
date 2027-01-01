@@ -1,0 +1,12 @@
+(await)[0];
+(await)
+(1);
+(await)`alpha`;
+(await) + 1;
+(await)
+- 1;
+(await) * 2;
+(await).alpha;
+(await)
+in beta;
+function gamma() { (await)[0]; }

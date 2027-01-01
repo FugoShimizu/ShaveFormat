@@ -1,0 +1,44 @@
+/**
+ * 条件分岐の検査
+ */
+void Inspect(void) {
+	if(A) if(B) Consume();
+	if(A) if(B) if(C) Consume();
+	if(A) Consume();
+	if(B) Consume();
+	if(C) Consume();
+	if(A) Consume();
+	else if(B) Consume();
+	else if(C) Consume();
+	// 終了
+	return;
+}
+
+/**
+ * トークンの境界の照合
+ */
+void TokenBoundaries() {
+	if(A) Z = X++ + Y;
+	if(B) Z = X + ++Y;
+	if(A) Z = X-- - Y;
+	else if(B) Z = X - --Y;
+	if(A) {
+		Z = X++ + Y;
+		Touch();
+	}
+	if(B) {
+		Z = X + ++Y;
+		Touch();
+	}
+	if(A) {
+		Z = X-- - Y;
+		Touch();
+	} else if(B) {
+		Z = X - --Y;
+		Touch();
+	}
+	if(A) Z = X + Y;
+	else if(B) Z = X + Y;
+	// 終了
+	return;
+}

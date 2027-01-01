@@ -1,0 +1,22 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="item"></param>
+	 * <param name="first"></param>
+	 * <param name="last"></param>
+	 * <returns></returns>
+	 */
+	int Alpha(object item, bool first, bool last) {
+		switch(item) {
+		case 1 when first && item is Box ? last : first:
+			return 1;
+		case 2 when item is Box.Pack ? first && last : first:
+			return 2;
+		case 3 when item is List<int> ? first.Equals(last) : last:
+			return 3;
+		case 4 when item is Box?[] ? first : last:
+			return 4;
+		}
+		return 0;
+	}
+}

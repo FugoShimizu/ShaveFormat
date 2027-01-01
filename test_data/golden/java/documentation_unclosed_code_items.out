@@ -1,0 +1,14 @@
+class A {
+	/**
+	 * a
+	 * @param x
+	 * @return
+	 * @throws E e
+	 * <p>
+	 * <pre>
+	 * b
+	 */
+	int f(int x) {
+		return x;
+	}
+}

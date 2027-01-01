@@ -1,0 +1,12 @@
+type Alpha = Vec<u8 /* gamma */>;
+type Delta = Vec</* epsilon */ u8>;
+type Zeta = Map< /* eta */ u8, u8 /* theta */ >;
+const IOTA: bool = 1</* lambda */2;
+const NU: bool = 1/* xi */>2;
+type Item=raw;
+type Items=Vec<raw>;
+type Borrowed<'a>=&'a raw;
+type Next=u8;
+type B=F<{1},/*x*/>;
+type C=F<{1}/*x*/>;
+type D=u8;

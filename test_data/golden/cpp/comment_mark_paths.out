@@ -1,0 +1,20 @@
+// Call f(x), g(a, b), then h()
+// Next one
+// Use f(x), then
+// 赤，青，緑の順
+// red, green, blue
+// 日本語と English の混在
+// 値は 12 個
+// 関数 (x) を呼ぶ
+// 「括弧」の中
+// Index xs[0] を読む
+// Code `x` を使う
+// Path docs/spec.md を参照
+// Size 10 px と 50% と 3.5 MB
+// It's the user's choice
+// Next
+// 1. First item
+// Then more
+// 第３章概要
+// URL https: //example.com/a?b=1 here
+int Value;

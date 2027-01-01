@@ -1,0 +1,8 @@
+/* a */ while(alpha) {
+/* b */ 	eta();
+/* c */ 	if(beta) {
+/* d */ 		gamma();
+/* e */ 		delta();
+/* f */ 	}
+/* g */ }
+/* h */ zeta();

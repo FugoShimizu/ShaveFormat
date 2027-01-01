@@ -1,0 +1,11 @@
+class Epsilon { static // zeta
+eta: number = 1 /* theta */ }
+
+async function iota(): Promise<void> { await // kappa
+lambda /* mu */ }
+
+function nu(): void { let // xi
+omicron: number = 1; /* pi */ rho(omicron) }
+
+{ new // sigma
+Tau(1) /* upsilon */ }

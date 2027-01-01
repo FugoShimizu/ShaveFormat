@@ -1,0 +1,43 @@
+let alpha = (beta /* one
+two */)(gamma)
+let delta = (beta /* one
+two */)[0]
+let epsilon = (beta /* one
+two */) + gamma
+
+/**
+ * zeta
+ * - Returns: eta
+ */
+func zeta() -> Int {
+	return (/* one
+two */ eta)
+}
+
+/**
+ * theta
+ * - Returns: iota
+ */
+func theta() -> Int {
+	return (iota() + kappa/* one
+two */)
+}
+
+/**
+ * lambda
+ * - Returns: iota
+ */
+func lambda() -> Int {
+	return (iota() + kappa/* one *//* two
+three *//* four */)
+}
+
+/**
+ * mu
+ * - Returns: nu
+ */
+func mu() -> Int {
+	return (nu + kappa/* one
+two *//* three
+four */)
+}

@@ -1,0 +1,39 @@
+/**
+ * 連鎖の見出を保つ
+ */
+void f() {
+	for(int i = 0; i < n; ++i) while(b) {
+		act(first_argument, second_argument);
+	}
+	return;
+}
+
+/**
+ * 範囲の見出を保つ
+ */
+void g() {
+	for(const Item &x : items) while(b) {
+		act(first_argument, second_argument);
+	}
+	return;
+}
+
+/**
+ * 三段の見出を保つ
+ */
+void h() {
+	while(a) while(b) if(c) {
+		act(first_argument_value, second_argument_value);
+	}
+	return;
+}
+
+/**
+ * 呼出を含む見出を保つ
+ */
+void j() {
+	while(g(first_condition, second_condition)) if(c) {
+		act(first_argument, second_argument);
+	}
+	return;
+}

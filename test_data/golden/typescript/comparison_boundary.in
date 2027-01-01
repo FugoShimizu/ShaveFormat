@@ -1,0 +1,17 @@
+/**
+ * 指数と境界の検査関数
+ */
+function inspectExponents(): void {
+	x += 1E0_1;
+	x -= 1E+0_1;
+	x += 1E-0_1;
+	consume(x >= b + 1E0_1);
+	consume(x <= b - 1E-0_1);
+	consume(b + 1E+0_1 <= x);
+	consume(b - 1E0_1 >= x);
+	x += 1E0_0;
+	consume(x >= b + 1E0_0);
+	consume(x == 0E1_0);
+	// 終了
+	return;
+}

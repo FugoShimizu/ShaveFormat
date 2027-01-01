@@ -1,0 +1,3 @@
+class Box {
+	/** abc */ int alpha(int count) { return count; }
+}

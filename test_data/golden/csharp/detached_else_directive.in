@@ -1,0 +1,22 @@
+if(a) b();
+#if X
+else
+#if Y
+c();
+#endif
+#endif
+
+if(d) e();
+#if X
+else
+#pragma warning disable 1
+f();
+#endif
+
+if(g) h();
+#if X
+else
+#region R
+i();
+#endregion
+#endif

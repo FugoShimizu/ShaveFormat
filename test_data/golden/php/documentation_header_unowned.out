@@ -1,0 +1,27 @@
+<?php
+// a {@link b
+/**
+ *
+ * @param $pear
+ * @return
+ */
+function wine($pear) {
+	return $pear;
+}
+
+// a {@link b
+/**
+ *
+ * @param $pear
+ * @return
+ */
+function mead($pear) {
+	return $pear;
+}
+
+class Cask {
+	/**
+	 * Gild
+	 */
+	public $gild = 1;
+}

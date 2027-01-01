@@ -1,0 +1,19 @@
+/**
+ *
+ */
+void alpha() {
+	// gamma
+	int beta = 1, delta = 2;
+	epsilon(beta, delta);
+	return;
+}
+
+/**
+ *
+ */
+void zeta() {
+	// iota
+	int *eta, theta[2], kappa = 4;
+	epsilon(eta, theta, kappa);
+	return;
+}

@@ -1,0 +1,104 @@
+package p
+
+import ("log"; "testing")
+
+// Box は同じ名前のメソッドを持つ型
+type Box struct {}
+
+// alpha は条件付で代入した仮引数のメソッドを呼び出す
+// @param logger 記録器
+func alpha(logger *log.Logger) {
+	if logger == nil {
+		logger = log.Default()
+	}
+	logger.Println("x")
+	return
+}
+
+// beta は条件付で代入した変数のメソッドを呼び出す
+func beta() {
+	box := work()
+	if ready() {
+		box = rest()
+	}
+	box.Run()
+	return
+}
+
+// gamma は受信で代入した変数のメソッドを呼び出す
+// @param source 送信元
+func gamma(source chan *Box) {
+	var box *Box
+	select {
+	case box = <-source:
+	case <-done:
+	}
+	box.Run()
+	return
+}
+
+// delta は繰返で代入した変数のメソッドを呼び出す
+// @param boxes 対象の並び
+func delta(boxes map[*Box]int) {
+	var box *Box
+	for box = range boxes {
+		work()
+	}
+	box.Run()
+	return
+}
+
+// epsilon は条件付で代入した変数のフィールドのメソッドを呼び出す
+// @param owner 所有者
+func epsilon(owner *Owner) {
+	if owner == nil {
+		owner = work()
+	}
+	owner.logger.Println("x")
+	return
+}
+
+// zeta は代入した後も宣言の型から解決する
+// @param t 試験
+func zeta(t *testing.T) {
+	t = wrap(t)
+	t.Fatal("x")
+}
+
+// eta は条件付で代入した後も宣言の型から解決する
+// @param logger 記録器
+func eta(logger *log.Logger) {
+	if logger == nil {
+		logger = log.Default()
+	}
+	logger.Fatal("x")
+}
+
+// theta は同じ名前の別のメソッドを呼び出す
+// @param box 対象
+func theta(box *Box) {
+	if box == nil {
+		box = work()
+	}
+	box.Fatal("x")
+	return
+}
+
+// iota は条件付で代入した関数を呼び出す
+// @param stop 呼び出す関数
+func iota(stop func()) {
+	if stop == nil {
+		stop = work()
+	}
+	stop()
+}
+
+// kappa は条件付で代入した変数の代入済の関数を呼び出す
+// @param owner 所有者
+func kappa(owner *Owner) {
+	owner.stop = panic
+	if ready() {
+		owner = work()
+	}
+	owner.stop("x")
+}

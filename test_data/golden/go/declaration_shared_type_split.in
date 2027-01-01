@@ -1,0 +1,38 @@
+package p
+
+// 最上位の宣言
+var i, j, k struct { x, y int }
+
+// Box は入れ子の型を持つ
+type Box struct {
+	first, second struct { left, right struct { p, q int } `a:"b"` } `c:"d"`
+	single []*struct { m, n int }
+}
+
+// merge は同じ型の宣言を纏める
+func merge() {
+	var i struct { x, y int }
+	var j struct { x, y int }
+	use(i, j)
+}
+
+// mergeComment は除く宣言の型の中のコメントを，残す宣言の対応する行へ移す
+func mergeComment() {
+	var i struct { x, y int }
+	var j struct {
+		x, // 甲
+		y int // 乙
+	}
+	use(i, j)
+}
+
+// mergeListed は名前の並べ方だけが違う同じ型の宣言を，１つの宣言に統合する
+func mergeListed() {
+	var k struct { x, y int }
+	var l struct {
+		x int
+		y int // 甲
+	}
+	var m struct { x, y int }
+	use(k, l, m)
+}

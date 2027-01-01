@@ -1,0 +1,24 @@
+/**
+ * <summary></summary>
+ */
+void Alpha() {}
+/**
+ * <summary></summary>
+ */
+void Beta() {}
+
+class T {
+	/**
+	 * <summary></summary>
+	 */
+	void G() {}
+	/**
+	 * <summary></summary>
+	 */
+	void H() {}
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 */
+	void I(int a) {}
+}

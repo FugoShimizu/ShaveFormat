@@ -1,0 +1,10 @@
+import a from "m" with {type: "json"};
+
+export {b} from "n";
+export {c, d as e} from "o"; // k
+export {f} from "p" with {type: "json"};
+export * from "q" with {type: "json"};
+export * as g from "r" with {type: "json"};
+export {h} from "s";
+
+with(i) j();

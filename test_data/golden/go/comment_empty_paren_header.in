@@ -1,0 +1,9 @@
+package a
+
+func f() {
+	a()
+	go func(// c
+	) { b() }()
+	defer g(// d
+	)
+}

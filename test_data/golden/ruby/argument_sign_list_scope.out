@@ -1,0 +1,12 @@
+#
+# @param beta
+# @return
+def alpha(beta)
+	foo(+beta, 3)
+	yield(+beta, 3)
+	return (+beta), 3
+end
+
+loop do
+	next (+gamma), 3
+end

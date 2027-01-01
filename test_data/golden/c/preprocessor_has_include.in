@@ -1,0 +1,9 @@
+#pragma once
+#if __has_include(<vector>)
+int a;
+#endif
+#if __has_include( <stdio.h> )&&1
+int  b;
+#elif __has_embed(<a.bin>)||__has_include(<b/c.h>)
+int c;
+#endif

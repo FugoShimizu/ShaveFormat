@@ -1,0 +1,5 @@
+loop do
+	next alpha # 説明
+	# 理由
+	break beta
+end

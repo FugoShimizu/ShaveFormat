@@ -1,0 +1,41 @@
+a = 1..-2.abs
+b = c[0..-2.pred]
+d = 1..(-2.abs)
+e = *-2.abs
+f(&(..g))
+h = 1..-2
+i = 1..-j.abs
+k = 1..-(2.abs)
+
+#
+# @return
+def l
+	return-2.abs
+end
+
+#
+# @return
+def m
+	return -(1).abs.to_s
+end
+
+#
+# @return
+def n
+	return -(1)[0]
+end
+
+# 括弧の中の後置の式を受手とする後置の式に掛かる符号
+# @return 文字列
+def o
+	return -(1.abs).to_s
+end
+
+# 後置の式を底とする冪に掛かる符号
+# @param a 対象
+# @return 処理した値
+def p(a)
+	a.g -(1.abs) ** 2
+	a.g -(1).abs ** 2
+	return -((1).abs)
+end

@@ -1,0 +1,43 @@
+class Box {
+	void Alpha(object item, int count) {
+		Use(count is 1 + 2 + 3);
+		Use(count is 1 * 2 + 3);
+		Use(count  is (1 + 2) * 3);
+		Use(item is "a" + "b" + "c");
+		Use(item is Box<Alpha> beta);
+		Use(item is int or string);
+		Use(count is > 0 and < 10);
+		Use(item is not null);
+		Use(count is A.B or C.D);
+		Use(item is A < B, C > (count));
+		Use(item is A.B < C, D > (count), count);
+		Use(item is var(first, second));
+		Use(item is A(B(var(first, second))));
+		Use(count  is 1 < 2);
+		Use( count  is 1 << 2);
+	}
+
+	int Beta(int count) {
+		return count switch { Low * (Mid * High) => 1, not Low*(Mid*2 + High*3) => 2, _ => 0 };
+	}
+}
+
+class Ranges {
+	/**
+	 * <summary>範囲とスライスの区別</summary>
+	 * <param name="item">値</param>
+	 */
+	void Check(object item) {
+		Use(item is [(..b) == c]);
+		Use((a)..(b));
+		Use(0..(n - 1));
+		Use(a*b, ((T,U))(c,d));
+		Next();
+	}
+}
+class Products {
+bool match=x is [.. a*b];
+bool other=x is not a*b[0];
+bool array=x is int*[] p;
+int next=1;
+}

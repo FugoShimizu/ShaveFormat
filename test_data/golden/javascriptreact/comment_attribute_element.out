@@ -1,0 +1,20 @@
+/**
+ *
+ * @return
+ */
+function A() {
+	return (
+		// d
+		<div>
+			<Outer prop={<Inner>{y}</Inner>} />
+		</div>
+	);
+}
+
+const attr = (
+	// attr comment
+	<div>
+		<span>aaaaaaaaaaaaaaaaaaaa</span>
+		<input value={x} />
+	</div>
+);

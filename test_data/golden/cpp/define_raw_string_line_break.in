@@ -1,0 +1,6 @@
+#define alpha R"tag(
+void beta ( ) {
+    int   count ;
+}
+)tag"
+int   count ;

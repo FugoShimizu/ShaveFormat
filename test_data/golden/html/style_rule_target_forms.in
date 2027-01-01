@@ -1,0 +1,92 @@
+<style>
+	.a1-b_c, .あ {
+		white-space: pre;
+	}
+
+	p[title="]"].d {
+		white-space: pre;
+	}
+
+	p[title=']'] .e {
+		white-space: pre;
+	}
+
+	.f:not(.x, i) {
+		white-space: pre;
+	}
+
+	.g>h1 {
+		white-space: pre;
+	}
+
+	.s+.t {
+		white-space: pre;
+	}
+
+	.s~.u {
+		white-space: pre;
+	}
+
+	*|h2 {
+		white-space: pre;
+	}
+
+	.i,h3 {
+		white-space: pre;
+	}
+
+	*.j {
+		white-space: pre;
+	}
+
+	.l::before {
+		white-space: pre;
+	}
+
+	.o#m {
+		white-space: pre;
+	}
+
+	@font-face {
+		white-space: pre;
+	}
+
+	.q {
+		@media print {
+			white-space: pre;
+		}
+	}
+</style>
+<svg><style>&#46;v{white-space:pre}</style></svg>
+<svg><text><style>.w{white-space:pre}</style></text></svg>
+<math><style>h4{white-space:pre}</style></math>
+<svg><link rel="stylesheet" href="a.css"/></svg>
+<p class="a1-b_c"> x </p>
+<p class="A1-B_C"> x </p>
+<p class="あ"> x </p>
+<p class="d"> x </p>
+<p class="&#100;"> x </p>
+<p class="&foo;"> x </p>
+<p class="e"> x </p>
+<p class="f"> x </p>
+<p class="t"> x </p>
+<p class="u"> x </p>
+<p class="i"> x </p>
+<p class="j"> x </p>
+<p class="l"> x </p>
+<p id="m"> x </p>
+<p class="q"> x </p>
+<p class="v"> x </p>
+<p class="w"> x </p>
+<h1> x </h1>
+<h2> x </h2>
+<h3> x </h3>
+<p class="g"> x </p>
+<p class="s"> x </p>
+<p class="x"> x </p>
+<p class="o"> x </p>
+<p id="d"> x </p>
+<p title="d"> x </p>
+<h4> x </h4>
+<style>@scope (.x){.n{white-space:pre}}</style>
+<p class="n"> x </p>

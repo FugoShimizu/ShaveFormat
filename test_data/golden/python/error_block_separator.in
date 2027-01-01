@@ -1,0 +1,4 @@
+if alpha:
+	beta = 1 +; gamma = 2
+if delta:
+	eta = 3 +; # theta

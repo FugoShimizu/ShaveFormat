@@ -1,0 +1,15 @@
+<?php
+while(true) {
+	echo 1;
+	break;
+}
+
+while(true) {
+	echo 2;
+	break;
+}
+
+while(true) b();
+
+// a
+c();

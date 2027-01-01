@@ -1,0 +1,14 @@
+class Box {
+	/**
+	 * alpha
+	 * beta
+	 * - Parameter count:
+	 * - Returns:
+	 */
+	public func alpha(count: Int) -> Int? {
+		// 値
+		var beta: Int = 0, gamma: Box = Box(), delta: Box?
+		beta = count
+		return beta // 戻値
+	}
+}

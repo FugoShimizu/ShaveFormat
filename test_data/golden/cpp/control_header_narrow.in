@@ -1,0 +1,14 @@
+void f() {
+  try {
+    x();
+  } catch (...) {
+    y();
+  }
+}
+
+void g() {
+	for(;/* d */;) { z(); }
+	for(/* e */;/* f */;/* g */) z();
+	for(;/* h */true;) z();
+	for(;true;/* i */) z();
+}

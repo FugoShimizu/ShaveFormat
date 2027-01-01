@@ -1,0 +1,80 @@
+@mixin pick($name) {
+	@if theme-#{$name} {
+		.light {
+			color: white;
+		}
+	} @else if mode-#{$name} {
+		.dark {
+			color: black;
+		}
+	}
+}
+
+@import "alpha", "beta";
+
+$alpha: (font-family: Tahoma, size: 1 2);
+
+@each $v in alpha, beta {
+	.alpha {
+		width: (-$v);
+		height: f(-$v, 1);
+	}
+}
+
+%alpha-#{$v} {
+	color: red;
+}
+
+&::#{$v} {
+	color: red;
+}
+
+select[multiple]#{$v} {
+	color: red;
+}
+
+.alpha {
+	@extend .alpha, .beta;
+	@extend %alpha.beta;
+	width: #{- f($v, 3)};
+	height: #{0 1px 2px};
+}
+
+@mixin alpha($v) {
+	width: $v;
+}
+
+.alpha {
+	@include alpha(1);
+	@extend .beta !optional;
+}
+
+@each $a, $b, $c in (1, 2, 3) {
+	a {
+		width: $c;
+	}
+}
+
+@for $i from 1 to 3 {
+	a {
+		height: $i;
+	}
+}
+
+@container (width > 1px) {
+	.alpha {
+		width: 1px;
+	}
+}
+
+@media (1px < width < 3px) {
+	.alpha {
+		width: 2px;
+	}
+}
+
+@container alpha (width > 1px) {
+	.alpha {
+		width: 3px;
+	}
+}

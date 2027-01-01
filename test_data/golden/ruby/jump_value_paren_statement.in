@@ -1,0 +1,4 @@
+loop do
+  next(alpha; beta) if gamma
+  break(delta if epsilon)
+end

@@ -1,0 +1,28 @@
+/**
+ *
+ */
+fn aaaa(bb: Cc, dd: Ee) ->
+Ffffffffff {
+	return ggg(bb, dd);
+}
+
+/**
+ *
+ */
+fn hhhh(
+	bb: Cccccccc,
+	dd: Eeeeeeee
+) -> Ff {
+	return ggg(bb, dd);
+}
+
+/**
+ *
+ */
+fn iiii(bb: Cc) ->
+Dd where Eeeeeeee: Ffffff {
+	return ggg(bb);
+}
+
+type Aaaa =
+fn(Bb, Cc) -> Ddddddddddddd;

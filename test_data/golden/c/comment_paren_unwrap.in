@@ -1,0 +1,8 @@
+void f(int a, int b) { (// k
+a, b); }
+void g(int a, int b) { // k
+(a, b); }
+void h(int a) { (// k
+a); }
+int r(int a, int b) { return (// k
+a, b); }

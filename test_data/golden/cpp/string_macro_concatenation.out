@@ -1,0 +1,171 @@
+/**
+ *
+ * @param a
+ */
+void alpha(int a) {
+	beta("count: " TOTAL "\n", a);
+	beta("count: " TOTAL, a);
+	beta(TOTAL "\n", a);
+	return;
+}
+
+#define restrict "c"
+
+const char *gamma = "a" restrict;
+
+#define short(x) "d"
+
+const char *epsilon = "a" short(1);
+const char *zeta = "a" STR(X) "b";
+const char *prefix = LEFT RIGHT "text";
+const char *suffix = "left" NAME(item) "right";
+
+/**
+ *
+ * @return
+ */
+const char *message() {
+	print(sizeof(LEFT "a") - 1);
+	check(ready and "reason");
+	print(LEFT RIGHT "a"_tag "b"_tag);
+	print(LEFT RIGHT R"(raw)"_tag);
+	check(a < b && c < d);
+	check(a < b & c < d);
+	check(a < b * c < d);
+	prefix = LEFT RIGHT "other";
+	return LEFT RIGHT "done";
+}
+
+#ifdef _MSC_VER
+__declspec(align(16))
+#endif
+struct Record {
+	int first;
+	int second;
+};
+
+struct Box {
+	int value;
+
+	/**
+	 *
+	 * @param n
+	 */
+	#ifdef STRICT
+	explicit
+	#endif
+	Box(int n) : value(n) {}
+};
+
+/**
+ *
+ * @param x
+ * @return
+ */
+template<class T>
+#ifdef FAST
+inline
+#endif
+T identity(T x) {
+	return x;
+}
+
+int tail;
+
+#define BETA "a"
+#define GAMMA "b"
+#define final "c"
+#define override "d"
+#define import "e"
+#define module "f"
+
+struct Access {
+	#ifdef X
+	friend
+	#endif
+	void f();
+};
+
+struct Text {
+	const char *s = BETA GAMMA "x";
+};
+
+struct Label {
+	const char *s;
+
+	/**
+	 *
+	 */
+	Label() : s(BETA final "x"_s) {}
+};
+
+void show(const char *s = BETA override "x"_s);
+T direct(BETA import "x");
+T listed{BETA module "x"_s};
+int after;
+
+#ifdef ABI
+inline
+#endif
+namespace version {
+	int item;
+}
+
+#ifdef DLL
+__declspec(dllexport)
+#endif
+extern "C" int symbol;
+
+/**
+ *
+ * @param a
+ */
+void pick(int a) {
+	if(a) goto e;
+	g(1, 2);
+e:
+	return;
+}
+
+/**
+ *
+ */
+void chain() {
+	g(((U)(p)->x)[1], ((U)(p))[1]);
+	((U)(p))++;
+	return;
+}
+
+/**
+ *
+ * @param a
+ */
+void drop(int a) {
+	if(a) {
+	e:
+	} else g(1, 2);
+	while(a) {
+	d:
+	}
+	g(3, 4);
+	if(a) {
+	[[maybe_unused]] h:
+	} else g(5, 6);
+	while(a) {
+	i:
+	[[maybe_unused]] j:
+	}
+	g(7, 8);
+	return;
+}
+
+int following;
+const char *format = "a" /* macro */ PRIu64;
+bool b = 1 /* x */ or 0;
+int bits = 'a' /* mask */ bitor 0;
+auto distance = 1_km;
+auto text = "a"s;
+auto letter = 'a'_c;
+auto message = "a" "b" "c"_s;
+float ratio = 1.0F;
+long after;

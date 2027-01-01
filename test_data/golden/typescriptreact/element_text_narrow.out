@@ -1,0 +1,44 @@
+<T v="b">alpha bravo charlie deltas</T>;
+
+<T v="b">
+	alpha bravo charlie foxtrot
+</T>;
+
+<T v="b">
+	alpha bravo charlie foxtrot
+</T>;
+
+<T first="abc" second="bravo" third="c">
+	golf
+</T>;
+
+<T
+	first="alpha"
+	second="bravo"
+	third="c"
+>golf</T>;
+
+<T
+	first="alpha"
+	second="bravo"
+	third="c"
+>
+	alpha bravo charlie delta echo golfs
+</T>;
+
+<T
+	v="b"
+> alpha bravo charlie delta foxtrot </T>;
+
+<A>
+	<T v="b">
+		alpha bravo charlie foxtrots
+	</T>
+	<U v="b">alpha</U>
+</A>;
+
+const a = <LongComponentName>
+	text
+</LongComponentName>; // x
+
+use(a);

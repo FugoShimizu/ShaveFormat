@@ -1,0 +1,6 @@
+13:8: Review: Use an explicit type instead of auto
+23:2: Violation: Add the required comment before this `return`
+41:12: Review: Inline immediately returned variable Value
+61:6: Review: Inline immediately returned variable α
+84:6: Review: Inline immediately returned variable α
+96:2: Violation: Remove the unreachable trailing `return`

@@ -1,0 +1,2 @@
+<% if x %><% case a %><% b; c %><% end %><% end %>
+<% while x %><% case a %><% b; c %><% end %><% end %>

@@ -1,0 +1,25 @@
+#include <exception>
+
+/**
+ * 参照の型から解決する
+ * @param error 例外
+ */
+void alpha(const std::nested_exception &error) {
+	error.rethrow_nested();
+}
+
+/**
+ * ポインターの型から解決する
+ * @param error 例外
+ */
+void beta(std::nested_exception *error) {
+	error->rethrow_nested();
+}
+
+/**
+ * 同じ名前の別のメソッドを呼び出す
+ * @param error 対象
+ */
+void gamma(const Box &error) {
+	error.rethrow_nested();
+}

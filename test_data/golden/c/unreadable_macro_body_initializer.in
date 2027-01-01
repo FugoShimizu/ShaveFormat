@@ -1,0 +1,14 @@
+int  a;
+MY_ARRAY(Alpha) { {} };
+MY_ARRAY(Beta) { {{}} };
+MY_ARRAY(Gamma) { {ITEM(1)} };
+MY_ARRAY(Delta) { {{ITEM(1)}} };
+MY_ARRAY(Epsilon) { {ITEM(1)}, {ITEM(2)} };
+MY_ARRAY(Zeta) {
+#ifdef A
+{}
+#else
+{}
+#endif
+};
+int  b;

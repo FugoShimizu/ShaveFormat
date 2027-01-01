@@ -1,0 +1,24 @@
+g(<<~E).each do |q|
+  t
+E
+  y
+end
+
+g(<<~E).each do
+  t
+E
+  y
+end
+
+g(<<~E).each { |q|
+  t
+E
+  y
+}
+
+def m
+q = [1, <<~E]; ensure w
+  t
+E
+end
+m

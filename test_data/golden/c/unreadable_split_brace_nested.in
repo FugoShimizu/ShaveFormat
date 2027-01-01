@@ -1,0 +1,18 @@
+#ifndef WIDGET
+/**
+ *
+ * @param count
+ */
+void alpha(int count) { f( count ); }
+void beta( ) {
+    for(;;) {
+#ifdef TRACE
+        g( );
+    }
+#else
+        h( );
+    }
+#endif
+}
+#endif
+int gamma=1;

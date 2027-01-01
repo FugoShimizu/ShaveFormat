@@ -1,0 +1,220 @@
+<?php
+/**
+ * 値を返す
+ * @Deprecated 旧い
+ * @param int $a 先の値
+ * @param int $b 後の値
+ * @return int 結果
+ * @throws Exception 失敗
+ * @See Box
+ * @link https://example.com/
+ * @since 1
+ * @version 2
+ * @author 作者
+ * @copyright 2026 Alpha
+ * @uses Box::beta()
+ * @used-by Box::alpha()
+ * @template T
+ * @todo 残り
+ * @internal 内部
+ */
+function f(int $a, int $b): int {
+	return $a;
+}
+
+/**
+ * 項目を保つ
+ * @param int $count 引数の値
+ * @param
+ * 型の続き
+ * @return int 返す値
+ */
+function alpha(int $count): int {
+	return $count;
+}
+
+/**
+ * 型を保つ
+ * @param array<int, ?string> $items 項目
+ * 次の文
+ * @param callable(int $a, ?string ...$b): ?Foo $call 呼出
+ * @return callable(int): ?string 結果
+ * 次の文
+ * @throws X<int, ?string> 失敗
+ * 次の文
+ * @see Foo::bar(int, ?string) 参照
+ * @used-by Foo::baz(int, ?string) 参照元
+ */
+function keepTypes(array $items, callable $call): callable {
+	return $call;
+}
+
+/**
+ * 続きの行の型を保つ
+ * @return array{b: int, c?: string,
+ * 'd e'?: 'f: g'|'h',
+ * i: array{
+ * j?: !null
+ * }
+ * } 結果
+ * 次の文
+ */
+function keepLines(): array {
+	return [];
+}
+
+/**
+ * 閉じない括弧と説明を分ける
+ * @return array{ 結果
+ * 次の文
+ * 続きの文
+ */
+function splitOpen(): array {
+	return [];
+}
+
+/**
+ * 参照先の後の説明を分ける
+ * @return foo(): 結果を返す
+ * 次の文
+ */
+function splitText(): string {
+	return "";
+}
+
+/**
+ * 引数の終わりを読む
+ * @param array<string => ?int> $map 表
+ * 次の文
+ * @return 'a  b'|'it\'s ?c' 値
+ * 次の文
+ * @throws Foo 失敗
+ * 次の文
+ * @see Foo's guide
+ * The bar's note
+ * @uses Foo::cut($a<5, ?int) 切出
+ */
+function splitEnds(array $map): string {
+	return "";
+}
+
+/**
+ * 型を持つ
+ * @property-read ?\Foo\Bar $item 値
+ * 次の文
+ */
+class TypedFields {
+	/**
+	 * 名前
+	 * @var ?string
+	 */
+	public $name;
+	/**
+	 * 箱
+	 * @var ?\Foo\Bar 値
+	 * 次の文
+	 */
+	public $box;
+	/**
+	 * 一覧
+	 * @var array<
+	 * int,
+	 * ?string
+	 * > 値
+	 * 次の文
+	 * @phpstan-var (
+	 * ?iterable
+	 * )
+	 */
+	public $list;
+}
+
+/**
+ * 引数と説明の境を読む
+ * @param int　$count 個数
+ * @param array<int, ?string> 仮引数に無い項目
+ * @return callable(int):　?\Foo\Bar 結果
+ * 次の文
+ * @see \'a b
+ * c' 参照
+ * @foo ?a( ?b 値
+ * @foo-: 値
+ * @foo(a
+ * ; b) 値
+ */
+function splitMarks(int $count): callable {
+	return $count;
+}
+
+/**
+ * 説明の括弧を引数としない
+ * @deprecated foo(a
+ * b)
+ * @return array<string => ?int> 値
+ * 次の文
+ * @todo 後で
+ * @todo [foo
+ * b]
+ * @todo 説明 (甲
+ * 乙)
+ * @todo (甲乙) 丙
+ * 丁
+ * @todo foo(a
+ * @foo 1
+ * b)
+ */
+function splitBrackets(): array {
+	return [];
+}
+
+/**
+ * 語の後の型を読む
+ * @template T of ?\Foo\Bar 上限
+ * 次の文
+ * @method static ?\Foo\Bar foo() 生成
+ * 次の文
+ * @phpstan-type X = ?\Foo\Bar
+ * @phpstan-type Y = 'a. b'|'c? d'
+ * @phpstan-type Z = array<
+ * int,
+ * ?string
+ * > 組
+ * 次の文
+ * @todo check(foo bar) を見る
+ * 次の文
+ */
+class AliasedTypes {
+	/**
+	 * 形
+	 * @var array{a: int, ...} 値
+	 * 次の文
+	 */
+	public $shape;
+	/**
+	 * 閉じ
+	 * @var Closure() : void 値
+	 * 次の文
+	 */
+	public $action;
+}
+
+/**
+ * 空白の後の戻値の型を保つ
+ * @return callable(int $a, ?string $b) : ?string 結果
+ * 次の文
+ * @throws \Closure() : void 失敗
+ * 次の文
+ * @see Foo::bar(int) 参照先
+ */
+function keepSpacedReturn(): callable {
+	return fn() => null;
+}
+
+/**
+ * 型の並びの後の説明を分ける
+ * @return Closure() [説明]
+ * @throws Foo 該当無し
+ */
+function splitSpacedText(): callable {
+	return fn() => null;
+}

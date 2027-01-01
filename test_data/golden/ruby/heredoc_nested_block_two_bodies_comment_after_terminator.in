@@ -1,0 +1,11 @@
+a.each do
+  b.each do
+    y
+    x(<<~E, <<~F)
+  t
+E
+  u
+F
+    ; # k
+  end
+end

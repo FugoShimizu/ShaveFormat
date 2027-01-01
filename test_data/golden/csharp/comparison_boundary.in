@@ -1,0 +1,18 @@
+class C {
+	/// <summary>指数と境界の検査関数</summary>
+	void InspectExponents() {
+		X += 1E0_1;
+		X -= 1E+0_1;
+		X += 1E-0_1;
+		Consume(X >= B + 1E0_1);
+		Consume(X <= B - 1E-0_1);
+		Consume(B + 1E+0_1 <= X);
+		Consume(B - 1E0_1 >= X);
+		X += 1E0_0;
+		Consume(X >= B + 1E0_0);
+		Consume(X == 0E1_0);
+		X -= 1E+0_1F;
+		// 終了
+		return;
+	}
+}

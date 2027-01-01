@@ -1,0 +1,19 @@
+package a
+
+// f
+func f() {
+	a, /* c */ b := 1, 2
+	return
+}
+
+// g
+func g() {
+	var a, b /* d */ int
+	return
+}
+
+// h
+func h() {
+	var a, b = 1, /* i */ /* j */ 2
+	return
+}

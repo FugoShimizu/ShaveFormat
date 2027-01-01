@@ -1,0 +1,27 @@
+<picture>
+	{% for source in sources -%}
+    {% set type = source | split(pat=".") | last -%}
+	<source
+		srcset="{{ config.base_url | safe }}{{ page.path | safe }}{{ source | safe }}"
+		type="{{ type }}"
+		media="(min-width: 800px)"
+	>
+	{% endfor -%}
+	<img src="{{ fallback_path }}" alt="{{ fallback_alt }}">
+</picture>
+<span>
+	<b>alpha</b>
+	beta
+  gamma
+	<a
+		class="btn btn-outline-secondary btn-lg"
+		href="https://example.com/alpha/beta/gamma"
+		title="The title of the link to the page"
+	>delta</a>
+	epsilon</span>
+<pre>alpha <b>beta</b>
+  gamma <a
+	class="btn btn-outline-secondary btn-lg"
+	href="https://example.com/alpha/beta/gamma"
+	title="The title of the link to the page"
+>delta</a></pre>

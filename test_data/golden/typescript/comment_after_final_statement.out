@@ -1,0 +1,39 @@
+/**
+ *
+ */
+function alpha() {
+	return /* beta
+	 * gamma */ ;
+}
+
+{
+	if(alpha) beta() /* gamma */ ;
+}
+
+{
+	if(alpha) beta() /*
+	 * delta
+	 */ ;
+}
+
+class Epsilon {
+	/**
+	 *
+	 */
+	/* theta */ zeta() {
+		eta();
+		return;
+	}
+}
+
+while(alpha) if(beta) gamma() /* iota */ ;
+
+namespace Kappa {
+	/**
+	 *
+	 */
+	/* nu */ export function lambda() {
+		mu();
+		return;
+	}
+}

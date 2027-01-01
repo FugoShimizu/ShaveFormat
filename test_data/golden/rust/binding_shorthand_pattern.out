@@ -1,0 +1,101 @@
+use std::process::exit;
+
+/**
+ * 標準の名前を遮蔽する省略形の宣言の関数
+ * # Arguments
+ * * `point` - 点
+ */
+fn alpha(point: Point) -> () {
+	let Point{exit, ..} = point;
+	exit(1);
+	return;
+}
+
+/**
+ * 標準の名前を遮蔽する省略形の仮引数の関数
+ * # Arguments
+ * * `exit` - 終了の処理
+ */
+fn beta(Point{exit, ..}: Point) -> () {
+	exit(1);
+	return;
+}
+
+/**
+ * 標準の名前を遮蔽しない省略形の仮引数の関数
+ * # Arguments
+ * * `x` - 横の位置
+ */
+fn gamma(Point{x, ..}: Point) -> () {
+	exit(x);
+}
+
+/**
+ * 残りを読み捨てる組の仮引数の関数
+ * # Arguments
+ * * `first` - 先頭の値
+ */
+fn delta((first, ..): (i32, i32)) -> () {
+	exit(first);
+}
+
+/**
+ * 残りを読み捨てる分解と，書き込まない変数の関数
+ * # Arguments
+ * * `pair` - 組
+ */
+fn epsilon(pair: (i32, i32)) -> () {
+	let count: i32 = 1;
+	let (first, ..) = pair;
+	exit(first + count);
+}
+
+/**
+ * 書き込まない省略形と書き込む省略形の関数
+ * # Arguments
+ * * `point` - 点
+ */
+fn zeta(point: Point) -> () {
+	let Point{x, ..} = point;
+	let Point{mut y, ..} = point;
+	y = x;
+	exit(y);
+}
+
+/**
+ * 書き込む省略形が，書き込まない変数を遮蔽する関数
+ * # Arguments
+ * * `point` - 点
+ */
+fn eta(point: Point) -> () {
+	let x: i32 = 1;
+	work(x);
+	let Point{mut x, ..} = point;
+	x = 2;
+	exit(x);
+}
+
+/**
+ * 可変借用する省略形の関数
+ * # Arguments
+ * * `source` - 点
+ */
+fn theta(source: Point) -> () {
+	let mut point: Point = source;
+	let Point{ref mut x, ..} = point;
+	*x = 1;
+	exit(point.x);
+}
+
+/**
+ * 分解の代入で書き込む変数の関数
+ * # Arguments
+ * * `source` - 点
+ */
+fn iota(source: Point) -> () {
+	let mut x: i32 = 0;
+	let mut first: i32 = 0;
+	Point{x, ..} = source;
+	(first, ..) = (1, 2);
+	exit(x + first);
+}

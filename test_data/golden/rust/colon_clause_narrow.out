@@ -1,0 +1,61 @@
+const AAAAAA:
+Bbbbbbbbbb = 1;
+
+static CCCCCC:
+Dddddddddd = 1;
+
+struct Aaaaaa<
+	const BBBBBB:
+	Ccccccc
+>(D);
+
+struct Aaaaaa<
+	Bbbbbbbb:
+	Ccccccccccc
+>(D);
+
+trait Aaaaaaaaaa:
+Bbbbbbbbbb {
+	type Cccccccc:
+	Dddddddddd;
+}
+
+trait Aaaaaa:
+Bbb<Cc> + Ddd {}
+
+/**
+ * a の処理
+ */
+fn aaaaaa() {
+	let bbbbbb:
+	Cccccccccc = d;
+	let eeeeee:
+	Ffffffffffff;
+	eeeeee = bbbbbb;
+	g(eeeeee);
+	return;
+}
+
+/**
+ * b の処理
+ */
+fn hhhhhh<
+	T
+>() where Tttttttt:
+Uuuuuuuuuuu {
+	g();
+	return;
+}
+
+/**
+ *
+ */
+fn f(
+	xxxxxxxxxxxxxxxx:
+	i32
+) {}
+
+struct S {
+	pub yyyyyyyyyyyyy:
+	i32
+}

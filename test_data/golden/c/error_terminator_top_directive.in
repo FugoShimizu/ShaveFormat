@@ -1,0 +1,9 @@
+int  alpha  =  1 2
+#if A
+;
+#elif B
+;
+#else
+;
+#endif
+int  beta;

@@ -1,0 +1,27 @@
+enum class [[nodiscard]] Alpha : int {One, Two};
+enum [[nodiscard]] Beta {Three};
+enum a {b [[deprecated]], c};
+enum d {e __attribute__((deprecated)), f};
+enum __attribute__((packed)) g {h};
+
+int *__attribute__((aligned(8))) i;
+long end;
+[ /* open */ [maybe_unused] /* close */ ] int probe;
+[[maybe_unused]] int flag;
+
+struct Index {
+	void operator( /* call */ )();
+	int operator[ /* index */ ](int);
+};
+
+/**
+ * 属性の付いた文を実行する
+ */
+void choose() {
+	[[likely]] if(ready) act();
+	next();
+	return;
+}
+
+[[using ns: attr]] int value;
+long following;

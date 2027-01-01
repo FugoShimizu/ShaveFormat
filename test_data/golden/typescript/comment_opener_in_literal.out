@@ -1,0 +1,4 @@
+const r = /\/*/g;
+const t = `a /* b`;
+let templateSum = y + /* it`xs */ 1;
+let templateText = `p +/* q`;

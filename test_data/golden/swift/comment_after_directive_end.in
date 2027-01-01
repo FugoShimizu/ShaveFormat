@@ -1,0 +1,17 @@
+class Alpha {
+	#if BETA
+	var gamma = 1
+	#endif
+	/* delta */ }
+
+func epsilon() {
+	#if BETA
+	zeta()
+	#elseif ETA
+	#if THETA
+	iota()
+	#endif
+	#else
+	kappa()
+	#endif
+	/* lambda */ }

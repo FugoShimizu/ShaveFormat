@@ -1,0 +1,18 @@
+class Alpha {
+	/**
+	 * <summary></summary>
+	 */
+	void Bravo() {
+		Charlie(delta < echo, (golf > (hotel, india)));
+		Charlie(delta < echo, juliet, (golf > (hotel, india)));
+		Charlie(delta < echo, (golf > (hotel, india)) && juliet);
+		Charlie(juliet && (delta < echo), golf > (hotel, india));
+		Charlie(delta < echo, golf > hotel);
+		Charlie(juliet && delta < echo, golf > hotel);
+		Charlie(juliet && delta < echo, golf + 1 > (hotel, india));
+		Charlie(juliet && (delta < echo), ref kilo, golf > (hotel, india));
+		Charlie(delta < echo, ref kilo, (golf > (hotel, india)));
+		Charlie(juliet && delta < echo, in kilo, golf > (hotel, india));
+		return;
+	}
+}

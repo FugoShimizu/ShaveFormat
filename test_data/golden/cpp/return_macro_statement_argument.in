@@ -1,0 +1,7 @@
+void alpha() { BETA(gamma, return, delta); }
+
+void epsilon() { BETA(gamma, break); zeta(); }
+
+void eta() { zeta(BETA(gamma, return(delta))); }
+
+void theta() { BETA(gamma, delta); }

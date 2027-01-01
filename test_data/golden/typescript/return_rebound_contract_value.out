@@ -1,0 +1,47 @@
+/**
+ * 送出する処理
+ */
+class Stopper {
+	fail: () => never; // 送出する
+	make: () => () => never; // 送出する関数を作る
+}
+
+// 別の送出する処理
+const stopper = {
+	stop: (): never => {
+		throw new Error("a");
+	}
+};
+
+/**
+ * 条件付で代入した対象の，戻らない関数の型を持つメンバーを呼び出す
+ * @param first 対象
+ * @param second 別の対象
+ * @param isReady 代入するか
+ */
+function alpha(first: Stopper, second: Stopper, isReady: boolean): void {
+	if(isReady) first = second;
+	first.fail();
+}
+
+/**
+ * 条件付で代入した対象の，戻らない関数を値に持つメンバーを呼び出す
+ * @param first 対象
+ * @param isReady 代入するか
+ */
+function beta(first: typeof stopper, isReady: boolean): void {
+	if(isReady) first = stopper;
+	first.stop();
+}
+
+/**
+ * 条件付で代入した対象の，戻らない関数を返すメンバーを呼び出す
+ * @param first 対象
+ * @param second 別の対象
+ * @param isReady 代入するか
+ */
+function gamma(first: Stopper, second: Stopper, isReady: boolean): void {
+	if(isReady) first = second;
+	first.make();
+	return;
+}

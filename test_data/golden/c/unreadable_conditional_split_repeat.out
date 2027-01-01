@@ -1,0 +1,44 @@
+#ifdef READER
+
+/**
+ * １つ目
+ * @param count 数
+ * @return 数
+ */
+int First(int count) {
+	#ifdef TRACE
+	if(count) {
+#endif
+  g(1);
+#ifdef TRACE
+  } else g(2);
+	#endif
+	return count;
+}
+
+/**
+ * ２倍にする
+ * @param count 数
+ * @return ２倍の数
+ */
+int Twice(int count) {
+	return count * 2;
+}
+
+/**
+ * ２つ目
+ * @param count 数
+ * @return 数
+ */
+int Second(int count) {
+	#ifdef TRACE
+	if(count) {
+#endif
+  g(1);
+#ifdef TRACE
+  } else g(2);
+	#endif
+	return count;
+}
+
+#endif

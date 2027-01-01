@@ -1,0 +1,65 @@
+:root {
+	--font: 'arial';
+	--card: #fff;
+	--shadow: 0 0 2px #abc;
+	--list: var(--font, 'a');
+	color: #FFF;
+	font-family: "arial";
+}
+
+d {
+	--f: ;
+	--x:;
+}
+
+.missing {
+	--empty:;
+}
+
+.space {
+	--blank: ;
+}
+
+.nested {
+	.inner {
+		--empty:;
+		--blank: ;
+	}
+}
+
+@media all {
+	.inner {
+		--empty:;
+		--blank: ;
+		color: red;
+	}
+}
+
+.hash {
+	--alpha: #121px;
+	--beta: #abcurl(c.d);
+	--gamma: -2.b;
+	--delta: @e(f);
+}
+
+.text {
+	--alpha: (https://a.b/c);
+	--beta: (a::before);
+	--gamma: c (a:);
+	--delta: (a:.b);
+	--epsilon: (a:#b);
+	--zeta: (a:~b);
+	--eta: (a: .5em, b: #fff);
+}
+
+.more {
+	--color: ##123456;
+	x: expression((b = c.d ? e.f : g.h) + "px");
+}
+
+.mark {
+	--alpha: > -2;
+	--beta: 1px+;
+	--gamma: c /* k */ (.d);
+	--delta: <length>|<color>;
+}

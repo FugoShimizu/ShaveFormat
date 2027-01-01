@@ -1,0 +1,6 @@
+# First. coding: iso-8859-1
+# Third
+# @return
+def alpha
+	return beta "é"
+end

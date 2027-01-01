@@ -1,0 +1,98 @@
+class Jumps {
+	/**
+	 * <summary>前の終了へ戻る</summary>
+	 * <param name="count">件数</param>
+	 */
+	static void Rejoin(int count) {
+		if(count > 0) goto Later;
+	Done:
+		// 終了
+		return;
+	Later:
+		goto Done;
+	}
+
+	/**
+	 * <summary>件数を返す処理へ戻る</summary>
+	 * <param name="count">件数</param>
+	 * <returns>件数</returns>
+	 */
+	static int Select(int count) {
+		if(count > 0) goto Later;
+	Done:
+		// 件数の返戻
+		return count;
+	Later:
+		goto Done;
+	}
+
+	/**
+	 * <summary>ループの中から前の文へ戻る</summary>
+	 * <param name="count">件数</param>
+	 */
+	static void Repeat(int count) {
+	Again:
+		Observe(count);
+		while(true) {
+			if(count > 0) goto Again;
+			Observe(count);
+		}
+	}
+
+	/**
+	 * <summary>ループの末尾から前の文へ戻る</summary>
+	 * <param name="count">件数</param>
+	 */
+	static void Retry(int count) {
+	Again:
+		Observe(count);
+		do {
+			Observe(count);
+			goto Again;
+		} while(count > 0);
+	}
+
+	/**
+	 * <summary>全ての枝から前の文へ戻る</summary>
+	 * <param name="count">件数</param>
+	 */
+	static void Choose(int count) {
+	Again:
+		Observe(count);
+		switch(count) {
+		case 1:
+			goto Again;
+		default:
+			Observe(count);
+			goto Again;
+		}
+	}
+
+	/**
+	 * <summary>ループの後のラベルへ出る</summary>
+	 * <param name="count">件数</param>
+	 */
+	static void Leave(int count) {
+		while(true) {
+			if(count > 0) goto Later;
+			Observe(count);
+		}
+	Later:
+		Observe(count);
+	}
+
+	/**
+	 * <summary>到達しない終了を残す</summary>
+	 * <param name="count">件数</param>
+	 */
+	static void Trail(int count) {
+		if(count > 0) goto Later;
+	Done:
+		// 終了
+		return;
+	Later:
+		goto Done;
+		// 終了
+		return;
+	}
+}

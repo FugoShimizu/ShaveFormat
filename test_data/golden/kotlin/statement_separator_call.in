@@ -1,0 +1,33 @@
+val a = f(); (a as? String)?.length
+println(a); ::println
+val l = listOf(1); [1, 2]
+fun g() { a(); (b) }
+fun h() {
+	val a = g()
+	(0..3).forEach { println(it) }
+	val r = a
+	::println
+}
+fun i() {
+	a();
+	l@ { b() }
+	a();
+	@X { b() }
+	for(x in y);
+	{ b() }()
+	while(a);
+	(b)()
+}
+fun alpha() {
+    val beta = gamma; *delta
+    zeta(); -eta
+}
+
+fun f(enabled: Boolean, list: List<Int>) {
+    if (!enabled) return
+    (list as MutableList<*>).clear()
+    g()
+    (list).size
+    return
+    (list)
+}

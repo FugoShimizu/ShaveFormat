@@ -1,0 +1,4 @@
+#warning("z") /* a
+ b */
+let t = "u +/* v"
+let a = y + 1

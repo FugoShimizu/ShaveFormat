@@ -1,0 +1,26 @@
+/**
+ * 型を実引数に取るマクロの使用
+ * @param count 計数
+ * @param total 合計
+ */
+void run(int count, int total) {
+	if(count) CHECK(int);
+	if(count) REGISTER(int)(total);
+	else SLOT(char)[1] = total;
+	if(count) scope::ENTRY<int, Kind>(bool) = 1;
+	else ::CHECK((int));
+	while(count) CHECK(int /* 型 */ ), total = 1;
+	do CHECK(size_t);
+	while(total);
+	for(int index = 0; index < 2; ++index) CHECK(double);
+	switch(count) {
+	case 1:
+		CHECK(int);
+		break;
+	default:
+	again:
+		REGISTER(int)(total);
+	}
+	// 終了
+	return;
+}

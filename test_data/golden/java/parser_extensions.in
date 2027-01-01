@@ -1,0 +1,26 @@
+class Alpha {
+	/**
+	 * 名前を使う
+	 * @param value 値
+	 * @param names 名前
+	 */
+	void run(Object value, String @Beta ... names) {
+		if (value instanceof Outer.Box(int count, var name)) use(count, name);
+	}
+}
+class Gamma {
+	/**
+	 * 語と同じ綴りの名前を使う
+	 * @param record 値
+	 * @param module 書込先
+	 */
+	void run(int record, final StringBuilder module) {
+		record  =  1;
+		module.append( record );
+	}
+}
+
+class Names{
+/** ラベルと型名を使う */
+void run(){module item=source;sealed:while(active){item=next();break sealed;}use(item);return;}
+}

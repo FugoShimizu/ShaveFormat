@@ -1,0 +1,2 @@
+<style>.x{position:relative;float:none}.y{position:sticky}.z{position:static;float:foo}</style>
+<div><b>a</b><p>c</p><i>d</i></div>

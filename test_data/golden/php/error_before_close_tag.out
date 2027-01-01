@@ -1,0 +1,21 @@
+<?php $alpha = 1; ) ?>
+<p>beta</p>
+<?php
+$gamma = 2;
+
+) ?>
+<p>delta</p>
+<?php
+$epsilon = 3;
+$zeta = 4;
+?>
+<p>eta</p>
+<?php
+$theta = 5;
+
+iota("kappa" ?>lambda<?php echo "mu"
+
+if($nu) xi();
+else ?>omicron<?php pi();
+
+rho();

@@ -1,0 +1,7 @@
+class A {
+	/// <summary>Alpha</summary>
+	/// <param name="count">Beta</param>
+	void F(int count) {
+		a b c;
+	}
+}

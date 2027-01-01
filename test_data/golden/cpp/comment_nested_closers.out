@@ -1,0 +1,13 @@
+namespace a {
+	namespace b {
+		int c /* e */ /* d */ ;
+	}
+}
+
+namespace f {
+	namespace g {
+		namespace h {
+			int i /* j */ /* k */ /* l */ ;
+		}
+	}
+}

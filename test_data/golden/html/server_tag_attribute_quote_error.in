@@ -1,0 +1,6 @@
+<p   >alpha</p>
+<link rel="stylesheet" href="{{ "css/prism.css" | relURL }}"/>
+<a
+    href="{{ "tags" | relLangURL }}/"
+    class="tag-btn">x</a>
+<p   >beta</p>

@@ -1,0 +1,60 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 * <param name="alpha"></param>
+	 * <param name="beta"></param>
+	 * <param name="gamma"></param>
+	 * <param name="delta"></param>
+	 */
+	void Load(
+		int alpha,
+		Crate beta,
+		Crate gamma
+		#if LARGE
+		,
+		Crate delta
+		#endif
+	) {}
+
+	/**
+	 * <summary></summary>
+	 * <param name="alpha"></param>
+	 * <param name="beta"></param>
+	 */
+	void Save(
+		int alpha
+		#if LARGE
+		,
+		int beta
+		#else
+		,
+		long beta
+		#endif
+	) {}
+
+	int[] Sizes = {
+		1,
+		2
+		#if LARGE
+		,
+		3
+		#endif
+	};
+
+	int[] Counts = new int[]{
+		1
+		#if LARGE
+		,
+		3
+		#endif
+	};
+}
+
+enum Kind {
+	Alpha,
+	Beta
+	#if LARGE
+	,
+	Gamma
+	#endif
+}

@@ -1,0 +1,11 @@
+template<class Alpha, bool Beta> class Gamma<Alpha(int) DELTA EPSILON noexcept(Beta)> {
+	int zeta;
+};
+
+template<class Alpha, bool Beta> class Gamma<Alpha(int) DELTA EPSILON noexcept(Beta)> {
+	int eta;
+};
+
+class Theta {
+	~Theta() noexcept(IOTA kappa);
+};

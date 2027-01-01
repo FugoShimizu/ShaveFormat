@@ -1,0 +1,11 @@
+int pick(int family) {
+	int result = 0;
+	if (family == 1) {
+		result = 1;
+#ifdef EXTRA
+	} else if (family == 2) {
+		result = 2;
+#endif
+	}
+	return  result;
+}

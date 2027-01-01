@@ -1,0 +1,18 @@
+<link rel="stylesheet" href="a.css">
+<a   href="a">a</a> | <a href="b">b</a>
+| <a href="c">c</a>
+<dd> Only noncommercial use of your work is permitted. <em>Noncommercial means not primarily intended for or directed towards commercial advantage or monetary compensation.</em> </dd>
+<p>
+  The server cannot process the request due to a client error in the address. Please check the page
+  <a href="https://example.com/alpha/beta/gamma" class="delta">epsilon</a> and try again.
+</p>
+<ul>
+	<li>
+		alpha
+		<ul>
+			<li>b</li>
+			<li>c</li>
+		</ul>
+	</li>
+	<li>d</li>
+</ul>

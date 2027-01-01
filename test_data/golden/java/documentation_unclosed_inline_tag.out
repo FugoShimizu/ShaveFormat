@@ -1,0 +1,56 @@
+class C {
+	/**
+	 * Delta {@link y
+	 */
+	void g(int b) {}
+	/**
+	 * Multi {@link y
+	 * z} w
+	 * @param b
+	 */
+	void h(int b) {}
+	/**
+	 * Doc
+	 * @param b
+	 */
+	// note {@link x
+	void i(int b) {}
+	/**
+	 * First {@link y
+	 */
+	/**
+	 * Second
+	 */
+	void j(int b) {}
+	/**
+	 * Pre <pre>{@link y</pre>
+	 */
+	void k(int b) {}
+	/**
+	 * Pre
+	 * <pre>
+	 * {@link y
+	 * </pre>
+	 */
+	void l(int b) {}
+	/**
+	 * Pre `{@link y`
+	 */
+	void m(int b) {}
+	/**
+	 * Pre {@code {@link y}}
+	 * @param b
+	 */
+	void n(int b) {}
+	/// Pre `{@link y`
+	/// @param b
+	void o(int b) {}
+	/// Pre
+	/// ```
+	/// {@link y
+	/// ```
+	/// @param b
+	void p(int b) {}
+	/// Pre <code>{@link y</code>
+	void q(int b) {}
+}

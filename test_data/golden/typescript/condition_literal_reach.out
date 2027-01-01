@@ -1,0 +1,15 @@
+declare const c: boolean;
+declare function g(): void;
+
+/**
+ *
+ * @return
+ */
+export function k(): number {
+	if(c ? 1n : 0n) g();
+	if(!0n) g();
+	while(!1n || c) g();
+	while(g(), 1) g();
+	if(!false) g();
+	return 0;
+}

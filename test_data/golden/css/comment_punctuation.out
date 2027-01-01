@@ -1,0 +1,73 @@
+/* ========== ASCII と日本語 ========== */
+b {
+	color: blue;
+}
+
+/* 「ASCII と日本語」 */
+/* 『Alpha Beta』 */
+/* 【日本語と日本語】 */
+/* ==========「ASCII と日本語」========== */
+c {
+	color: green;
+}
+/* Read */
+/* Return */
+/* Read (once) */
+/* Return */
+/* Dr */
+/* Smith reads */
+/* 処理する .結果を返す */
+/* 1. Read */
+/* Return */
+/* A. Read */
+/* Return */
+/* (Read Return) */
+/* (Read Return) */
+/* Next */
+/* "Read (once Return) then Finish" */
+/* 'Read "once Return" then Finish' */
+/* don't stop */
+/* users' cache */
+/* Next */
+/* Read \"once */
+/* Return */
+/* ('a 'b.'x 'c) */
+/* 処理 */
+/* 続行 */
+/* 処理 */
+/* 処理 */
+/* 次 */
+/* (処理 .次) */
+/* Read.続行 */
+/* Read? */
+/* Return! */
+/* Next */
+/* `Read. Return.` x = "Read Return" */
+/* ========== ==== ========== */
+/* "Read here" 日本語 ABC "Return now" */
+/* 'Read here' 甲，B '?Return now' 日本語 ABC '！Finish here' */
+/* {@code A B} */
+/* {@literal A B} */
+/* (@dot A B @enddot) */
+/* (@f$ A B @f$) */
+/* Head
+ * Tail */
+/*
+ * Head
+ * Tail */
+/* Head
+ * Tail
+ */
+/*
+ * Head
+ * Tail
+ */
+/* Single
+ */
+/*
+ * Single */
+/*
+ * Single
+ */
+/* Single
+ */

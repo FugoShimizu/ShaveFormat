@@ -1,0 +1,40 @@
+alpha = beta as Gamma /* one
+ * two */ ;
+[delta].epsilon();
+
+let zeta: Eta /* three
+ * four */ ;
+
+[theta].iota();
+
+type Kappa = Lambda /* five
+ * six */ ;
+
+mu();
+
+class Nu {
+	xi: Omicron /* seven
+	 * eight */ ;
+	[pi]: Rho = 1;
+}
+
+interface Sigma {tau: {} /* nine
+ * ten */ , upsilon: Phi}
+
+export namespace Chi {}
+
+/* eleven
+ * twelve */ psi();
+
+declare enum Omega {}
+
+/* thirteen
+ * fourteen */ alpha();
+gamma = (): Rho => {} /* fifteen
+ * sixteen */ ;
+mu();
+
+let b = a /* x
+ * y */ ;
+
+++c;

@@ -1,0 +1,30 @@
+beta(
+    "gamma"
+#define DELTA(x) \
+    { \
+    int a; \
+    }
+);
+
+int  eta;
+
+beta(
+	"gamma"
+#define DELTA(x) \
+	{ \
+		int  a;
+	}
+);
+
+beta(
+	"gamma"
+#define DELTA(x) \
+	{
+		int  a; \
+	}
+);
+
+void run(){use(
+#define PREFIX { item,
+arg); next(4,5);}
+int  followingCall;

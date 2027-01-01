@@ -1,0 +1,31 @@
+package p
+
+// Pick は値を選ぶ
+func Pick(a int) {
+	switch a {
+	case 1 /* 処理無 */ :
+	}
+	return
+}
+
+// Skip は値を読み飛ばす
+func Skip(a int) {
+	switch a {
+	case 1 /* 甲 */ :
+	case 2 /* 乙 */ :
+	case 3: // 丙
+	case 4:
+	// 丁
+	default /* 戊 */ :
+	}
+	return
+}
+
+// choose
+func choose(x int) {
+	switch x {
+	case 5 /* keep */ :
+		return
+	}
+	use(x)
+}

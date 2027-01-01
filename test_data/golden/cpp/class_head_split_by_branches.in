@@ -1,0 +1,12 @@
+struct Parent {};
+int beforeOpening=1;
+template<typename T>
+#if FEATURE
+class Box : public Parent {
+#else
+class Box {
+#endif
+public:
+int value;
+};
+int afterOpening=2;

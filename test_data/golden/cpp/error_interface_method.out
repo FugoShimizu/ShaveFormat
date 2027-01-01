@@ -1,0 +1,5 @@
+@interface Alpha : NSObject
+- (void)beta;
+- (void)gamma:(int)delta;
+- (void)epsilon;
+@end

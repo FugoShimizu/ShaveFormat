@@ -1,0 +1,3 @@
+template<E<1 == N> = 0>
+void f();
+template<int I,bool=I>=3> void g();

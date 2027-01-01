@@ -1,0 +1,16 @@
+export * from "alpha" with /* beta
+gamma */ { type: "json" };
+export * from "delta" with // epsilon
+{ type: "json" };
+class Zeta {
+	static eta /*
+	*/ = 1;
+	theta /* iota
+	kappa */ = 2;
+}
+let lambda /* mu
+nu */ = 3;
+xi = omicron
+/* pi */ ? rho : sigma;
+type Tau = [(Upsilon /* phi
+chi */)?];

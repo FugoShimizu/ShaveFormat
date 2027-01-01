@@ -1,0 +1,32 @@
+<?php
+/**
+ * a の生成
+ * @return
+ */
+function aaaaaa():
+Bbbbbbbb {
+	return $c;
+}
+
+/**
+ * b の生成
+ * @return
+ */
+function bbbbbb():
+Aaaa|Bbbb {
+	return $c;
+}
+
+$dddddd = fn():
+Eeeeeeeeeeee => $f;
+
+class Aaaa {
+	/**
+	 * c の生成
+	 * @return
+	 */
+	public function b():
+	Cccccc {
+		return $c;
+	}
+}

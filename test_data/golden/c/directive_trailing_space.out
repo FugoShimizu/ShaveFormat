@@ -1,0 +1,9 @@
+#if A || B
+
+#define F()
+
+#endif
+
+#define G(x)
+
+int g;

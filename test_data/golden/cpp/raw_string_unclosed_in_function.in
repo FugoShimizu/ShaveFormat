@@ -1,0 +1,6 @@
+void f() {
+	auto s = R"(abc;
+}
+R"tag(alpha\
+    beta
+R"next(gamma

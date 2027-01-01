@@ -1,0 +1,20 @@
+/**
+ * First line.
+ * <dl>
+</dl> *
+ * Second line.
+ */
+class A
+/***
+ * Sum
+ */
+class Sum
+/***** Value *****/
+class Value
+/**
+ * Nested
+ * /*
+ ***/
+ */
+fun nested(){}
+class Next

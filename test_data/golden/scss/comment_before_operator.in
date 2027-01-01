@@ -1,0 +1,7 @@
+.w {
+	a: foo($a/* k */*$b);
+	c: foo($a/* k */==$b);
+	d: foo($a/* k */<=$b);
+	k: foo($a/* k */> $b);
+	n: math.div($a/* k */*$b, 2);
+}

@@ -1,0 +1,11 @@
+/**
+ * 値を更新する
+ * @param a 対象の値
+ */
+fun Update(a: Node?) {
+	(a as Node)!!.b = 3
+	a!!.b = 1
+	a!![0] = 2
+	// 終了
+	return
+}

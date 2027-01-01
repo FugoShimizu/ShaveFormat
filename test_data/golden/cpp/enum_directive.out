@@ -1,0 +1,46 @@
+enum E {
+	A,
+	#ifdef X
+	B,
+	#endif
+	C
+};
+
+enum Box {
+	A,
+	#if X
+	B,
+	C
+	#elif Y
+	D,
+	E
+	#else
+	F,
+	#if Z
+	G
+	#endif
+	#endif
+};
+
+enum Gate {
+	A, // a
+	#ifdef X
+	B,
+	C // c
+	#endif // X
+	#ifdef Y
+	D
+	#endif
+	#if Z
+	E,
+	#endif
+	F
+};
+
+int alpha[] = {
+	1
+	#ifdef X
+	,
+	2
+	#endif
+};

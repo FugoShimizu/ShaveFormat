@@ -1,0 +1,2 @@
+#! /usr/bin/env ruby -Ke
+puts 1

@@ -1,0 +1,20 @@
+#
+# @param a
+# @param b
+# @return
+def f(a, b)
+	c = [:名个, :个, "#ŀa #Ĥa"]
+	d = <<~'終'
+	A
+終
+	e = <<~'Ł'
+	A
+A
+Ł
+	g = [<<~"E个", <<~EOS个]
+	#{a}
+E个
+	#{b}
+EOS个
+	return [c, d, e, g]
+end

@@ -1,0 +1,47 @@
+fn f() {
+	/*!
+	 * abc
+	 */
+	g();
+	return;
+}
+
+/**
+ * abc
+ */
+fn e(x: i32) -> i32 {}
+
+/**
+ * abc
+ */
+mod m {}
+
+mod n {
+	/*!
+	 * abc
+	 */
+	/**
+	 *
+	 */
+	fn g() {}
+}
+
+mod k {
+	/*!
+	 * abc
+	 */
+	/**
+	 * def
+	 */
+	pub fn g() {}
+}
+
+mod j {
+	/*!
+	 * abc
+	 */
+	/**
+	 * def
+	 */
+	pub fn g() {}
+}

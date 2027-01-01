@@ -1,0 +1,23 @@
+class Alpha {
+	/** <summary>beta</summary> */
+	void Beta() {
+#if GAMMA
+		Delta();
+#endif
+	}
+
+	/** <summary>epsilon</summary> */
+	void Epsilon() {
+		if(zeta)
+#if GAMMA
+			Delta();
+#else
+			Eta();
+#endif
+	}
+
+	/** <summary>theta</summary> */
+	void Theta() {
+		Delta();
+	}
+}

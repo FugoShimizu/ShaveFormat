@@ -1,0 +1,13 @@
+package p
+
+import "log"
+
+// alpha は戻値の名前でパッケージを遮蔽して呼び出す
+func alpha() (log logger) {
+	log.Fatal(1)
+}
+
+// beta は遮蔽しない戻値の名前を持ち，復帰しない関数を呼び出す
+func beta() (other logger) {
+	log.Fatal(1)
+}

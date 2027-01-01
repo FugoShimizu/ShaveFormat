@@ -1,0 +1,10 @@
+class A {
+	Object a = (
+		Aaaaaa&Bbbbbb
+	)b;
+
+	Object c = (
+		Aaaaaaaa&
+		Bbbbbbbb
+	)d;
+}

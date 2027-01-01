@@ -1,0 +1,32 @@
+/**
+ * 脱出の値を返す
+ * @param p 読む値
+ * @return 脱出の値
+ */
+fn alpha(p: &i32) -> (i32, i32, [i32; 2], (i32, i32)) {
+	let a = loop { break -(1); };
+	let b = loop { break *p; };
+	let c = loop { break [1, 2]; };
+	let d = 'outer: loop { break 'outer (1, 2); };
+	(a, b, c, d)
+}
+
+/**
+ * 値を取る語に続く閉包と参照を返す
+ * @param p 読む値
+ * @return 閉包と参照の組
+ */
+fn beta(p: &i32) -> (fn() -> i32, &&&i32) {
+	let e = loop { break || 1; };
+	let f = 'outer: loop { break 'outer &&p; };
+	(e, f)
+}
+
+/**
+ * 返戻の値の参照を返す
+ * @param p 読む値
+ * @return 参照の参照
+ */
+fn gamma(p: &i32) -> &&&i32 {
+	return &&p;
+}

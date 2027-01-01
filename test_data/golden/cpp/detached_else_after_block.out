@@ -1,0 +1,33 @@
+/**
+ *
+ * @param a
+ * @param b
+ */
+void alpha(int a, int b) {
+	#ifdef X
+	if(a) {
+		if(b) gamma();
+	}
+	#endif
+	else if(b) {
+		gamma();
+		delta();
+	} else delta();
+	gamma();
+	return;
+}
+
+/**
+ *
+ * @param a
+ */
+void beta(int a) {
+	if(a) gamma();
+	#ifdef X
+	gamma();
+	#elif defined(Y)
+	delta();
+	#endif
+	gamma();
+	return;
+}

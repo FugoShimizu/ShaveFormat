@@ -1,0 +1,5 @@
+<div>a<!-- c --> <div style="float: left">x</div>b</div>
+<div>a<div style="float: left">x</div> <!-- c -->b</div>
+<div>a<!-- c --> <!-- d --><div style="float: left">x</div>b</div>
+<div><span>a<!-- c --> <div style="position: absolute">x</div>b</span></div>
+<div>a<!-- c --><div style="float: left">x</div>b</div>

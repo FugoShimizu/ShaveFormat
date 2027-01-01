@@ -1,0 +1,33 @@
+/**
+ *
+ */
+function alpha() {
+	const gamma = 1 /* delta */ ; // beta
+	return;
+}
+
+class Epsilon {
+	static eta = 1 /* theta */ ; // zeta
+}
+
+/**
+ *
+ * @return
+ */
+async function iota() {
+	await lambda /* mu */ ; // kappa
+	return;
+}
+
+/**
+ *
+ */
+function nu() {
+	const omicron = 1; // xi
+	/* pi */ rho(omicron);
+	return;
+}
+
+{
+	new Tau(1) /* upsilon */ ; // sigma
+}

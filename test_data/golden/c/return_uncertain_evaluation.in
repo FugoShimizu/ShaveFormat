@@ -1,0 +1,50 @@
+_Noreturn int StopRequired();
+
+/**
+ * 実行時に決まる要素数の配列を使って末尾へ到達する
+ * @param count 要素数
+ */
+void alpha(int count) {
+	char values[count];
+	use(values);
+}
+
+/**
+ * 名前で表した要素数の配列を使って末尾へ到達する
+ */
+void beta() {
+	char values[SIZE];
+	use(values);
+}
+
+/**
+ * 可変の要素数の型の大きさから末尾へ到達する
+ * @param count 要素数
+ */
+void gamma(int count) {
+	use(sizeof(int[count]));
+}
+
+/**
+ * 型で選ぶ式から末尾へ到達する
+ * @param count 選ぶ値
+ */
+void delta(int count) {
+	use(_Generic(count, int: 1, default: 2));
+}
+
+/**
+ * 要素数の終端から，末尾の到達可能性を確定しない
+ */
+void epsilon() {
+	char values[StopRequired()];
+	use(values);
+}
+
+/**
+ * 型で選ぶ枝の終端から，末尾の到達可能性を確定しない
+ * @param count 選ぶ値
+ */
+void zeta(int count) {
+	use(_Generic(count, int: StopRequired(), default: 2));
+}

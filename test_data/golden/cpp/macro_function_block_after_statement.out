@@ -1,0 +1,61 @@
+/**
+ *
+ */
+TEST(A, B) {
+	f(1);
+	{
+		int a = 1;
+	}
+}
+
+/**
+ *
+ */
+TEST(A, C) {
+	#ifdef X
+	int a;
+	#endif
+	{
+		a = 2;
+	}
+}
+
+/**
+ *
+ */
+TEST(A, D) {
+	#ifdef X
+	f(1);
+	#else
+	f(2);
+	#endif
+	{
+		a = 2;
+	}
+}
+
+/**
+ *
+ */
+TEST(A, E) {
+Next:
+	f(1);
+	{
+		a = 2;
+	}
+}
+
+/**
+ *
+ */
+TEST(A, F) {
+	SCOPED(1)
+	#ifdef X
+	f(1);
+	#else
+	f(2);
+	#endif
+	{
+		a = 2;
+	}
+}

@@ -1,0 +1,6 @@
+let a = / /"b"
+let c = 1
+
+let d = /* one */ !{
+	true
+}

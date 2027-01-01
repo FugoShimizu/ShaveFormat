@@ -1,0 +1,39 @@
+class Alpha {
+	/**
+	 * 条件付で代入した仮引数のメソッドを呼び出す
+	 * @param box 対象
+	 */
+	void beta(Box box) {
+		if(box == null) box = work();
+		box.run();
+		return;
+	}
+
+	/**
+	 * 代入した後も宣言の型から解決する
+	 * @param runtime 実行環境
+	 */
+	void gamma(Runtime runtime) {
+		runtime = work();
+		runtime.halt(1);
+	}
+
+	/**
+	 * 条件付で代入した後も宣言の型から解決する
+	 * @param runtime 実行環境
+	 */
+	void delta(Runtime runtime) {
+		if(runtime == null) runtime = work();
+		runtime.halt(1);
+	}
+
+	/**
+	 * 同じ名前の別のメソッドを呼び出す
+	 * @param box 対象
+	 */
+	void epsilon(Box box) {
+		if(box == null) box = work();
+		box.halt(1);
+		return;
+	}
+}

@@ -1,0 +1,28 @@
+Kind  alpha, (_);
+Kind  beta = 1, (gamma)[2], *delta;
+Kind  epsilon, *zeta;
+int  eta, (theta);
+const  Kind  iota, (kappa);
+Kind  nu, (*xi)(Kind);
+Kind  omicron, (*pi)(Unknown  item, Kind *);
+Kind  rho, (*sigma)(Unknown);
+Kind  (*tau)(Kind /* 値 */);
+
+struct Node {
+	Kind  alpha, (beta);
+	const  Kind  gamma, (delta);
+	Kind  epsilon, (*zeta)(int);
+};
+
+typedef int Size;
+
+Size  lambda, (mu);
+
+/**
+ * 行幅を超える並びを宣言する
+ * @param count 数
+ */
+void Declare(int count) {
+	Kind  firstLongDeclaredNameForWidth0123456789012345678901234567, secondLongDeclaredNameForWidth0123456789012345678901234567, (nu), xi;
+	return;
+}

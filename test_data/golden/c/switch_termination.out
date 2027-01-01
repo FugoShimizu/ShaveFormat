@@ -1,0 +1,140 @@
+/**
+ * 全分岐から終了する
+ * @param Code 分岐値
+ */
+void All(const int Code) {
+	switch(Code) {
+	case 0:
+		return;
+	default:
+		return;
+	}
+}
+
+/**
+ * 全分岐終端後の返戻を検査する
+ * @param Code 分岐値
+ */
+void AllTail(const int Code) {
+	switch(Code) {
+	case 0:
+		return;
+	default:
+		return;
+	}
+	// 終了
+	return;
+}
+
+/**
+ * 分岐から切替文の外へ脱出する
+ * @param Code 分岐値
+ */
+void Exit(const int Code) {
+	switch(Code) {
+	case 0:
+		break;
+	default:
+		return;
+	}
+	return;
+}
+
+/**
+ * 文の内側のラベルから末尾へ到達する
+ * @param Code 分岐値
+ */
+void NestedCase(const int Code) {
+	switch(Code) {
+	default:
+		return;
+		{
+		case 0:
+			;
+		}
+	}
+	return;
+}
+
+/**
+ * 文の内側のラベルから到達して終了する
+ * @param Code 分岐値
+ */
+void NestedCaseTail(const int Code) {
+	switch(Code) {
+	default:
+		return;
+		{
+		case 0:
+			;
+		}
+	}
+	// 終了
+	return;
+}
+
+/**
+ * 内側の切替文だけを脱出して終了する
+ * @param Code 分岐値
+ */
+void InnerSwitch(const int Code) {
+	switch(Code) {
+	case 0:
+		switch(Code) {
+		default:
+			break;
+		}
+		return;
+	default:
+		return;
+	}
+}
+
+/**
+ * 条件付の節から切替文の外へ脱出する
+ * @param Code 分岐値
+ */
+void BranchedCase(const int Code) {
+	switch(Code) {
+		#if FLAG
+	case 0:
+		break;
+		#else
+	case 1:
+		return;
+		#endif
+	default:
+		return;
+	}
+	return;
+}
+
+/**
+ * 条件付の節の何れからも脱出しない
+ * @param Code 分岐値
+ */
+void BranchedAll(const int Code) {
+	switch(Code) {
+		#if FLAG
+	case 0:
+		return;
+		#endif
+	default:
+		return;
+	}
+}
+
+/**
+ * 終端の後の分岐の中からも脱出しない
+ * @param Code 分岐値
+ */
+void NestedAfterLoop(const int Code) {
+	while(true) Step();
+	if(Code) {
+		Reset();
+		return;
+	} else {
+		Step();
+		return;
+	}
+}

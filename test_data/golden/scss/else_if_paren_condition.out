@@ -1,0 +1,23 @@
+@if ($alpha == 1) or ($beta == 2) {
+	.gamma {
+		color: red;
+	}
+} @else if ($alpha == 3) or ($beta == 4) {
+	.gamma {
+		color: blue;
+	}
+} @else if ($alpha == 5) and $beta {
+	.gamma {
+		color: green;
+	}
+}
+
+@if $alpha {
+	.gamma {
+		color: red;
+	}
+} @else IF $beta {
+	.gamma {
+		color: blue;
+	}
+}

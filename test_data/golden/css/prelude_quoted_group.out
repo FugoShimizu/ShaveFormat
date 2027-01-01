@@ -1,0 +1,3 @@
+.alpha {
+	@apply bg-[url('/a b.png')] p-1;
+}

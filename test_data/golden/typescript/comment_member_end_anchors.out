@@ -1,0 +1,26 @@
+class P {
+	// a
+	left = 1;
+	// b
+	count: number;
+	// c
+	right = 2;
+	// e
+	last = 3; // d
+}
+
+class I {
+	// f
+	[key: string]: number;
+
+	left = 1 /* g */ ;
+}
+
+interface Q {
+	left: {aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa: number, bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb: number},
+	// h
+	right: number
+}
+
+// i
+interface R {left: number}

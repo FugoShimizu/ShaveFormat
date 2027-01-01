@@ -1,0 +1,7 @@
+fn alpha(beta: i32) {
+	gamma(beta, // delta
+		beta); //! epsilon
+}
+
+/// a */ b
+fn zeta() {}

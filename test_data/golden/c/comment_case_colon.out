@@ -1,0 +1,23 @@
+/**
+ * 値を選ぶ
+ * @param a 値
+ */
+void Pick(int a) {
+	switch(a) {
+	case 1 /* 処理無 */ :
+	}
+	return;
+}
+
+/**
+ * 既定の値を選ぶ
+ * @param a 値
+ */
+void Fall(int a) {
+	switch(a) {
+	case 1:
+		Run();
+	default /* 処理無 */ :
+	}
+	return;
+}

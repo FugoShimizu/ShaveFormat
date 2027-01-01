@@ -1,0 +1,46 @@
+#ifdef A
+
+int b;
+
+#elif C
+
+/* d */ #endif
+
+#ifdef E
+
+int f;
+
+#elifdef G
+
+/* h */ #endif
+
+#ifdef M
+
+int n;
+
+#elif O
+
+int p /* q */ ;
+
+#endif
+
+#if R
+
+/* s */ #endif
+
+#ifdef T
+
+#if U
+
+/* v */ /* w */ #endif
+
+#endif
+
+/**
+ *
+ */
+void x() {
+	#if Y
+	/* z */ #endif
+	return;
+}

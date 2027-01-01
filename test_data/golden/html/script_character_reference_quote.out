@@ -1,0 +1,13 @@
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<title>t</title>
+		<script>
+			a('&#92;"');
+			b("&#92;n\"");
+			c("&#92;&#92;\"");
+			d("&#97;\"");
+			i("&#92;&quot;j");
+			k('&quot;');
+		</script>
+	</head>
+</html>

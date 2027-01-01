@@ -1,0 +1,27 @@
+/**
+ * let a = 1;
+ */
+pub fn alpha() {}
+
+/**
+ * Adds one
+ * assert_eq!
+ * (beta(1), 2);
+ */
+pub fn beta(x: i32) -> i32 {
+	return x + 1;
+}
+
+/**
+ *
+ */
+fn gamma() {}
+
+/**
+ * Adds one
+ * assert_eq!
+ * (delta(1), 2);
+ */
+pub fn delta(x: i32) -> i32 {
+	return x + 1;
+}

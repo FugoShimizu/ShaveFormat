@@ -1,0 +1,16 @@
+/**
+ * デコレーターを付けたメンバーを持つクラスの後に末尾へ到達する
+ */
+function alpha() {
+	class Beta {
+		/**
+		 * 値を得る
+		 * @return 値
+		 */
+		@mark()
+		gamma() {
+			return 1;
+		}
+	}
+	use(Beta);
+}

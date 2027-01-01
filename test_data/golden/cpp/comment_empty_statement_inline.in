@@ -1,0 +1,12 @@
+class Alpha {
+	int beta; /* gamma */ ;
+};
+
+namespace delta {
+int epsilon; /* zeta */ ;
+}
+
+void eta() {
+	theta();
+	iota(); /* kappa */ ;
+}

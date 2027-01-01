@@ -1,0 +1,22 @@
+while(alpha) {
+	beta();
+	break /* gamma */ ;
+}
+
+while(alpha) {
+	beta();
+	continue /* delta */ ;
+}
+
+/**
+ *
+ */
+function epsilon(): void {
+	beta();
+	return /* zeta */ ;
+}
+
+{
+	beta();
+	debugger /* eta */ ;
+}

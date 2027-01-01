@@ -1,0 +1,11 @@
+let  a = 0... .contains(3)
+let b = 0 ... .max
+let c = 0... == x
+let d = (0...) == x
+let e = !(0... ~= x)
+let f = x... ?? y
+let g = z[0... , x]
+let h = x... ..< y
+if x... === y {
+	z()
+}

@@ -1,0 +1,11 @@
+def f(a = (B = 1))
+end
+
+def g(a: (C = 1))
+end
+
+#
+# @return
+def h
+	return y
+end

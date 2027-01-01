@@ -1,0 +1,1 @@
+[[nodiscard, maybe_unused]] int f();

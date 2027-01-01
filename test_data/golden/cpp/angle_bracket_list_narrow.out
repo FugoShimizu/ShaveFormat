@@ -1,0 +1,35 @@
+Box<
+	AlphaAlphaAlpha
+> Alpha;
+
+Box<
+	AlphaAlpha,
+	BetaBeta
+> Beta;
+
+Box<
+	Box<AlphaAlphaAlpha>
+> Nested;
+
+Box<
+	Box<
+		AlphaAlphaAlphaAlpha
+	>
+> Deep;
+
+Box<
+	AlphaAlphaAlpha
+// closer
+> Commented;
+
+template<
+	class AlphaAlpha,
+	class BetaBeta
+> void Make();
+
+const auto Call =
+Make<
+	AlphaAlphaAlpha
+>();
+
+Box<> Empty;

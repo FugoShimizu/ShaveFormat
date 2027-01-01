@@ -1,0 +1,20 @@
+.a {
+	p: calc($a + $b);
+	q: calc($a + $b);
+	r: calc(5px - 2px);
+	s: calc($a + $b);
+	t: \61  - c;
+	u: 7 % 4;
+	v: 1px - #{$c};
+	x: 1px - c;
+	y: d- #{$c};
+}
+
+a {
+	d: calc($a + $b);
+	x: \1  x;
+}
+
+b {
+	z: w;
+}

@@ -1,0 +1,75 @@
+func h() {
+	g(a / (b * c))
+	g(a * (b % c))
+	g(a * (b + c))
+	g(a & (b + c))
+	g(a | (b + c))
+	g(a & (b * c))
+	g(a << (b + c))
+	g(a + (b << c))
+	g(a & (b | c))
+	g(a | (b & c))
+	g(a & (b < c))
+	g(a | (b == c))
+	g(a < (b + c))
+	g(a + (b < c))
+	g((a < b) < c)
+	g(a < (b < c))
+	g(a & (b == c))
+	g((a & b) < c)
+	g(a && (b || c))
+	g(a || (b && c))
+	g((a << 3) >> 2)
+	g(y-(-x))
+	g((x!)-y)
+	g((a ?? b) ?? c)
+	g(a << (b << c) is D)
+	g(a + (b << c is D))
+	g(a + (b << c) is D)
+	g(a &+ (b as D) * c)
+	g((-a <+> b) * c)
+	g(c * (-a <+> b))
+	g((-a <+> b))
+	g(!(consume x) && (consume y))
+	g((consume x)! + (copy y))
+	g((consume y)...)
+}
+
+if case (.some(let alpha)) = left, case (.some(let beta)) = right { pair(alpha,beta) }
+while case (.some(let alpha)) = left, flag, case (.some(let beta)) = right { pair(alpha,beta) }
+guard case (.some(let alpha)) = left, case (.some(let beta)) = right else { fail() }
+if case (.none) = left { fail() } else if case (.some(let alpha)) = left, case (.some(let beta)) = right { pair(alpha,beta) }
+
+let alpha: Double = -((0))
+let beta = -((each gamma))
+let mu = (alpha == nu) ? alpha : nu
+let xi = (alpha + nu)? ? alpha : nu
+let delta = (1) { epsilon }
+let zeta = ("eta") { epsilon }
+let theta = ([iota]) { epsilon }
+let kappa = ((iota, eta)) { epsilon }
+let lambda = (iota) { epsilon }
+
+switch v {case let (n): visit(n)}
+for case (a) in b {}
+if case (1) = b {}
+finish()
+
+typealias Pi = ((Rho)).Element
+typealias Sigma = ((any Tau)).Element
+let upsilon = phi as (Chi).Element
+let psi = phi as [Chi].self
+
+/**
+ * 値の組の要素を並べる
+ * - Parameter items: 要素の並び
+ * - Parameter others: 欠如し得る値の並び
+ */
+func pack<each S: Sequence>(items: repeat ((each S)).Element, others: repeat ((each S))?) where repeat (each S).Element: Hashable {
+	print("pack")
+}
+let first:(T).Element<Int>
+let second:[T].Index.B<Int>.C
+let third:T?.B<Int>
+let fourth=(value as [T:U].Element<Array<Int>>)
+finish()

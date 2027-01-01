@@ -1,0 +1,7 @@
+TEST(A, B) {
+if(a)  FOO(1)
+};
+TEST(A, C) {
+while(a) { b( ); }
+};
+int  z;

@@ -1,0 +1,11 @@
+#include <alpha.h> // beta // gamma
+
+#if DELTA /* epsilon */ /* zeta */ && ETA // theta // iota
+
+#define KAPPA 1
+
+#else // lambda // mu
+
+#define NU 1
+
+#endif // xi // omicron

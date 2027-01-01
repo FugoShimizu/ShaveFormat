@@ -1,0 +1,209 @@
+END_SCOPE
+static int
+n = 1;
+
+END_SCOPE
+static int
+total = 2;
+
+END_SCOPE
+unsigned int
+n;
+
+END_SCOPE // 範囲の終わり
+static int
+n = 3;
+
+END_SCOPE
+static
+int n[2];
+
+END_SCOPE
+static int
+a, b;
+
+END_SCOPE
+static const std::string
+n = "a";
+
+namespace panel {
+	int left;
+
+	END_SCOPE
+	static int
+	n = 4;
+}
+
+class Panel {
+	int top;
+
+	END_SCOPE
+	static int
+	n;
+
+	END_SCOPE
+	static
+	std::string name;
+};
+
+END_SCOPE
+static
+int f(int count) {
+	return count;
+}
+
+/**
+ *
+ * @param count
+ * @return
+ */
+int twice(int count) {
+	return count * 2;
+}
+
+/**
+ *
+ * @param count
+ * @return
+ */
+END_SCOPE
+unsigned int third(int count) {
+	return count * 3;
+}
+
+/**
+ *
+ * @param count
+ * @return
+ */
+END_SCOPE
+struct Panel open(int count) {
+	return find(count);
+}
+
+/**
+ *
+ * @param count
+ * @return
+ */
+END_SCOPE
+enum Kind read(int count) {
+	return find(count);
+}
+
+END_SCOPE
+unsigned int limit(int count);
+
+END_SCOPE
+unsigned size;
+
+END_SCOPE
+unsigned long long total_size;
+
+END_SCOPE unsigned long long next_size;
+
+/**
+ *
+ * @param count
+ * @return
+ */
+Status fifth(int count) {
+	return count * 5;
+}
+
+#define EXPORT __declspec(dllexport)
+
+/**
+ *
+ * @param count
+ * @return
+ */
+EXPORT unsigned int sixth(int count) {
+	return count * 6;
+}
+
+namespace board {
+	/**
+	 *
+	 * @param count
+	 * @return
+	 */
+	END_SCOPE
+	unsigned int seventh(int count) {
+		return count * 7;
+	}
+}
+
+class Board {
+	END_SCOPE
+	unsigned width;
+
+	int height;
+};
+
+/**
+ *
+ * @param count
+ * @return
+ */
+template<typename T> END_SCOPE unsigned int eighth(T count) {
+	return count * 8;
+}
+
+END_SCOPE
+unsigned height;
+
+END_SCOPE
+// 範囲の終わり
+// 幅
+unsigned width;
+
+/**
+ *
+ * @param count
+ * @return
+ */
+END_SCOPE
+unsigned int seventh_step(int count) {
+	return count * 7;
+}
+
+END_SCOPE
+unsigned left, right;
+
+IMPORTED unsigned first, second;
+
+END_SCOPE
+unsigned const depth = 1;
+
+#define LOCAL static
+
+LOCAL unsigned low;
+LOCAL unsigned high;
+
+#define END_GROUP }
+
+END_GROUP
+unsigned start, stop;
+
+/**
+ *
+ * @param count
+ */
+void fill(int count) {
+	END_SCOPE
+	unsigned row;
+	END_SCOPE
+	unsigned column;
+	END_GROUP
+	unsigned first_step;
+	END_GROUP
+	unsigned last_step;
+	use(row, column, count);
+	return;
+}
+
+class Slot {
+	END_SCOPE
+	unsigned begin, end;
+};

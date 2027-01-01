@@ -1,0 +1,7 @@
+void g(void);
+
+int f(int a) {
+	/** <b 。 x>y */
+	g();
+	return a;
+}

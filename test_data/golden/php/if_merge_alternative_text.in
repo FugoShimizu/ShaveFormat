@@ -1,0 +1,16 @@
+<?php if($alpha): ?>p<?php elseif($beta): ?>q<?php endif; ?>
+r
+<?php if($alpha): ?>p<?php elseif($beta): ?>p<?php endif; ?>
+r
+<?php if($alpha): ?>p<?php elseif($beta): ?>q<?php elseif($gamma): ?>q<?php endif; ?>
+r
+<?php if($alpha): ?>p<?php endif; if($beta): ?>q<?php endif; ?>
+r
+<?php if($alpha): ?>p<?php endif; if($beta): ?>p<?php endif; ?>
+r
+<?php if($alpha): delta(); ?>p<?php elseif($beta): delta(); ?>q<?php endif; ?>
+r
+<?php if($alpha): delta(); ?>p<?php elseif($beta): delta(); endif; ?>
+r
+<?php if($alpha): delta(); ?>p<?php elseif($beta): delta(); ?>p<?php endif; ?>
+r

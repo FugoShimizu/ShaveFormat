@@ -1,0 +1,22 @@
+<?php
+if($a):
+	b();
+else:
+/* c */ endif;
+
+if($a):
+	b();
+elseif($d):
+/* e */ endif;
+
+if($a):
+	b();
+elseif($d):
+/* f */ else:
+	g();
+endif;
+
+$h = match($a) {
+	1 => i(),
+	/* k */ default => j()
+};

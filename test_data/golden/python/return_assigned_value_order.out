@@ -1,0 +1,17 @@
+import sys
+
+def alpha(code):
+	stop = sys.exit
+	stop = stop
+	stop(code)
+
+def beta(code):
+	stop, other = sys.exit, print
+	stop, other = other, stop
+	other(code)
+
+def gamma(code):
+	stop, other = sys.exit, print
+	stop, other = other, stop
+	stop(code)
+	return

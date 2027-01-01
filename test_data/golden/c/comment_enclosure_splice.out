@@ -1,0 +1,14 @@
+#if ALPHA
+
+#define BETA 1
+
+#endif // (gamma // delta)
+
+int epsilon; /* (zeta \ */ // eta)
+int theta; /* (iota \ */ // kappa)
+int lambda; /* (mu */ /* nu \ */ // xi)
+int omicron; /* (pi */ /* rho \ */ // sigma)
+int tau; /* (upsilon */ /* phi */ /* chi \ */ // psi)
+int omega; /* (alpha \ */ // beta // gamma)
+int delta; // (epsilon // zeta)
+int eta; /* theta (iota \ */ // koppa) // lambda

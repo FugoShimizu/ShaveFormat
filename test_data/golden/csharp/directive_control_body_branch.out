@@ -1,0 +1,144 @@
+class Box {
+	/**
+	 * <summary></summary>
+	 */
+	void Run() {
+		if(ready) Start();
+		else {
+			#if ALPHA
+			Stop();
+			#else
+			Pause();
+			#endif
+		}
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 * <param name="b"></param>
+	 */
+	void Count(int a, int b) {
+		if(a > 0) {
+			a = 1;
+			b = 1;
+		}
+		#if ALPHA
+		else if(a > b) {
+			a = 2;
+			b = 2;
+		}
+		#elif BETA
+		else if(a < b) {
+			a = 3;
+			b = 3;
+		}
+		#else
+		else {
+			a = 4;
+			b = 4;
+		}
+		#endif
+		else {
+			a = 5;
+			b = 5;
+		}
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 * <param name="a"></param>
+	 * <param name="b"></param>
+	 */
+	void Share(int a, int b) {
+		#if ALPHA
+		if(a > b)
+		#else
+		if(a < b)
+		#endif
+		Start();
+		#if ALPHA
+		if(a > b) Start();
+		else
+		#endif
+		Stop();
+		#if ALPHA
+		if(a > b) Start();
+		else
+		#elif BETA
+		if(a < b) Stop();
+		else
+		#endif
+		Start();
+		#if ALPHA
+		if(a > b)
+		#elif BETA
+		if(a < b)
+		#else
+		if(a == b)
+		#endif
+		{
+			a = 1;
+			b = 1;
+		} else Stop();
+		#if ALPHA
+		if(a > b) {
+			a = 2;
+			b = 2;
+		} else
+		#else
+		if(a < b) {
+			if(b > 0) Start();
+		} else
+		#endif
+		{
+			a = 3;
+			b = 3;
+		}
+		while(a > b) {
+			#if ALPHA
+			if(a > 0)
+			#else
+			if(b > 0)
+			#endif
+			Start();
+		}
+		return;
+	}
+}
+
+class Choices {
+	/**
+	 * <summary></summary>
+	 */
+	void Run() {
+		if(a) {
+			if(b) Read();
+		}
+		#if X
+		else
+		#endif
+		Write();
+		Next();
+		if(a) if(b) Open();
+			else if(c) Read();
+			#if X
+			else while(d) Write();
+			#else
+			Stop();
+			#endif
+		Next();
+		while(a) if(b) if(c) Read();
+			#if X
+			else
+			#endif
+			{
+				Write();
+				Stop();
+			}
+		Next();
+		return;
+	}
+}

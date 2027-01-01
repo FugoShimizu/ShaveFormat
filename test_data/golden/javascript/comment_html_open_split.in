@@ -1,0 +1,13 @@
+var x = 1, y = a <!--b
+z = ((a)) <!--c
+;
+x = a <!--b ? c : d
+= c
+a <!--b 
+c()
+function F() {
+let b = 5;
+return a <!--b
+}
+for(;;) { a <!--b; f()
+}

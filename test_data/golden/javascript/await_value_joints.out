@@ -1,0 +1,17 @@
+/**
+ *
+ * @return
+ */
+async function alpha() {
+	const count = await beta();
+	return await gamma(count);
+}
+
+/**
+ *
+ * @return
+ */
+async function beta() {
+	// text
+	return await await count();
+}

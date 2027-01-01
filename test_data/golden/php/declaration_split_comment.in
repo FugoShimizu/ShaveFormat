@@ -1,0 +1,21 @@
+<?php
+function mergeTwo() {
+	static $firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+	static $secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+/* 甲 */ }
+
+function mergeThree() {
+	static $firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"); // 乙
+	static $secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+	// 丙
+	static $thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma");
+/* 丁 */ }
+
+function splitOne() {
+	static $firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"), $secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 戊 */, $thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma");
+/* 己 */ }
+
+function mergeShort() {
+	static $a = 1;
+	static $b = 2;
+/* 庚 */ }

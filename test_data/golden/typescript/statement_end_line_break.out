@@ -1,0 +1,65 @@
+import alpha from "beta";
+
+alpha.gamma();
+
+type Delta = Epsilon;
+
+alpha.gamma();
+
+let zeta: Delta;
+
++alpha;
+
+declare let eta: Delta;
+
+`theta`.trim();
+++zeta;
+alpha.iota();
+--zeta;
+[alpha.kappa, zeta] = alpha();
+
+alpha.lambda = () => {
+	zeta();
+};
+
+<Delta>alpha;
+alpha.mu = async () => {};
+/nu/.exec(zeta);
+
+class Xi {
+	omicron;
+
+	/**
+	 *
+	 * @return
+	 */
+	*pi() {}
+
+	rho: Delta;
+
+	/**
+	 *
+	 * @return
+	 */
+	*sigma() {}
+
+	#tau;
+
+	/**
+	 *
+	 * @return
+	 */
+	*upsilon() {}
+
+	static phi;
+
+	/**
+	 *
+	 * @return
+	 */
+	*chi() {}
+}
+
+++count;
+/=value/.test(input);
+finish();

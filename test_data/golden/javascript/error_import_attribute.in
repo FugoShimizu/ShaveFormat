@@ -1,0 +1,6 @@
+f( a );
+
+import b from "m"
+with /* c */ / { type: "json" };
+
+g( d );

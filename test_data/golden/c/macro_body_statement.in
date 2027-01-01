@@ -1,0 +1,124 @@
+/**
+ * 反復
+ * @param count 計数
+ */
+void run(int count) {
+  FOREVER {
+    count = 1;
+  }
+  stop( );
+}
+
+/**
+ * 監視
+ * @param count 計数
+ */
+void guard(int count) {
+  stop( );
+  try {
+    start( );
+  } catch(...) {
+    stop( );
+  }
+  try {
+    count = 2;
+  } catch(int code) {
+    show( code );
+  }
+  finish( );
+}
+#define EACH(p, d) for(p = d; p; p = p->next)
+/** 巡回 */
+void walk(){
+	EACH(p, d)
+		if(p->x)
+			g(p);
+	return;
+}
+int  after;
+#include "visitor.h"
+/** 訪問 */
+void visit(){
+	VISIT(p,d)
+		if(p->x)g(p);
+	WALK(p,d) if(p->y)h(p);
+	return;
+}
+int  end;
+/** 参照 */
+void use(){
+	APPLY(x)
+		g(x);
+	return;
+}
+int  last;
+#define REPEAT(i) for(int i = 0; i < 9; ++i)
+#define WHERE(i) for(int i = 0; i < 9; ++i) if(i % 2)
+/**
+ * 反復呼出
+ * @param vals 値の列
+ */
+void repeat(int *vals){
+	REPEAT(i)
+		g(i);
+	REPEAT(j)
+		vals[j]=j;
+	WHERE(k)
+		vals[k] = 1;
+	WHERE(m) g(m);
+	return;
+}
+int  rest;
+#define WHEN(p) if(p)
+/**
+ * 分岐呼出
+ * @param val 値
+ */
+void choose(int val){
+	WHEN(val)g(1);else g(2);
+	WHEN(!val){g(3);}else{g(4);g(5);}
+	return;
+}
+int  done;
+#define UNLESS(p) if(!(p))
+/**
+ * 定義の見えるマクロと見えないマクロの後の代替枝
+ * @param val 値
+ */
+void pick(int val){
+	UNLESS(val) val=0;UNLESS(val>1) val=2;else val=1;
+	GUARD(val) stop();else finish();
+	GUARD(val){stop();}else{finish();}
+}
+int  picked;
+/**
+ * 空の本体
+ * @param val 値
+ */
+void skip(int val){
+	UNLESS(val);else finish();
+	UNLESS(val) /* 空 */;else finish();
+	UNLESS(val);finish();
+	return;
+}
+int  skipped;
+#define ELSE else
+/**
+ * 前の見出に属する代替枝
+ * @param val 値
+ */
+void attach(int val){
+	UNLESS(val) for(;val<9;++val)stop();else finish();
+	if(val) UNLESS(val>1){stop();finish();} ELSE stop();
+	while(val) UNLESS(val>1){stop();finish();} ELSE stop();
+	return;
+}
+int  attached;
+/**
+ * 見えない呼出の中の代替枝
+ * @param val 値
+ */
+void nest(int val){
+	if(val){if(val>1)stop();}
+	GUARD(VISIT(else finish();))
+}

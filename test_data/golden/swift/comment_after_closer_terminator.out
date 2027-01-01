@@ -1,0 +1,20 @@
+/**
+ *
+ */
+func alpha() {
+	if a {
+		b()
+	} // beta
+	c()
+	return
+}
+
+struct Gamma {
+	/**
+	 *
+	 */
+	func delta() {
+		a()
+		return
+	} // epsilon
+}

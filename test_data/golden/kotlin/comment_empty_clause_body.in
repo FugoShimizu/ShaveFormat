@@ -1,0 +1,17 @@
+fun f(x: Boolean, y: Boolean) {
+	if(x) a()
+	// 甲
+	else;
+	if(x) a()
+	else
+	// 乙
+	;
+	if(x) { a(); b() }
+	// 丙
+	else;
+	if(x) a() else /* 丁 */ ;
+	if(x) a() else ; // 戊
+	b()
+}
+fun g(){try{}catch(e:T){/*x*/}finally{/*y*/}
+next()}

@@ -1,0 +1,23 @@
+if a
+ f
+end
+if b
+ f
+end
+if c
+ f
+end
+
+if a
+ f
+elsif b
+ f
+elsif c
+ f
+end
+
+if a
+ if b
+  f
+ end
+end

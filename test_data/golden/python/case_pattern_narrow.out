@@ -1,0 +1,65 @@
+match value:
+	case (
+		Alpha | Beta | Gamma | Delta | Epsilon
+	):
+		f(1)
+	case (
+		Alpha | Beta | Gamma | Delta | Epsilon
+	):
+		f(2)
+	case (
+		Alpha | Beta | Gamma | Delta | Epsilon
+	):
+		f(3)
+	case (
+		Alpha | Beta | Gamma | Delta | Epsilon |
+		Zeta
+	):
+		f(4)
+	case (
+		Alpha | Beta | Gamma | Delta | Epsilon |
+		Zeta
+	):
+		f(5)
+	case (
+		Alpha | Beta | Gamma | Delta | Epsilon
+	) if ready:
+		f(6)
+	case (
+		Alpha | Beta | Gamma | Delta | Epsilon
+	) if ready:
+		f(7)
+	case Alpha if (
+		first_condition and second_condition
+	):
+		f(8)
+	case (
+		Alpha | Beta | Gamma | Delta |
+		Epsilon as found
+	):
+		f(9)
+	case (
+		Alpha | Beta | Gamma | Delta |
+		Epsilon as found
+	):
+		f(10)
+	case (
+		alpha_module.beta_module.GAMMA_VALUE
+	):
+		f(11)
+	case (
+		"alpha beta gamma delta epsilon zeta"
+	):
+		f(12)
+	case [
+		Alpha | Beta | Gamma,
+		Delta | Epsilon
+	]:
+		f(13)
+	case Point(
+		x=Alpha | Beta | Gamma,
+		y=Delta
+	):
+		f(14)
+	case Alpha | Beta | Gamma | Delta:
+		f(15)

@@ -1,0 +1,73 @@
+package p
+
+// f
+func f(x int) {
+	switch x {
+	case 1:
+	// c
+	default:
+	}
+	return
+}
+
+// g
+func g(c chan int) {
+	select {
+	case <-c /* d */ :
+	default:
+	}
+	return
+}
+
+// h
+func h(v any) {
+	switch v.(type) {
+	case int:
+	// e
+	default:
+	}
+	return
+}
+
+// i
+func i(x int) {
+	switch x {
+	case 1:
+	default /* f */ :
+	}
+	return
+}
+
+// j
+func j(x int) {
+	switch x {
+	case 0 /* empty case */ :
+	default:
+	}
+	return
+}
+
+// f
+func f() {
+	if true { /* c */ }
+	return
+}
+
+// k
+func k() {
+	a()
+	b()
+	c()
+	d()
+	return
+}
+
+// split
+func split() {
+	a = x.y
+	{
+		b()
+	}
+	c()
+	return
+}

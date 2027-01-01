@@ -1,0 +1,12 @@
+class K {
+	int [ ] [ ] a;
+	String[] [] [] b;
+	int c[] [];
+	Object d = (int[] [] ) e;
+	int @A(1) [] k;
+	int[][] f = new int[] [] {{1}};
+	long[][] g = new long [2] [3];
+	Class<?> h = int[] [].class;
+	java.util.List<int[] []> i;
+	java.util.function.IntFunction<int[] []> j = int[] []::new;
+}

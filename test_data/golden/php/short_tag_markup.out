@@ -1,0 +1,8 @@
+// <b><?= $a; ?></b>
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="a.css"?>
+<p>a</p>
+<?php foo(); ?>
+//<i><?php bar(); ?></i>
+/* <u><?= $b; ?> */
+a <? b <? c ?>

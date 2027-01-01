@@ -1,0 +1,7 @@
+let alpha = { (count: Int) -> Int in
+	/// Copies.
+	///
+	///     beta(1)
+	let gamma = count
+	return gamma
+}

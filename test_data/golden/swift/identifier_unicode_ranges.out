@@ -1,0 +1,6 @@
+let € = "alpha"
+var box₂ = Box₂(€)
+
+struct Box₂ {
+	var x₁: Int
+}

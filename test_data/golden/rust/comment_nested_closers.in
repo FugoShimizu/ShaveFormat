@@ -1,0 +1,14 @@
+mod a { mod b { const C: i32 = 1; /* e */ } /* d */ }
+
+fn f() {
+	'outer: loop {
+		g();
+		break 'outer;
+	} /* h */ }
+/**
+ * 甲
+ * /*
+ * 乙
+ */
+ */
+fn nested() { c(); }

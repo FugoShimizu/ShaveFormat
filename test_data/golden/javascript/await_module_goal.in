@@ -1,0 +1,6 @@
+let r = await 0;
+await `a`
+await `a`.b
+await [r][0]++
+for await (const row of r) save(row)
+for await(const row of r) { save(row); work(row) }

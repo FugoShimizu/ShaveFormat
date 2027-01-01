@@ -1,0 +1,19 @@
+// note
+const A = () => (<div>{}<span>x</span></div>);
+const B = <a>{}</a>;
+
+const C = <div>
+	<p>{props.first}</p>
+	{
+		props.items ?
+		props.items.map(
+			item => {
+				beta(item);
+				return <b key={item}>{item}</b>;
+			}
+		) :
+		// one
+		(<i>none</i>)
+	// two
+	}
+</div>;

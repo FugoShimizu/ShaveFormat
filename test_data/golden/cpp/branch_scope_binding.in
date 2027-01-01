@@ -1,0 +1,68 @@
+#ifndef BRANCH_SCOPE_HPP
+
+#define BRANCH_SCOPE_HPP
+
+#ifdef DEBUG
+
+int i;
+int s;
+
+#endif
+
+int count;
+
+#define BUMP count + 1
+
+/**
+ *
+ * @return
+ */
+int g() {
+	return BUMP;
+}
+
+/**
+ *
+ * @param n
+ * @param c
+ * @return
+ */
+inline int f(int n, bool c) {
+	int s = 0;
+	for(int i = 0; i < n; i++) s += i;
+	for(int count = 0; count < n; count++) s += count;
+	if(c || 1) s++;
+	return s;
+}
+
+/**
+ *
+ * @param s
+ * @return
+ */
+inline int h(int s) {
+	#if 1
+	int k = 0;
+	s += k || 1;
+	#else
+	long k = 0;
+	#endif
+	return s + (k || 1);
+}
+
+/**
+ *
+ * @param c
+ * @return
+ */
+inline int u(bool c) {
+	int s = 0;
+	#ifdef DEBUG
+	s += 100;
+	#endif
+	s++;
+	if(c || 1) s++;
+	return s;
+}
+
+#endif

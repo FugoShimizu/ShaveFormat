@@ -1,0 +1,14 @@
+#define PASTE(x) a##x
+#define PLAIN(x) (x)
+#define SOME(x, y) x + a##y
+#define PAIR(x, y) x + y
+#define THIRD(x, y, z) x + y + a##z
+#define BOTH(x, y) f(#x, a##y)
+#define APART(x, ...) PLAIN(__VA_ARGS__) + PASTE(x)
+#define MIX(x, y, ...) SOME(y, 1) + PAIR(__VA_ARGS__, y) + SOME(__VA_ARGS__, x)
+#define EACH(...) BOTH(__VA_ARGS__)
+#define NEST(x, ...) THIRD(g(__VA_ARGS__), x, 0)
+int apart = APART(0xab, 0xcd);
+int mix = MIX(0xab, 0xcd, b);
+int each = EACH(0xab+1, 0xcd);
+int nest = NEST(0xab, b, c);

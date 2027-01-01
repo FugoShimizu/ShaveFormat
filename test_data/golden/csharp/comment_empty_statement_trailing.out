@@ -1,0 +1,9 @@
+class A {
+	/**
+	 * <summary></summary>
+	 */
+	void F() {
+		a(); // beta
+		return;
+	}
+}

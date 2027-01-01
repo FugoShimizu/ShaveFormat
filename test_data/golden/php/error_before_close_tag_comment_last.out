@@ -1,0 +1,7 @@
+<?php
+// alpha
+require "beta.php";
+
+}
+?>
+<p>gamma</p>

@@ -1,0 +1,6 @@
+<%# coding: shift_jis %>
+<p><% x = 1
+=begin
+‚ 
+=end
+%></p>

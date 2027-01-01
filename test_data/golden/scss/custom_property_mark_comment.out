@@ -1,0 +1,23 @@
+.alpha {
+	--beta: --> /* delta */ ; // gamma
+	color: red;
+}
+
+.alpha {
+	--beta /* gamma */ : --> /* } */ ;
+	color: red;
+}
+
+.alpha {
+	--beta: {
+		delta: zeta;
+		theta: iota;
+	}; // gamma
+	color: red;
+}
+
+.alpha {
+	--beta: //gamma
+1px;
+	color: red;
+}

@@ -1,0 +1,11 @@
+typedef int T;
+
+T (*a)(int) = 0;
+
+/**
+ * 宣言を調べる
+ */
+void Check() {
+	T *f(T (*b)());
+	return;
+}

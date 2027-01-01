@@ -1,0 +1,5 @@
+let h: a.b /* x
+y */<c>d;
+type/*x
+*/T<A> = {};
+next()

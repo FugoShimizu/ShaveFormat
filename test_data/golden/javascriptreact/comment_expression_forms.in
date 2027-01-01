@@ -1,0 +1,70 @@
+const A = () => (
+	<div>
+		{/* keep */}
+		{
+			// own line
+		}
+		{
+			// before div close
+		}
+	</div>
+);
+
+const only = <div>{/* first */ /* second */ /* third */}</div>;
+const value = <div>{0 /* first */ /* second */}</div>;
+
+const A = () => (
+	<div>
+		{// line comment. Two.
+		}
+		<b>x</b>
+	</div>
+);
+
+const selfNumber = <A p={1
+// number note
+} />;
+const selfBefore = <A p={
+// before note
+1} />;
+const selfBlock = <A p={1
+/* block note */
+} />;
+const selfSection = <A p={1
+// ========== section note ==========
+} />;
+const selfSpread = <A {...{a: 1,
+// spread note
+b: 2}} />;
+const selfNested = <Outer p={<A p={1
+// nested note
+} />} />;
+const selfFunction = <A p={() => {
+// function note
+f();
+g();
+}} />;
+
+// Before header
+function /** Header
+ * @return Result
+ */ headerDoc(){return 1;}
+
+/**
+ * Summary
+ * @param a Value
+ */
+function defaultClass(a = class A {}) {}
+
+function /** Hello. Next. */ inlineSentences(){return;}
+
+/** A */
+/** ========== X ========== */
+// B
+function trailing() {}
+
+/** Keep expression boundaries */
+function emptyBoundary() { /* Read. Return. */ }
+
+/** Keep expression boundaries */
+function emptyBoundaryPair() { /* Read */ /* Return */ }

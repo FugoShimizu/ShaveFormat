@@ -1,0 +1,16 @@
+/**
+ * @param *b y
+ * @param a x
+ * <pre>
+ * q >> 8;   0 <= n < c.
+ * </pre>
+ */
+void f(int a) {
+}
+
+/**
+ * @param *b y
+ * @param a <code>max(a, b)<131072</code>
+ */
+void g(int a) {
+}

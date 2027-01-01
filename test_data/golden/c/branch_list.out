@@ -1,0 +1,130 @@
+int choose(
+	int a,
+	#if DETAIL
+	int b,
+	#endif
+	int c
+);
+
+int result = read(
+	"%d",
+	#ifdef EXTRA
+	'z',
+	#endif
+	3
+);
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param c
+ * @return
+ */
+int pick(
+	int a,
+	#if DETAIL
+	int b,
+	#else
+	long b,
+	#endif
+	int c
+) {
+	return a;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ * @param c
+ * @return
+ */
+int old(
+	a,
+	#if DETAIL
+	b,
+	#endif
+	c
+) int a, b, c; {
+	return a;
+}
+
+#ifndef API_H
+
+#define API_H
+
+int call(
+	int a,
+	#ifdef MODE
+	int b
+	#else
+	long c
+	#endif
+);
+
+int value = read(
+	1,
+	#if A
+	2
+	#elif B
+	3
+	#else
+	4
+	#endif
+);
+
+int table[] = {
+	1,
+	#if A
+	2
+	#else
+	3
+	#endif
+};
+
+#endif
+
+int nested = choose(
+	1,
+	#if X
+	h(
+		2,
+		#if Y
+		3,
+		#endif
+		4
+	),
+	#endif
+	5
+);
+
+int empty = choose(
+	#if A
+	#else
+	2,
+	#endif
+	3
+);
+
+int deep = choose(
+	1,
+	#if L
+	4
+	#else
+	#if M
+	2
+	#else
+	3
+	#endif
+	#endif
+);
+
+int led = choose(
+	1
+	#if A
+	#else
+	,
+	2
+	#endif
+);

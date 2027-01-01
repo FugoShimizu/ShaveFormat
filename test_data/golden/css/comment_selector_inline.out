@@ -1,0 +1,84 @@
+.a/* c */.b, .a /* d */ .b, .a /* e */ .b, .a/* f *//* g */.b {
+	x: y;
+}
+
+a /* c */ > /* d */ b, a /* e */ + b, a ~ /* f */ b {
+	x: y;
+}
+
+a /* c */ , /* d */ b {
+	x: y;
+}
+
+a/* c */:hover, a:/* d */hover, a::/* e */before, #a/* f */[x] {
+	x: y;
+}
+
+[x/* c */=/* d */"v"], [ /* e */ x], [x /* f */ ] {
+	x: y;
+}
+
+:not( /* c */ .a/* d */.b /* e */ ) {
+	x: y;
+}
+
+:nth-child(2n+1 /* c */ of /* d */ .a) {
+	x: y;
+}
+
+svg|/* c */a, */* d */.b {
+	x: y;
+}
+
+.a/* c
+ * d */.b {
+	x: y;
+}
+
+.p {
+	&/* c */.q {
+		x: y;
+	}
+}
+
+.a.\61  .b, .a \61  /* d */ .b, .a.\61/* f */.b { /* c */
+	x: \61  y; /* e */
+	z: 1px\9; /* g */
+}
+
+a {
+	\61 /* h */ : b;
+	c: d(\61 /* i */ );
+	e: \61 !important;
+	f: 1px\9 !important;
+	g: 1px solid #000\9;
+}
+
+.\61/* i */.b {
+	x: y;
+}
+
+:not(
+	.sigmasigmasigmasigmasigmasigmasigmasigma .tautautautautautautautautautautautautau/* h *//* i */.upsilonupsilonupsilonupsilonupsilonupsilon
+) {
+	x: y;
+}
+
+:not(
+	.sigmasigmasigmasigmasigmasigmasigmasigma > /* j */ /* k */ &.upsilonupsilonupsilonupsilonupsilonupsilonupsilonupsilonupsilonupsilon:hover
+) {
+	x: y;
+}
+
+a /* m */ *, [x] /* n */ a, a /* o */ ::before {
+	x: y;
+}
+
+/* 並びの途中の注記 */
+.a:nth-child(2n of .b, .c) {
+	x: y;
+}
+
+.d {
+	x: y;
+}

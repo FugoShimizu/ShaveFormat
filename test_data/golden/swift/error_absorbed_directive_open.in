@@ -1,0 +1,19 @@
+class A{
+#if A
+g( 1 )
+#endif
+#if B
+var c=1
+#endif
+}
+class B{
+#if
+#define C
+// d
+func q(){}
+#endif
+}
+#if C
+@ // gamma
+#endif
+var b=1

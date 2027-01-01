@@ -1,0 +1,30 @@
+class Alpha
+  def Beta=(gamma)
+    @delta = gamma
+  end
+  def self.Beta= gamma
+    @@delta = gamma
+  end
+  alias Epsilon= Beta=
+end
+theta=iota 1 rescue iota 2
+class Receiver
+  def self=(a)
+    @a=a
+  end
+  def self.self=(a)
+    @a=a
+  end
+  alias self= b
+  alias b self=
+  undef self=
+end
+puts :done
+kappa=iota 1 rescue iota 2 do |item| iota item end
+mu=3
+alpha=beta 1 rescue beta x { |i| i }
+finish
+alpha = beta 1 rescue beta 2 do end.f
+alpha = beta 1 rescue beta 2 do end&.f
+p((alpha = beta 1 rescue beta 2))
+finish

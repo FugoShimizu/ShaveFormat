@@ -1,0 +1,12 @@
+<% a %>
+<%
+rescue A
+%>
+<% b %>
+<%
+rescue B%>
+<% c %>
+% rescue C
+<% d %>
+<% rescue D # e%>
+<% f %>

@@ -1,0 +1,7 @@
+const a = () => (
+	<Row>
+		<Bbb>text</Bbb>:<Ccc name="d" />
+		/
+		<Eee />
+	</Row>
+);

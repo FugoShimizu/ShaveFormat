@@ -1,0 +1,73 @@
+int a;
+
+MY_STRUCT(Alpha) {
+	PADDING(16);
+	STATIC_ASSERT(sizeof(int) == 4);
+};
+
+MY_STRUCT(Beta) {
+  int  a : 3;
+  T : 5;
+  FIELD(int) *b;
+  FIELD(int, c) = 1;
+  GETTER(c) { return  c; }
+private:
+  ~Beta();
+};
+
+MY_STRUCT(Gamma) {
+public:
+
+	Gamma() {}
+
+	int a;
+};
+
+MY_STRUCT(Delta) {
+#ifdef A
+  Delta(int  a)
+#else
+  Delta()
+#endif
+  { b = 1; }
+  int  b;
+};
+
+MY_STRUCT(Epsilon) {
+public:
+  METHOD(a)
+#pragma warning(disable: 4100)
+  { int  a = 1; }
+};
+
+MY_STRUCT(Zeta) {
+  Zeta()
+#ifdef A
+  { b = 1; }
+#else
+  { b = 2; }
+#endif
+  int  b;
+};
+
+MY_STRUCT(Eta) {
+  Eta()
+#ifdef A
+#pragma warning(disable: 4100)
+#endif
+  { b = 1; }
+  int  b;
+};
+
+MY_ARRAY(Theta) { {} };
+MY_ARRAY(Iota) { {{}} };
+
+MY_STRUCT(Kappa) {
+  int  a = @;
+#ifdef A
+  int  c;
+#endif
+  { b = 1; }
+};
+
+int b;

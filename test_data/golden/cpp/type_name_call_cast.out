@@ -1,0 +1,49 @@
+using Count = int;
+
+namespace alpha {
+	using Count = int;
+}
+
+struct Box {
+	int value;
+};
+
+Count first = (Count)(1, 2);
+alpha::Count second = (alpha::Count)(1, 2);
+Box third = (Box)Box{1};
+
+/**
+ * 値の変換関数
+ * @param value 変換する値
+ * @return 変換後の値
+ */
+template<class T> T Convert(int value) {
+	return (T)value;
+}
+
+/**
+ * 値の呼出関数
+ * @param Count 呼出先
+ * @param value 渡す値
+ * @return 呼出の結果
+ */
+int Call(int (*Count)(int), int value) {
+	return Count(value);
+}
+
+int product = (alpha::Width) * 3;
+long masked = (alpha::Mask) & 3;
+int area = (alpha::Width) * product;
+long inverted = (alpha::Mask) & ~masked;
+int size = (alpha::Width) * sizeof(masked);
+
+/**
+ * 型と確定しない名前の括弧の後の演算の計算関数
+ * @param v 値
+ * @param w 係数
+ * @return 計算の結果
+ */
+int Mix(int v, int w) {
+	int a = v + w * 2, b = v - 1 * w, c = (Unseen) + w * 2, d = (Unseen) - 1 * w, e = (Unseen)~w;
+	return a + b + c + d + e + v & 3;
+}

@@ -1,0 +1,27 @@
+package a
+
+var a = 1 var b  =  2 var c  =  3
+
+type B zz(9)
+
+var d = 4
+
+func f() { a = 1 b  =  2 } var e = 3
+
+var g = 5
+
+}
+
+var h = 6
+
+func f1() { a b } func g1() {}
+
+var tail = 7
+
+func f2() {
+	a b }
+
+// g2
+func g2() {}
+
+var last = 8

@@ -1,0 +1,16 @@
+namespace M {
+    export declare let p: number, q: number;
+}
+namespace N {
+    declare let r: number, s: number;
+}
+namespace O {
+    export let t: number, u: number;
+}
+namespace P {
+    declare var v: number, w: number;
+}
+namespace Q {
+    export declare const c: number, d: number;
+}
+export declare let a: number, /* c */ b: number; // tail

@@ -1,0 +1,86 @@
+/**
+ *
+ */
+void members() {
+	x = *(a ->* b);
+	x = !(a .* b);
+	x = &(a ->* b);
+	x = -(a .* b);
+	x = (int)(a .* b);
+	x = ++(a ->* b);
+	x = (a ->* b)++;
+	x = a .* b * c;
+	x = c + a ->* b;
+	x = sizeof(a) ->* b;
+	x = sizeof(a ->* b);
+	x = sizeof(a) .* b;
+	return;
+}
+
+/**
+ *
+ */
+void compares() {
+	x = a <=> (b < c);
+	x = a <=> (b >= c);
+	x = (a < b) <=> c;
+	x = (a == b) <=> c;
+	x = (a & b) <=> c;
+	x = a <=> b < 0;
+	x = a == b <=> c;
+	x = a <=> b + c;
+	x = b<(a <=> c)>(d);
+	x = b<a .* c>(d);
+	return;
+}
+
+/**
+ *
+ */
+void brackets() {
+	x = b[([] {}())];
+	x = b[([] {}()) + 1];
+	x = new B[([] {}())];
+	x = new B[1][([] {}())];
+	x = b[0, [] {}()];
+	x = b[(a)()];
+	delete ([] {}());
+	delete[] [] {}();
+	return;
+}
+
+/**
+ *
+ */
+void constants() {
+	int y[(a = b)];
+	static_assert((a = b));
+	static_assert(a ? b : c);
+	x = g<(a = b)>(c);
+	x = g<a ? b : c>(c);
+	x = new B[a = b][(a = b)];
+	return;
+}
+
+/**
+ *
+ */
+void types() {
+	x = g<(B())>(b);
+	x = g<(int())>(b);
+	x = g<(B(a))>(b);
+	x = g<(B()())>(b);
+	x = g<(N::B<int>())>(b);
+	x = g<B(1)>(b);
+	x = g<a.b()>(b);
+	x = g<a + b>(b);
+	x = typeid((B()));
+	x = typeid(a + b);
+	x = sizeof((B()));
+	x = sizeof(a + b);
+	x = g<noexcept(a)>(b);
+	x = sizeof(typeid(a));
+	noexcept(a);
+	B y(typeid(a));
+	return;
+}

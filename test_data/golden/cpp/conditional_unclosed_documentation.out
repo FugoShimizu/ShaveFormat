@@ -1,0 +1,9 @@
+#ifdef ALPHA
+
+/**
+ * Count the items
+ * @return
+ */
+int Count() {
+	return 1;
+}

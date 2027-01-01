@@ -1,0 +1,36 @@
+g(f`\unicode \x`);
+@(a ?? b)
+class L {}
+let p = a
+in2 = b
+c = a
+in　b
+instanceof2()
+g(<p title="<!-- a -->">b</p>);
+class N { accessor x = 1; static accessor y = a; accessor }
+d = /x/*2;
+if(a) {
+M: b
+}
+else c();
+e = () => { M: a };
+do { M: b } while(c);
+e = { M: a };
+f = a
+　+ 2;
+g(`　`, /　/);
+
+@(await) class Decorated {}
+@((a.b.c)) class DecoratedMember {}
+@((a.b)(1)) class DecoratedCall {}
+@((a[0])) class DecoratedIndex {}
+@(a.b().c) class DecoratedResultMember {}
+@(a()()) class DecoratedResultCall {}
+@(a?.b) class DecoratedOptionalMember {}
+@(a?.()) class DecoratedOptionalCall {}
+@(a`x`) class DecoratedTag {}
+@(new D()) class DecoratedConstruction {}
+class DecoratedFields { @(a) d1 = 1; @(a[0]) d2 = 2; @(this.a) d3 = 3; }
+class DecoratedNames { #n; @(a.#n) m1() {} @a.#n m2() {} @(api.delete('/x')) m3() {} @api.delete('/x') m4() {} }
+@(ns.default) class DecoratedReserved {}
+@ns.default class DecoratedDefault { d = 1; }

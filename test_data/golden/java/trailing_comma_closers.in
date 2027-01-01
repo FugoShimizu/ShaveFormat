@@ -1,0 +1,5 @@
+class A {
+	int[] a = { 1, 2, };
+	enum E { A, B, }
+}
+class B { int total() { int[] a = { 1, 2 }; int[] b = { 3 }; b = null; return a.length; } }

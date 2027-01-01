@@ -1,0 +1,9 @@
+int alpha;
+
+#if BETA; int  gamma;
+
+int delta;
+
+#endif
+
+int epsilon;

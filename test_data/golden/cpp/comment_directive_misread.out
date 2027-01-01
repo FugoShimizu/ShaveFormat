@@ -1,0 +1,29 @@
+#if false
+
+int first;
+
+#elif A && \
+    /* CA */ // CB
+    B
+
+int second;
+
+#endif
+
+#if defined A A
+int extra_condition;
+#elif defined B B
+int extra_branch;
+#endif
+
+#ifdef TAIL
+
+int tail_a;
+
+#else TAIL
+
+int tail_b;
+
+#endif TAIL/2 // closing
+
+int after_tail;

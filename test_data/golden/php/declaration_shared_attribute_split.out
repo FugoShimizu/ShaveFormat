@@ -1,0 +1,26 @@
+<?php
+class Alpha {
+	#[
+		Beta(
+			static function() {
+				static $p, $q;
+				return new class {
+					public $r;
+					public $s;
+				};
+			}
+		)
+	] public $a;
+
+	#[
+		Beta(
+			static function() {
+				static $p, $q;
+				return new class {
+					public $r;
+					public $s;
+				};
+			}
+		)
+	] public $b;
+}

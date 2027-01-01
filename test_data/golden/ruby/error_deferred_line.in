@@ -1,0 +1,6 @@
+alpha( 1 )
+beta(<<~TEXT); begin; gamma; rescue Delta,; end
+TEXT
+beta(<<~TEXT); while gamma; delta; epsilon; <end
+TEXT
+zeta( 2 )

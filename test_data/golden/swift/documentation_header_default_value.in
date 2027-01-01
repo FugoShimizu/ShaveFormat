@@ -1,0 +1,3 @@
+func f(b: String = "x")
+/** c */
+throws -> Int { return a }

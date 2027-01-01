@@ -1,0 +1,6 @@
+#![deny(warnings)]
+
+/**
+ *
+ */
+fn alpha() {}

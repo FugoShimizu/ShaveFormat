@@ -1,0 +1,12 @@
+<?php
+/**
+ *
+ * @return
+ */
+function alpha() {
+	// ** beta
+	$gamma = 1;
+	// Delta
+	$count = 2;
+	return $gamma + $count;
+}

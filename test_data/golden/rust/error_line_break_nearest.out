@@ -1,0 +1,37 @@
+fn assigned() {
+	let x = b(
+		|| {
+			c();
+			d();
+		},
+		m!(
+			e,
+			\ g
+		)
+	);
+}
+
+fn operand() {
+	a + b(
+		{
+			c();
+			d();
+		},
+		m!(e, \ g)
+	);
+}
+
+fn tail() {
+	let x = b(
+		m!(\ g, e),
+		|| {
+			c();
+			d();
+		}
+	) + a;
+}
+
+fn reserved() {
+	let c = (for );
+	g(a);
+}

@@ -1,0 +1,58 @@
+.a {
+	background: url(http://x/*y*/z.png);
+}
+
+.b {
+	background: URL(http://x/y.png);
+}
+
+.c {
+	background: url(a/*b);
+}
+
+.d {
+	color: red;
+}
+
+@media screen {
+	.e {
+		color: red;
+	}
+}
+
+.alpha {
+	background: url(../alpha.svg) 0 -1px no-repeat;
+}
+
+.beta {
+	background: url(?alpha=beta);
+	mask: url(#alpha);
+}
+
+@import url(alpha\ );
+
+@namespace alpha URL(beta\	);
+
+.alpha {
+	background: Url(gamma\  );
+	mask: image-set(url(delta\ ) 1x);
+	--alpha: url(epsilon\ );
+}
+
+.delta {
+	background: url(a{b.png);
+	mask: url(a}b.png);
+}
+
+.b {
+	background: URL(a/*b*/c.png);
+}
+
+.d {
+	color: red;
+}
+
+.epsilon {
+	filter: progid:DXImageTransform.Microsoft.AlphaImageLoader(src=url(//alpha/beta.png), sizingMethod=scale);
+	mask: delta(gamma=URL(data:image/png;base64,ab//cd));
+}

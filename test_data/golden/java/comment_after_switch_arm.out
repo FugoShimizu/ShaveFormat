@@ -1,0 +1,16 @@
+class A {
+	/**
+	 *
+	 * @param c
+	 */
+	void b(int c) {
+		switch(c) {
+		case 1 -> d();
+		/* g */ default -> {
+			e();
+			f();
+		}
+		}
+		return;
+	}
+}

@@ -1,0 +1,7 @@
+<?php if($alpha) { ?>x<?php if($beta) { ?>y<?php
+} else {
+	gamma();
+	delta();
+}
+}
+?>

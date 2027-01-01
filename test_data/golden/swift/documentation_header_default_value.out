@@ -1,0 +1,8 @@
+/**
+ * c
+ * - Parameter b:
+ * - Returns:
+ */
+func f(b: String = "x") throws -> Int {
+	return a
+}

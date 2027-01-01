@@ -1,0 +1,78 @@
+/**
+ * @ingroup pbuf
+ * Skip a number of bytes.
+ *
+ * @param a in
+ * @return the
+ */
+int f(int a) { return a; }
+
+/**
+ * @brief Push an item.
+ * @relates Queue
+ * @callgraph
+ * Slow path.
+ * @param a in
+ * @return the
+ */
+int g(int a) { return a; }
+
+/** @ingroup pbuf */
+int h(int a) { return a; }
+
+/**
+ * @callgraph Pop an item.
+ * @param a in
+ * @return the
+ * @ingroup pbuf
+ * @note slow
+ */
+int i(int a) { return a; }
+
+/**
+ * @overload
+ * Shift all.
+ * @param a in
+ * @return the
+ */
+int j(int a) { return a; }
+
+/**
+ * @addtogroup pbuf
+ * Group text.
+ * @param a in
+ * @return the
+ */
+int k(int a) { return a; }
+
+/**
+ * @fn int l(int a)
+ * Drop bytes.
+ */
+int l(int a) { return a; }
+
+/**
+ * Take bytes.
+ * @fn int m(int a)
+ * Fast path.
+ * @return the
+ */
+int m(int a) { return a; }
+
+/** @fn int n(int a) */
+int n(int a) { return a; }
+
+/**
+ * Put bytes.
+ * @return the
+ * @fn int o(int a)
+ * Slow path.
+ */
+int o(int a) { return a; }
+
+/**
+ * @name Heads
+ * @brief Read bytes.
+ * @note slow
+ */
+int p(int a) { return a; }

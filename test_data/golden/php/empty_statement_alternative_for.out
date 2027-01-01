@@ -1,0 +1,21 @@
+<?php
+for($alpha = 0; $alpha < 3; ++$alpha):
+	beta();
+	gamma(); // delta
+	epsilon();
+endfor;
+
+zeta();
+
+for($eta = 0; $eta < 3; ++$eta):
+	theta() /* iota */ ;
+endfor;
+
+for($kappa = 0; $kappa < 3; ++$kappa): /* lambda */ endfor;
+
+for($i = 0; $i < 3; ++$i):
+	if($i) f();
+	else g();
+endfor;
+
+done();

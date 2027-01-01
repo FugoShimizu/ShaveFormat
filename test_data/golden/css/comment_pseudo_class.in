@@ -1,0 +1,2 @@
+a:/**/hover{b:c}
+d:not(:/**/hover){b:c}

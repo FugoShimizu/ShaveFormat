@@ -1,0 +1,6 @@
+int  a;
+struct Alpha Beta Gamma {
+  int  b;
+  int  c;
+};
+int  d;

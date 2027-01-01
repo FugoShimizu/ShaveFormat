@@ -1,0 +1,4 @@
+def handle(flag: bool) -> None:
+	if flag:
+		return finish()
+	prepare()

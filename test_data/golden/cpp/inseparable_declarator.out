@@ -1,0 +1,23 @@
+Kind alpha, (_);
+Outer::Kind beta, (gamma);
+Box<int> delta, (epsilon) = 1;
+Kind zeta;
+Kind *eta;
+int theta;
+int (iota);
+Kind nu;
+Kind (*xi)(Kind);
+Kind omicron;
+Kind (*pi)(Unknown item, Kind *);
+Kind rho, (*sigma)(Unknown);
+
+struct Node {
+	Kind alpha, (beta);
+	Kind gamma;
+	Kind (*delta)(int);
+};
+
+using Size = int;
+
+Size kappa;
+Size (lambda);

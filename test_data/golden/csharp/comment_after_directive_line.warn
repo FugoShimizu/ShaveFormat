@@ -1,0 +1,14 @@
+[notice] <stdin>: comment dropped (no mid-line position): 7 bytes
+[notice] <stdin>: comment dropped (no mid-line position): 7 bytes
+2:2: Violation: Documentation is missing a summary
+8:3: Violation: Add the required comment before this `return`
+11:2: Violation: Documentation is missing a summary
+19:3: Violation: Add the required comment before this `return`
+22:2: Violation: Documentation is missing a summary
+31:3: Violation: Add the required comment before this `return`
+34:2: Violation: Documentation is missing a summary
+40:3: Violation: Add the required comment before this `return`
+43:2: Violation: Documentation is missing a summary
+50:3: Violation: Add the required comment before this `return`
+53:2: Violation: Documentation is missing a summary
+62:3: Violation: Add the required comment before this `return`

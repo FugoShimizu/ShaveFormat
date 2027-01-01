@@ -1,0 +1,14 @@
+func alpha() {
+	beta()
+	// first
+	// second
+	#expect(alpha)
+	beta()
+	// first
+	// second
+	#selector(alpha)
+	beta()
+	// first
+	// second
+	#warning("alpha")
+}

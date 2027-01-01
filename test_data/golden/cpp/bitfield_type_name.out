@@ -1,0 +1,4 @@
+struct A {
+	unsigned size_t: 1;
+	unsigned b: 2;
+};

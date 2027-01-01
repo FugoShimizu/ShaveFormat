@@ -1,0 +1,14 @@
+#if A
+int f(void)
+{
+	int r;
+	return (r);
+}
+int g(void)
+{
+#if B
+	int s;
+#endif
+	return (s);
+}
+#endif

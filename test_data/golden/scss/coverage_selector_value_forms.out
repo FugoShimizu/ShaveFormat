@@ -1,0 +1,109 @@
+.alpha {
+	&-beta {
+		width: 1px;
+	}
+	&--#{$beta} {
+		width: 2px;
+	}
+	> beta > {
+		.gamma {
+			width: 3px;
+		}
+	}
+	> {
+		.gamma {
+			width: 4px;
+		}
+	}
+	@at-root {
+		.delta {
+			width: 5px;
+		}
+	}
+}
+
+#{$alpha}__beta, ##{$alpha}-beta, *#{$beta}, a:not(.alpha)#{$beta}, .alpha _beta {
+	width: 1px;
+}
+
+a:not(b:not([alpha]):not(.beta)) {
+	width: 1px;
+}
+
+a:nth-child(2n+1 of .alpha, .beta) {
+	width: 1px;
+}
+
+a:nth-child(-n+#{$alpha}) {
+	width: 1px;
+}
+
+a:nth-child(#{$alpha}n+1) {
+	width: 1px;
+}
+
+@media ($alpha) and ($beta: 1px + 1) {
+	a {
+		width: 1px;
+	}
+}
+
+@media (#{$alpha}-width: 1px) AND (color) {
+	a {
+		width: 1px;
+	}
+}
+
+@mixin gamma($alpha) {
+	@keyframes #{$alpha} {
+		@content;
+	}
+}
+
+@include gamma(beta) {
+	0% {
+		width: 1px;
+	}
+	50.5%, to {
+		width: 2px;
+	}
+}
+
+.alpha {
+	width: #{$beta * 10}%;
+	height: calc(#{$beta}% - 10px);
+	margin: 0 #{$beta}% 1 %;
+	order: $beta % 2;
+	font: {
+		size: 1px;
+	}
+	width: 1px, 2px;
+}
+
+.beta {
+	width: alpha; // beta
+	height: f(1px, 2px); // gamma
+	background: url(//alpha/#{$beta}.png) no-repeat;
+	order: \61  zeta; // eta
+}
+
+$gamma: "\\";
+$delta: (alpha: 1px, gamma: 2px); // beta
+
+.gamma {
+	*beta:hover {
+		width: 1px;
+	}
+	& *beta:hover {
+		width: 1px;
+	}
+	*beta: gamma {
+		width: 1px;
+	}
+	*beta: gamma;
+}
+
+.delta {
+	\61 /* alpha */ : beta;
+	order: \61 !important;
+}

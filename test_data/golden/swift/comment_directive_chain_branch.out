@@ -1,0 +1,34 @@
+/**
+ *
+ */
+func alpha() {
+	beta()
+	#if GAMMA
+	/* epsilon */ .delta()
+	#endif
+	return
+}
+
+/**
+ *
+ */
+func zeta() {
+	eta()
+	#if THETA
+	.iota()
+	#else
+	/* lambda */ .kappa()
+	#endif
+	return
+}
+
+/**
+ *
+ */
+func mu() {
+	nu()
+	#if XI
+	.omicron()
+	#endif
+	return
+}

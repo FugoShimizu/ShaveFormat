@@ -1,0 +1,15 @@
+/**
+ * window
+ * @return true if run
+ */
+bool a();
+/**
+ * window)
+ * @return true if run
+ */
+bool b();
+/**
+ * window)
+ * @param x y
+ */
+bool c(int x);

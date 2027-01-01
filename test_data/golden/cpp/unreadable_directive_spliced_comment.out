@@ -1,0 +1,8 @@
+int alpha;
+
+void beta(
+	int gamma,
+	#pragma delta epsilon // zeta
+	// eta
+	int theta
+);

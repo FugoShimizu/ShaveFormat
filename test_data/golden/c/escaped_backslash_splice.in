@@ -1,0 +1,14 @@
+#define A \\
+
+int b = 1;
+
+#define B "/*" /* note
+ * body */ \\
+
+int count=2;
+
+int g(void) {
+#define C \\
+
+	return  0;
+}

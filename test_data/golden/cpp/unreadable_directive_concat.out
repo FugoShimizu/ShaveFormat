@@ -1,0 +1,9 @@
+void alpha() {
+	beta(
+		"gamma"
+		#define DELTA \
+		"epsilon" \
+		"zeta" /* eta */ "theta"
+		DELTA
+	);
+}

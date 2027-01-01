@@ -1,0 +1,21 @@
+<?php
+/**
+ * d
+ * ## Note
+ * a
+ * @param int $n x
+ */
+// b
+function f($n) {}
+
+/** d
+        ## Note */
+// b
+function g() {}
+
+/**
+ * d
+ *     ## Note
+ */
+// b
+function h() {}

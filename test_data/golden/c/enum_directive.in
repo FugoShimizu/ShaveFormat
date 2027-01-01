@@ -1,0 +1,22 @@
+enum E {
+	A,
+#ifdef X
+	B,
+#endif
+	C
+};
+
+enum Box {
+	A,
+#if X
+	B,
+	C
+#elif Y
+	D, E
+#else
+	F,
+#if Z
+	G
+#endif
+#endif
+};

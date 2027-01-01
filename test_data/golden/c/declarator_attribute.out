@@ -1,0 +1,108 @@
+static unsigned char buffer[8] __attribute__((aligned(8)));
+int box __attribute__((aligned(4))) = 1;
+int alpha __attribute__((unused));
+int *count __attribute__((used)) __attribute__((cold)) = 0;
+
+/**
+ *
+ */
+void beta() {
+	static int total __attribute__((used));
+	int value __attribute__((unused)) = 1, other = 2;
+	consume(value, other);
+	return;
+}
+
+/**
+ *
+ * @param iota
+ * @return
+ */
+static int constructor_attribute theta(int iota) {
+	return iota;
+}
+
+/**
+ *
+ * @param iota
+ * @return
+ */
+unknown_visibility unknown_result_type kappa(int iota) {
+	return iota;
+}
+
+struct gamma {
+	int delta[2] __attribute__((packed)), epsilon;
+	int zeta;
+};
+
+void eta(int theta) __attribute__((cold)) __attribute__((noreturn));
+auto lambda = 1;
+
+enum [[nodiscard]] mu {nu};
+
+struct [[deprecated]] xi {
+	int omicron;
+};
+
+int first;
+int __attribute__((unused)) second;
+
+typedef int __attribute__((may_alias)) Word;
+
+long last;
+
+struct Range {
+	int begin;
+	int __attribute__((unused)) end;
+};
+
+int tail;
+
+enum a {b [[deprecated]], c};
+enum d {e __attribute__((deprecated)), f};
+enum __attribute__((packed)) g {h};
+
+int *__attribute__((aligned(8))) i;
+long end;
+
+typedef const struct Fixed {
+	int a;
+};
+
+typedef __attribute__((packed)) struct Packed {
+	int a;
+};
+
+typedef struct Record {
+	int a;
+} const;
+
+typedef volatile enum Status {Ready};
+
+int follow;
+
+#define NIL
+
+#define C(x)
+
+/**
+ *
+ * @param a
+ * @return
+ */
+int v1(C(<) int a) {
+	NIL
+}
+
+int C;
+
+C("s") enum v5 {Bv5};
+
+/**
+ *
+ * @return
+ */
+int qv5() {}
+
+int finalValue;

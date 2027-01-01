@@ -1,0 +1,4 @@
+case x
+in Aaaaaa | Bbbbbb | Cccccc | Dddddd
+	y
+end

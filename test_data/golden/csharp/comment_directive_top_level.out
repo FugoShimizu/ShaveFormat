@@ -1,0 +1,3 @@
+a() /* c */ ;
+
+#pragma warning restore X

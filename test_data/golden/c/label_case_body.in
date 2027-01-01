@@ -1,0 +1,27 @@
+void alpha(int count, int delta) {
+	switch(count) {
+	case 0:
+		if(delta) { case 1: beta(1); gamma(9); }
+		while(delta) { default: beta(2); gamma(8); }
+		if(delta) {{ case 2: beta(3); gamma(7); }}
+		if(delta) { case 3 ... 4: beta(4); gamma(6); }
+		if(delta) { case 5: beta(5); }
+	}
+}
+
+#undef x
+#if X
+#include "empty.h"
+#undef x
+#endif
+/** 値の取得 */
+int pick(int x){
+switch(x){case 0: beta:}
+switch(x){default: [[maybe_unused]] gamma:}
+if(x){delta:}
+if(x){[[maybe_unused]] epsilon:}
+return (x);
+}
+typedef __declspec(align(16)) int I;
+enum __declspec(deprecated("a")) E{A};
+int next;

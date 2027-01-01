@@ -1,0 +1,71 @@
+/**
+ * 空の分解の関数
+ * @param count 数
+ */
+function alpha({}: Alpha, count: number, []: Beta): void {
+	work();
+	// 終了
+	return;
+}
+
+/**
+ * 空の分解を名前で説明する関数
+ * @param options 設定
+ */
+function beta({}: Alpha): void {
+	work();
+	// 終了
+	return;
+}
+
+/**
+ * 装飾したクラス
+ */
+class DecoratorOwner {
+	/**
+	 * 登録する
+	 */
+	@Alpha(
+		{
+			/**
+			 * 項目の説明
+			 */
+			count: 1,
+			handler: function inner(): number {
+				return 1;
+			}
+		}
+	)
+	run(): void {
+		// 終了
+		return;
+	}
+
+	/**
+	 * 解除する
+	 */
+	@Alpha
+	stop(): void {
+		// 終了
+		return;
+	}
+
+	/**
+	 *
+	 */
+	@Alpha(
+		{
+			/**
+			 * 項目の説明
+			 */
+			count: 1,
+			handler: function inner(): number {
+				return 1;
+			}
+		}
+	)
+	clear(): void {
+		// 終了
+		return;
+	}
+}

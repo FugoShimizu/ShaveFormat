@@ -1,0 +1,12 @@
+case a when 1
+	x +; b
+else c end
+
+case a
+in 1
+	x +; b
+end
+
+if a then x else
+	c +; b
+end

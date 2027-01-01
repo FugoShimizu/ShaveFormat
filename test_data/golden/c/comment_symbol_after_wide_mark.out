@@ -1,0 +1,7 @@
+struct Alpha {
+	int a; // 甲；//!<
+	int b; // 甲：//!<
+	int c; // 甲（乙）//!<
+	int d; // 甲；//!<
+	int e; // 甲；//! // 乙
+};

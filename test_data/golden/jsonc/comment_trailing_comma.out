@@ -1,0 +1,9 @@
+// hidden {"compilerOptions":{"strict":false}} /*
+// note {"plugins":["./not-loaded.js"]} /*
+// 設定
+// block missing
+// * doc missing
+// ========== section missing ==========
+// 容器の末尾
+{"a": 1, "c": [[1, 2], ["a", "b"], [true, null]], "b": 2} // 末尾
+// */

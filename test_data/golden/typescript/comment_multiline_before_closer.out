@@ -1,0 +1,16 @@
+/**
+ *
+ */
+function alpha(): void {
+	beta() /* gamma
+	 * delta */ ;
+	return;
+}
+
+/**
+ *
+ */
+function zeta(): void {
+	return /* gamma
+	 * delta */ ;
+}

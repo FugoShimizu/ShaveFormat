@@ -1,0 +1,27 @@
+class Alpha {
+	/**
+	 *
+	 */
+	constructor() {
+		// beta
+		super();
+		return;
+	}
+
+	/**
+	 *
+	 * @return
+	 */
+	gamma(): number {
+		// delta
+		return 1;
+	}
+
+	/**
+	 *
+	 * @return
+	 */
+	epsilon(): number {
+		return 2;
+	}
+}

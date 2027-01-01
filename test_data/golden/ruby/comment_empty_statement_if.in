@@ -1,0 +1,11 @@
+if c
+  ; # k
+end
+if c then # k
+  ;
+end
+if c
+  ; # k
+else
+  z
+end

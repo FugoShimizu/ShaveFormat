@@ -1,0 +1,32 @@
+/**
+  * @}
+  */
+int alpha(int count) {
+	SAYF(a b);
+}
+
+/** @defgroup Beta
+  * @{
+  */
+int beta(int count) {
+	SAYF(a b);
+}
+
+/**
+ *
+ * @defgroup Gamma
+ */
+int gamma(int count) {
+	SAYF(a b);
+}
+
+/// @param count Delta
+int delta(int count) {
+	SAYF(a b);
+}
+
+///
+/// @param count Epsilon
+int epsilon(int count) {
+	SAYF(a b);
+}

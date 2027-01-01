@@ -1,0 +1,28 @@
+namespace Alpha
+{
+let beta: Gamma
+}
+namespace Delta /* one
+two */ {}
+declare module "outer"
+{
+export module Epsilon
+{
+export function zeta(): number
+}
+}
+export module "eta"
+declare module "theta"
+{
+module "iota";
+module "kappa"
+}
+namespace N {};
+zz();
+namespace as.b{}
+module satisfies.b.c{}
+finish();
+namespace Alpha;
+namespace a.b
+declare module "a";
+done();

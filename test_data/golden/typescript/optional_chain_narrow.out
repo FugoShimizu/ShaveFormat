@@ -1,0 +1,11 @@
+x = aaaaaaaa
+?.[bbbbbbbbb];
+
+y =
+aaaaaaaa?.[
+	bbbbbbbbbbbbb
+];
+
+z = aaaaaaaa
+?.[bbbbbbbbb]
+?.[ccccccccc];

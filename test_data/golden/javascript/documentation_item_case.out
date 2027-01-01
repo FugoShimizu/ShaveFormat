@@ -1,0 +1,8 @@
+/**
+ * Adds
+ * @param a First
+ * @return Sum
+ */
+function add(a) {
+	return a;
+}

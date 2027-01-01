@@ -1,0 +1,27 @@
+/**
+ *
+ */
+void f() {
+	alpha beta(gamma_ * (*delta_));
+	delta epsilon((zeta * (eta * theta)));
+	iota kappa((lambda * (mu = nu)), xi);
+	omicron pi((rho * sigma) = 1);
+	tau upsilon((phi * chi = 2));
+	psi omega((alef * bet) = 3);
+	gimel dalet(he * vav, zayin += 4);
+	return;
+}
+
+using tau_type = int;
+using phi_type = int *;
+
+#define tau_type(value) value
+
+/**
+ *
+ */
+void g() {
+	tau_type *chi((phi_type()));
+	psi(chi);
+	return;
+}

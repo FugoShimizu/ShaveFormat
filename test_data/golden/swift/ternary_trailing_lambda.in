@@ -1,0 +1,20 @@
+let alpha = count ? beta : gamma.first { $0 > 0 }
+let delta = beta ?? gamma.first { $0 > 0 }
+let total = count ? beta : (gamma.reduce(0) { $0 + $1 })
+let other = beta ?? (gamma.first { $0 > 0 })
+let epsilon = count ? beta : !{ gamma }
+let zeta = count ? beta : gamma ?? ~{ 1 }
+if count ? beta : gamma.isEmpty {
+	print(alpha)
+}
+
+fold(1)
+{ print($0) }
+fold(){ print(alpha) } { print(beta) }
+
+let closure={fold(){}/* alpha
+beta */{}}
+let following=1
+if fold{alpha()}
+/* gamma */ {beta()}
+let ending=2

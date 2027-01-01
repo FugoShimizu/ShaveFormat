@@ -1,0 +1,64 @@
+class A {
+	/**
+	 * <summary></summary>
+	 */
+	void B() {
+		c() /* e */ ;
+		#pragma warning restore D
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void F() {
+		c() /* e */ ;
+		#if D
+		g();
+		#endif
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void H() {
+		#if D
+		g() /* e */ ;
+		#else
+		c() /* i */ ;
+		#endif
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void J() /* e */ {
+		#region D
+		#endregion
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void K() {
+		#if D
+		#endif
+		c();
+		return;
+	}
+
+	/**
+	 * <summary></summary>
+	 */
+	void L() {
+		c();
+		#if D
+		g();
+		#else
+		#endif
+		return;
+	}
+}

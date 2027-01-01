@@ -1,0 +1,40 @@
+SCOPE_BEGIN
+class Value;
+SCOPE_END
+
+/**
+ * Release the value
+ */
+void  release(Value*  value);
+
+SCOPE_END
+
+/**
+ * Report the total
+ */
+void  report() {}
+
+SCOPE_END
+
+// Reset the total
+void  reset() {}
+
+/**
+ * Open the scope
+ */
+SCOPE_BEGIN
+
+/**
+ * Create the value
+ */
+void  create() {}
+
+/**
+ * Apply the value
+ */
+SCOPE_BEGIN
+// Skip the empty value
+void  apply() {}
+
+SCOPE_BEGIN
+void  next() {}

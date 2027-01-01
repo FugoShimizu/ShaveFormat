@@ -1,0 +1,8 @@
+a = "#@alpha #@@alpha #$alpha"
+b = `#@alpha`
+c = %Q[#@alpha]
+d = /#@alpha/
+f = "#{ @alpha }"
+e = <<TEXT
+#@alpha
+TEXT

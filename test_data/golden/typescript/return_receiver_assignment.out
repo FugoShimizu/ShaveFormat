@@ -1,0 +1,63 @@
+/**
+ * 送出する
+ */
+function fail(): never {
+	throw new Error("a");
+}
+
+/**
+ * 条件付で代入した値を変換して代入する
+ * @param text 値
+ * @param isReady 代入するか
+ */
+function alpha(text: string, isReady: boolean): void {
+	if(isReady) text = "b";
+	text = text.trim();
+	return;
+}
+
+/**
+ * 条件付で代入した値を，値の有無を確かめて変換する
+ * @param text 値
+ * @param isReady 代入するか
+ */
+function beta(text: string, isReady: boolean): void {
+	if(isReady) text = "b";
+	text = text?.trim();
+	return;
+}
+
+/**
+ * 条件付で代入した値の，計算した名前のメソッドを呼び出す
+ * @param text 値
+ * @param name メンバーの名前
+ * @param isReady 代入するか
+ */
+function gamma(text: string, name: string, isReady: boolean): void {
+	if(isReady) text = "b";
+	text = text[name]();
+	return;
+}
+
+/**
+ * 条件付で代入したメンバーの値のメソッドを呼び出す
+ * @param owner 所有者
+ * @param isReady 代入するか
+ */
+function delta(owner: Owner, isReady: boolean): void {
+	if(isReady) owner = rest.next;
+	owner.run();
+	return;
+}
+
+/**
+ * 条件付で，終端する関数を代入した対象のメソッドを呼び出す
+ * @param owner 所有者
+ * @param other 別の所有者
+ * @param isReady 代入するか
+ */
+function epsilon(owner: Owner, other: Owner, isReady: boolean): void {
+	other.stop = fail;
+	if(isReady) owner = other;
+	owner.stop();
+}

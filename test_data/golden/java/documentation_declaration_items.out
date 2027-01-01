@@ -1,0 +1,40 @@
+interface Box {
+	/**
+	 * 前の個数
+	 */
+	/**
+	 * 個数
+	 * @throws IllegalStateException 状態
+	 */
+	int COUNT = 1;
+
+	/**
+	 * @param value 値
+	 */
+	void set(int value);
+	/**
+	 * 単独
+	 * @return 戻値
+	 * @param beta 後の値
+	 * @see Box
+	 * @param alpha 先の値
+	 */
+	int alpha(int alpha, int beta);
+	/**
+	 * 前の説明
+	 */
+	/**
+	 * 纏める説明
+	 * @return 戻値
+	 * @param beta 後の値
+	 * @see Box
+	 * @param alpha 先の値
+	 */
+	int beta(int alpha, int beta);
+	/// 行形式
+	/// @return 戻値
+	/// @param beta 後の値
+	/// @see Box
+	/// @param alpha 先の値
+	int gamma(int alpha, int beta);
+}

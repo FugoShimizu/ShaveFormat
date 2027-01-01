@@ -1,0 +1,12 @@
+class Alpha {
+	/**
+	 * <summary>値を書く</summary>
+	 * <param name="count">数</param>
+	 * <param name="beta">値</param>
+	 */
+	void Write(Span<int> count, int beta) {
+		Unsafe.Add(ref count[0], 1) = beta;
+		Box.Item<int>(ref beta) += 2;
+		Get() = default;
+	}
+}

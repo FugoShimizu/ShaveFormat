@@ -1,0 +1,9 @@
+#
+# @param a
+# @return
+def f(a)
+	return a
+end
+
+def g(b
+	b

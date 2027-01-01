@@ -1,0 +1,4 @@
+<% def m %><%=z-%><% rescue %><% b; c; d %><% elsif w %><% end %><%
+	b
+	c
+	%>

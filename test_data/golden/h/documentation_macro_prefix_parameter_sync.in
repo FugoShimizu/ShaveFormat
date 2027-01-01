@@ -1,0 +1,7 @@
+/**
+ * @brief B b.
+ * @param[out] *pId Out d.
+ * @param[in] sinVal Sine s.
+ */
+__STATIC_INLINE void f(int *pId, int sinVal) {
+}

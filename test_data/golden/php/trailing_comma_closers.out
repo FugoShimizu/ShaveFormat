@@ -1,0 +1,5 @@
+<?php
+$alpha = match($x) {
+	1, 2 => 3,
+	default => 4
+};

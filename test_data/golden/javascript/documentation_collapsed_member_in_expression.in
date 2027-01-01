@@ -1,0 +1,27 @@
+function g() {
+	return {
+		/** 値 */
+		a: 1,
+	};
+}
+
+const { kind = [
+	/** 先の値 */
+	1,
+	2,
+] } = options;
+
+/**
+ * 処理
+ * @param items 項目
+ */
+function run(items = [
+	/** 要素 */
+	firstLongNameToExpandTheLineOfTheParameter,
+	secondLongNameToExpandTheLineOfTheParameter,
+	thirdLongNameToExpandTheLineOfTheParameter,
+]) {}
+
+export default
+/** @type {Cask} */
+({ size: 1 });

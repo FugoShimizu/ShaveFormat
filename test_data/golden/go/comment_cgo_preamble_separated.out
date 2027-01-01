@@ -1,0 +1,8 @@
+package p
+
+// #include <a.h>
+// not preamble
+import "C"
+// one
+// two
+import ("fmt"; "os")

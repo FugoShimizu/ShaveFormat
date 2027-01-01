@@ -1,0 +1,40 @@
+class C {
+	/**
+	 * <summary></summary>
+	 */
+	void F() {
+		Dictionary<
+			VeryLongFirstType,
+			VeryLongSecondType
+		> alpha;
+		Dictionary<
+			VeryLongFirstType,
+			VeryLongSecondType
+		> beta;
+		Dictionary<
+			VeryLongFirstType,
+			VeryLongSecondType
+		> gamma;
+		Use(alpha, beta, gamma);
+		return;
+	}
+}
+
+class D {
+	/**
+	 * <summary></summary>
+	 */
+	void F() {
+		G<
+			AAAAAAAAAAAAAAAAAA,
+			BBBBBBBBBBBBBBBBBB
+		> a;
+		G<
+			AAAAAAAAAAAAAAAAAA,
+			BBBBBBBBBBBBBBBBBB
+		// x
+		> b;
+		Use(a, b);
+		return;
+	}
+}

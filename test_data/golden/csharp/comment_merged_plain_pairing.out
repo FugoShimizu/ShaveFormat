@@ -1,0 +1,9 @@
+class T {
+	/**
+	 * <summary>a (b
+	 * c)
+	 * d</summary>
+	 * <param name="n">x</param>
+	 */
+	void F(int n) {}
+}

@@ -1,0 +1,13 @@
+func alpha() {
+	if a {
+		b()
+	}
+	; // beta
+	c()
+}
+
+struct Gamma {
+	func delta() {
+		a()
+	} ; // epsilon
+}

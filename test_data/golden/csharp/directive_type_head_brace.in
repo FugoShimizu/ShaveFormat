@@ -1,0 +1,34 @@
+#if ALPHA
+namespace One {
+#else
+namespace Two {
+#endif
+enum Kind { Left, Right }
+// 入れ子の名前空間の説明
+namespace Inner { class Item { } }
+#if ALPHA
+public enum Mode : byte {
+#else
+enum Mode {
+#endif
+First = 1,
+// 第２の説明
+Second,
+Third // 第３の説明
+}
+#if ALPHA
+interface IReader {
+#else
+interface IReader : IDisposable {
+#endif
+int Read();
+void Close();
+}
+#if ALPHA
+record Entry(int Id) {
+#else
+record Entry(long Id) {
+#endif
+int Count;
+}
+}

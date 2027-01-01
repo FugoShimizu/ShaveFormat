@@ -1,0 +1,82 @@
+class ALPHA Beta
+{
+public:
+  enum
+  {
+    GAMMA = 0,
+    DELTA = 1
+  };
+  virtual ~Beta (void);
+};
+#define FIELD(name) int name;
+struct Pair {FIELD(first) long second;};
+int after;
+#define RECORD class
+RECORD Derived:public Pair{};
+int last;
+#include "items.h"
+api fast static int  x,y;
+register_item( Item )
+
+int  left,right;
+long   after;
+register_pair( red,blue )
+// 値
+int const  a=1,b=2;
+long   tail;
+struct Holder {
+/// 開始
+exported
+void  begin();
+int  count;
+};
+int  final;
+class Widget:public Base{
+SIGNALS
+public:
+explicit Widget(int  size);
+private:
+int  y;
+FORBID_COPY(Widget)
+public:
+int  z;
+};
+int  closing;
+EXPOSE
+auto  value=1;
+int  next;
+class Item{
+MARK
+Item();
+int  flag;
+};
+MARK
+Item::Item(){}
+int  finish;
+MARK
+Item::~Item(){}
+int  done;
+CHECK
+static_assert(1);
+int  checked;
+TAG
+asm("nop");
+int  label;
+DECLARE
+::a::b  field;
+int  tail_value;
+class Owner{
+META
+~Owner();
+int  value;
+};
+int  last_value;
+MARK
+Box<int>::Box(){}
+int  opened;
+class Outer::Inner{
+MARK
+Inner();
+int  flag;
+};
+int  sealed;

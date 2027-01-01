@@ -1,0 +1,64 @@
+enum class E {
+	/** 赤 */
+	Red,
+	/** 青 */
+	Blue,
+};
+
+enum class E {
+	/** 古い。使わない */
+	Old,
+	/** 使わない */
+	Legacy,
+};
+
+struct A {
+	int x; ///<   横の位置
+	long y; //!<	縦の位置
+	char z; /**<　奥行 */
+	short w; ///<幅
+	std::function<int()> read; /**< 標高を読む。
+	 * @return : 標高
+	 */
+};
+
+int area(
+	/** 幅 */
+	// TODO: 単位
+	int w,
+	int h) { return w * h; }
+
+struct Header
+/** Header description */
+{ int value; };
+
+void Block() {
+	/** 外 */
+	{
+		typedef int Count;
+		use(Count());
+	}
+}
+
+const Box Created = Box{
+	/** 幅 */
+	.Width = 1,
+	/// 高さ
+	.HeightLongNameToExpandTheLine = 2000000000,
+	.DepthLongNameToExpandTheLine = 3000000,
+	.OtherLongNameToExpandTheLine = 4000000
+};
+const int Assigned[] = {
+	/** 先頭 */
+	FirstLongNameToExpandTheLine = 1000000000,
+	SecondLongNameToExpandTheLine = 2000000000,
+	ThirdLongNameToExpandTheLine = 300000000
+};
+
+template<class Item>
+concept Both = First<Item> &&
+	/** 後の条件 */
+	Second<Item>;
+
+/** 取込 */
+using namespace Alpha;

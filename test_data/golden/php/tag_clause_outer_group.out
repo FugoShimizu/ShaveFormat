@@ -1,0 +1,41 @@
+<?php try { ?>
+b
+<?php } catch(A $e) { ?>
+c
+<?php } catch(B|C $e) { ?>
+d
+<?php } catch(D) { ?>
+e
+<?php } finally { ?>
+f
+<?php } ?>
+<div><?php try { ?>b<?php } catch(A $e) { ?>c<?php } ?></div>
+<?php if($a) { ?>
+b
+<?php } else foreach($b as $c => $d) { ?>
+c
+<?php } ?>
+<?php if($a) { ?>
+b
+<?php } else for($i = 0; $i < 3; ++$i) { ?>
+d
+<?php } ?>
+<?php if($a) { ?>
+b
+<?php } else while($b && $c) { ?>
+e
+<?php } ?>
+<?php try { ?>
+b
+<?php
+} catch(AlphaError|BravoError|CobraError|DeltaError|EagleError|FalseError|GammaError|HotelError|IndiaError|JuliaError $e) {
+?>
+c
+<?php } ?>
+<?php if($a) { ?>
+b
+<?php
+} else while($alpha00 && $alpha01 && $alpha02 && $alpha03 && $alpha04 && $alpha05 && $alpha06 && $alpha07 && $alpha08) {
+?>
+c
+<?php } ?>

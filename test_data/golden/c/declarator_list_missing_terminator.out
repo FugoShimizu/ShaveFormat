@@ -1,0 +1,9 @@
+int alpha() { int  a, b }
+
+/**
+ *
+ * @return
+ */
+__attribute__((cold)) int beta() {
+	return 1;
+}

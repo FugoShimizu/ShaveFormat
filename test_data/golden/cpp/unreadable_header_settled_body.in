@@ -1,0 +1,24 @@
+void f(int a
+#ifdef X
+	,bool b
+#endif
+	)
+{
+	if (a)   { g(a); }
+}
+extern "C" __declspec(dllexport) double* __cdecl F() {
+	if (a)   { g(a); }
+	return   &x;
+}
+void h(const QStringList &names) {
+  foreach (QString a, names) {
+    if (a)   { g(a); }
+  }
+}
+namespace Iota (Epsilon{
+int  a;
+}
+namespace std _GLIBCXX_VISIBILITY(default)
+{
+int  a;
+}

@@ -1,0 +1,7 @@
+#if __has_include("alpha.h") && __has_cpp_attribute(nodiscard)
+int has_header;
+#endif
+
+#if __has_include( <vector> )&&__has_embed(<a/b.bin>)
+int  a;
+#endif

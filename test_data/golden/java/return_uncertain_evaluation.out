@@ -1,0 +1,19 @@
+class Alpha {
+	/**
+	 * 検査の後に末尾へ到達する
+	 * @param value 検査する値
+	 */
+	void beta(Object value) {
+		assert value != null;
+		return;
+	}
+
+	/**
+	 * 説明を持つ検査の後に末尾へ到達する
+	 * @param value 検査する値
+	 */
+	void gamma(Object value) {
+		assert value != null : "value";
+		return;
+	}
+}

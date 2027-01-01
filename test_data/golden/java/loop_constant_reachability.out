@@ -1,0 +1,76 @@
+class A {
+	static final boolean RUN = true;
+
+	/**
+	 * 脱出の有る定数条件の繰返
+	 */
+	void F() {
+		while(RUN) if(G()) break;
+		return;
+	}
+
+	/**
+	 * 脱出の無い定数条件の繰返
+	 */
+	void H() {
+		while(RUN) G();
+	}
+
+	/**
+	 * 条件が偽の後判定の繰返
+	 */
+	void Q() {
+		do G();
+		while(false);
+		return;
+	}
+
+	/**
+	 * 捕捉後に継続する定数条件の繰返
+	 */
+	void K() {
+		try {
+			while(RUN) G();
+		} catch(RuntimeException E) {
+			G();
+		}
+		return;
+	}
+
+	/**
+	 * 続けるかの判定
+	 * @return 続けるか
+	 */
+	boolean G() {
+		return true;
+	}
+}
+
+class A {
+	static final boolean RUN = true;
+
+	/**
+	 * 初期化部の同名の変数の後の定数条件の繰返
+	 */
+	void H() {
+		for(int RUN = 0; RUN < 1; ++RUN) G();
+		while(RUN) G();
+	}
+
+	/**
+	 * 仮引数が隠す定数条件の繰返
+	 * @param RUN 続けるか
+	 */
+	void P(boolean RUN) {
+		while(RUN) G();
+		return;
+	}
+
+	/**
+	 * 続けるかの判定
+	 * @return 続けるか
+	 */
+	boolean G() {
+		return true;
+	}
+}

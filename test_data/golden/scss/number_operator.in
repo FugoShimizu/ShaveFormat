@@ -1,0 +1,54 @@
+.t {
+	padding: 5px* 3;
+	margin: 0 auto;
+}
+.u {
+	width: calc(100% - 5px*2);
+	height: calc(100%/3 - 0.5rem);
+	min-width: calc(100%*2);
+	max-width: calc(50%/2);
+}
+
+.a { width: 1-2; x: 1 -2; y: $a-2; z: 1- 2; }
+.b { w: $a -$b; v: $a -($b); u: calc(1px +(2px)); t: $a+$b; s: $a + $b; }
+
+.prefix { negative: -$base; positive: +$base; }
+
+.signed {
+negative: - 1px;
+positive: + 1px;
+fraction: - 1.5px;
+bare: - 1;
+percent: - 1%;
+subtraction: a - 1px;
+values: a -1px;
+numeric-subtraction: 1px - 2px;
+numeric-values: 1px -2px;
+}
+
+$setting: row-reverse !default;
+$local: row;
+.scope{$local:column !global;$setting:flex-start !default !global;$setting:row !global !default;}
+
+.grid-lines{display:grid;grid-template-columns:[start] 1fr [inner] minmax(0,30rem) [edge] 1fr [end];grid-template-rows:auto [row];grid-template-rows:repeat(2,[top] 12px [bottom]);grid-auto-columns:1fr 2fr;}
+
+$predicate-map:(item:1);
+@function invert($flag:false){@return not $flag;}
+@function choose($a,$b,$c){@return $a or $b and not $c;}
+@if not invert(true){.guard{width:1px;}}
+@function total($first,$second:2px){@return $first + $second;}
+@function relay($args...){@return total($args...);}
+@mixin lengths($sizes:1px 2px,$args...){padding:$sizes;width:relay($args...);}
+.result{width:total($first:1px,$second:3px);width:total(1px,$second:4px);@include lengths(2px 4px,1px,2px);}
+
+.expansions{width:ns.fn($args ...);@include lengths($args ...);@include ns.lengths($args...);width:total((1px,2px)...);width:total($map...);}
+
+@include g($a /* c */ -$b);
+@function h($a, $b) { @return $a /* c */ -$b; }
+.i { w: #{$a /* a */ -$b /* b */ -$c}; }
+@alpha a + 1, - -1, b(- $c), e(1+2){p{d:+ 1;}}
+@alpha #{+ 1} - 1;
+@mixin k{@content(+ 1);}
+.j{--a:b, + 1;}
+.k{width:1/2/3+4;height:1/2/$x;margin:1/2/3!important;}
+.l{top:1px;}

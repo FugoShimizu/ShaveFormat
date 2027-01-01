@@ -1,0 +1,56 @@
+class C {
+	/**
+	 * <summary>TODO</summary>
+	 */
+	public void A() {}
+	/**
+	 * <summary>note</summary>
+	 */
+	public void B() {}
+	/**
+	 * <summary>head</summary>
+	 * <param name="a"></param>
+	 */
+	public void D(int a) {}
+	/**
+	 * <summary>Alpha
+	 * Beta // Gamma</summary>
+	 */
+	public void E() {}
+}
+
+class Box {
+	/**
+	 * <summary>
+	 * a
+	 * </summary>
+	 */
+	public void A() {}
+
+	/**
+	 * <summary>a</summary>
+	 * <returns>b</returns>
+	 */
+	public int B() {
+		return 1;
+	}
+
+	/**
+	 * <summary></summary>
+	 * a
+	 */
+	public void C() {}
+	/**
+	 * <summary>a
+	 * b</summary>
+	 */
+	public void D() {}
+
+	/**
+	 * <summary>a</summary>
+	 * <returns>b</returns>
+	 */
+	public int E() {
+		return 1;
+	}
+}

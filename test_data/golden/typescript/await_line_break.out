@@ -1,0 +1,31 @@
+/**
+ *
+ */
+function epsilon() {
+	await;
+	zeta();
+	return;
+}
+
+await;
+zeta();
+await;
+zeta();
+alpha = await; // three
+await(alpha);
+
+await
+in alpha;
+
+await + alpha;
+
+/**
+ *
+ */
+function eta() {
+	await // four
+	instanceof Theta;
+	yield
+	in alpha;
+	return;
+}

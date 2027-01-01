@@ -1,0 +1,19 @@
+/**
+ *
+ * @param count
+ */
+void Alpha(int count) {
+	while(true) while(true) if(count) goto Done;
+Done:
+	count = 0;
+	return;
+}
+
+/**
+ *
+ * @param count
+ */
+void Beta(int count) {
+Done:
+	while(true) if(count) goto Done;
+}

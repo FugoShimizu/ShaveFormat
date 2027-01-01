@@ -1,0 +1,16 @@
+class Box {
+	/**
+	 * 腕の追加の条件の括弧を読む
+	 * @param a 照合する値
+	 * @param b 先の条件
+	 * @param c 次の条件
+	 * @return 腕の値
+	 */
+	int alpha(Object a, boolean b, boolean c) {
+		return switch(a) {
+		case Integer d when (b || c) && b -> 1;
+		case String d when b || c -> 2;
+		default -> 0;
+		};
+	}
+}

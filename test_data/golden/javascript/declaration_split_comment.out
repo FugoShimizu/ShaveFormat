@@ -1,0 +1,58 @@
+/**
+ *
+ */
+function mergeTwo() {
+	const firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+	const secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 甲 */ ;
+	return;
+}
+
+/**
+ *
+ */
+function mergeThree() {
+	const firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha"); // 乙
+	const secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta");
+	// 丙
+	const thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma") /* 丁 */ ;
+	return;
+}
+
+/**
+ *
+ */
+function splitOne() {
+	const firstAccumulatedMeasurement = computeAccumulatedMeasurement("alpha");
+	const secondAccumulatedMeasurement = computeAccumulatedMeasurement("beta") /* 戊 */ ;
+	const thirdAccumulatedMeasurement = computeAccumulatedMeasurement("gamma") /* 己 */ ;
+	return;
+}
+
+/**
+ *
+ */
+function mergeShort() {
+	const a = 1, b = 2 /* 庚 */ ;
+	return;
+}
+
+/**
+ *
+ * @return
+ */
+function splitDocument() {
+	const a = 1;
+	/**
+	 * 辛
+	 */
+	const B = class {
+		/**
+		 *
+		 * @return
+		 */
+		m() {
+			return a;
+		}
+	};
+	return B;
+}

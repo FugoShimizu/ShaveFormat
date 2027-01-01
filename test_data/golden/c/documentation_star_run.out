@@ -1,0 +1,19 @@
+/**
+ * Alpha beta
+ * @param a Gamma delta
+ * @return Eta
+ */
+int Epsilon(int a) {
+	return Zeta(a);
+}
+
+/**
+ * Theta iota
+ * kappa lambda
+ * **Mu** nu
+ * @param a Xi
+ * @return Omicron
+ */
+int Pi(int a) {
+	return Zeta(a);
+}

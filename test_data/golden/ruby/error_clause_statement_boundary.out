@@ -1,0 +1,23 @@
+while c
+	x +; b
+end
+
+y
+
+if c
+	x.; b
+end
+
+y
+
+begin
+	a; @; b
+end
+
+y
+
+def f
+	a; @; b
+rescue
+	c
+end

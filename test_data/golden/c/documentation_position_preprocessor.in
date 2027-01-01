@@ -1,0 +1,31 @@
+/** @file 頭 */
+#pragma once
+
+/** 取込 */
+#include <stdio.h>
+
+/** 条件 */
+#if defined(A)
+/** 分岐の中 */
+#ifndef B
+#endif
+#endif
+int total(
+	int count,
+#ifdef A
+	/** 値 */
+	int value
+#else
+	/** 他の値 */
+	long value
+#endif
+);
+#ifdef A
+/** 内部 */
+static
+#else
+/** 外部 */
+extern
+#endif
+int last;
+void finish(int code);

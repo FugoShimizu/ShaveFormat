@@ -1,0 +1,27 @@
+alpha[1] = ( # own a
+	"""beta
+gamma""" +
+	delta_epsilon_zeta_eta_theta
+)
+
+eta = ( # own b
+	"""beta
+gamma""" +
+	delta_epsilon_zeta_eta_theta
+)
+
+theta = ( # own c
+	"""beta
+gamma""",
+	delta_epsilon_zeta_eta_theta
+)
+
+iota = """beta
+gamma""" + delta # own d
+
+x = (
+	# x
+	f"{aaaaaaaaaaaa + bbbbbbbbbbb}"
+)
+
+use(x)

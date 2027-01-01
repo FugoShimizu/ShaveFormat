@@ -1,0 +1,11 @@
+fun alpha() {
+	val beta = fun() { } gamma()
+}
+
+{ delta() } // epsilon
+
+{
+	zeta()
+}
+
+}

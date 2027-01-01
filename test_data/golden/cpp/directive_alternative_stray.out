@@ -1,0 +1,9 @@
+int alpha;
+
+#elif BETA /* note */ && GAMMA
+
+int delta;
+
+#elif EPSILON /* note */ + 1
+
+int zeta;

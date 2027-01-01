@@ -1,0 +1,10 @@
+fun f() {
+	b()
+	/* c */ ; d()
+	e(); /* g */ ; h()
+}
+
+class A {
+	val a = 1
+	/* i */ ; val b = 2
+}

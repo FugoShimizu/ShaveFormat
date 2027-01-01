@@ -1,0 +1,7 @@
+# @param x v. coding: iso-8859-1
+#
+# @param x
+# @return
+def alpha(x)
+	return beta x, "é"
+end

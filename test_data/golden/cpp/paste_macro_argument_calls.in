@@ -1,0 +1,27 @@
+#define P(x) a##x
+#define S(x) #x
+#define N(x) (x)
+#define SOME(x, y) x + a##y
+#define ID(...) __VA_ARGS__
+#define WRAP(x) SOME(x)
+#define CALL(m, x) m(x)
+#define THROUGH(m, x) CALL(m, x)
+#define JOINED(m, args) m args
+#define REST(x, y, ...) x + a##y
+#define TAIL(y, ...) REST(1, ## __VA_ARGS__, y)
+#define LAST(m, x) m(x)
+#define EACH(m, x, ...) m(x) LAST(m, __VA_ARGS__)
+int call = CALL(P, 0xab) + CALL(N, 0xcd);
+int through = THROUGH(P, 0xab) + THROUGH(N, 0xcd);
+int spread = WRAP(ID(1, 0xab)) + SOME(ID(1, 0xcd), 0xab);
+int elided = TAIL(0xab);
+int joined = JOINED(P, (0xab)) + JOINED(N, (0xcd));
+int result = ID(ID(P)(0xab)) + ID(ID(N)(0xcd));
+int chained = ID(P)(0xab) + ID(N)(0xcd);
+const char *each = EACH(S,a+b,c+d);
+const char *apart = EACH(N,a+b,c+d);
+const char *nested = THROUGH(S,CALL(N, a+b));
+int  last=0xef;
+#define A(x) x##se
+int branch(int a,int b){if(a){if(b)return 1;}A(el) return 2;return 0;}
+int  after;

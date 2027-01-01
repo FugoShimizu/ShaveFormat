@@ -1,0 +1,46 @@
+;
+"use strict";
+alpha();
+
+/**
+ *
+ */
+function beta() {
+	"use asm";
+	;
+	"use strict";
+	gamma();
+	return;
+}
+
+const delta = () => {
+	;
+	"use strict";
+	gamma();
+};
+
+class Epsilon {
+	/**
+	 *
+	 */
+	zeta() {
+		;
+		"use strict";
+		gamma();
+		return;
+	}
+
+	static {
+		"use strict";
+		gamma();
+	}
+}
+
+/**
+ *
+ */
+function eta() {
+	gamma();
+	"use strict";
+	return;
+}

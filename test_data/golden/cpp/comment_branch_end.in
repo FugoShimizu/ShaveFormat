@@ -1,0 +1,33 @@
+#ifdef A
+int b;
+/* c */ ;
+#endif
+
+#ifdef D
+int e;
+/* f */ #endif
+
+#ifdef G
+/* h */ ;
+#endif
+
+#ifdef I
+int j;
+#else
+/* k */ ;
+#endif
+
+#ifdef L
+int m;
+/* n */ ;
+#else
+int o;
+/* p */ ;
+#endif
+
+void q() {
+	#ifdef R
+	while(s) if(t) { u(); v(); }
+	/* w
+	x */ #endif
+}

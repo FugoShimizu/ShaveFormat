@@ -1,0 +1,9 @@
+6:6: Review: Add an explicit return type to this function
+24:6: Review: Add an explicit return type to this function
+28:4: Violation: Use - Parameter a: for this documentation item
+34:18: Violation: Documentation is missing a description for parameter 'a'
+138:1: Violation: Documentation is missing a summary
+145:21: Violation: Documentation is missing a description for parameter 'a b'
+145:33: Violation: Documentation is missing a description for parameter 'a/b'
+145:45: Violation: Documentation is missing a description for parameter 'a:b'
+145:57: Violation: Documentation is missing a description for parameter '数2'

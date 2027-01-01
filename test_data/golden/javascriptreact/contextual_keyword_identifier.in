@@ -1,0 +1,14 @@
+var await=x=>x;console.log(await(1));
+var yield=x=>x;console.log(yield(1));
+
+const stopped = () => { return
+(1 + 0); };
+const generated = function*() { yield
+(2 + 0);
+yield * alpha;
+yield * [1, 2];
+yield * "ab";
+yield alpha * beta;
+};
+
+const awaitedConstructor=async()=>new (await load())(1);

@@ -1,0 +1,5 @@
+TEST(A, B) {
+	if(a) FOO(1) f(1);
+};
+
+int z;

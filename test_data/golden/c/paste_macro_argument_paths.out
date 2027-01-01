@@ -1,0 +1,63 @@
+#define LEFT(x) x##_t
+#define RIGHT(x) a##x
+#define BOTH(x) x##x
+#define MIXED(x) a##x + x
+#define FORWARD(x) RIGHT(x)
+#define SOME(x, y) a##x + y
+#define LIST(x, ...) g(x, ## __VA_ARGS__)
+#define DLIST(x, ...) g(x, %:%: __VA_ARGS__)
+#define TAIL(x, ...) x __VA_OPT__(a##__VA_ARGS__)
+#define OPT(x, y, ...) x ## __VA_OPT__(y)
+#define OPTR(x, y, ...) __VA_OPT__(y) ## x
+#define DLEFT(x) x%:%:_t
+#define DSTR(x) %:x
+#define PLAIN(x) (x)
+#define S(x) #x
+#define Q(x, y) x##y
+
+#define ALIAS RIGHT
+
+int left = LEFT(0xab);
+int right = RIGHT(0xab) + RIGHT(!1);
+int both = BOTH(0xab);
+int mixed = MIXED(0xab);
+int forward = FORWARD(0xab) + FORWARD(1 && 0);
+int alias = ALIAS(0xab);
+int some = SOME(0xab, 0XCD);
+int list = LIST(0XAB, 0XCD, true && false);
+int dlist = DLIST(0XAB, 0XCD, true && false);
+int tail = TAIL(0XAB, 0xcd);
+int opt = OPT(0xab, 0xcd, 0XEF) + OPTR(0xab, 0xcd, 0XEF);
+int dleft = DLEFT(0xab);
+const char *dstr = DSTR(0xab+1);
+int nested = RIGHT(g(0xab)) + RIGHT(SOME(0xab, 0xcd));
+int inner = PLAIN(RIGHT(0xab));
+int spaced = RIGHT(0xcd) + RIGHT(b + 0xcd);
+int paren = RIGHT(((a))) + PLAIN((a));
+int fraction = LEFT(.5) + PLAIN(0.5);
+int size = LEFT(sizeof x);
+int plain = PLAIN(0XAB) + PLAIN(true && false);
+int a = S(0xab) + S(1 && 0);
+int c = Q(0xab, 0x1f) + Q(1, 0);
+int later = LATER(0XAB);
+int unknown = UNKNOWN(0XAB);
+
+#define LATER(x) a##x
+
+#if __STDC_HOSTED__
+
+#define BRANCH(x) a##x
+
+#else
+
+#define BRANCH(x) x
+
+#endif
+
+int branch = BRANCH(0xab);
+
+#if __STDC_HOSTED__
+
+int late = RIGHT(0xcd) + 0XAB;
+
+#endif

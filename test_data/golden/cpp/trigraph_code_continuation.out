@@ -1,0 +1,22 @@
+int a = 0;
+
+int b = alpha ??/
++ 1;
+
+int c = 2;
+
+#define BOX(x) x ??/
++ 1
+
+int d = 3;
+
+const char *s = "alpha??/
+beta";
+
+int e = 4;
+
+void g() {
+	x = alpha ??/
+		+ 1;
+	y = 2;
+}

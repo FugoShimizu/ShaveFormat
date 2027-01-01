@@ -1,0 +1,78 @@
+/**
+ * 型引数の呼出とだけ読める式の括弧を外す
+ * @param item 対象
+ * @param rate 比率
+ * @param total 合計
+ */
+void Remove(Kind *item, double rate, Size total) {
+	total = static_cast<int>(rate) + 1;
+	total = 1 + static_cast<Size>(rate);
+	total = const_cast<Size &>(total) * 2;
+	total = reinterpret_cast<Size>(item) % 8;
+	total = dynamic_cast<Kind *>(item) == other;
+	total = measure<int>(rate) / 2;
+	total = measure<uint64_t>(rate) / 2;
+	total = 1 - measure<unsigned int>(rate);
+	total = measure<const Kind>(item) + 1;
+	total = measure<const Kind &>(item) + 1;
+	total = measure<Kind *>(item) + 1;
+	total = measure<Kind *const>(item) + 1;
+	total = measure<count, int>(rate) + 1;
+	total = measure<Box<int>>(rate) + 1;
+	total = measure<Space::Box<int>>(rate) + 1;
+	total = measure<>(rate) + 1;
+	total = measure<typename Kind::Item>(rate) + 1;
+	total = measure<decltype(item)>(rate) + 1;
+	total = measure<struct Kind>(rate) + 1;
+	total = measure<enum Kind>(rate) + 1;
+	total = measure<int[2]>(rate) + 1;
+	total = measure<struct Kind[2]>(rate) + 1;
+	total = measure<Kind *[2]>(rate) + 1;
+	return;
+}
+
+/**
+ * 比較とも読める式の括弧を保つ
+ * @param item 対象
+ * @param rate 比率
+ * @param total 合計
+ */
+void Keep(Kind *item, double rate, Size total) {
+	total = (measure<count>(rate)) / 2;
+	total = 1 + (measure<count>(rate));
+	total = (measure<count, size>(rate)) + 1;
+	total = (measure<Space::count>(rate)) + 1;
+	total = (measure<Box<count>>(rate)) + 1;
+	total = (measure<int()>(rate)) + 1;
+	total = (measure<Kind *(size)>(rate)) + 1;
+	total = (measure<size++>(rate)) + 1;
+	total = (measure<new const Kind>(rate)) + 1;
+	total = (measure<::count>(rate)) + 1;
+	total = (measure<sizes[2]>(rate)) + 1;
+	total = (measure<decltype(item)()>(rate)) + 1;
+	total = (measure<typename Kind::Item()>(rate)) + 1;
+	return;
+}
+
+#define Field(x) 2
+
+typedef int Word;
+
+int *Find(int *item);
+
+/**
+ * 後置の演算子が続く読みを保つ
+ * @param item 対象
+ * @param rate 比率
+ * @param total 合計
+ */
+void Tail(Kind *item, int *rate, Size total) {
+	total = (item->count < size || total > (rate)[1]) && total;
+	total = (item->count < size || total > (rate)++) && total;
+	total = ((Unknown)(rate))[1] + ((Space::Unknown)(item))->count + ((Unknown<int>)(item))->count;
+	total = Find(rate)[1] + (*item)(rate)[1];
+	total = (Word)(item->Field)(1);
+	total = item ->* rate;
+	total = item ->* (size + 1);
+	return;
+}

@@ -1,0 +1,45 @@
+void f() {
+  int b = 1 +
+
+  int c;
+}
+
+int alpha(int count) {
+#if A
+if(count == beta(2.0))
+count = beta(1)(count); else
+#endif
+if(count) count = 1;
+return count;
+}
+
+void gamma(void) {
+if(
+delta
+#include "gamma.def"
+) epsilon();
+}
+
+enum Crate {
+	A,
+#if X
+	B,
+#define B B
+	C
+#endif
+};
+
+void lambda(void) { \
+	@ mu;
+	int  nu;
+}
+
+void omicron(void) {
+	int  lambda(int)
+#ifdef A
+	MU(1)
+#elif B
+	NU(2)
+#endif
+	;
+}

@@ -1,0 +1,13 @@
+/**
+ * a
+ * ```
+ * b
+ */
+/**
+ *
+ * @param x v
+ * @return c
+ */
+function f(x: number): number {
+	return x;
+}

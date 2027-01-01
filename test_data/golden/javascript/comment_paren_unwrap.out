@@ -1,0 +1,70 @@
+a, b; // k
+x;
+a, b; // k
+y;
+a, b; // k
+a; // k
+x; // k
+a, b;
+
+if(c) a, b; // k
+
+foo(a, /* c1 */ b);
+x = y + /* c2 */ z;
+
+const f = /* c3 */ g;
+
+x = /* c4 */ g;
+x = /* c5 */ (a, b);
+y = a /* c6 */ + b;
+z = /* c7 */ a;
+
+const s = /** @type {const} */ ["a"];
+
+w = ( /* c8 */ a, b);
+f /* c9 */ ();
+
+const x = ( /* inside */ a + b /* end */ ) * 2;
+
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+function f(a, b) {
+	if(a) g();
+	return a + b; // 和
+}
+
+/**
+ *
+ * @param a
+ * @return
+ */
+function h(a) {
+	g();
+	return [a]; // 要素
+}
+
+/**
+ *
+ * @return
+ */
+function k() {
+	// 和
+	return 1;
+}
+
+/**
+ *
+ * @return
+ */
+function* m() {
+	// 値
+	yield 1;
+	// 例外
+	throw new Error;
+}
+
+const n = async a => a;

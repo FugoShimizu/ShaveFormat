@@ -1,0 +1,13 @@
+void alpha(void) {
+	int beta = 1
+	// gamma
+	, delta = 2;
+	epsilon(beta, delta);
+}
+
+void zeta(void) {
+	int *eta, theta[2]
+	/* iota */
+	, kappa = 4;
+	epsilon(eta, theta, kappa);
+}

@@ -1,0 +1,7 @@
+package p
+
+var alpha = `beta\`
+var gamma = 1
+
+var delta = `epsilon  // zeta
+

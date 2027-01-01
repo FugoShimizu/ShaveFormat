@@ -1,0 +1,22 @@
+/**
+ *
+ */
+void f() {
+	push(
+		first,
+		(RecordEntry){
+			.count = total,
+			.anchor = value
+		}
+	);
+	entry = (RecordEntry *)find(
+		total,
+		value,
+		count,
+		limit
+	);
+	other = (
+		RecordEntryDescriptorWithLongName
+	)descriptor;
+	return;
+}

@@ -1,0 +1,2 @@
+@import url( 'alpha.css' );
+a{src:url('b') format('c'),url( d ),URL('e"f');}

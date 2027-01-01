@@ -1,0 +1,29 @@
+func f(t: (Int, Int)) {
+	if case (1, 2) = t {}
+	guard case (1, _) = t else { return }
+	if case 400 ... 404 = t.0 {}
+	for case 1 ..< 3 in [t.0] {}
+	while case (1, _) = t {}
+	for case (let x,let z) in [t] {}
+	if case .case(let x) = u, case (.case(let z)) = v {}
+	for case (.a) in b {}
+	for case (let x?) in c where x {}
+}
+func h() {
+	if case (a { b }) = d {}
+	while case (a { b }) = d {}
+	for case (a { b }) in d {}
+	guard case (a { b }) = d else { return }
+	switch d {
+	case (a { b }): g()
+	default: h()
+	}
+	if case (a) = d {}
+}
+func match(){
+if case .a(1).b=z {}
+switch z { case .a(x).y: g() default: h() }
+do {try g()} catch .Alpha(1).beta {}
+next()
+}
+finish()

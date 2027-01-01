@@ -1,0 +1,20 @@
+<?php
+class Alpha {
+	public $a = 1;
+	public $b = 2;
+
+	const int C = 1;
+	const int D = 2;
+
+	private static $e;
+	private static /* 甲 */ $f; // 乙
+	#[Beta] protected ?int $h = 3 /* 丙 */ ;
+	#[Beta] protected ?int $i;
+
+	public string $j {
+		get => "j";
+	}
+}
+
+const E = 1;
+const F = 2;

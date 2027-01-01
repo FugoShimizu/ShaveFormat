@@ -1,0 +1,11 @@
+template<int N> void Use(int);
+
+/**
+ * 型を変換する
+ * @param a 値
+ */
+void Cast(int a) {
+	static_cast<int>(a);
+	Use<static_cast<int>(1)>(a);
+	return;
+}

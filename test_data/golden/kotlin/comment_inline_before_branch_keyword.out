@@ -1,0 +1,39 @@
+/**
+ *
+ * @param x
+ */
+fun branch(x: Boolean) {
+	if(x) a()
+	/* alpha */ else c()
+	if(x) a()
+	/* beta */ else;
+	if(x) a()
+	/* gamma */ else c()
+	if(x) a()
+	/* delta */ else {
+		c()
+		d()
+	}
+	if(x) {
+		a()
+		b()
+	} /* epsilon */ else c()
+	val y = if(x) 1
+	/* theta */ else 2
+	use(y)
+	return
+}
+
+/**
+ *
+ * @param x
+ */
+fun repeat(x: Boolean) {
+	do a()
+	/* zeta */ while(x)
+	do {
+		a()
+		b()
+	} /* eta */ while(x)
+	return
+}

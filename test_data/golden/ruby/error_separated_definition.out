@@ -1,0 +1,7 @@
+def f
+	a; @; b
+end
+
+#
+def g
+end

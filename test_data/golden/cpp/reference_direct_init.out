@@ -1,0 +1,33 @@
+/**
+ *
+ * @param b
+ */
+void g(int b) {
+	const Foo &p(b);
+	return;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ */
+void h(int a, int b) {
+	Foo *const p(a, b);
+	static const Foo &q(a /* 元の値 */ );
+	return;
+}
+
+class A {};
+
+/**
+ *
+ * @param c
+ */
+void read(B *c) {
+	A &b(c->d);
+	b.g();
+	return;
+}
+
+int tail;

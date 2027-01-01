@@ -1,0 +1,58 @@
+#define S(...) #__VA_ARGS__
+
+/**
+ *
+ */
+void chain() {
+	a.b().c(
+		[] {
+			d();
+			e();
+		},
+		S(g, const int *)
+	);
+}
+
+void tail() {
+	total = b(
+		S(= g, e),
+		[] {
+			c();
+			d();
+		}
+	) + a;
+}
+
+Map<Alpha, @ Beta, Gamma, Delta> generic;
+int called = first + call<Alpha, @ Beta>(delta);
+int declared = @ 1, second, third;
+
+int stray = call(alpha, beta [ gamma, delta,
+	epsilon);
+
+Map<Alpha, @ Beta, Gamma> edged;
+int enclosed = f(first + call<Alpha, @ Beta>(delta));
+
+void separated() {
+	x = @ 1;
+	y = a + b;
+}
+
+void looped() {
+	for(int i = 0, j = 1; @ i; ++i) a();
+}
+
+void started() {
+	int first = 1, second = @ 2;
+}
+
+int jumped = first +
+call(alpha, beta) @ delta;
+
+/**
+ *
+ */
+void slotted() {
+	connect(this, SIGNAL(s(int)), parent, SLOT(s(int)));
+	return;
+}

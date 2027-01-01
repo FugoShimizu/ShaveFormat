@@ -1,0 +1,41 @@
+@custom-selector :--alpha .beta;
+@custom-selector :--alpha button, .beta;
+@custom-selector :--alpha .beta .gamma > .delta;
+
+@nest .alpha & {
+	beta: gamma;
+}
+
+.alpha {
+	@nest .beta & {
+		gamma: delta;
+	}
+}
+
+@unknown .alpha {
+	beta: gamma;
+}
+
+@unknown alpha:beta [gamma] {
+	delta: epsilon;
+}
+
+@unknown (alpha: beta) gamma {
+	delta: epsilon;
+}
+
+@unknown "alpha" beta {
+	gamma: delta;
+}
+
+@unknown 1px 2% {
+	alpha: beta;
+}
+
+@unknown #a;
+
+@unknown .alpha {
+	beta {
+		gamma: delta;
+	}
+}

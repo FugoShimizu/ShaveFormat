@@ -1,0 +1,16 @@
+x = 1
+
+# (see Foo#bar)
+def f(a)
+	a
+end
+
+# 説明. (see Foo#bar)
+def g(a)
+	a
+end
+
+# @inheritDoc
+def h(a)
+	a
+end

@@ -1,0 +1,48 @@
+class C {
+	/**
+	 *
+	 */
+	public void A() {
+		// TODO
+	}
+
+	///
+	// note
+	public void B() {}
+
+	/// .
+	public void D(
+		// head
+		int a) {}
+
+	/** <summary>Alpha</summary> */
+	// Beta // Gamma
+	public void E() {}
+}
+
+class Box {
+	/// <summary>
+	/// a
+	// ...
+	/// </summary>
+	public void A() {}
+
+	/// <summary>a</summary>
+	// ...
+	/// <returns>b</returns>
+	public int B() { return 1; }
+
+	/** */
+	/** a */
+	public void C() {}
+
+	/// <summary>a</summary>
+	// b
+	// ...
+	public void D() {}
+
+	/// <summary>a</summary>
+	/** */
+	/// <returns>b</returns>
+	public int E() { return 1; }
+}

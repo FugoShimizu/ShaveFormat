@@ -1,0 +1,15 @@
+for(const j of k) {
+	if(c) a <!--b; g(j)
+	+ q;
+}
+f( );
+while(k) {
+	if(c) a <!--b; g(j)
+	+ q;
+	;
+}
+while(k) {
+	{
+		a <!--b; g(j)
+	}
+}

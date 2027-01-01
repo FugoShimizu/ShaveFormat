@@ -1,0 +1,5 @@
+let b0 = y
+func g1() {
+	let a1 = y -/* " */1
+	let t2 = "a \(b +/* c */1) d"
+}

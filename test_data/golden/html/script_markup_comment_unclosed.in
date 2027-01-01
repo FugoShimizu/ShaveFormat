@@ -1,0 +1,7 @@
+<div><script xmlns="http://www.w3.org/1999/xhtml">a( ); <!-- x
+b( );</script></div>
+<div><script xmlns="http://www.w3.org/1999/xhtml">
+a( );
+<!-- x
+b( );
+</script></div>

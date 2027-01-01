@@ -1,0 +1,8 @@
+<?php
+/*
+Template Name: Foo
+*/
+alpha();
+beta();
+?>
+<p>x</p>

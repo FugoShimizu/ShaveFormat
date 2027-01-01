@@ -1,0 +1,4 @@
+.alpha {
+	width: expression((beta).gamma);
+	height: expression(f(beta).gamma);
+}

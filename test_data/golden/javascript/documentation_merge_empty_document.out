@@ -1,0 +1,62 @@
+/**
+ * a
+ */
+/**
+ *
+ * @param x
+ * @return
+ */
+function f(x) {
+	return x;
+}
+
+/**
+ * a
+ */
+/**
+ *
+ * @param x
+ * @return
+ */
+function g(x) {
+	return x;
+}
+
+/**
+ * a
+ */
+/**
+ *
+ * @param x
+ * @return
+ */
+function h(x) {
+	return x;
+}
+
+/**
+ * a
+ */
+/**
+ *
+ */
+/**
+ * b
+ * @param x
+ * @return
+ */
+function k(x) {
+	return x;
+}
+
+/**
+ *
+ */
+/**
+ *
+ * @param x
+ * @return
+ */
+function m(x) {
+	return x;
+}

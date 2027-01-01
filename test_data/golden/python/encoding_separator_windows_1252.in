@@ -1,0 +1,8 @@
+# coding: windows-1252
+# §, x
+# § , x
+# §:value
+# §!Next
+# § x: y; z!
+# abc, § x, y
+y = 1

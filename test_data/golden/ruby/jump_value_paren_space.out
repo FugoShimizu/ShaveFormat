@@ -1,0 +1,71 @@
+x.each do |a|
+	next (+a) if a
+	break (+a) if a
+end
+
+#
+# @return
+def g
+	return yield(1) + 1
+end
+
+#
+# @param x
+# @return
+def h(x)
+	return (- 1.abs)
+end
+
+#
+# @param x
+# @return
+def i(x)
+	return -x
+end
+
+#
+# @param x
+# @return
+def j(x)
+	return (+x)::T
+end
+
+#
+# @param x
+# @param y
+# @return
+def k(x, y)
+	return (x + y).z
+end
+
+#
+# @param x
+# @param y
+# @return
+def l(x, y)
+	return (-x)[0] if y
+	return (x and y)
+end
+
+#
+# @param x
+# @return
+def m(x)
+	return (- 1.abs)
+end
+
+#
+# @param x
+# @param y
+# @return
+def n(x, y)
+	return (+x + y)
+end
+
+#
+# @param x
+# @param y
+# @return
+def o(x, y)
+	return (- 1.abs + y)
+end

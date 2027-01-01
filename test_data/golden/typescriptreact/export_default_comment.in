@@ -1,0 +1,2 @@
+export // k
+default <A b={c}>d</A>;

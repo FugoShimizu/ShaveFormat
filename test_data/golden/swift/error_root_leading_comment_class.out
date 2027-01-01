@@ -1,0 +1,5 @@
+// alpha
+class Beta {
+	var gamma = 1
+	var delta = 2
+}(func epsilon

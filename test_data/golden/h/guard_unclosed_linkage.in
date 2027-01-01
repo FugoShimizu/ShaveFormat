@@ -1,0 +1,6 @@
+typedef void * Handle;
+int  alpha(Handle beta);
+#if defined( __cplusplus )
+extern "C" {
+#endif
+int  gamma(Handle beta);

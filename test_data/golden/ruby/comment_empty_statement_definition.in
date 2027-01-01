@@ -1,0 +1,11 @@
+def f
+  ; # k
+end
+def f(a)
+  ; # k
+end
+def f; ; # k
+end
+class A
+  ; # k
+end

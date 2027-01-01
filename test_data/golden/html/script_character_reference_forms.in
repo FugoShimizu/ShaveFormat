@@ -1,0 +1,56 @@
+<svg><script>a('&nbspx', '&#xA0;&#X41;', '&lt')</script><script>b(']]&gt;', '&eacute;󰀀')</script><script><![CDATA[c('&amp;')]]>d('&amp;')</script></svg>
+<svg><script>a('&#4294967361;&#;&#x;')</script></svg>
+<svg><script>a( )&#10;b('&#1;&#9;')</script></svg>
+<svg><script>if(a &amp;&amp; b) c('&foo;&copyb;')</script></svg>
+<svg><script>if(a<?b)c( )</script></svg>
+<svg><script>if(a<!b)c( )</script></svg>
+<svg><script>a('</b>')</script></svg>
+<svg><script>f( );if(a b){g('&#39;', '&gt;', '&#60;', "&&#x26;", '&copy', "]]>")}
+h('&gt;' );</script></svg>
+<svg><script>"]]>"h( '&gt;' )</script></svg>
+<svg><script>f( );if(a&#32;'&gt;'&#9;b)g( );</script></svg>
+<svg><script>f('&#62;' ); if(a '&#62;')g( );</script></svg>
+<svg><script>if(a&#10;'x' b)g( );</script></svg>
+<svg><script>c=`d&#10;e`</script></svg>
+<svg><style>a{b:'&gt;' !;d:'&gt;'}</style></svg>
+<svg><script>if(a)&#13;
+b( );&#13;&#10;c(&nbsp;d,&emsp;e)&#8232;f(&#xFEFF;&#x0D;)</script></svg>
+<svg><script>// a &nbsp; b
+c('&nbsp;&#8232;',/&#xA0;&#8195;/)&#13;d(&nbsp;)</script></svg>
+<svg><script>d=`e&#13;
+${&nbsp;f}&nbsp;`</script></svg>
+<svg><script>if(a&#13;
+&nbsp;'x' b)g( );</script></svg>
+<svg><style>c&#12;d{&#13;
+e:f;&#x0D;g:h&#13;&#10;}</style></svg>
+<script xmlns="http://www.w3.org/1999/xhtml">const x=3&gt;2;</script>
+<script xmlns="http://www.w3.org/1999/xhtml">// x&#10;a("b  c");</script>
+<script xmlns="http://www.w3.org/1999/xhtml">// <b>x</b>&#13;a("b  c");</script>
+<script xmlns="http://www.w3.org/1999/xhtml">/* x&#8232;y */a( )</script>
+<script xmlns="http://www.w3.org/1999/xhtml">/* x*&#47;a("b  c");/* y */</script>
+<script xmlns="http://www.w3.org/1999/xhtml">e('f&apos;+g+&apos;h' )</script>
+<script xmlns="http://www.w3.org/1999/xhtml">c=`d&#36;{e}`</script>
+<script xmlns="http://www.w3.org/1999/xhtml">a b;const x=3&gt;2;</script>
+<script xmlns="http://www.w3.org/1999/xhtml">if(a &amp;&amp; b)c('<b></b>')</script>
+<style xmlns="http://www.w3.org/1999/xhtml">/* a&#42;/b{c:'d  e'}/* f */</style>
+<script type="application/json" xmlns="http://www.w3.org/1999/xhtml">["a&quot;,&quot;b",  1]</script>
+<script xmlns="http://www.w3.org/1999/xhtml">// x&#9;y
+a('b\&#39;c', `&#10;`)</script>
+<script xmlns="http://www.w3.org/1999/xhtml">a('<b>&nbsp;</b>' )</script>
+<script xmlns="http://www.w3.org/1999/xhtml">x=a&quot;b;</script>
+<script xmlns="http://www.w3.org/1999/xhtml">f( );a b;g('&amp;' )</script>
+<svg><script>/* a&#8232;b */&#10;f( )</script></svg>
+<script xmlns="http://www.w3.org/1999/xhtml">// あ&amp;い&nbsp;
+f( ); // あ&#59;</script>
+<script xmlns="http://www.w3.org/1999/xhtml">// f(&amp;a,&amp;b),&#59;あ;&quot;い&quot;;う。
+f( );</script>
+<script xmlns="http://www.w3.org/1999/xhtml">/** あ&foo;い&nbsp;う */
+function f( ){}</script>
+<script xmlns="http://www.w3.org/1999/xhtml">//<![CDATA[
+g( );
+// あ&amp;い
+f( );
+//]]>
+</script>
+<style xmlns="http://www.w3.org/1999/xhtml">/* あ&lt;い&gt; */
+a{b:c}</style>

@@ -1,0 +1,41 @@
+const int alpha[] = {
+	1,
+	#if A
+	2,
+	#endif
+	#if B
+	f(3),
+	#endif
+	4
+};
+
+int beta[] = {
+	1,
+	#if A
+	#if B
+	2,
+	#endif
+	#endif
+	3
+};
+
+int gamma[] = {
+	1,
+	#if A
+	2,
+	#endif // A
+	#if B
+	3,
+	#endif // B
+	#if C
+	4
+	#endif
+};
+
+int delta[] = {
+	#ifdef A
+	#include "beta.h"
+	#endif
+	1,
+	2
+};

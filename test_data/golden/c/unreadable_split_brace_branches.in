@@ -1,0 +1,30 @@
+#ifndef WIDGET
+/**
+ *
+ * @param count
+ */
+void alpha(int count) { f( count ); }
+void beta( ) {
+    for(;;) {
+        if( x ) {
+        }
+#if TRACE
+        else {
+            g( );
+        }
+    }
+#elif DEBUG
+        else item.k( );
+    }
+#else
+        else item.h( );
+    }
+#endif
+}
+/**
+ *
+ * @param count
+ */
+void delta(int count) { k( count ); }
+#endif
+int gamma=1;

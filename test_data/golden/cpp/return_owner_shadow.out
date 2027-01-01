@@ -1,0 +1,125 @@
+#include <setjmp.h>
+#include <stdlib.h>
+
+struct Alpha {
+	static void exit(int code);
+	void longjmp(int val);
+	void beta();
+
+	struct Beta {
+		void gamma();
+	};
+};
+
+struct Gamma : Alpha {
+	/**
+	 * 基底のメンバーを呼び出す
+	 */
+	void beta() {
+		exit(1);
+		return;
+	}
+};
+
+struct Delta : public Gamma {
+	void gamma();
+};
+
+struct Epsilon {
+	void beta();
+};
+
+struct Zeta : Epsilon {
+	/**
+	 * 標準の関数を呼び出す
+	 */
+	void gamma() {
+		exit(1);
+	}
+};
+
+/**
+ * 型の外の定義から同じ型のメンバーを呼び出す
+ */
+void Alpha::beta() {
+	longjmp(1);
+	return;
+}
+
+/**
+ * 型の外の定義から外側の型のメンバーを呼び出す
+ */
+void Alpha::Beta::gamma() {
+	exit(1);
+	return;
+}
+
+/**
+ * 型の外の定義から間接の基底のメンバーを呼び出す
+ */
+void Delta::gamma() {
+	longjmp(1);
+	return;
+}
+
+/**
+ * 標準の関数を呼び出す
+ */
+void Epsilon::beta() {
+	exit(1);
+}
+
+namespace gamma {
+	void exit(int code);
+	void delta();
+}
+
+namespace gamma {
+	/**
+	 * 別の本体で宣言した名前空間の関数を呼び出す
+	 */
+	void beta() {
+		exit(1);
+		return;
+	}
+}
+
+/**
+ * 名前空間の外の定義から其の関数を呼び出す
+ */
+void gamma::delta() {
+	exit(1);
+	return;
+}
+
+/**
+ * 標準の関数を呼び出す
+ */
+void delta() {
+	longjmp(nullptr, 1);
+}
+
+void longjmp(int val);
+
+/**
+ * 仮引数の異なる関数を呼び出す
+ */
+void epsilon() {
+	longjmp(1);
+	return;
+}
+
+struct Pair {
+	void (*exit)(int);
+	int eta;
+};
+
+/**
+ * 構造化束縛の名前で標準の関数を隠す
+ * @param pair 組
+ */
+void zeta(Pair pair) {
+	auto [exit, eta] = pair;
+	exit(1);
+	return;
+}

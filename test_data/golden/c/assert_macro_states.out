@@ -1,0 +1,72 @@
+/**
+ * インクルードの前の検査
+ * @param a
+ * @param b
+ */
+void Before(int a, int b) {
+	assert(a + b > 0 && a);
+	return;
+}
+
+#include "common.h"
+
+/**
+ * 未読のインクルードの後の検査
+ * @param a
+ * @param b
+ */
+void Unread(int a, int b) {
+	assert(a+b>0&&a);
+	assert(a + b);
+	return;
+}
+
+#undef assert
+
+/**
+ * 取消の後の検査
+ * @param a
+ * @param b
+ */
+void Cancelled(int a, int b) {
+	assert(a + b > 0 && a);
+	return;
+}
+
+#ifdef STOP
+
+int Probed;
+
+#endif
+
+/**
+ * 条件の指令が定義の有無を調べる名前の呼出
+ */
+void Tested() {
+	STOP();
+}
+
+#undef STOP
+
+/**
+ * 取消の後の，通常の名前の呼出
+ */
+void Released() {
+	STOP();
+	return;
+}
+
+#define UNLESS(p) if(!(p))
+
+/**
+ * 前の見出に属する代替枝
+ * @param val 値
+ */
+void attach(int val) {
+	UNLESS(val) if(val > 1) {
+		stop();
+		finish();
+	} else stop();
+	else finish();
+	return;
+}

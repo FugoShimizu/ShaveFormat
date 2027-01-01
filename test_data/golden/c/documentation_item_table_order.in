@@ -1,0 +1,35 @@
+/**
+ * 値を返す
+ * @since 1
+ * @exception E 失敗
+ * @note 注記
+ * @warning 警告
+ * \deprecated 旧い
+ * \retval 0 成功
+ * @version 2
+ * @returns 結果
+ * @param b 後の値
+ * \tparam T 型
+ * \attention 注意
+ * @param a 先の値
+ */
+int f(int a, int b) {
+	return a;
+}
+
+/**
+ * 項目を保つ
+ * @tparam
+ * 型の続き
+ * @param[in]
+ * 方向の続き
+ * @param
+ * 値の続き
+ * \tparam
+ * 別の型の続き
+ * @param count 引数の値
+ * @return 返す値
+ */
+int alpha(int count) {
+	return count;
+}

@@ -1,0 +1,27 @@
+/**
+ *
+ * @param a
+ * @param b
+ * @return
+ */
+int f(int a, int b) {
+	// 条件の閉じの前の注記
+	if(a > 0 && b > 0) {
+		return 1;
+	}
+	return 0;
+}
+
+/**
+ *
+ * @param a
+ * @param b
+ */
+void g(int a, int b) {
+	// 先
+	if(a) {} else if(
+		a > 0 && b > 10
+	// 後
+	) {}
+	return;
+}

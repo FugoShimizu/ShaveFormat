@@ -1,0 +1,6 @@
+x = f"{(lambda: alpha)}"
+x = f"{(lambda beta: alpha)}"
+x = f"{(alpha if beta else lambda: gamma)}"
+x = f"{alpha[beta:gamma]}"
+x = f"{alpha(lambda: beta)}"
+x = f"{alpha + beta}"

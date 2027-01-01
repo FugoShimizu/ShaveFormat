@@ -1,0 +1,9 @@
+) // alpha
+
+/**
+ * beta
+ */
+func gamma() {
+	h()
+	return
+}

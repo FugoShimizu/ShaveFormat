@@ -1,0 +1,11 @@
+package p
+
+/*
+m counts
+*/
+var V = 1
+
+/*
+m counts
+*/
+type T int

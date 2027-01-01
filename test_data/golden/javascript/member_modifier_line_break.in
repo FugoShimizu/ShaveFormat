@@ -1,0 +1,17 @@
+class A {
+	static get
+	a() { return 1; }
+	@b static
+	c = 1;
+	static async
+	= 2;
+	static
+	static
+	d = 3;
+	get // k
+	*e() {}
+	static set
+	*f() {}
+	g // l
+	() {}
+}

@@ -1,0 +1,4 @@
+#define ALPHA(... /* gamma */) __VA_ARGS__
+#define BETA(/* delta */ ... /* zeta */) #__VA_ARGS__
+#define ETA(/* theta */) 1
+#define IOTA(kappa, ... /* lambda */) kappa(__VA_ARGS__)

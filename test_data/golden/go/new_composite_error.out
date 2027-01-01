@@ -1,0 +1,34 @@
+package p
+
+// f
+func f() *[]int {
+	return new([]int{1, 2})
+}
+
+// g
+func g() int {
+	x := 1
+	return x
+}
+
+type T int
+
+// F
+func F(v int) *T {
+	return new(T(v))
+}
+
+// G
+func G() {
+	for p := 0; p < 1; p += int(unsafe.Sizeof(T(0))) {}
+	return
+}
+
+func main() {
+	@@@
+}
+
+func branch(value bool) {
+	if value {}
+	else {}
+}

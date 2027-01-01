@@ -1,0 +1,11 @@
+let a0 = y + /* x"# */ 0
+let b1 = y
+let t2 = "a \(b + /* c */ 1) d"
+
+/**
+ *
+ */
+func g3() {
+	let b3 = y, t4 = "x +// y"
+	return
+}

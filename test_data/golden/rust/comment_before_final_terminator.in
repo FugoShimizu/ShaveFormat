@@ -1,0 +1,9 @@
+fn alpha() {
+	for i in b {
+		g();
+		h(i)
+		// beta
+		;
+	}
+	k();
+}
